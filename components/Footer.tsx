@@ -38,7 +38,9 @@ export default function Footer() {
             <a href={`tel:${SITE.phone.afterSales.tel}`} className="text-white lh-22 d-inline-flex">{SITE.phone.afterSales.display}</a>
           </div>
           <div className="col-lg-3 col-sm-6 ps-30px sm-ps-15px md-mb-40px xs-mb-0 order-sm-2 order-lg-5">
-            <span className="fs-17 fw-500 d-block text-white mb-5px">Subscribe our newsletter</span>
+            <span className="fs-17 fw-500 d-block text-white mb-5px">Address</span>
+            <a href="https://maps.app.goo.gl/XcvakwgAvwyrQ8hNA" target="_blank" rel="noopener">Anupam Stationery, Unit No.5, S. Nanda Business Park, opp:, Sagpada Deodal, East, Vasai-Virar, Maharashtra 421302</a>
+            {/* <span className="fs-17 fw-500 d-block text-white mb-5px">Subscribe our newsletter</span>
             <p className="mb-20px">Subscribe our newsletter to get the latest news and updates!</p>
             <div className="d-inline-block w-100 newsletter-style-02 position-relative mb-15px">
               <form action="/api/newsletter" method="post" className="position-relative w-100" data-fp-form="newsletter" noValidate>
@@ -48,7 +50,7 @@ export default function Footer() {
                 <button className="btn pe-20px submit" aria-label="Subscribe" type="submit"><i className="icon bi bi-envelope icon-small text-dark-gray"></i></button>
                 <div className="form-results border-radius-4px pt-5px pb-5px ps-15px pe-15px fs-14 lh-22 mt-10px w-100 text-center position-absolute d-none" role="status" aria-live="polite"></div>
               </form>
-            </div>
+            </div> */}
           </div>
         </div>
         <div className="border-top border-color-transparent-white-light pt-35px pb-35px text-center">

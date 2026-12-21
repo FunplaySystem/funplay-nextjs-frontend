@@ -25,9 +25,9 @@ export const SITE = {
     "https://www.google.com/maps/place/Fun+Play+Systems+Pvt+Ltd/@19.3719369,72.9040929,1084m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7a549da045c69:0x4a34161c050b4718!8m2!3d19.3719319!4d72.9066678!16s%2Fg%2F11lfchg1kl",
   social: {
     facebook: "https://www.facebook.com/Fun-Play-Systems-224395631674041/",
-    linkedin: "https://www.linkedin.com/company/68143999",
-    youtube: "https://www.youtube.com/channel/UCIVzspLQgAJe7OSeiQKlHcg",
-    instagram: "https://www.instagram.com/funplayindia/?hl=en",
+    linkedin: "https://www.linkedin.com/company/fun-play-systems-pvt.-ltd-/",
+    youtube: "https://www.youtube.com/@funplay_india",
+    instagram: "https://www.instagram.com/funplayindia/",
   },
 } as const;
 

@@ -195,8 +195,13 @@
       },
       {
        "label": "Sales enquiries",
-       "value": "+91 902 830 2266 · sales@funplaysystems.com",
+       "value": "+91 902 830 2266",
        "href": "tel:+919028302266"
+      },
+      {
+       "label": "Mail your enquiries",
+       "value": "sales@funplaysystems.com",
+       "href": "mailto:sales@funplaysystems.com"
       }
      ]
     },
