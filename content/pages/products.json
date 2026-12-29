@@ -1,7 +1,7 @@
 {
  "path": "/Products.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground & Outdoor Gym Equipment | FunPlay Systems",
   "description": "Browse FunPlay's CoreCraft, FunPlay Originals and NexLev ranges: multi play stations, slides, swings, climbers, outdoor gym equipment and garden furniture.",
@@ -24,45 +24,6 @@
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
- "sections": [
-  {
-   "component": "PlaygroundAndOutdoorGym",
-   "props": {
-    "h1Text": "Playground and Outdoor Gym Equipment Products",
-    "h2Text": "Products"
-   }
-  },
-  {
-   "component": "DownSection",
-   "props": {
-    "h3Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality",
-    "items": [
-     {
-      "aHref": "/corecraft.html",
-      "imgAlt": "FunPlay CoreCraft product catalogue booklet open on a table",
-      "imgSrc": "/images/CoreCraft-cat1.jpg",
-      "spanText": "CoreCraft",
-      "pText": "Strength Redefined"
-     },
-     {
-      "aHref": "/funplay-originals.html",
-      "imgAlt": "FunPlay Originals product catalogue booklet open on a teal background",
-      "imgSrc": "/images/Funplay-Originals-cat1.jpg",
-      "spanText": "Funplay Originals",
-      "pText": "Unique Play Experiences"
-     },
-     {
-      "aHref": "/nexlev-series.html",
-      "imgAlt": "FunPlay NexLev product catalogue booklets on a brown background",
-      "imgSrc": "/images/Nexlev-Series-cat1.jpg",
-      "spanText": "Nexlev Series",
-      "pText": "Advanced Play Solutions"
-     }
-    ]
-   }
-  }
- ],
  "schema": {
   "breadcrumb": [
    [
@@ -74,6 +35,482 @@
     "https://funplaysystems.com/Products.html"
    ]
   ],
-  "pageType": "CollectionPage"
- }
+  "pageType": "CollectionPage",
+  "itemList": [
+   [
+    "Play Lands",
+    "https://funplaysystems.com/corecraft/play-lands.html"
+   ],
+   [
+    "Castle Crest",
+    "https://funplaysystems.com/corecraft/castle-crest.html"
+   ],
+   [
+    "Clown Capade",
+    "https://funplaysystems.com/corecraft/clown-capade.html"
+   ],
+   [
+    "Forestia",
+    "https://funplaysystems.com/corecraft/forestia.html"
+   ],
+   [
+    "Robo Romp",
+    "https://funplaysystems.com/corecraft/robo-romp.html"
+   ],
+   [
+    "Swings",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing.html"
+   ],
+   [
+    "3 ft slides",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height.html"
+   ],
+   [
+    "5 ft slides",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height.html"
+   ],
+   [
+    "7 ft slides",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height.html"
+   ],
+   [
+    "Climbers",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber.html"
+   ],
+   [
+    "See saws",
+    "https://funplaysystems.com/corecraft/individual-equipment/see-saw.html"
+   ],
+   [
+    "Merry-go-rounds",
+    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round.html"
+   ],
+   [
+    "Spring riders",
+    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider.html"
+   ],
+   [
+    "Outdoor gym",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+   ],
+   [
+    "Garden decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
+   ],
+   [
+    "Nature Sparsh",
+    "https://funplaysystems.com/funplay-originals/nature-sparsh.html"
+   ],
+   [
+    "Kagzi",
+    "https://funplaysystems.com/funplay-originals/kagzi.html"
+   ],
+   [
+    "Khel Khud",
+    "https://funplaysystems.com/funplay-originals/khel-khud.html"
+   ],
+   [
+    "Organic Play",
+    "https://funplaysystems.com/funplay-originals/organic-play.html"
+   ],
+   [
+    "Conceptual",
+    "https://funplaysystems.com/funplay-originals/conceptual.html"
+   ],
+   [
+    "Timeless Play",
+    "https://funplaysystems.com/funplay-originals/timeless-play.html"
+   ],
+   [
+    "Wall Play",
+    "https://funplaysystems.com/funplay-originals/wall-play.html"
+   ],
+   [
+    "Castle",
+    "https://funplaysystems.com/nexlev-series/castle.html"
+   ],
+   [
+    "Woody",
+    "https://funplaysystems.com/nexlev-series/woody.html"
+   ],
+   [
+    "Escapade",
+    "https://funplaysystems.com/nexlev-series/escapade.html"
+   ],
+   [
+    "Pinnacle",
+    "https://funplaysystems.com/nexlev-series/pinnacle.html"
+   ],
+   [
+    "Abstract",
+    "https://funplaysystems.com/nexlev-series/abstract.html"
+   ],
+   [
+    "Solitaire",
+    "https://funplaysystems.com/nexlev-series/solitaire.html"
+   ]
+  ]
+ },
+ "css": [
+  "/css/city-landing.css",
+  "/css/home.css",
+  "/css/inner.css"
+ ],
+ "sections": [
+  {
+   "component": "PageHero",
+   "props": {
+    "crumb": "Products",
+    "title": "Playground and Outdoor Gym Equipment Products",
+    "text": "Play stations, slides, swings, climbers, outdoor gym machines and garden furniture, all made at our own factory in Vasai.",
+    "photo": {
+     "src": "/images/Robo-Romp-product-page.jpg",
+     "alt": "FunPlay play station and swings on a colourful playground surface"
+    }
+   }
+  },
+  {
+   "component": "RangeLinks",
+   "props": {
+    "label": "Product ranges",
+    "links": [
+     {
+      "label": "CoreCraft",
+      "href": "#corecraft"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "#funplay-originals"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "#nexlev-series"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCatalogue",
+   "props": {
+    "ranges": [
+     {
+      "id": "corecraft",
+      "title": "CoreCraft",
+      "text": "Our widest range: themed play stations, single pieces for every age, outdoor gym machines and garden furniture.",
+      "href": "/corecraft.html",
+      "items": [
+       {
+        "name": "Play Lands",
+        "text": "Large multi play stations",
+        "href": "/corecraft/play-lands.html",
+        "photo": {
+         "src": "/images/Giant-Galore-product-catalogue.jpg",
+         "alt": "Large FunPlay multi play station with several slides"
+        }
+       },
+       {
+        "name": "Castle Crest",
+        "text": "Castle-themed play stations",
+        "href": "/corecraft/castle-crest.html",
+        "photo": {
+         "src": "/images/Crown-Court-product-catalogue.jpg",
+         "alt": "Castle-themed play station"
+        }
+       },
+       {
+        "name": "Clown Capade",
+        "text": "Circus-themed play stations",
+        "href": "/corecraft/clown-capade.html",
+        "photo": {
+         "src": "/images/Jamboree-5-product-catalogue.jpg",
+         "alt": "Circus-themed play station"
+        }
+       },
+       {
+        "name": "Forestia",
+        "text": "Jungle-themed play stations",
+        "href": "/corecraft/forestia.html",
+        "photo": {
+         "src": "/images/JungleJive-Level1-product-catalogue.jpg",
+         "alt": "Jungle-themed play station"
+        }
+       },
+       {
+        "name": "Robo Romp",
+        "text": "Robot-themed play stations",
+        "href": "/corecraft/robo-romp.html",
+        "photo": {
+         "src": "/images/Solo-Fight-5-product-catalogue.jpg",
+         "alt": "Robot-themed play station"
+        }
+       },
+       {
+        "name": "Swings",
+        "text": "For toddlers, children and parents",
+        "href": "/corecraft/individual-equipment/swing.html",
+        "photo": {
+         "src": "/images/double-arc-swing-product-catalogue.jpg",
+         "alt": "Double arc swing with yellow seats"
+        }
+       },
+       {
+        "name": "3 ft slides",
+        "text": "For the youngest children",
+        "href": "/corecraft/individual-equipment/slide-3foot-height.html",
+        "photo": {
+         "src": "/images/shrimp-slide-product-catalogue.jpg",
+         "alt": "Low red playground slide"
+        }
+       },
+       {
+        "name": "5 ft slides",
+        "text": "Wave, curve and spiral slides",
+        "href": "/corecraft/individual-equipment/slide-5foot-height.html",
+        "photo": {
+         "src": "/images/Wave-Slide-product-catalogue.jpg",
+         "alt": "Red wave slide with steps"
+        }
+       },
+       {
+        "name": "7 ft slides",
+        "text": "Tall open and tunnel slides",
+        "href": "/corecraft/individual-equipment/slide-7foot-height.html",
+        "photo": {
+         "src": "/images/Straight-Open-Slide7-product-catalogue.jpg",
+         "alt": "Tall straight playground slide"
+        }
+       },
+       {
+        "name": "Climbers",
+        "text": "Nets, domes and climbing frames",
+        "href": "/corecraft/individual-equipment/climber.html",
+        "photo": {
+         "src": "/images/abstract-cliimver-product-catalogue.jpg",
+         "alt": "Playground climbing frame"
+        }
+       },
+       {
+        "name": "See saws",
+        "text": "Two and four seat see saws",
+        "href": "/corecraft/individual-equipment/see-saw.html",
+        "photo": {
+         "src": "/images/dx-jr-see-saw-product-catalogue.jpg",
+         "alt": "Playground see saw"
+        }
+       },
+       {
+        "name": "Merry-go-rounds",
+        "text": "Spinning play for groups",
+        "href": "/corecraft/individual-equipment/merry-go-round.html",
+        "photo": {
+         "src": "/images/roto-platform-mgr-product-catalogue.jpg",
+         "alt": "Playground merry-go-round"
+        }
+       },
+       {
+        "name": "Spring riders",
+        "text": "Animal and vehicle shapes",
+        "href": "/corecraft/individual-equipment/spring-rider.html",
+        "photo": {
+         "src": "/images/airplane-sr-product-catalogue.jpg",
+         "alt": "Aeroplane spring rider"
+        }
+       },
+       {
+        "name": "Outdoor gym",
+        "text": "Open-air fitness machines",
+        "href": "/corecraft/fun-fitness-equipment.html",
+        "photo": {
+         "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+         "alt": "Air walker for outdoor gyms"
+        }
+       },
+       {
+        "name": "Garden decor",
+        "text": "Benches, gazebos and pergolas",
+        "href": "/corecraft/garden-decor.html",
+        "photo": {
+         "src": "/images/comfy-gazebo-1-product-catalogue.jpg",
+         "alt": "Garden gazebo with seating"
+        }
+       }
+      ]
+     },
+     {
+      "id": "funplay-originals",
+      "title": "Funplay Originals",
+      "text": "Play structures designed by our own team, inspired by nature, origami and Indian games.",
+      "href": "/funplay-originals.html",
+      "items": [
+       {
+        "name": "Nature Sparsh",
+        "text": "Inspired by nature",
+        "href": "/funplay-originals/nature-sparsh.html",
+        "photo": {
+         "src": "/images/Ulta-Ghar-product-catalogue.jpg",
+         "alt": "Ulta Ghar upside-down house play structure"
+        }
+       },
+       {
+        "name": "Kagzi",
+        "text": "Inspired by origami",
+        "href": "/funplay-originals/kagzi.html",
+        "photo": {
+         "src": "/images/Paper-Boat-product-catalogue.jpg",
+         "alt": "Paper boat play structure"
+        }
+       },
+       {
+        "name": "Khel Khud",
+        "text": "Inspired by Indian games",
+        "href": "/funplay-originals/khel-khud.html",
+        "photo": {
+         "src": "/images/Bellatrix-product-catalogue.jpg",
+         "alt": "Bellatrix play structure"
+        }
+       },
+       {
+        "name": "Organic Play",
+        "text": "Natural, flowing shapes",
+        "href": "/funplay-originals/organic-play.html",
+        "photo": {
+         "src": "/images/Ghogalo-product-catalogue.jpg",
+         "alt": "Ghogalo play structure"
+        }
+       },
+       {
+        "name": "Conceptual",
+        "text": "Play structures built on one big idea",
+        "href": "/funplay-originals/conceptual.html",
+        "photo": {
+         "src": "/images/Lady-Musance-product-catalogue.jpg",
+         "alt": "Drawing of the Lady Musance music play area"
+        }
+       },
+       {
+        "name": "Timeless Play",
+        "text": "Kites and other childhood classics",
+        "href": "/funplay-originals/timeless-play.html",
+        "photo": {
+         "src": "/images/Patang-product-catalogue.jpg",
+         "alt": "Patang kite play structure"
+        }
+       },
+       {
+        "name": "Wall Play",
+        "text": "Interactive wall panels",
+        "href": "/funplay-originals/wall-play.html",
+        "photo": {
+         "src": "/images/Geoboard-product-catalogue.jpg",
+         "alt": "Geo Board wall play panel"
+        }
+       }
+      ]
+     },
+     {
+      "id": "nexlev-series",
+      "title": "NexLev Series",
+      "text": "Wooden-finish towers, castles and adventure courses for sites that want something special.",
+      "href": "/nexlev-series.html",
+      "items": [
+       {
+        "name": "Castle",
+        "text": "Wooden castle playgrounds",
+        "href": "/nexlev-series/castle.html",
+        "photo": {
+         "src": "/images/arthur-product-catalogue.jpg",
+         "alt": "Wooden castle play structure"
+        }
+       },
+       {
+        "name": "Woody",
+        "text": "Wooden play stations, swings and see saws",
+        "href": "/nexlev-series/woody.html",
+        "photo": {
+         "src": "/images/MONTANA-Img.jpg",
+         "alt": "Montana wooden play station with blue and yellow slides"
+        }
+       },
+       {
+        "name": "Escapade",
+        "text": "Adventure play structures",
+        "href": "/nexlev-series/escapade.html",
+        "photo": {
+         "src": "/images/AVIATOR-img.jpg",
+         "alt": "Aviator adventure play structure"
+        }
+       },
+       {
+        "name": "Pinnacle",
+        "text": "Tepee play towers",
+        "href": "/nexlev-series/pinnacle.html",
+        "photo": {
+         "src": "/images/APEX-Img.jpg",
+         "alt": "Apex tepee play tower"
+        }
+       },
+       {
+        "name": "Abstract",
+        "text": "Abstract play structures",
+        "href": "/nexlev-series/abstract.html",
+        "photo": {
+         "src": "/images/DRAVMO-img.jpg",
+         "alt": "Dravmo abstract play structure"
+        }
+       },
+       {
+        "name": "Solitaire",
+        "text": "Single play towers",
+        "href": "/nexlev-series/solitaire.html",
+        "photo": {
+         "src": "/images/CHALET-Img.jpg",
+         "alt": "Chalet play tower"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "HomeGuides",
+   "props": {
+    "title": "Not sure what to choose?",
+    "lead": "These short guides explain the main types.",
+    "cards": [
+     {
+      "title": "Types of playground equipment",
+      "text": "Every main type, with names and uses.",
+      "photo": {
+       "src": "/images/LP1IMAGE3.jpg",
+       "alt": "Drawing of a large play station with orange and yellow slides"
+      },
+      "href": "/blog/types-of-playground-equipment.html"
+     },
+     {
+      "title": "What is a multi play station?",
+      "text": "What it includes and how to size one for your site.",
+      "photo": {
+       "src": "/images/LP1IMAGE1.jpg",
+       "alt": "Drawing of a multi play station"
+      },
+      "href": "/blog/what-is-a-multi-play-station.html"
+     },
+     {
+      "title": "Wooden, metal or plastic?",
+      "text": "Looks, upkeep, heat and cost compared.",
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house play structure with a blue slide"
+      },
+      "href": "/blog/wooden-vs-metal-vs-plastic-playground-equipment.html"
+     }
+    ]
+   }
+  }
+ ]
 }

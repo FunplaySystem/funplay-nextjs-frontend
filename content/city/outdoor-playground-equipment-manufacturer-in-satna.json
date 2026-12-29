@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-satna.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Satna | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Satna. Made in our Vasai factory. Get a free quote.",
@@ -23,266 +23,467 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Satna",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Satna"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Satna",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Satna by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Satna"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Satna"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Cement plants ring Satna, in the Vindhya region of Madhya Pradesh, and several of these companies fund schools, anganwadis and village facilities under their CSR budgets. A playground is a common CSR project because the benefit is easy to see. FunPlay Systems designs and manufactures outdoor playground equipment for such projects at our factory in Vasai East, about 1,000 km away."
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We also supply schools, colonies and gardens in Satna city. For a CSR project, the CSR team usually needs a clear proposal before it can approve spending. Send us the site size, photos and the number and age of the children. We will return suggested equipment, a layout drawing with the safe play area marked and a quote that can go straight into your proposal file."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+     },
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Putting together a CSR playground proposal in Satna",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "A strong proposal covers the site, the children and the upkeep. Give the location and size of the ground, with photos, and the number of children who will use it. Attach our layout drawing and quote, along with the warranty terms. State who will look after the equipment once it is handed over, such as the school or the village panchayat."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Choose equipment that a small school can maintain, for example a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/swing.html"
-           },
-           "c": [
-            "swing set"
-           ]
-          },
-          ", a slide and a see-saw in galvanised steel and roto-moulded plastic. Satna's summers are hot and dusty, so a shade tree or shelter helps. See our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html"
-           },
-           "c": [
-            "Madhya Pradesh page"
-           ]
-          },
-          " and nearby ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-rewa.html"
-           },
-           "c": [
-            "Rewa"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Satna",
+    "paragraphs": [
+     "Cement plants ring Satna, in the Vindhya region of Madhya Pradesh, and several of these companies fund schools, anganwadis and village facilities under their CSR budgets. A playground is a common CSR project because the benefit is easy to see. FunPlay Systems designs and manufactures outdoor playground equipment for such projects at our factory in Vasai East, about 1,000 km away.",
+     "We also supply schools, colonies and gardens in Satna city. For a CSR project, the CSR team usually needs a clear proposal before it can approve spending. Send us the site size, photos and the number and age of the children. We will return suggested equipment, a layout drawing with the safe play area marked and a quote that can go straight into your proposal file."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Satna",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,000 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Satna",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-satna.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can you prepare documents for a CSR approval?",
-       "a": "Yes. We share a layout drawing, an itemised quote and our warranty terms for each site. Your CSR team can attach these to the proposal before placing the order."
-      },
-      {
-       "q": "Can one CSR order cover several village schools?",
-       "a": "Yes. Send us details and photos for each school. We prepare a layout for every site and one combined quote, and installation can be planned school by school."
-      },
-      {
-       "q": "Who maintains the equipment after installation?",
-       "a": "Usually the school or local body that receives it. We explain the maintenance steps at handover, and our after-sales team on +91 738 530 0921 helps with spare parts."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+     "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Satna Contact Immediately"
+    "topics": [
+     {
+      "title": "Putting together a CSR playground proposal in Satna",
+      "paragraphs": [
+       "A strong proposal covers the site, the children and the upkeep. Give the location and size of the ground, with photos, and the number of children who will use it. Attach our layout drawing and quote, along with the warranty terms. State who will look after the equipment once it is handed over, such as the school or the village panchayat.",
+       [
+        "Choose equipment that a small school can maintain, for example a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swing set"
+         ]
+        },
+        ", a slide and a see-saw in galvanised steel and roto-moulded plastic. Satna's summers are hot and dusty, so a shade tree or shelter helps. See also nearby ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-rewa.html"
+         },
+         "c": [
+          "Rewa"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Satna",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "If you are not sure what to pick for Satna, begin with the age group. Low slides and spring riders suit toddlers, while climbers and taller slides keep older children interested. We can suggest a set once we know the plot size."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+       "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "School playground equipment for Satna",
+      "paragraphs": [
+       [
+        "A school ground is used by many children at once, in short breaks. Equipment with several ways up and down keeps the queue moving. For play schools and nursery classes, choose low pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ", spring riders and toddler swings. Primary classes can use taller slides, rope climbers and monkey bars."
+       ],
+       [
+        "Each age group gets its own zone on the layout drawing, so small children are not in the path of older ones. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "School playground equipment"
+         ]
+        },
+        " also has to survive daily use, which is why the posts are galvanised steel. The slides and climbers at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " show how a school courtyard can hold several activities at once."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Satna",
+      "paragraphs": [
+       [
+        "In a housing society, the play area is often close to parking, paths or a clubhouse. The layout drawing shows the clear ground each piece needs, so nothing swings into a walkway. Adults who come along can use ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " placed a little away from the children."
+       ],
+       [
+        "Developers in Satna can share the site plan early, so the play area is drawn before services are laid. See our page for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        ". If the land is public, our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " covers users, upkeep and what a tender should say."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html",
-    "aText": "Madhya Pradesh",
-    "spanText": "Satna",
-    "h2Text": "Playground equipment suppliers near Satna",
+    "title": "Playground equipment delivery and installation in Satna",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,000 km away in a straight line, and goes to Satna by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can you prepare documents for a CSR approval?",
+      "a": "Yes. We share a layout drawing, an itemised quote and our warranty terms for each site. Your CSR team can attach these to the proposal before placing the order."
+     },
+     {
+      "q": "Can one CSR order cover several village schools?",
+      "a": "Yes. Send us details and photos for each school. We prepare a layout for every site and one combined quote, and installation can be planned school by school."
+     },
+     {
+      "q": "Who maintains the equipment after installation?",
+      "a": "Usually the school or local body that receives it. We explain the maintenance steps at handover, and our after-sales team on +91 738 530 0921 helps with spare parts."
+     },
+     {
+      "q": "What is the price of playground equipment in Satna?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rewa.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Rewa"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Satna?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Satna, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Satna take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-katni.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Katni"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-allahabad.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Allahabad"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
-        },
-        "c": [
-         "Playground equipment in Fatehpur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jabalpur.html"
-        },
-        "c": [
-         "Playground equipment in Jabalpur"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Satna",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html"
-        },
-        "c": [
-         "See all cities we serve in Madhya Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Rewa",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rewa.html"
+     },
+     {
+      "label": "Playground equipment in Allahabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-allahabad.html"
+     },
+     {
+      "label": "Playground equipment in Fatehpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
+     },
+     {
+      "label": "Playground equipment in Jabalpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jabalpur.html"
      }
     ]
    }
@@ -295,15 +496,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Madhya Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Satna",
+    "Satna",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-satna.html"
    ]
   ],
@@ -328,6 +525,38 @@
    [
     "Who maintains the equipment after installation?",
     "Usually the school or local body that receives it. We explain the maintenance steps at handover, and our after-sales team on +91 738 530 0921 helps with spare parts."
+   ],
+   [
+    "What is the price of playground equipment in Satna?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Satna?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Satna, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Satna take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

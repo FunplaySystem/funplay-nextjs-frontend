@@ -2,11 +2,11 @@ import { NAV } from "@/lib/site";
 
 type Props = { variant?: "transparent" | "light" };
 
-/** Site header. Markup and classes match the original theme so the existing CSS applies unchanged. */
+/** Site header. The bar uses the original theme classes; the dropdowns and quote button are the fp- classes in styles/site.css. */
 export default function Header({ variant = "transparent" }: Props) {
   const navClass =
     variant === "light"
-      ? "navbar navbar-expand-lg header-light bg-white disable-fixed header-demo"
+      ? "navbar navbar-expand-lg header-light bg-white header-reverse header-demo"
       : "navbar navbar-expand-lg header-transparent bg-transparent header-reverse header-demo";
   return (
     <header>
@@ -29,27 +29,36 @@ export default function Header({ variant = "transparent" }: Props) {
             </button>
             <div className="collapse navbar-collapse" id="navbarNav">
               <ul className="navbar-nav">
-                {NAV.main.map((item) =>
-                  item.dropdown ? (
-                    <li className="nav-item dropdown dropdown-with-icon" key={item.href}>
+                {NAV.main.map((item, n) =>
+                  item.groups ? (
+                    <li className="nav-item dropdown fp-drop" key={item.label}>
                       <a href={item.href} className="nav-link">{item.label}</a>
-                      <i className="fa-solid fa-angle-down dropdown-toggle" id="navbarDropdownMenuLink" role="button" tabIndex={0} aria-label="Show product ranges" data-bs-toggle="dropdown" aria-expanded="false"></i>
-                      <ul className="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
-                        {NAV.products.map((p) => (
-                          <li key={p.href}>
-                            <a href={p.href}>
-                              <i className={`feather ${p.icon}`}></i>
-                              <div className="submenu-icon-content">
-                                <span>{p.label}</span>
-                                <p>{p.sub}</p>
-                              </div>
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
+                      <button type="button" className="nav-link fp-drop-toggle" aria-label={`${item.label} menu`} aria-expanded="false" aria-controls={`fp-menu-${n}`}>
+                        <i className="fa-solid fa-angle-down" aria-hidden="true"></i>
+                      </button>
+                      <div className={item.groups.length > 1 ? "fp-drop-panel is-wide" : "fp-drop-panel"} id={`fp-menu-${n}`}>
+                        <div className="fp-drop-groups">
+                          {item.groups.map((g, i) => (
+                            <div key={i}>
+                              {g.title ? <p className="fp-drop-title">{g.title}</p> : null}
+                              <ul>
+                                {g.links.map((l) => (
+                                  <li key={l.href}>
+                                    <a href={l.href}>
+                                      {l.label}
+                                      {l.sub ? <small>{l.sub}</small> : null}
+                                    </a>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          ))}
+                        </div>
+                        {item.all ? <a href={item.all.href} className="fp-drop-all">{item.all.label} <span aria-hidden="true">→</span></a> : null}
+                      </div>
                     </li>
                   ) : (
-                    <li className="nav-item dropdown submenu" key={item.href}>
+                    <li className="nav-item" key={item.label}>
                       <a href={item.href} className="nav-link">{item.label}</a>
                     </li>
                   ),
@@ -76,6 +85,7 @@ export default function Header({ variant = "transparent" }: Props) {
                   </form>
                 </div>
               </div>
+              <a href="#contact-form" className="fp-quote popup-with-form">Get a Quote</a>
             </div>
           </div>
         </div>

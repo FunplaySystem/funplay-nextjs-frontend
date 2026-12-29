@@ -1,0 +1,208 @@
+{
+ "path": "/projects/innovation-garden-bengaluru.html",
+ "type": "project",
+ "header": "light",
+ "seo": {
+  "title": "Innovation Garden, Bengaluru: Playground Project | FunPlay",
+  "description": "See the Witch's Enchantment playground FunPlay Systems installed at Innovation Garden, Bengaluru: a tree tower, lantern cabin, spiral slide and rock wall.",
+  "canonical": "https://funplaysystems.com/projects/innovation-garden-bengaluru.html",
+  "robots": null,
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "data": {
+  "cardImage": null,
+  "project": {
+   "title": "Innovation Garden",
+   "location": "KARNATAKA"
+  }
+ },
+ "sections": [
+  {
+   "component": "ProjectHero",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Innovation Garden"
+     }
+    ],
+    "h1Text": "Innovation Garden, Bengaluru",
+    "introText": "Innovation Garden has our Witch's Enchantment playground, a design built around a story of witches and wizards. A crooked red tree holds a lantern-shaped cabin and a spiral slide, with a rock climbing wall and a see saw close by.",
+    "photo": {
+     "src": "/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg",
+     "alt": "Red tree tower with a lantern cabin and spiral slide at Innovation Garden, Bengaluru",
+     "position": "50% 50%"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Bengaluru, Karnataka"
+     },
+     {
+      "label": "Products installed",
+      "value": "Witch's Enchantment"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProjectPhotos",
+   "props": {
+    "h2Text": "Photos of Innovation Garden",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "innovation-garden-bengaluru",
+    "photos": [
+     {
+      "src": "/images/projects/innovation-garden-bengaluru/rock-climbing-wall.jpg",
+      "alt": "Pink rock climbing wall with a rope net behind it at Innovation Garden, Bengaluru"
+     },
+     {
+      "src": "/images/projects/innovation-garden-bengaluru/see-saw.jpg",
+      "alt": "See saw with cream seats at Innovation Garden, Bengaluru"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "Products installed here",
+    "leadText": "Open a product for its photos, colours and full specifications.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Witch's Enchantment is a themed play area built around a story of witches and wizards.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Witchs-Enchantment-product-catalogue.jpg",
+        "imgAlt": "Witchs Enchantment concept illustration with cauldron climber, lantern tower and slides",
+        "href": "/funplay-originals/conceptual/witchs-enchantment.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Conceptual",
+      "text": "One-of-a-kind concepts for landmark projects.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Keya The Lake Terraces",
+      "text": "Electronic City, Bengaluru. A tree house, a tall spiral slide and overhead bars inside the garden.",
+      "imgSrc": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+      "imgAlt": "Tree house with a red slide on a blue play floor at Keya The Lake Terraces, Bengaluru",
+      "href": "/projects/keya-the-lake-terraces.html"
+     },
+     {
+      "h3Text": "SWR Railways",
+      "text": "Bengaluru, Karnataka. Safe, inclusive play equipment for a South Western Railway site.",
+      "imgSrc": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "imgAlt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru",
+      "href": "/projects/swr-railways.html"
+     },
+     {
+      "h3Text": "Nakshatravan",
+      "text": "Thane, Maharashtra. A cosmos-themed playground with a star trail, net climbers and star swings.",
+      "imgSrc": "/images/projects/nakshatra-van-thane/1.jpg",
+      "imgAlt": "Play equipment at Nakshatravan garden, Thane",
+      "href": "/projects/nakshatravan.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/innovation-garden-bengaluru.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Innovation Garden",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
+   }
+  }
+ ],
+ "h1": "Innovation Garden, Bengaluru",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Projects",
+    "https://funplaysystems.com/Projects.html"
+   ],
+   [
+    "Innovation Garden",
+    "https://funplaysystems.com/projects/innovation-garden-bengaluru.html"
+   ]
+  ],
+  "project": {
+   "name": "Innovation Garden",
+   "location": "Karnataka"
+  }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
+}

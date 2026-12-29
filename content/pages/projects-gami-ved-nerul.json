@@ -1,0 +1,192 @@
+{
+ "path": "/projects/gami-ved-nerul.html",
+ "type": "project",
+ "header": "light",
+ "seo": {
+  "title": "Gami Ved, Nerul: Housing Playground Project | FunPlay",
+  "description": "See the playground FunPlay Systems installed at Gami Ved in Nerul, Navi Mumbai: a play station with slides, a merry-go-round, see saw and spring rider.",
+  "canonical": "https://funplaysystems.com/projects/gami-ved-nerul.html",
+  "robots": null,
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "data": {
+  "cardImage": null,
+  "project": {
+   "title": "Gami Ved",
+   "location": "MAHARASHTRA"
+  }
+ },
+ "sections": [
+  {
+   "component": "ProjectHero",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Gami Ved"
+     }
+    ],
+    "h1Text": "Gami Ved, Nerul",
+    "introText": "An open space at Gami Ved in Nerul, Navi Mumbai is now a place for children to move, imagine and play together. The main play station has a spiral slide, a double slide, tube slides and a climbing wall, with a merry-go-round, see saw and spring rider around it.",
+    "photo": {
+     "src": "/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg",
+     "alt": "Orange and green play station with a merry-go-round in front at Gami Ved, Nerul",
+     "position": "50% 40%"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Nerul, Navi Mumbai"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProjectPhotos",
+   "props": {
+    "h2Text": "Photos of Gami Ved",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "gami-ved-nerul",
+    "photos": [
+     {
+      "src": "/images/projects/gami-ved-nerul/play-station-climbing-wall.jpg",
+      "alt": "Play station with an orange spiral slide and yellow climbing wall at Gami Ved, Nerul"
+     },
+     {
+      "src": "/images/projects/gami-ved-nerul/merry-go-round.jpg",
+      "alt": "Merry-go-round with yellow and pink rails at Gami Ved, Nerul"
+     },
+     {
+      "src": "/images/projects/gami-ved-nerul/see-saw.jpg",
+      "alt": "White see saw with green seats at Gami Ved, Nerul"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Merry-Go-Rounds",
+      "text": "Platforms with seats or rails, and single spinners.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "h3Text": "Spring Riders",
+      "text": "Animals and vehicles on springs, for small children.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Rustomjee Bella",
+      "text": "Bhandup West, Mumbai. A slide and climbing tower on a bright rubber floor with a hopscotch game.",
+      "imgSrc": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+      "imgAlt": "Play tower with a green climbing wall and pink spiral slide at Rustomjee Bella, Mumbai",
+      "href": "/projects/rustomjee-bella.html"
+     },
+     {
+      "h3Text": "Keya The Lake Terraces",
+      "text": "Electronic City, Bengaluru. A tree house, a tall spiral slide and overhead bars inside the garden.",
+      "imgSrc": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+      "imgAlt": "Tree house with a red slide on a blue play floor at Keya The Lake Terraces, Bengaluru",
+      "href": "/projects/keya-the-lake-terraces.html"
+     },
+     {
+      "h3Text": "Nicon Vista",
+      "text": "Mumbai, Maharashtra. A modern play zone for the residents.",
+      "imgSrc": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "imgAlt": "Multi play station with tube slides at Nicon Vista, Mumbai",
+      "href": "/projects/nicon-vista.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/gami-ved-nerul.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Gami Ved",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
+   }
+  }
+ ],
+ "h1": "Gami Ved, Nerul",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Projects",
+    "https://funplaysystems.com/Projects.html"
+   ],
+   [
+    "Gami Ved",
+    "https://funplaysystems.com/projects/gami-ved-nerul.html"
+   ]
+  ],
+  "project": {
+   "name": "Gami Ved",
+   "location": "Maharashtra"
+  }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
+}

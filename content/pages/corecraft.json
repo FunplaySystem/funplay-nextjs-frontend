@@ -1,7 +1,7 @@
 {
  "path": "/corecraft.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "CoreCraft Playground Equipment Range | FunPlay Systems",
   "description": "CoreCraft by FunPlay: themed multi play stations, slides, swings, climbers, spring riders, outdoor gym equipment and garden furniture.",
@@ -33,201 +33,758 @@
  },
  "sections": [
   {
-   "component": "CorecraftPlaygroundEquipment",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "CoreCraft Playground Equipment"
-   }
-  },
-  {
-   "component": "DownSection",
-   "props": {
-    "h2Text": "Explore Our Durable CoreCraft Collections",
-    "pText": "Every piece in the CoreCraft series is engineered for strength and built to last, providing safe and engaging play experiences that stand the test of time.",
-    "divText": [
+    "crumbs": [
      {
-      "tag": "a",
-      "attrs": {
-       "className": "btn btn-small btn-base-color me-10px",
-       "href": "/blog.html"
-      },
-      "c": [
-       "Read Our Blog"
-      ]
+      "label": "Home",
+      "href": "/"
      },
-     " ",
      {
-      "tag": "a",
-      "attrs": {
-       "className": "btn btn-small btn-outline-dark-gray",
-       "href": "/contact-us.html"
-      },
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft"
+     }
+    ],
+    "h1Text": [
+     "CoreCraft ",
+     {
+      "tag": "span",
       "c": [
-       "Get Quote"
+       "Playground Equipment"
       ]
      }
     ],
+    "introText": "CoreCraft is our widest range. It has themed play stations for a full playground, single slides, swings and climbers to build your own, and the gym machines and garden furniture that go around them.",
+    "models": [
+     "/corecraft/castle-crest/crown-court-3.html",
+     "/corecraft/castle-crest/crown-court-7.html",
+     "/corecraft/castle-crest/fortress-fun.html",
+     "/corecraft/castle-crest/noble-nook.html",
+     "/corecraft/castle-crest/royal-rise.html",
+     "/corecraft/clown-capade/chuckle-chums.html",
+     "/corecraft/clown-capade/Jambore-3.html",
+     "/corecraft/clown-capade/jambore-5.html",
+     "/corecraft/clown-capade/jumbo-jive.html",
+     "/corecraft/clown-capade/tumble-twin.html",
+     "/corecraft/forestia/blossam-brook.html",
+     "/corecraft/forestia/gloracia.html",
+     "/corecraft/forestia/jungle-jive-l1.html",
+     "/corecraft/forestia/jungle-jive-l2.html",
+     "/corecraft/forestia/king-kong-play-park.html",
+     "/corecraft/play-lands/azure-space.html",
+     "/corecraft/play-lands/coral-cascade.html",
+     "/corecraft/play-lands/fun-field.html",
+     "/corecraft/play-lands/giants-galore.html",
+     "/corecraft/play-lands/gloden-hour.html",
+     "/corecraft/play-lands/joy-ridge.html",
+     "/corecraft/play-lands/play-pulse.html",
+     "/corecraft/play-lands/thrill-trail.html",
+     "/corecraft/play-lands/tiny-tot.html",
+     "/corecraft/play-lands/we-wonderland.html",
+     "/corecraft/robo-romp/dual-bot.html",
+     "/corecraft/robo-romp/robo-kingdom.html",
+     "/corecraft/robo-romp/solo-fight-5.html",
+     "/corecraft/robo-romp/solo-fight-7.html",
+     "/corecraft/robo-romp/triple-threat.html",
+     "/corecraft/individual-equipment/climber/abstract-climber.html",
+     "/corecraft/individual-equipment/climber/balancing-beam.html",
+     "/corecraft/individual-equipment/climber/balancing-bridge.html",
+     "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+     "/corecraft/individual-equipment/climber/crest-climber.html",
+     "/corecraft/individual-equipment/climber/disc-challenger.html",
+     "/corecraft/individual-equipment/climber/droopy-climber.html",
+     "/corecraft/individual-equipment/climber/hopping-pod.html",
+     "/corecraft/individual-equipment/climber/Igloo-climber.html",
+     "/corecraft/individual-equipment/climber/jumping-jacks.html",
+     "/corecraft/individual-equipment/climber/leo-climber.html",
+     "/corecraft/individual-equipment/climber/loop-climber.html",
+     "/corecraft/individual-equipment/climber/monkey-climber.html",
+     "/corecraft/individual-equipment/climber/mushroom-climber.html",
+     "/corecraft/individual-equipment/climber/net-rock-climber.html",
+     "/corecraft/individual-equipment/climber/orbit-climber.html",
+     "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+     "/corecraft/individual-equipment/climber/straight-net.html",
+     "/corecraft/individual-equipment/climber/tornado-climber.html",
+     "/corecraft/individual-equipment/climber/trampoline.html",
+     "/corecraft/individual-equipment/climber/wall-rock-climber.html",
+     "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+     "/corecraft/individual-equipment/merry-go-round/animal-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/cage-spinner.html",
+     "/corecraft/individual-equipment/merry-go-round/flower-spinner.html",
+     "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/horse-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html",
+     "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/double-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/horse-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/standing-see-saw.html",
+     "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/s-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/spiral-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/straight-open-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html",
+     "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html",
+     "/corecraft/individual-equipment/spring-rider/alligator-rider.html",
+     "/corecraft/individual-equipment/spring-rider/bike-rider.html",
+     "/corecraft/individual-equipment/spring-rider/dino-rider.html",
+     "/corecraft/individual-equipment/spring-rider/duck-rider.html",
+     "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
+     "/corecraft/individual-equipment/spring-rider/horse-rider.html",
+     "/corecraft/individual-equipment/spring-rider/see-horse-rider.html",
+     "/corecraft/individual-equipment/swing/curve-post-swing.html",
+     "/corecraft/individual-equipment/swing/double-arc-swing.html",
+     "/corecraft/individual-equipment/swing/double-post-swing.html",
+     "/corecraft/individual-equipment/swing/double-swing.html",
+     "/corecraft/individual-equipment/swing/giraffe-swing.html",
+     "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
+     "/corecraft/individual-equipment/swing/mother-child-swing.html",
+     "/corecraft/individual-equipment/swing/toddler-swing.html",
+     "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/6-station-multi-gym.html",
+     "/corecraft/fun-fitness-equipment/8-station-multi-gym.html",
+     "/corecraft/fun-fitness-equipment/abb-trainer.html",
+     "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html",
+     "/corecraft/fun-fitness-equipment/chest-press-double.html",
+     "/corecraft/fun-fitness-equipment/chest-press.html",
+     "/corecraft/fun-fitness-equipment/cross-fit.html",
+     "/corecraft/fun-fitness-equipment/fun-cycle.html",
+     "/corecraft/fun-fitness-equipment/fun-rider.html",
+     "/corecraft/fun-fitness-equipment/fun-rower.html",
+     "/corecraft/fun-fitness-equipment/fun-walker-double.html",
+     "/corecraft/fun-fitness-equipment/fun-walker-single.html",
+     "/corecraft/fun-fitness-equipment/leg-extension.html",
+     "/corecraft/fun-fitness-equipment/leg-lift-post.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/leg-press-double.html",
+     "/corecraft/fun-fitness-equipment/leg-press.html",
+     "/corecraft/fun-fitness-equipment/parallel-bar-double.html",
+     "/corecraft/fun-fitness-equipment/parallel-bar.html",
+     "/corecraft/fun-fitness-equipment/pendulum-double.html",
+     "/corecraft/fun-fitness-equipment/pendulum.html",
+     "/corecraft/fun-fitness-equipment/pull-up-station.html",
+     "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html",
+     "/corecraft/fun-fitness-equipment/seating-twister-single.html",
+     "/corecraft/fun-fitness-equipment/seating-twister-three-way.html",
+     "/corecraft/fun-fitness-equipment/shoulder-press-double.html",
+     "/corecraft/fun-fitness-equipment/shoulder-press.html",
+     "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html",
+     "/corecraft/fun-fitness-equipment/shoulder-twirl.html",
+     "/corecraft/fun-fitness-equipment/ski-trainer.html",
+     "/corecraft/fun-fitness-equipment/standing-twister-single.html",
+     "/corecraft/fun-fitness-equipment/step-trainer.html",
+     "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/tai-chi-double.html",
+     "/corecraft/fun-fitness-equipment/tai-chi.html",
+     "/corecraft/fun-fitness-equipment/twister-three-way.html",
+     "/corecraft/garden-decor/atypical-bin.html",
+     "/corecraft/garden-decor/bastion-bench.html",
+     "/corecraft/garden-decor/comfy-gazebo.html",
+     "/corecraft/garden-decor/crevice-cube.html",
+     "/corecraft/garden-decor/curve-bench.html",
+     "/corecraft/garden-decor/deluxe-swing.html",
+     "/corecraft/garden-decor/dna-pergola.html",
+     "/corecraft/garden-decor/eco-bench.html",
+     "/corecraft/garden-decor/grin-barrel-bin.html",
+     "/corecraft/garden-decor/luxury-swing.html",
+     "/corecraft/garden-decor/maestro-bench.html",
+     "/corecraft/garden-decor/pyramid-pergola.html",
+     "/corecraft/garden-decor/relaxed-bench.html",
+     "/corecraft/garden-decor/repose-gazebo.html",
+     "/corecraft/garden-decor/stand-out-bench.html"
+    ],
+    "countText": "159 models in 8 collections",
+    "photo": {
+     "src": "/images/CoreCraft-Cover-Image.jpg",
+     "alt": "Four children playing on a pink four-seat see saw",
+     "ratio": 1.74
+    }
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "collections",
+    "h2Text": "CoreCraft collections",
+    "leadText": "Pick a theme for the main play station, then add single pieces around it.",
     "items": [
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px position-relative z-index-1",
-      "aHref": "/corecraft/castle-crest.html",
-      "aAriaLabel": "Castle Crest",
-      "imgAlt": "Crown Court castle-themed play station with spire canopy and slide",
-      "imgClass": "w-100",
-      "imgSrc": "/images/Castle-Crest-thumb-image.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Castle Crest",
-      "pText": "Royal themed playground equipment for majestic adventures",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Castle Crest",
+      "text": "Castle play stations with turrets and spire canopies.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest.html",
+      "models": [
+       "/corecraft/castle-crest/crown-court-3.html",
+       "/corecraft/castle-crest/crown-court-7.html",
+       "/corecraft/castle-crest/fortress-fun.html",
+       "/corecraft/castle-crest/noble-nook.html",
+       "/corecraft/castle-crest/royal-rise.html"
+      ],
+      "countText": "5 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 sm-mb-30px position-relative z-index-1",
-      "aHref": "/corecraft/forestia.html",
-      "aAriaLabel": "Forestia",
-      "imgAlt": "Forestia jungle-themed play station with flower canopy, slide and swing",
-      "imgClass": "w-100",
-      "imgSrc": "/images/Forestia-thumb-image.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28",
-      "spanText": "Forestia",
-      "pText": "Nature inspired playground equipment for outdoor adventures",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Clown Capade",
+      "text": "Circus play stations with jester-hat canopies.",
+      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+      "href": "/corecraft/clown-capade.html",
+      "models": [
+       "/corecraft/clown-capade/chuckle-chums.html",
+       "/corecraft/clown-capade/Jambore-3.html",
+       "/corecraft/clown-capade/jambore-5.html",
+       "/corecraft/clown-capade/jumbo-jive.html",
+       "/corecraft/clown-capade/tumble-twin.html"
+      ],
+      "countText": "5 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 position-relative z-index-1",
-      "aHref": "/corecraft/play-lands.html",
-      "aAriaLabel": "Play Lands",
-      "imgAlt": "Golden Hour orange and yellow play station, Play Lands series",
-      "imgClass": "w-100",
-      "imgSrc": "/images/Play-Lands-thumb-image.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28",
-      "spanText": "Play Lands",
-      "pText": "Imaginative playground equipment for creative adventures",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html",
+      "models": [
+       "/corecraft/forestia/blossam-brook.html",
+       "/corecraft/forestia/gloracia.html",
+       "/corecraft/forestia/jungle-jive-l1.html",
+       "/corecraft/forestia/jungle-jive-l2.html",
+       "/corecraft/forestia/king-kong-play-park.html"
+      ],
+      "countText": "5 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mb-2 position-relative z-index-1",
-      "aHref": "/corecraft/robo-romp.html",
-      "aAriaLabel": "Robo Romp",
-      "imgAlt": "Dual Bot robot-themed play station in red and blue, Robo Romp series",
-      "imgClass": "w-100 h-100",
-      "imgSrc": "/images/Robo-Romp-img.png",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Robo Romp",
-      "pText": "Futuristic robotic themed playground equipment",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html",
+      "models": [
+       "/corecraft/play-lands/azure-space.html",
+       "/corecraft/play-lands/coral-cascade.html",
+       "/corecraft/play-lands/fun-field.html",
+       "/corecraft/play-lands/giants-galore.html",
+       "/corecraft/play-lands/gloden-hour.html",
+       "/corecraft/play-lands/joy-ridge.html",
+       "/corecraft/play-lands/play-pulse.html",
+       "/corecraft/play-lands/thrill-trail.html",
+       "/corecraft/play-lands/tiny-tot.html",
+       "/corecraft/play-lands/we-wonderland.html"
+      ],
+      "countText": "10 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mt-2 mb-2 position-relative z-index-1",
-      "aHref": "/corecraft/clown-capade.html",
-      "aAriaLabel": "Clown Capade",
-      "imgAlt": "Clown Capade circus-themed play station with jester-hat canopy",
-      "imgClass": "w-100",
-      "imgSrc": "/images/Clown-Cascade-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Clown Capade",
-      "pText": "Joyful circus themed playground equipment for happy adventures",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Robo Romp",
+      "text": "Robot play stations with tube slides and climbing walls.",
+      "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+      "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+      "href": "/corecraft/robo-romp.html",
+      "models": [
+       "/corecraft/robo-romp/dual-bot.html",
+       "/corecraft/robo-romp/robo-kingdom.html",
+       "/corecraft/robo-romp/solo-fight-5.html",
+       "/corecraft/robo-romp/solo-fight-7.html",
+       "/corecraft/robo-romp/triple-threat.html"
+      ],
+      "countText": "5 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mt-2 mb-2 position-relative z-index-1",
-      "aHref": "/corecraft/individual-equipment.html",
-      "aAriaLabel": "Individual Equipment",
-      "imgAlt": "Red and yellow straight tunnel slide, 5 ft height",
-      "imgClass": "w-100",
-      "imgSrc": "/images/slide5-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Individual Equipment",
-      "pText": "Customizable playground equipment to craft your own playground",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Individual Equipment",
+      "text": "Single slides, swings, climbers, see saws, merry-go-rounds and spring riders to build your own playground.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment.html",
+      "models": [
+       "/corecraft/individual-equipment/climber/abstract-climber.html",
+       "/corecraft/individual-equipment/climber/balancing-beam.html",
+       "/corecraft/individual-equipment/climber/balancing-bridge.html",
+       "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+       "/corecraft/individual-equipment/climber/crest-climber.html",
+       "/corecraft/individual-equipment/climber/disc-challenger.html",
+       "/corecraft/individual-equipment/climber/droopy-climber.html",
+       "/corecraft/individual-equipment/climber/hopping-pod.html",
+       "/corecraft/individual-equipment/climber/Igloo-climber.html",
+       "/corecraft/individual-equipment/climber/jumping-jacks.html",
+       "/corecraft/individual-equipment/climber/leo-climber.html",
+       "/corecraft/individual-equipment/climber/loop-climber.html",
+       "/corecraft/individual-equipment/climber/monkey-climber.html",
+       "/corecraft/individual-equipment/climber/mushroom-climber.html",
+       "/corecraft/individual-equipment/climber/net-rock-climber.html",
+       "/corecraft/individual-equipment/climber/orbit-climber.html",
+       "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+       "/corecraft/individual-equipment/climber/straight-net.html",
+       "/corecraft/individual-equipment/climber/tornado-climber.html",
+       "/corecraft/individual-equipment/climber/trampoline.html",
+       "/corecraft/individual-equipment/climber/wall-rock-climber.html",
+       "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+       "/corecraft/individual-equipment/merry-go-round/animal-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/cage-spinner.html",
+       "/corecraft/individual-equipment/merry-go-round/flower-spinner.html",
+       "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/horse-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html",
+       "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/double-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/horse-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/standing-see-saw.html",
+       "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html",
+       "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html",
+       "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html",
+       "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/s-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/curve-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/spiral-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/straight-open-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html",
+       "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html",
+       "/corecraft/individual-equipment/spring-rider/alligator-rider.html",
+       "/corecraft/individual-equipment/spring-rider/bike-rider.html",
+       "/corecraft/individual-equipment/spring-rider/dino-rider.html",
+       "/corecraft/individual-equipment/spring-rider/duck-rider.html",
+       "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
+       "/corecraft/individual-equipment/spring-rider/horse-rider.html",
+       "/corecraft/individual-equipment/spring-rider/see-horse-rider.html",
+       "/corecraft/individual-equipment/swing/curve-post-swing.html",
+       "/corecraft/individual-equipment/swing/double-arc-swing.html",
+       "/corecraft/individual-equipment/swing/double-post-swing.html",
+       "/corecraft/individual-equipment/swing/double-swing.html",
+       "/corecraft/individual-equipment/swing/giraffe-swing.html",
+       "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
+       "/corecraft/individual-equipment/swing/mother-child-swing.html",
+       "/corecraft/individual-equipment/swing/toddler-swing.html"
+      ],
+      "countText": "73 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mt-2 mb-2 position-relative z-index-1",
-      "aHref": "/corecraft/fun-fitness-equipment.html",
-      "aAriaLabel": "Fun Fitness Equipment",
-      "imgAlt": "Fun fitness outdoor gym station with orange seat",
-      "imgClass": "w-100",
-      "imgSrc": "/images/fun-fitness-equipment-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Fun Fitness Equipment",
-      "pText": "Active playground equipment for fitness and fun",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html",
+      "models": [
+       "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html",
+       "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html",
+       "/corecraft/fun-fitness-equipment/6-station-multi-gym.html",
+       "/corecraft/fun-fitness-equipment/8-station-multi-gym.html",
+       "/corecraft/fun-fitness-equipment/abb-trainer.html",
+       "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html",
+       "/corecraft/fun-fitness-equipment/chest-press-double.html",
+       "/corecraft/fun-fitness-equipment/chest-press.html",
+       "/corecraft/fun-fitness-equipment/cross-fit.html",
+       "/corecraft/fun-fitness-equipment/fun-cycle.html",
+       "/corecraft/fun-fitness-equipment/fun-rider.html",
+       "/corecraft/fun-fitness-equipment/fun-rower.html",
+       "/corecraft/fun-fitness-equipment/fun-walker-double.html",
+       "/corecraft/fun-fitness-equipment/fun-walker-single.html",
+       "/corecraft/fun-fitness-equipment/leg-extension.html",
+       "/corecraft/fun-fitness-equipment/leg-lift-post.html",
+       "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html",
+       "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html",
+       "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html",
+       "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html",
+       "/corecraft/fun-fitness-equipment/leg-press-double.html",
+       "/corecraft/fun-fitness-equipment/leg-press.html",
+       "/corecraft/fun-fitness-equipment/parallel-bar-double.html",
+       "/corecraft/fun-fitness-equipment/parallel-bar.html",
+       "/corecraft/fun-fitness-equipment/pendulum-double.html",
+       "/corecraft/fun-fitness-equipment/pendulum.html",
+       "/corecraft/fun-fitness-equipment/pull-up-station.html",
+       "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html",
+       "/corecraft/fun-fitness-equipment/seating-twister-single.html",
+       "/corecraft/fun-fitness-equipment/seating-twister-three-way.html",
+       "/corecraft/fun-fitness-equipment/shoulder-press-double.html",
+       "/corecraft/fun-fitness-equipment/shoulder-press.html",
+       "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html",
+       "/corecraft/fun-fitness-equipment/shoulder-twirl.html",
+       "/corecraft/fun-fitness-equipment/ski-trainer.html",
+       "/corecraft/fun-fitness-equipment/standing-twister-single.html",
+       "/corecraft/fun-fitness-equipment/step-trainer.html",
+       "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html",
+       "/corecraft/fun-fitness-equipment/tai-chi-double.html",
+       "/corecraft/fun-fitness-equipment/tai-chi.html",
+       "/corecraft/fun-fitness-equipment/twister-three-way.html"
+      ],
+      "countText": "41 models"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mt-2 mb-2 position-relative z-index-1",
-      "aHref": "/corecraft/garden-decor.html",
-      "aAriaLabel": "Garden Decor",
-      "imgAlt": "Garden Decor swing seat with red canopy on a black steel frame",
-      "imgClass": "w-100",
-      "imgSrc": "/images/Garden-Decor-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Garden Decor",
-      "pText": "Elegant outdoor decorative structures for beautiful playgrounds",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Garden Decor",
+      "text": "Benches, gazebos, pergolas, canopy swings and bins.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor.html",
+      "models": [
+       "/corecraft/garden-decor/atypical-bin.html",
+       "/corecraft/garden-decor/bastion-bench.html",
+       "/corecraft/garden-decor/comfy-gazebo.html",
+       "/corecraft/garden-decor/crevice-cube.html",
+       "/corecraft/garden-decor/curve-bench.html",
+       "/corecraft/garden-decor/deluxe-swing.html",
+       "/corecraft/garden-decor/dna-pergola.html",
+       "/corecraft/garden-decor/eco-bench.html",
+       "/corecraft/garden-decor/grin-barrel-bin.html",
+       "/corecraft/garden-decor/luxury-swing.html",
+       "/corecraft/garden-decor/maestro-bench.html",
+       "/corecraft/garden-decor/pyramid-pergola.html",
+       "/corecraft/garden-decor/relaxed-bench.html",
+       "/corecraft/garden-decor/repose-gazebo.html",
+       "/corecraft/garden-decor/stand-out-bench.html"
+      ],
+      "countText": "15 models"
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which models fit your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size and the models that fit move to the top.",
+    "models": [
+     {
+      "href": "/corecraft/castle-crest/crown-court-3.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/crown-court-7.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/fortress-fun.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/noble-nook.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/royal-rise.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/chuckle-chums.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/Jambore-3.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/jambore-5.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/jumbo-jive.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/tumble-twin.html"
+     },
+     {
+      "href": "/corecraft/forestia/blossam-brook.html"
+     },
+     {
+      "href": "/corecraft/forestia/gloracia.html"
+     },
+     {
+      "href": "/corecraft/forestia/jungle-jive-l1.html"
+     },
+     {
+      "href": "/corecraft/forestia/jungle-jive-l2.html"
+     },
+     {
+      "href": "/corecraft/forestia/king-kong-play-park.html"
+     },
+     {
+      "href": "/corecraft/play-lands/azure-space.html"
+     },
+     {
+      "href": "/corecraft/play-lands/coral-cascade.html"
+     },
+     {
+      "href": "/corecraft/play-lands/fun-field.html"
+     },
+     {
+      "href": "/corecraft/play-lands/giants-galore.html"
+     },
+     {
+      "href": "/corecraft/play-lands/gloden-hour.html"
+     },
+     {
+      "href": "/corecraft/play-lands/joy-ridge.html"
+     },
+     {
+      "href": "/corecraft/play-lands/play-pulse.html"
+     },
+     {
+      "href": "/corecraft/play-lands/thrill-trail.html"
+     },
+     {
+      "href": "/corecraft/play-lands/tiny-tot.html"
+     },
+     {
+      "href": "/corecraft/play-lands/we-wonderland.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/dual-bot.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/solo-fight-5.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/solo-fight-7.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/abstract-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/balancing-beam.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/balancing-bridge.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/crest-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/disc-challenger.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/droopy-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/hopping-pod.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/Igloo-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/jumping-jacks.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/leo-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/loop-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/monkey-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/mushroom-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/net-rock-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/orbit-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/straight-net.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/tornado-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/trampoline.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "Our other ranges",
+    "items": [
+     {
+      "h3Text": "FunPlay Originals",
+      "text": "Designs by our own team, from origami shapes to Indian games and nature.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "h3Text": "NexLev Series",
+      "text": "Tepee towers, wooden-look forts, rope courses and sculptural play structures.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "h3Text": "All products",
+      "text": "Every FunPlay range on one page.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Large FunPlay multi play station with several slides",
+      "href": "/Products.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "CoreCraft equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -261,25 +818,30 @@
     "https://funplaysystems.com/corecraft/forestia.html"
    ],
    [
-    "Outdoor Gym Equipment: Fun Fitness Range",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
-   ],
-   [
-    "Garden Decor: Benches, Gazebos and Pergolas",
-    "https://funplaysystems.com/corecraft/garden-decor.html"
-   ],
-   [
-    "Individual Playground Equipment",
-    "https://funplaysystems.com/corecraft/individual-equipment.html"
-   ],
-   [
     "Play Lands Large Multi Play Stations",
     "https://funplaysystems.com/corecraft/play-lands.html"
    ],
    [
     "Robo Romp Robot-Themed Playground Equipment",
     "https://funplaysystems.com/corecraft/robo-romp.html"
+   ],
+   [
+    "Individual Playground Equipment",
+    "https://funplaysystems.com/corecraft/individual-equipment.html"
+   ],
+   [
+    "Outdoor Gym Equipment: Fun Fitness Range",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+   ],
+   [
+    "Garden Decor: Benches, Gazebos and Pergolas",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

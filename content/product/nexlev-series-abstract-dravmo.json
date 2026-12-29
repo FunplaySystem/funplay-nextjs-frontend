@@ -45,7 +45,7 @@
   "breadcrumb": [
    "Home",
    "Products",
-   "Nexlev Series",
+   "NexLev Series",
    "Abstract",
    "Dravmo"
   ],
@@ -56,513 +56,285 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Abstract",
+      "href": "/nexlev-series/abstract.html"
+     },
+     {
+      "label": "Dravmo"
+     }
+    ],
     "h1Text": [
      "Dravmo ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Play Structure"
       ]
      }
     ],
-    "pText": "NXABDR",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #fee743 0% 16.66%,\n                    #0f0ece 16.66% 33.33%,\n                    #1cb2c0 33.33% 50%,\n                    #fb2c1a 50% 66.66%,\n                    #ffc219 66.66% 83.33%,\n                    #467f30 83.33% 100%\n                  );\n                ",
-       "images": [
-        "/images/DRAVMO-A.jpg",
-        "/images/DRAVMO-B.jpg",
-        "/images/DRAVMO-C.jpg"
-       ],
-       "alts": [
-        "Dravmo colourful wavy-pole play structure with climbers, bridge and slides",
-        "Side view of Dravmo with wavy multi-colour poles, climbing panel and bridge",
-        "Top view of Dravmo showing bridge, climbers and tube slide"
-       ]
-      }
-     ],
-     "name": "Dravmo"
-    },
-    "items": [
+    "introText": "Dravmo is a play structure from the Abstract series in our NexLev range, held up by wavy poles in several colours instead of straight posts.",
+    "name": "Dravmo",
+    "ratio": 1.655,
+    "colours": [
      {
-      "divDataAlts": "[\"Dravmo colourful wavy-pole play structure with climbers, bridge and slides\", \"Side view of Dravmo with wavy multi-colour poles, climbing panel and bridge\", \"Top view of Dravmo showing bridge, climbers and tube slide\"]",
-      "divDataImgs": "[\"/images/DRAVMO-A.jpg\", \"/images/DRAVMO-B.jpg\", \"/images/DRAVMO-C.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #fee743 0% 16.66%, #0f0ece 16.66% 33.33%, #1cb2c0 33.33% 50%, #fb2c1a 50% 66.66%, #ffc219 66.66% 83.33%, #467f30 83.33% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #fee743 0% 16.66%, #0f0ece 16.66% 33.33%, #1cb2c0 33.33% 50%, #fb2c1a 50% 66.66%, #ffc219 66.66% 83.33%, #467f30 83.33% 100% )",
+      "views": [
+       {
+        "src": "/images/DRAVMO-A.jpg",
+        "alt": "Dravmo colourful wavy-pole play structure with climbers, bridge and slides",
+        "zoom": 152.85,
+        "x": 25.63,
+        "bg": "rgb(245 245 246)"
+       },
+       {
+        "src": "/images/DRAVMO-B.jpg",
+        "alt": "Side view of Dravmo with wavy multi-colour poles, climbing panel and bridge",
+        "zoom": 152.85,
+        "x": 23.32,
+        "bg": "rgb(248 248 248)"
+       },
+       {
+        "src": "/images/DRAVMO-C.jpg",
+        "alt": "Top view of Dravmo showing bridge, climbers and tube slide",
+        "zoom": 152.85,
+        "x": 26.74,
+        "bg": "rgb(254 254 254)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "25 to 30"
+     },
+     {
+      "label": "Safe play area",
+      "value": "33'4\" x 26'4\""
+     },
+     {
+      "label": "Product code",
+      "value": "NXABDR"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Dravmo",
+    "leadText": [
+     "It takes 25 to 30 children at a time. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/nexlev-series/abstract.html"
+      },
+      "c": [
+       "NexLev Abstract play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Panels, bridge and slides",
+      "pText": "Between the poles there are climbing panels, a bridge and slides, including a tube slide that shows clearly in the top view."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Cross, climb and slide",
+      "pText": "Children cross the bridge, pick a climber and come down by whichever slide is free."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/nexlev-series.html"
-        },
-        "c": [
-         "Nexlev Series"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Play here builds problem solving, focus, motor skills and self control."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Dravmo",
+    "area": [
+     27.3333,
+     20.3333
+    ],
+    "safe": [
+     33.3333,
+     26.3333
+    ],
+    "areaLabel": "27'4\" x 20'4\"",
+    "safeLabel": "33'4\" x 26'4\"",
+    "leadText": "The product area is 27'4\" x 20'4\" and the safe play area is 33'4\" x 26'4\", which suits a township park or a large school ground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "25 to 30 children"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/nexlev-series/abstract.html"
-        },
-        "c": [
-         "Abstract"
-        ]
-       }
-      ]
+      "label": "Product area",
+      "value": "27'4\" x 20'4\""
      },
      {
-      "liText": [
-       "Dravmo"
+      "label": "Safe play area",
+      "value": "33'4\" x 26'4\""
+     },
+     {
+      "label": "Skills developed",
+      "value": "Problem solving, focus, cognitive development, motor skills, self control"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "NXABDR"
+     },
+     {
+      "label": "Range",
+      "value": "Abstract"
+     }
+    ],
+    "careText": "Dravmo's wavy poles are the main structure, so they are set self-standing or grouted with care to keep the frame true. The tube slide and other slides are roto-moulded. Keep the 33'4\" x 26'4\" safe zone clear, lay impact flooring under the bridge and climbers, and inspect bridge fixings regularly.",
+    "warrantyText": "Its pipes, moulded parts, laminates and rope come with our 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/nexlev-series/abstract.html"
+      },
+      "c": [
+       "NexLev Abstract"
       ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Ernoto",
+      "text": "Ernoto stacks open cubes into a tower, with a pink spiral tube slide on one side and a net crawl tunnel on the other.",
+      "imgSrc": "/images/ERNOTO-img.jpg",
+      "imgAlt": "Ernoto stacked cube play tower with pink tube slide and net crawl tunnel",
+      "href": "/nexlev-series/abstract/ernoto.html"
+     },
+     {
+      "name": "Eromofy",
+      "text": "Eromofy brings a beach feel to a play area, with green poles shaped like palm trees holding up its platforms.",
+      "imgSrc": "/images/EROMOFY-img.jpg",
+      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+      "href": "/nexlev-series/abstract/eromofy.html"
+     },
+     {
+      "name": "Rengvo",
+      "text": "Rengvo is the Abstract play structure with built-in shade.",
+      "imgSrc": "/images/RENGVO-A.jpg",
+      "imgAlt": "Rengvo play structure with sail shades, rope net bridge and orange spiral slides",
+      "href": "/nexlev-series/abstract/rengvo.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductCards",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "id": "cross",
+    "h2Text": "Goes well with Dravmo",
+    "leadText": [
+     "Give children more to do around Dravmo with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Dravmo is a play structure from the Abstract series in our NexLev range, held up by wavy poles in several colours instead of straight posts. Between the poles there are climbing panels, a bridge and slides, including a tube slide that shows clearly in the top view. Children cross the bridge, pick a climber and come down by whichever slide is free. It takes 25 to 30 children at a time. The product area is 27'4\" x 20'4\" and the safe play area is 33'4\" x 26'4\", which suits a township park or a large school ground. Play here builds problem solving, focus, motor skills and self control. Its pipes, moulded parts, laminates and rope come with our 3-year warranty. Tell us the ages you expect and we will check the fit."
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductGuides",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/nexlev-series/abstract/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group NA"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     }
-    ]
+    "path": "/nexlev-series/abstract/dravmo.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "sectionStyle": {
-     "paddingTop": "0px"
-    },
-    "pText": "Dravmo's wavy poles are the main structure, so they are set self-standing or grouted with care to keep the frame true. The tube slide and other slides are roto-moulded. Keep the 33'4\" x 26'4\" safe zone clear, lay impact flooring under the bridge and climbers, and inspect bridge fixings regularly.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "25 - 30"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Problem solving"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Focus"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cognitive development"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Motor skills"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Self control"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "27'4\" x 20'4\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "33'4\" x 26'4\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Dravmo",
+    "sku": "NXABDR",
+    "leadText": "Tell us the ages you expect and we will check the fit."
    }
   }
  ],
@@ -577,7 +349,7 @@
     "https://funplaysystems.com/Products.html"
    ],
    [
-    "Nexlev Series",
+    "NexLev Series",
     "https://funplaysystems.com/nexlev-series.html"
    ],
    [
@@ -585,7 +357,7 @@
     "https://funplaysystems.com/nexlev-series/abstract.html"
    ],
    [
-    "Dravmo Play Structure",
+    "Dravmo",
     "https://funplaysystems.com/nexlev-series/abstract/dravmo.html"
    ]
   ],
@@ -619,5 +391,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

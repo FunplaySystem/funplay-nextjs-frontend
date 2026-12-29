@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Merry Go Round",
-   "Laminate Standing MGR"
+   "Laminate Standing Merry-Go-Round"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/merry-go-round.html",
@@ -52,290 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Laminate Standing Merry-Go-Round"
-    ],
-    "pText": "FPMGR05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Yellow & Knight Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #f0eb2d 50%,\n                    #22386a 50%\n                  );\n                ",
-       "images": [
-        "/images/Laminate-MGR-Product-Photo.jpg"
-       ],
-       "alts": [
-        "Laminate Standing MGR yellow standing merry-go-round platform with central steering wheel"
-       ]
-      }
-     ],
-     "name": "Laminate Standing Merry-Go-Round"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Laminate Standing MGR yellow standing merry-go-round platform with central steering wheel\"]",
-      "divDataImgs": "[\"/images/Laminate-MGR-Product-Photo.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #f0eb2d 50%, #22386a 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Merry Go Round",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "label": "Laminate Standing Merry-Go-Round"
+     }
+    ],
+    "h1Text": "Laminate Standing Merry-Go-Round",
+    "introText": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+    "name": "Laminate Standing Merry-Go-Round",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Play Yellow & Knight Blue",
+      "swatch": "linear-gradient( to right, #f0eb2d 50%, #22386a 50% )",
+      "views": [
+       {
+        "src": "/images/Laminate-MGR-Product-Photo.jpg",
+        "alt": "Laminate Standing MGR yellow standing merry-go-round platform with central steering wheel",
+        "zoom": 196.25,
+        "x": 49.25,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 10 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "4"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 10'"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR05"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Laminate Standing Merry-Go-Round",
+    "leadText": [
+     "Colours are Play Yellow and Knight Blue. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
       },
-      "divText": "",
-      "spanText": "Play Yellow & Knight Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground merry-go-rounds"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Stand and steer",
+      "pText": "They stand on a yellow platform and hold a central steering wheel while it turns, which takes more balance than a seated ride."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "For ages 5 to 10",
+      "pText": "It is designed for the 5 to 10 years Key User Group and carries four children at a time."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/merry-go-round.html"
-        },
-        "c": [
-         "Merry Go Round"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Laminate Standing MGR"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Children ride the Laminate Standing Merry-Go-Round on their feet. They stand on a yellow platform and hold a central steering wheel while it turns, which takes more balance than a seated ride. It is designed for the 5 to 10 years Key User Group and carries four children at a time. The platform is 4' x 4' and the safe play area is 10' x 10'. Standing play gives older children a bit more challenge, so this suits a primary school or a park where the younger merry-go-rounds feel too tame. Colours are Play Yellow and Knight Blue. Composite laminates and galvanised pipes come with our 3-year warranty, and bearings with 1 year. Ask us for a quote."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The standing deck is composite laminate on a galvanised steel frame, which resists moisture and corrosion. We install it self-standing or grouted. Keep the 10' x 10' area clear and use an impact-absorbing surface, since children may step off while it is still turning. Check the steering wheel and bearing during maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 to 10 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4"
+      "h3Text": "More challenge",
+      "pText": "Standing play gives older children a bit more challenge, so this suits a primary school or a park where the younger merry-go-rounds feel too tame."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Laminate Standing Merry-Go-Round",
+    "area": [
+     4.0,
+     4.0
+    ],
+    "safe": [
+     10.0,
+     10.0
+    ],
+    "areaLabel": "4' x 4'",
+    "safeLabel": "10' x 10'",
+    "leadText": "The platform is 4' x 4' and the safe play area is 10' x 10'. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4' x 4'"
+      "label": "Recommended age",
+      "value": "5 to 10 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10' x 10'"
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "4 children"
+     },
+     {
+      "label": "Product area",
+      "value": "4' x 4'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 10'"
+     },
+     {
+      "label": "Colour",
+      "value": "Play Yellow & Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR05"
+     },
+     {
+      "label": "Range",
+      "value": "Merry Go Round"
+     }
+    ],
+    "careText": "The standing deck is composite laminate on a galvanised steel frame, which resists moisture and corrosion. We install it self-standing or grouted. Keep the 10' x 10' area clear and use an impact-absorbing surface, since children may step off while it is still turning. Check the steering wheel and bearing during maintenance.",
+    "warrantyText": "Composite laminates and galvanised pipes come with our 3-year warranty, and bearings with 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
+      },
+      "c": [
+       "our merry-go-rounds"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Laminate Standing Merry-Go-Round",
+    "leadText": [
+     "Give children more to do around the Laminate Standing Merry-Go-Round with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     },
+     {
+      "name": "Spiral Tunnel Slide",
+      "text": "The 5 ft Spiral Tunnel Slide is a red and yellow enclosed tube that spirals down from a steel tower.",
+      "imgSrc": "/images/Spiral-Tunnel-product-catalogue.jpg",
+      "imgAlt": "Red and yellow spiral tunnel slide on a steel play tower",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Laminate Standing Merry-Go-Round",
+    "sku": "FPMGR05",
+    "leadText": "Ask us for a quote."
    }
   }
  ],
@@ -394,5 +370,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

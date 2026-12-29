@@ -42,119 +42,215 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Curve Slide"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Slide-5foot-height",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+     },
+     {
+      "label": "Curve Slide"
+     }
     ],
-    "pText": "FPRS14",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #e20e35 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/Slides-8-5foot.jpg"
-       ],
-       "alts": [
-        "Curve Slide red and yellow curved slide with steel ladder"
-       ]
-      }
-     ],
-     "name": "Curve Slide"
-    },
-    "items": [
+    "h1Text": "Curve Slide",
+    "introText": "At 5 ft high, this Curve Slide gives children a longer, faster ride than our 3 ft version while staying manageable for a primary school or society garden.",
+    "name": "Curve Slide",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Curve Slide red and yellow curved slide with steel ladder\"]",
-      "divDataImgs": "[\"/images/Slides-8-5foot.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #e20e35 50%, #fce300 50% )"
+      "name": "Play Red & Play Yellow",
+      "swatch": "linear-gradient( to right, #e20e35 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/Slides-8-5foot.jpg",
+        "alt": "Curve Slide red and yellow curved slide with steel ladder",
+        "zoom": 196.25,
+        "x": 46.59,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPRS14"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Curve Slide",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/slide-5foot-height.html"
       },
-      "divText": "",
-      "spanText": "Play Red & Play Yellow"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Bends to one side",
+      "pText": "The red and yellow slide bends to one side on the way down, and children climb up by a steel ladder."
+     },
+     {
+      "h3Text": "Fits a corner",
+      "pText": "The curve means the exit points away from the ladder, which helps you plan the slide into a corner of the play area."
+     },
+     {
+      "h3Text": "For mixed groups",
+      "pText": "A 5 ft slide sits in the middle of our height range, so it suits mixed groups of younger and older children."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Red & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPRS14"
+     },
+     {
+      "label": "Range",
+      "value": "Slide-5foot-height"
+     }
+    ],
+    "careText": "The ladder and supports are galvanised steel and the curved bed is a weather-proof moulding. We grout it into the ground or set it on a self-standing base. Keep an impact-absorbing surface at the foot and beside the ladder, and inspect the joints and steps during maintenance.",
+    "warrantyText": "We warranty its galvanised pipes and roto-moulded parts for 3 years when installed and maintained as we advise."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+      },
+      "c": [
+       "our 5 ft slides"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Double Wave Slide",
+      "text": "The 5 ft Double Wave Slide has two red lanes running side by side, each with a wave profile, and a wide steel ladder so two children can climb together.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue-5.jpg",
+      "imgAlt": "Red double-lane wave slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
+     },
+     {
+      "name": "S Slide",
+      "text": "The S Slide turns twice on the way down, first one way and then the other, in a red S-shaped chute fed by a steel ladder.",
+      "imgSrc": "/images/S-Slide-product-catalogue.jpg",
+      "imgAlt": "Red S-shaped slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/s-slide.html"
+     },
+     {
+      "name": "Spiral Slide",
+      "text": "A spiral slide takes up less floor space than a straight one of the same height, because the chute wraps around itself.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Curve Slide",
+    "leadText": [
+     "Give children more to do around the Curve Slide with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/slide-5foot-height.html"
-        },
-        "c": [
-         "Slide-5foot-height"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Curve Slide"
-      ]
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600 h3",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "At 5 ft high, this Curve Slide gives children a longer, faster ride than our 3 ft version while staying manageable for a primary school or society garden. The red and yellow slide bends to one side on the way down, and children climb up by a steel ladder. The curve means the exit points away from the ladder, which helps you plan the slide into a corner of the play area. A 5 ft slide sits in the middle of our height range, so it suits mixed groups of younger and older children. We warranty its galvanised pipes and roto-moulded parts for 3 years when installed and maintained as we advise. Ask us whether a taller slide would suit your children better."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The ladder and supports are galvanised steel and the curved bed is a weather-proof moulding. We grout it into the ground or set it on a self-standing base. Keep an impact-absorbing surface at the foot and beside the ladder, and inspect the joints and steps during maintenance."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Curve Slide",
+    "sku": "FPRS14",
+    "leadText": "Ask us whether a taller slide would suit your children better."
    }
   }
  ],
@@ -196,5 +292,8 @@
    ],
    "specs": []
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

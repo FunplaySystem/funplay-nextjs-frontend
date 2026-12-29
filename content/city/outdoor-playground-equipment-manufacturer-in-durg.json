@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-durg.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Durg | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Durg. Made in our Vasai factory. Get a free quote.",
@@ -23,256 +23,491 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Durg",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Durg"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Durg",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Durg by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Durg"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Durg"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Durg and Bhilai have grown into one urban area, with the steel township's sectors on one side and Durg's older town and newer colonies on the other. Schools, housing societies and parks across both ask us for outdoor play equipment. FunPlay Systems designs and makes it at our factory in Vasai, about 900 km away, and sends it to Chhattisgarh by road."
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Central Chhattisgarh has very hot summers followed by a strong monsoon, so equipment here must handle dry heat and then steady rain. We build with galvanised steel frames and roto-moulded plastic parts, and back them with a 3-year warranty against manufacturing defects. To get started, tell us the size of your ground and the classes or age groups who will use it. A few photos of the ground help us suggest equipment that fits the space you actually have."
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+      "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Picking the right surface for a Durg play area",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "The surface under the equipment matters as much as the equipment itself. Bare earth turns hard in May and muddy in July, and neither is kind to a child who falls. Rubber flooring gives an even, cushioned base through the year and is simple to sweep. We supply it along with the play equipment, so both arrive and go in together. If budget is tight, cover the fall zones under slides, swings and climbers first and extend the flooring later."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For nearby sites, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
-           },
-           "c": [
-            "playground equipment in Bhilai"
-           ]
-          },
-          " and our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-durg.html"
-           },
-           "c": [
-            "outdoor gym equipment in Durg"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment made in our own factory for Durg",
+    "paragraphs": [
+     "Durg and Bhilai have grown into one urban area, with the steel township's sectors on one side and Durg's older town and newer colonies on the other. Schools, housing societies and parks across both ask us for outdoor play equipment. FunPlay Systems designs and makes it at our factory in Vasai, about 900 km away, and sends it to Chhattisgarh by road.",
+     "Central Chhattisgarh has very hot summers followed by a strong monsoon, so equipment here must handle dry heat and then steady rain. We build with galvanised steel frames and roto-moulded plastic parts, and back them with a 3-year warranty against manufacturing defects. To get started, tell us the size of your ground and the classes or age groups who will use it. A few photos of the ground help us suggest equipment that fits the space you actually have."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Durg",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 900 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Durg",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-durg.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you supply both Durg and Bhilai?",
-       "a": "Yes. We deliver to sites across Durg, Bhilai and the rest of Chhattisgarh by road from our Vasai factory, and install through our team or a local dealer."
-      },
-      {
-       "q": "Can we lay rubber flooring only in some areas?",
-       "a": "Yes. Many buyers start with the fall zones under each piece and extend the flooring later. We mark these zones on the layout drawing so you know where to begin."
-      },
-      {
-       "q": "Which equipment suits a large school in Durg?",
-       "a": "Usually a multi play system for the middle years, swings and see-saws for the youngest and climbers for older children. We suggest the mix based on how many children use the ground at once."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+     "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Durg Contact Immediately"
+    "topics": [
+     {
+      "title": "Picking the right surface for a Durg play area",
+      "paragraphs": [
+       "The surface under the equipment matters as much as the equipment itself. Bare earth turns hard in May and muddy in July, and neither is kind to a child who falls. Rubber flooring gives an even, cushioned base through the year and is simple to sweep. We supply it along with the play equipment, so both arrive and go in together. If budget is tight, cover the fall zones under slides, swings and climbers first and extend the flooring later.",
+       [
+        "For nearby sites, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
+         },
+         "c": [
+          "playground equipment in Bhilai"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Durg",
+      "paragraphs": [
+       [
+        "The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft.html"
+         },
+         "c": [
+          "CoreCraft range"
+         ]
+        },
+        " holds most of what a playground needs: ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides in three heights, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". Each product page lists the size of the piece and the safe play area it needs, which helps when you plan the plot."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Durg site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+      }
+     },
+     {
+      "title": "School playground equipment for Durg",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Durg."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     },
+     {
+      "title": "Play areas for parks, societies and layouts in Durg",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html",
-    "aText": "Chhattisgarh",
-    "spanText": "Durg",
-    "h2Text": "Playground equipment suppliers near Durg",
+    "title": "Playground equipment delivery and installation in Durg",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 900 km away in a straight line, and goes to Durg by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you supply both Durg and Bhilai?",
+      "a": "Yes. We deliver to sites across Durg, Bhilai and the rest of Chhattisgarh by road from our Vasai factory, and install through our team or a local dealer."
+     },
+     {
+      "q": "Can we lay rubber flooring only in some areas?",
+      "a": "Yes. Many buyers start with the fall zones under each piece and extend the flooring later. We mark these zones on the layout drawing so you know where to begin."
+     },
+     {
+      "q": "Which equipment suits a large school in Durg?",
+      "a": "Usually a multi play system for the middle years, swings and see-saws for the youngest and climbers for older children. We suggest the mix based on how many children use the ground at once."
+     },
+     {
+      "q": "What is the price of playground equipment in Durg?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bhilai"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Durg?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Durg can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Durg take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raipur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Raipur"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bilaspur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bilaspur"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-korba.html"
-        },
-        "c": [
-         "Playground equipment in Korba"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
-        },
-        "c": [
-         "Playground equipment in Nagpur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Durg",
+    "lead": "Looking for another location? These pages cover the places around Durg.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
-        },
-        "c": [
-         "See all cities we serve in Chhattisgarh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bhilai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
+     },
+     {
+      "label": "Playground equipment in Raipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raipur.html"
+     },
+     {
+      "label": "Playground equipment in Bilaspur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bilaspur.html"
+     },
+     {
+      "label": "Playground equipment in Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "All cities in Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
      }
     ]
    }
@@ -285,15 +520,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Chhattisgarh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Durg",
+    "Durg",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-durg.html"
    ]
   ],
@@ -318,6 +549,38 @@
    [
     "Which equipment suits a large school in Durg?",
     "Usually a multi play system for the middle years, swings and see-saws for the youngest and climbers for older children. We suggest the mix based on how many children use the ground at once."
+   ],
+   [
+    "What is the price of playground equipment in Durg?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Durg?",
+    "Yes. Schools, builders, societies and municipal bodies in Durg can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Durg take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

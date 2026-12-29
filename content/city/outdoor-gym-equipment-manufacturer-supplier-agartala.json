@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-agartala.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Agartala | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Agartala. Made in our Vasai factory. Get a free quote.",
@@ -25,8 +25,8 @@
    "twitter:creator": "@funplayindia"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Agartala",
  "data": {
@@ -34,297 +34,474 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Agartala"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Agartala",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For parks, schools and housing in Agartala",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Agartala",
+    "source": "outdoor-gym-equipment-agartala"
    }
   },
   {
-   "component": "CityDownSection2",
-   "props": {
-    "h1Text": "Outdoor Gym Equipment Manufacturer & Supplier in Agartala"
-   }
-  },
-  {
-   "component": "CityExploreMoreCategories",
-   "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CitySection2",
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDiv",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "items": [
+    "title": "Open gym sets for Agartala sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
      {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Agartala",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "FunPlay Systems supplies outdoor gym equipment to municipal parks, schools, colleges and housing complexes in Agartala, the capital of Tripura. Our Fun Fitness machines are built at our factory in Vasai, about 1,960 km from Agartala, which makes this one of the longest road routes we handle. That distance changes how a project should be planned, so we keep the process simple."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Send us the site size, a few photos and the number of machines you have in mind. We send back a layout drawing, and once you approve it and the quote, we manufacture the full order and dispatch it in one consignment. Agartala gets heavy rain through the monsoon and stays humid for much of the year, so it helps to have the base work done before the truck arrives. A level, well-drained platform means the installers can fix every station in one visit instead of waiting for wet ground to dry out."
-         ]
-        }
-       ]
-      }
+      "title": "Park set",
+      "text": "Easy machines for morning walkers and first-time users.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       }
+      ]
      },
      {
-      "richText": {
-       "heading": "Planning an open air gym for Tripura's wet months",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Long periods of rain and humidity are hard on painted mild steel. Our frames use galvanised pipe, which carries a 3-year warranty, and the seats, footplates and handles are roto-moulded plastic that does not rust. For an Agartala park we would look at the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
-           },
-           "c": [
-            "Leg Press Double"
-           ]
-          },
-          ", the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
-           },
-           "c": [
-            "Seating Twister Three Way"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
-           },
-           "c": [
-            "Ski Trainer"
-           ]
-          },
-          ". Together they cover legs, waist and cardio, and the twister lets three people use it at once during busy evening hours."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For children's equipment, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-agartala.html"
-           },
-           "c": [
-            "playground equipment in Agartala"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
+      "title": "College and hostel set",
+      "text": "Group training for students after class.",
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Cross Fit",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+       },
+       {
+        "label": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       }
+      ]
+     },
+     {
+      "title": "Housing society set",
+      "text": "A balance of cardio, strength and mobility for all adults.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       }
+      ]
      }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Outdoor gym equipment supplier in Agartala",
+    "paragraphs": [
+     "FunPlay Systems supplies outdoor gym equipment to municipal parks, schools, colleges and housing complexes in Agartala, the capital of Tripura. Our Fun Fitness machines are built at our factory in Vasai, about 1,960 km from Agartala, which makes this one of the longest road routes we handle. That distance changes how a project should be planned, so we keep the process simple.",
+     "Send us the site size, a few photos and the number of machines you have in mind. We send back a layout drawing, and once you approve it and the quote, we manufacture the full order and dispatch it in one consignment. Agartala gets heavy rain through the monsoon and stays humid for much of the year, so it helps to have the base work done before the truck arrives. A level, well-drained platform means the installers can fix every station in one visit instead of waiting for wet ground to dry out."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Agartala",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,960 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Agartala",
-       "href": "/outdoor-playground-equipment-manufacturer-in-agartala.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Is it worth ordering outdoor gym equipment from Vasai for a site in Agartala?",
-       "a": "It works well when the whole order goes in one consignment. We manufacture everything after approval, dispatch it together by road and install it with our team or a dealer covering the northeast."
-      },
-      {
-       "q": "What base should we prepare before installation?",
-       "a": "A firm, level area with a slight slope for rainwater. We tell you whether each machine will be grouted or self-standing, so your contractor can prepare the right base before dispatch."
-      },
-      {
-       "q": "Who handles repairs after installation in Tripura?",
-       "a": "Call our after-sales team on +91 738 530 0921 or write to aftersales@funplaysystems.com. Springs, bearings and spare parts are covered for 1 year against manufacturing defects."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories2",
-   "props": {}
-  },
-  {
-   "component": "CityOurPanIndiaNetwork",
-   "props": {}
-  },
-  {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Agartala",
-    "h2Text": "Outdoor gym equipment suppliers near Agartala",
-    "items": [
+    "topics": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-shillong.html"
+      "title": "Planning an open air gym for Tripura's wet months",
+      "paragraphs": [
+       [
+        "Long periods of rain and humidity are hard on painted mild steel. Our frames use galvanised pipe, which carries a 3-year warranty, and the seats, footplates and handles are roto-moulded plastic that does not rust. For an Agartala park we would look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+         },
+         "c": [
+          "Leg Press Double"
+         ]
         },
-        "c": [
-         "Outdoor gym equipment in Shillong"
-        ]
-       }
+        ", the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+         },
+         "c": [
+          "Seating Twister Three Way"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+         },
+         "c": [
+          "Ski Trainer"
+         ]
+        },
+        ". Together they cover legs, waist and cardio, and the twister lets three people use it at once during busy evening hours."
+       ],
+       [
+        "For children's equipment, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-agartala.html"
+         },
+         "c": [
+          "playground equipment in Agartala"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools and colleges in Agartala",
+      "paragraphs": [
+       [
+        "Students usually want pulling and pushing work. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull up stations"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "parallel bars"
+         ]
+        },
+        " have no moving parts, which is useful when the nearest spare part has a long way to travel. Place them beside the sports ground, with a paved strip around each one for the wet months."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for housing complexes",
+      "paragraphs": [
+       [
+        "A housing complex can start with one frame that does several jobs. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+         },
+         "c": [
+          "Leg Press Cum Standing Twister"
+         ]
+        },
+        " gives two exercises on one base, so there is less concrete work before the consignment arrives. Order every machine you need together, because one delivery is simpler than two on this route."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+       "alt": "Leg Press Cum Standing Twister outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "6 Station Multi Gym",
+      "text": "Six exercise stations around one compact frame, for groups.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     },
+     {
+      "title": "Chest Press Double",
+      "text": "Two people can train the chest and arms at the same time.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+     },
+     {
+      "title": "Seating Twister Three Way",
+      "text": "Three seats around one post for gentle waist movement.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Outdoor gym delivery and installation in Agartala",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-barasat.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Barasat"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-chinsurah.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Chinsurah"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-south-dumdum.html"
-        },
-        "c": [
-         "Outdoor gym equipment in South Dum Dum"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kolkata.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kolkata"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Agartala? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Agartala by road, about 1,960 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Is it worth ordering outdoor gym equipment from Vasai for a site in Agartala?",
+      "a": "It works well when the whole order goes in one consignment. We manufacture everything after approval, dispatch it together by road and install it with our team or a dealer covering the northeast."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Agartala?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "What base should we prepare before installation?",
+      "a": "A firm, level area with a slight slope for rainwater. We tell you whether each machine will be grouted or self-standing, so your contractor can prepare the right base before dispatch."
+     },
+     {
+      "q": "Who handles repairs after installation in Tripura?",
+      "a": "Call our after-sales team on +91 738 530 0921 or write to aftersales@funplaysystems.com. Springs, bearings and spare parts are covered for 1 year against manufacturing defects."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Agartala?",
+      "a": "Yes. The machines are made at our factory in Vasai, Maharashtra, about 1,960 km away in a straight line, and travel by road. Our own team or a dealer in the region installs them at your site."
+     },
+     {
+      "q": "How long will an order for Agartala take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-agartala.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Agartala"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Agartala",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Shillong",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-shillong.html"
+     },
+     {
+      "label": "Outdoor gym equipment in South Dum Dum",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-south-dumdum.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kolkata",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kolkata.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Agartala",
+      "href": "/outdoor-playground-equipment-manufacturer-in-agartala.html"
      }
     ]
    }
@@ -337,15 +514,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Agartala",
+    "Agartala",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-agartala.html"
    ]
   ],
@@ -364,12 +537,40 @@
     "It works well when the whole order goes in one consignment. We manufacture everything after approval, dispatch it together by road and install it with our team or a dealer covering the northeast."
    ],
    [
+    "What is the price of outdoor gym equipment in Agartala?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+   ],
+   [
     "What base should we prepare before installation?",
     "A firm, level area with a slight slope for rainwater. We tell you whether each machine will be grouted or self-standing, so your contractor can prepare the right base before dispatch."
    ],
    [
     "Who handles repairs after installation in Tripura?",
     "Call our after-sales team on +91 738 530 0921 or write to aftersales@funplaysystems.com. Springs, bearings and spare parts are covered for 1 year against manufacturing defects."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Agartala?",
+    "Yes. The machines are made at our factory in Vasai, Maharashtra, about 1,960 km away in a straight line, and travel by road. Our own team or a dealer in the region installs them at your site."
+   ],
+   [
+    "How long will an order for Agartala take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

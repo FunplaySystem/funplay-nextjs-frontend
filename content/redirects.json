@@ -149,7 +149,7 @@
  },
  {
   "source": "/outdoor-gym-equipment-manufacturer-supplier-raurkela-industrial-township.html",
-  "destination": "/outdoor-gym-equipment-manufacturer-supplier-rourkela.html"
+  "destination": "/outdoor-playground-equipment-manufacturer-in-rourkela.html"
  },
  {
   "source": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwada.html",
@@ -258,5 +258,33 @@
  {
   "source": "/corecraft/individual-equipment/swing/",
   "destination": "/corecraft/individual-equipment.html"
+ },
+ {
+  "source": "/thankyou.html",
+  "destination": "/thank-you.html"
+ },
+ {
+  "source": "/thank-you-lp.html",
+  "destination": "/thank-you.html"
+ },
+ {
+  "source": "/thank-you-campaign.html",
+  "destination": "/thank-you.html"
+ },
+ {
+  "source": "/thank-you-builders-catalogue.html",
+  "destination": "/thank-you.html"
+ },
+ {
+  "source": "/thank-you-builders-enquiry.html",
+  "destination": "/thank-you.html"
+ },
+ {
+  "source": "/thank-you-schools-catalogue.html",
+  "destination": "/thank-you.html"
+ },
+ {
+  "source": "/thank-you-schools-enquiry.html",
+  "destination": "/thank-you.html"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-swing-sets-manufacturers-in-india.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Playground Swing Sets Manufacturer in India",
   "description": "FunPlay Systems designs, makes and installs swing sets for schools, housing societies, parks and municipal projects across India. Get a free quote.",
@@ -20,241 +20,10 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
- ],
  "h1": "Outdoor Playground Swing Sets Manufacturer in India",
  "data": {
   "cardImage": "/images/double-arc-swing-product-catalogue.jpg"
  },
- "sections": [
-  {
-   "component": "Section5",
-   "props": {
-    "pText": "Outdoor Playground Swing Sets"
-   }
-  },
-  {
-   "component": "OutdoorPlaygroundSwingSets",
-   "props": {
-    "h1Text": "Outdoor Playground Swing Sets Manufacturer in India",
-    "pText": "Fnplay System is the leading Outdoor playground swing sets manufacturers in India. We use the latest technology in manufacturing all our products. We offer a wide variety of swings including double swing, single swings and arch swing, etc. Whether you are looking for the swings for schools or parks, we have it all for you. Just place your order based on the requirements and we will send it to you. We believe in 100% client satisfaction and hence all our products come with strong resilience capacity."
-   }
-  },
-  {
-   "component": "Section6",
-   "props": {
-    "items": [
-     {
-      "items": [
-       {
-        "imgAlt": "Double arc swing with yellow seats and bird figure",
-        "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/double-arc-swing.html",
-        "aText": " View Product ",
-        "spanText": "Double Arc Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       },
-       {
-        "imgAlt": "Curve post two-seat swing in teal with yellow seats",
-        "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/curve-post-swing.html",
-        "aText": " View Product ",
-        "spanText": "Curve post Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       },
-       {
-        "imgAlt": "Double post swing with yellow seats and bird figure",
-        "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/double-post-swing.html",
-        "aText": " View Product ",
-        "spanText": "Double Post Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
-        "imgSrc": "/images/crest-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
-        "aText": " View Product ",
-        "spanText": "In-Curve Post Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       },
-       {
-        "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
-        "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/toddler-swing.html",
-        "aText": " View Product ",
-        "spanText": "Toddler Swing",
-        "spanText2": "2+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       },
-       {
-        "imgAlt": "Mother and child swing with yellow parent-child seat",
-        "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/mother-child-swing.html",
-        "aText": " View Product ",
-        "spanText": "Mother Child Swing",
-        "spanText2": "2+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       }
-      ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
-      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/swing/giraffe-swing.html",
-      "aText": " View Product ",
-      "spanText": "Giraffe Swing",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "70.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "1 USERS"
-     },
-     {
-      "imgAlt": "A-frame double swing set with yellow seats",
-      "imgSrc": "/images/double-swing-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/swing/double-swing.html",
-      "aText": " View Product ",
-      "spanText": "Double Swing",
-      "spanText2": "6+ YEARS",
-      "spanText3": [
-       "70.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "2 USERS"
-     }
-    ]
-   }
-  },
-  {
-   "component": "TopFactorsWhichMake",
-   "props": {
-    "h2Text": "Top factors which make us the best Outdoor playground swing sets manufacturers & Supplier in India",
-    "pText": "We are the large scale manufacturers and suppliers of gym equipments and related products for many years. Over time, we have groomed ourselves with leaps and bounds by offering the best range of quality products. This has makde us achieve lot of fame in the industry. Some of the major reasons why you can trust as are as follows"
-   }
-  },
-  {
-   "component": "ContactUs",
-   "props": {
-    "items": [
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-1-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Happy and satisfied customers",
-      "pText": "We have served with many customers till now and they are completely happy with our products. You can check the reviews provided by them and you will come to know better about our services."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-2-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "After-sales services",
-      "pText": "We offer the after-sales services to each and every customer. We always try to maintain a healthy relationship with all of them and are available to assist in whatever way we can."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-3-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Top in Google search results",
-      "pText": "This is the world of Google and we always prefer to take the best advice before hiring any services or products. So, you just need to type ‘best Open Air Gym Equipment manufacturer and supplier in India’ and our name will be listed in the first three search results."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-4-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Happy and satisfied customers",
-      "pText": "We have served with many customers till now and they are completely happy with our products. You can check the reviews provided by them and you will come to know better about our services."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-5-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "After-sales services",
-      "pText": "We offer the after-sales services to each and every customer. We always try to maintain a healthy relationship with all of them and are available to assist in whatever way we can."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-6-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Top in Google search results",
-      "pText": "This is the world of Google and we always prefer to take the best advice before hiring any services or products. So, you just need to type ‘best Open Air Gym Equipment manufacturer and supplier in India’ and our name will be listed in the first three search results."
-     }
-    ],
-    "h2Text": "Contact Us",
-    "pText": "If you are planning to hire the most reliable Outdoor playground swing sets manufacturers and supplier in India, then give us a call on +91 902 830 2266. You can also send the order details on sales@funplaysystems.com. In case of any other concerns, you can directly come to our office. We also provide discounts and offers on bulk orders."
-   }
-  }
- ],
  "schema": {
   "breadcrumb": [
    [
@@ -262,13 +31,521 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
     "Outdoor Playground Swing Sets Manufacturer in India",
     "https://funplaysystems.com/outdoor-playground-swing-sets-manufacturers-in-india.html"
    ]
-  ]
- }
+  ],
+  "faq": [
+   [
+    "Which swing is right for which age?",
+    "Toddler and mother child swings suit children of about 2 to 4 years. The Giraffe Swing is made for 3 to 6 years, and the double swings for 6 to 12 years. Keep toddler swings on their own frame, away from the bigger children."
+   ],
+   [
+    "How much space does a swing set need?",
+    "More than the frame itself, because the seat travels in front and behind. Each swing above shows its safe area. Keep that space clear of other equipment, benches and paths. Our guide to playground layout and safety zones explains how to mark it."
+   ],
+   [
+    "Which surface should go under a swing?",
+    "An impact-absorbing one, along the whole length of the swing's path. Rubber flooring is a good choice, and we can include it in the same quote. Avoid bare concrete or paving."
+   ],
+   [
+    "How often should a swing be checked?",
+    "Check hangers, chains, shackles and seats every month, as they wear faster than other parts. The playground safety inspection checklist lists what to look for."
+   ],
+   [
+    "What warranty do you give on swings?",
+    "Three years on galvanised pipes and roto-moulded parts, and one year on springs, bearings and spare parts, for manufacturing defects."
+   ],
+   [
+    "How do I get a price?",
+    "Send us the size of the space, the age group and how many children will use it. We reply with a quote and a drawing that shows where each swing fits."
+   ]
+  ],
+  "itemList": [
+   [
+    "Double Arc Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/double-arc-swing.html"
+   ],
+   [
+    "Curve Post Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/curve-post-swing.html"
+   ],
+   [
+    "Double Post Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/double-post-swing.html"
+   ],
+   [
+    "In-Curve Post Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+   ],
+   [
+    "Toddler Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/toddler-swing.html"
+   ],
+   [
+    "Mother Child Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/mother-child-swing.html"
+   ],
+   [
+    "Giraffe Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/giraffe-swing.html"
+   ],
+   [
+    "Double Swing",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing/double-swing.html"
+   ]
+  ],
+  "service": {
+   "name": "Outdoor Playground Swing Sets Manufacturer in India",
+   "serviceType": "Playground swing set supply and installation",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "FunPlay Systems designs, makes and installs swing sets for schools, housing societies, parks and municipal projects across India. Get a free quote."
+  }
+ },
+ "css": [
+  "/css/city-landing.css",
+  "/css/home.css",
+  "/css/inner.css"
+ ],
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Swing Sets"
+     }
+    ],
+    "title": "Outdoor Playground Swing Sets Manufacturer in India",
+    "tagline": "For toddlers, children and parents",
+    "points": [
+     "Eight swing designs made in our own factory",
+     "For schools, housing societies, parks and municipal projects",
+     "Delivered and installed across India"
+    ],
+    "photo": {
+     "src": "/images/swing-product-page.jpg",
+     "alt": "Two children on a FunPlay arc swing set"
+    },
+    "formTitle": "Get a Quote for Swings",
+    "source": "swing-sets"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "ProductGrid",
+   "props": {
+    "title": "Our swing sets",
+    "lead": "Open a swing to see its photos, colours and full details.",
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html",
+      "photo": {
+       "src": "/images/double-arc-swing-product-catalogue.jpg",
+       "alt": "Double arc swing with yellow seats and bird figure"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "6 to 12 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "11'4\" x 13'2\""
+       }
+      ]
+     },
+     {
+      "name": "Curve Post Swing",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html",
+      "photo": {
+       "src": "/images/curve-post-swing-product-catalogue.jpg",
+       "alt": "Curve post two-seat swing in teal with yellow seats"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "6 to 12 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "11'1\" x 13'3\""
+       }
+      ]
+     },
+     {
+      "name": "Double Post Swing",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html",
+      "photo": {
+       "src": "/images/double-post-swing-product-catalogue.jpg",
+       "alt": "Double post swing with yellow seats and bird figure"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "6 to 12 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "11'4\" x 13'3\""
+       }
+      ]
+     },
+     {
+      "name": "In-Curve Post Swing",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
+      "photo": {
+       "src": "/images/crest-swing-product-catalogue.jpg",
+       "alt": "Two-seat swing with curved teal posts and bird figure on the beam"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "6 to 12 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "11'2\" x 13'3\""
+       }
+      ]
+     },
+     {
+      "name": "Toddler Swing",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html",
+      "photo": {
+       "src": "/images/toddler-swing-product-catalogue.jpg",
+       "alt": "Toddler swing with twin yellow bucket seats on a palm-tree post"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "2 to 4 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "10'8\" x 12'1\""
+       }
+      ]
+     },
+     {
+      "name": "Mother Child Swing",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html",
+      "photo": {
+       "src": "/images/mother-child-swing-product-catalogue.jpg",
+       "alt": "Mother and child swing with yellow parent-child seat"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "2 to 4 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "7'5\" x 12'9\""
+       }
+      ]
+     },
+     {
+      "name": "Giraffe Swing",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html",
+      "photo": {
+       "src": "/images/girrafe-swing-product-catalogue.jpg",
+       "alt": "Giraffe swing with curved teal frame and orange nest seat"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "3 to 6 years"
+       },
+       {
+        "label": "Users",
+        "value": "1"
+       },
+       {
+        "label": "Safe area",
+        "value": "11'7\" x 15'7\""
+       }
+      ]
+     },
+     {
+      "name": "Double Swing",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html",
+      "photo": {
+       "src": "/images/double-swing-product-catalogue.jpg",
+       "alt": "A-frame double swing set with yellow seats"
+      },
+      "specs": [
+       {
+        "label": "Age",
+        "value": "6 to 12 years"
+       },
+       {
+        "label": "Users",
+        "value": "2"
+       },
+       {
+        "label": "Safe area",
+        "value": "10'10\" x 13'3\""
+       }
+      ]
+     }
+    ],
+    "more": {
+     "label": "See all playground swings",
+     "href": "/corecraft/individual-equipment/swing.html"
+    }
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Swings made by the people who sell them",
+    "paragraphs": [
+     [
+      "Swings are one of the busiest items in every playground. FunPlay designs and makes them at our 45,000 sq. ft. factory in Vasai, near Mumbai, for schools, housing societies, parks and municipal projects across India."
+     ],
+     [
+      "The posts are galvanised steel and the plastic parts are roto-moulded. Both are weather-proof and corrosion-resistant. If you want the swing to be part of the design, our ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "/funplay-originals.html"
+       },
+       "c": [
+        "Funplay Originals"
+       ]
+      },
+      " range includes a kite-shaped swing."
+     ]
+    ],
+    "photo": {
+     "src": "/images/g11.jpg",
+     "alt": "Two children on nest swings at a school playground"
+    }
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "How to choose a swing",
+      "paragraphs": [
+       [
+        "Start with the age of the children. For the youngest, choose the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+         },
+         "c": [
+          "toddler swing"
+         ]
+        },
+        ", which has enclosed bucket seats. In the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+         },
+         "c": [
+          "mother child swing"
+         ]
+        },
+        ", a parent and a small child sit facing each other."
+       ],
+       [
+        "For older children, a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing/double-swing.html"
+         },
+         "c": [
+          "double swing"
+         ]
+        },
+        " gives two seats on one frame. The arc and curved post swings do the same job with a softer look."
+       ]
+      ],
+      "photo": {
+       "src": "/images/mother-child-swing-product-catalogue.jpg",
+       "alt": "Mother and child swing with yellow parent-child seat"
+      }
+     },
+     {
+      "title": "Where to place swings safely",
+      "paragraphs": [
+       "Put swings at the edge of the play area, not in the middle. Keep walking routes and slide exits away from the path of the seat.",
+       [
+        "Low planting, a small barrier or a change in the surface colour helps to guide children around. Read more in our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/types-of-playground-swings.html"
+         },
+         "c": [
+          "types of playground swings"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Robo-Romp-product-page.jpg",
+       "alt": "Swings at the edge of a playground, away from the play station"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Which swing is right for which age?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Toddler and mother child swings suit children of about 2 to 4 years. The Giraffe Swing is made for 3 to 6 years, and the double swings for 6 to 12 years. Keep toddler swings on their own frame, away from the bigger children."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "How much space does a swing set need?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "More than the frame itself, because the seat travels in front and behind. Each swing above shows its safe area. Keep that space clear of other equipment, benches and paths. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-layout-and-safety-zones.html"
+          },
+          "c": [
+           "playground layout and safety zones"
+          ]
+         },
+         " explains how to mark it."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Which surface should go under a swing?",
+      "a": "An impact-absorbing one, along the whole length of the swing's path. Rubber flooring is a good choice, and we can include it in the same quote. Avoid bare concrete or paving."
+     },
+     {
+      "q": "How often should a swing be checked?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Check hangers, chains, shackles and seats every month, as they wear faster than other parts. The ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-safety-inspection-checklist.html"
+          },
+          "c": [
+           "playground safety inspection checklist"
+          ]
+         },
+         " lists what to look for."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "What warranty do you give on swings?",
+      "a": "Three years on galvanised pipes and roto-moulded parts, and one year on springs, bearings and spare parts, for manufacturing defects."
+     },
+     {
+      "q": "How do I get a price?",
+      "a": "Send us the size of the space, the age group and how many children will use it. We reply with a quote and a drawing that shows where each swing fits."
+     }
+    ],
+    "heading": "Questions about swing sets",
+    "id": "faq"
+   }
+  }
+ ]
 }

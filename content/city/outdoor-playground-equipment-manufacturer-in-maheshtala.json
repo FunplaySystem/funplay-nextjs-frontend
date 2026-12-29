@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-maheshtala.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Maheshtala | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Maheshtala. Made in our Vasai factory. Get a free quote.",
@@ -23,256 +23,495 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Maheshtala",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Maheshtala"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Maheshtala",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Maheshtala by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Maheshtala"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Maheshtala"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "In Maheshtala and the neighbourhoods along the Hooghly south-west of Kolkata, much of children's outdoor life revolves around the local club and its small ground. These clubs, along with schools and municipal parks, are the main buyers of playground equipment here. FunPlay Systems makes outdoor play equipment at Vasai, near Mumbai, about 1,630 km away, and sends it to the Kolkata region by road."
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "A club ground usually doubles as a space for festivals, football and community events, so the playground has to share it. We help you decide where the equipment should go and how much space to keep open. Send photos of the ground and its measurements, and we will return a layout drawing with the safe play area marked."
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+     },
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Playgrounds on shared club grounds",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Place the equipment along one edge or in one corner of the ground, not in the middle, so the open space stays usable for games and pandal season. A boundary fence or low hedge between the play area and the football side keeps balls and running players away from small children."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Pieces that are fixed and simple suit a shared ground. ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/swing.html"
-           },
-           "c": [
-            "Swing sets"
-           ]
-          },
-          ", see-saws and one compact multi play system give children enough to do without taking over the space. Hooghly-side ground stays damp through the monsoon, so we recommend grouting and rubber flooring. Fitness equipment for club members is on our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-maheshtala.html"
-           },
-           "c": [
-            "Maheshtala outdoor gym page"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Maheshtala",
+    "paragraphs": [
+     "In Maheshtala and the neighbourhoods along the Hooghly south-west of Kolkata, much of children's outdoor life revolves around the local club and its small ground. These clubs, along with schools and municipal parks, are the main buyers of playground equipment here. FunPlay Systems makes outdoor play equipment at Vasai, near Mumbai, about 1,630 km away, and sends it to the Kolkata region by road.",
+     "A club ground usually doubles as a space for festivals, football and community events, so the playground has to share it. We help you decide where the equipment should go and how much space to keep open. Send photos of the ground and its measurements, and we will return a layout drawing with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Maheshtala",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,630 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Maheshtala",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-maheshtala.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can a neighbourhood club in Maheshtala buy from FunPlay?",
-       "a": "Yes. We supply clubs, schools and parks. Share the ground size and photos, and we will suggest where the equipment should go and send a layout drawing."
-      },
-      {
-       "q": "Where should the playground go on a ground used for football?",
-       "a": "Along one edge or corner, separated by a fence or hedge, so balls and running players stay away from small children."
-      },
-      {
-       "q": "How is the equipment installed on damp ground?",
-       "a": "Usually by grouting each post in concrete, with rubber flooring on a drained base. Our team or a dealer in eastern India carries out the installation."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+     "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Maheshtala Contact Immediately"
+    "topics": [
+     {
+      "title": "Playgrounds on shared club grounds",
+      "paragraphs": [
+       "Place the equipment along one edge or in one corner of the ground, not in the middle, so the open space stays usable for games and pandal season. A boundary fence or low hedge between the play area and the football side keeps balls and running players away from small children.",
+       [
+        "Pieces that are fixed and simple suit a shared ground. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "Swing sets"
+         ]
+        },
+        ", see-saws and one compact multi play system give children enough to do without taking over the space. Hooghly-side ground stays damp through the monsoon, so we recommend grouting and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+       "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Maheshtala",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Maheshtala, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Maheshtala",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Maheshtala",
+      "paragraphs": [
+       [
+        "Good park equipment is simple to look after. We suggest fixed structures with few moving parts, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "seating for parents"
+         ]
+        },
+        " and clear paths around the play area. Where space allows, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can share the same park."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-westbengal.html",
-    "aText": "West Bengal",
-    "spanText": "Maheshtala",
-    "h2Text": "Playground equipment suppliers near Maheshtala",
+    "title": "Playground equipment delivery and installation in Maheshtala",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,630 km away in a straight line, and goes to Maheshtala by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can a neighbourhood club in Maheshtala buy from FunPlay?",
+      "a": "Yes. We supply clubs, schools and parks. Share the ground size and photos, and we will suggest where the equipment should go and send a layout drawing."
+     },
+     {
+      "q": "Where should the playground go on a ground used for football?",
+      "a": "Along one edge or corner, separated by a fence or hedge, so balls and running players stay away from small children."
+     },
+     {
+      "q": "How is the equipment installed on damp ground?",
+      "a": "Usually by grouting each post in concrete, with rubber flooring on a drained base. Our team or a dealer in eastern India carries out the installation."
+     },
+     {
+      "q": "How much does playground equipment cost in Maheshtala?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-howrah.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Howrah"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Maheshtala?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Maheshtala, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Maheshtala take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kolkata"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-uluberia.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Uluberia"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bally.html"
-        },
-        "c": [
-         "Playground equipment in Bally"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bidhannagar.html"
-        },
-        "c": [
-         "Playground equipment in Bidhannagar"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Maheshtala",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-        },
-        "c": [
-         "See all cities we serve in West Bengal"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Howrah",
+      "href": "/outdoor-playground-equipment-manufacturer-in-howrah.html"
+     },
+     {
+      "label": "Playground equipment in Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Playground equipment in Uluberia",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uluberia.html"
+     },
+     {
+      "label": "Playground equipment in Bidhannagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bidhannagar.html"
+     },
+     {
+      "label": "All cities in West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
      }
     ]
    }
@@ -285,15 +524,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "West Bengal",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Maheshtala",
+    "Maheshtala",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-maheshtala.html"
    ]
   ],
@@ -318,6 +553,42 @@
    [
     "How is the equipment installed on damp ground?",
     "Usually by grouting each post in concrete, with rubber flooring on a drained base. Our team or a dealer in eastern India carries out the installation."
+   ],
+   [
+    "How much does playground equipment cost in Maheshtala?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Maheshtala?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Maheshtala, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Maheshtala take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

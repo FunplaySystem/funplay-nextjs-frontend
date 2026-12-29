@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Meghalaya | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Meghalaya. Made in our Vasai factory. Get a free quote.",
@@ -23,173 +23,479 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Meghalaya",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Meghalaya"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Meghalaya",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Meghalaya by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Meghalaya"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Meghalaya"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "A playground in Meghalaya has to survive some of the heaviest rain in the world. FunPlay Systems designs and manufactures outdoor playground equipment for schools, churches, parks, resorts and housing areas in Shillong, Tura, Jowai and the rest of the state. We plan for that rain from the first drawing."
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We build everything at our factory in Vasai, Maharashtra, using galvanised steel posts and roto-moulded plastic parts that do not rust. The equipment is sent by road, and our installation team or a local dealer installs it, self-standing or grouted. Shillong has many long-established schools with playing fields, and hill resorts around the state want a play area for visiting families. Tura, in the Garo Hills, is lower and warmer than Shillong. Share photos and the size of the site, and we will send a layout drawing with the safe play area marked."
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Designing for rain, moss and slopes",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Wet ground and moss make paving slippery, so lay rubber flooring under the play equipment and keep a drain on the uphill side of the site. Slides with a closed tunnel stay drier inside, and roto-moulded decks shed water quickly. Shillong's cool, damp air means surfaces dry slowly, so a covered spot nearby, such as a gazebo from our garden decor range, gives children somewhere to wait out a shower. After the rains end, ask our after-sales team to look at any part that has worn or loosened."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "On terraced sites, a compact tower such as one from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/nexlev-series/solitaire.html"
-           },
-           "c": [
-            "NexLev Solitaire"
-           ]
-          },
-          " range packs climbing and sliding into a small footprint. Shillong buyers can read our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-shillong.html"
-           },
-           "c": [
-            "playground page for Shillong"
-           ]
-          },
-          ", and for adults see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-meghalaya.html"
-           },
-           "c": [
-            "outdoor gym equipment in Meghalaya"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Meghalaya",
+    "paragraphs": [
+     "A playground in Meghalaya has to survive some of the heaviest rain in the world. FunPlay Systems designs and manufactures outdoor playground equipment for schools, churches, parks, resorts and housing areas in Shillong, Tura, Jowai and the rest of the state. We plan for that rain from the first drawing.",
+     "We build everything at our factory in Vasai, Maharashtra, using galvanised steel posts and roto-moulded plastic parts that do not rust. The equipment is sent by road, and our installation team or a local dealer installs it, self-standing or grouted. Shillong has many long-established schools with playing fields, and hill resorts around the state want a play area for visiting families. Tura, in the Garo Hills, is lower and warmer than Shillong. Share photos and the size of the site, and we will send a layout drawing with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Meghalaya",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Meghalaya",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-meghalaya.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Will playground equipment rust in Meghalaya's rain?",
-       "a": "Our posts are galvanised and the slides, decks and panels are roto-moulded plastic, both weather-proof. Clear moss and leaves regularly and check fittings after the monsoon."
-      },
-      {
-       "q": "Can you plan a playground on a sloping school ground?",
-       "a": "Yes. Send photos and a rough sketch of the slope. We often suggest one or two level terraces with compact equipment rather than one large structure."
-      },
-      {
-       "q": "Which slide type stays usable in wet weather?",
-       "a": "Tunnel slides keep the sliding surface drier than open slides. Children should still wait until surfaces are dry after heavy rain before playing."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+     "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Meghalaya Contact Immediately"
+    "topics": [
+     {
+      "title": "Designing for rain, moss and slopes",
+      "paragraphs": [
+       "Wet ground and moss make paving slippery, so lay rubber flooring under the play equipment and keep a drain on the uphill side of the site. Slides with a closed tunnel stay drier inside, and roto-moulded decks shed water quickly. Shillong's cool, damp air means surfaces dry slowly, so a covered spot nearby, such as a gazebo from our garden decor range, gives children somewhere to wait out a shower. After the rains end, ask our after-sales team to look at any part that has worn or loosened.",
+       [
+        "On terraced sites, a compact tower such as one from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series/solitaire.html"
+         },
+         "c": [
+          "NexLev Solitaire"
+         ]
+        },
+        " range packs climbing and sliding into a small footprint. Shillong buyers can read our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-shillong.html"
+         },
+         "c": [
+          "playground page for Shillong"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+       "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Meghalaya",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "If you are not sure what to pick for Meghalaya, begin with the age group. Low slides and spring riders suit toddlers, while climbers and taller slides keep older children interested. We can suggest a set once we know the plot size."
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "Play equipment for Meghalaya schools",
+      "paragraphs": [
+       [
+        "Schools usually ask for equipment that is easy to watch over. One open zone per age group, with clear sight lines for the teacher on duty, works better than pieces scattered over the ground. Low ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "slides"
+         ]
+        },
+        " go near the nursery block and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " further out."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Meghalaya."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+       "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Children's park equipment for Meghalaya",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "spanText": "Meghalaya",
-    "h2Text": "Cities we supply in Meghalaya",
+    "title": "Playground equipment delivery and installation in Meghalaya",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Meghalaya by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Will playground equipment rust in Meghalaya's rain?",
+      "a": "Our posts are galvanised and the slides, decks and panels are roto-moulded plastic, both weather-proof. Clear moss and leaves regularly and check fittings after the monsoon."
+     },
+     {
+      "q": "Can you plan a playground on a sloping school ground?",
+      "a": "Yes. Send photos and a rough sketch of the slope. We often suggest one or two level terraces with compact equipment rather than one large structure."
+     },
+     {
+      "q": "Which slide type stays usable in wet weather?",
+      "a": "Tunnel slides keep the sliding surface drier than open slides. Children should still wait until surfaces are dry after heavy rain before playing."
+     },
+     {
+      "q": "What is the price of playground equipment in Meghalaya?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-shillong.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Shillong"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
+     },
+     {
+      "q": "Can I buy directly from the manufacturer in Meghalaya?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Meghalaya, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Meghalaya take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+     },
+     {
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Cities we supply in Meghalaya",
+    "lead": "Open the page for your city to see local details.",
+    "links": [
+     {
+      "label": "Playground equipment in Shillong",
+      "href": "/outdoor-playground-equipment-manufacturer-in-shillong.html"
      }
     ]
    }
@@ -202,11 +508,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Meghalaya",
+    "Meghalaya",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
    ]
   ],
@@ -230,6 +536,42 @@
    [
     "Which slide type stays usable in wet weather?",
     "Tunnel slides keep the sliding surface drier than open slides. Children should still wait until surfaces are dry after heavy rain before playing."
+   ],
+   [
+    "What is the price of playground equipment in Meghalaya?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Meghalaya?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Meghalaya, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Meghalaya take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -52,128 +52,225 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Leg Extension"
+     }
+    ],
     "h1Text": [
      "Leg Extension ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Outdoor Gym Equipment"
       ]
      }
     ],
-    "pText": "FFE014",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Ocean Grey",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #adbcbb 50%,\n                    #adbcbb 50%\n                  );\n                ",
-       "images": [
-        "/images/Leg-Extension-product-image.jpg"
-       ],
-       "alts": [
-        "Leg Extension outdoor leg extension station in ocean grey"
-       ]
-      }
-     ],
-     "name": "Leg Extension"
-    },
-    "items": [
+    "introText": "The Leg Extension is a seated station in Ocean Grey for strengthening the front of the thighs.",
+    "name": "Leg Extension",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Leg Extension outdoor leg extension station in ocean grey\"]",
-      "divDataImgs": "[\"/images/Leg-Extension-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )"
+      "name": "Ocean Grey",
+      "swatch": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )",
+      "views": [
+       {
+        "src": "/images/Leg-Extension-product-image.jpg",
+        "alt": "Leg Extension outdoor leg extension station in ocean grey",
+        "zoom": 196.25,
+        "x": 52.62,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE014"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Leg Extension is used",
+    "leadText": [
+     "It belongs to our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Ocean Grey"
+      "c": [
+       "Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "How to use it",
+      "pText": "The user sits, hooks the feet behind a pad and straightens the legs, then lowers them under control."
+     },
+     {
+      "h3Text": "Strength for stairs",
+      "pText": "Older users like it for building leg strength for stairs."
+     },
+     {
+      "h3Text": "Pair it with",
+      "pText": "It fits well beside an air walker in a park or society gym."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Ocean Grey"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE014"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "The leg arm pivots under the seat, so check that joint and the seat bolts at each service. The Leg Extension can be installed self-standing or grouted. Leave room in front of the seat for the leg arm's full swing, and keep the seat surface clean of dust and leaves.",
+    "warrantyText": "Exact dimensions and warranty terms are shared with the layout drawing. Our sales team will confirm the Leg Extension's warranty; our standard terms are 3 years on galvanised pipes and 1 year on bearings and spare parts."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Leg Lift Post",
+      "text": "The Leg Lift Post is a combination station around a single grey post.",
+      "imgSrc": "/images/Leg-Lift-Post-product-catalogue.jpg",
+      "imgAlt": "Leg lift post outdoor gym station with orange seat and wheel",
+      "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+     },
+     {
+      "name": "Leg Press Cum Fun Walker Cum Seating Twister",
+      "text": "This three-in-one frame puts a leg press, an air walker and a seated twister together.",
+      "imgSrc": "/images/Leg-Press-Cum-fun-Walker-Cum-Seating-Twister-product-catalogue.jpg",
+      "imgAlt": "Leg press cum fun walker cum seating outdoor gym combo",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
+     },
+     {
+      "name": "Leg Press Cum Parallel Bar",
+      "text": "The Leg Press Cum Parallel Bar pairs a seated leg press with a set of parallel bars.",
+      "imgSrc": "/images/Leg-Cum-Parallel-Bar-product-catalogue.jpg",
+      "imgAlt": "Leg press cum parallel bar outdoor gym station with orange seat",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Leg Extension",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Stand Out Bench",
+      "text": "The Stand Out Bench gets its name from an unusual frame.",
+      "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+      "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+      "href": "/corecraft/garden-decor/stand-out-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Leg Extension"
-      ]
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Leg Extension is a seated station in Ocean Grey for strengthening the front of the thighs. The user sits, hooks the feet behind a pad and straightens the legs, then lowers them under control. Older users like it for building leg strength for stairs. It fits well beside an air walker in a park or society gym. It belongs to our Fun Fitness range. Exact dimensions and warranty terms are shared with the layout drawing. Our sales team will confirm the Leg Extension's warranty; our standard terms are 3 years on galvanised pipes and 1 year on bearings and spare parts. Ask us to add it to your open gym layout."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The leg arm pivots under the seat, so check that joint and the seat bolts at each service. The Leg Extension can be installed self-standing or grouted. Leave room in front of the seat for the leg arm's full swing, and keep the seat surface clean of dust and leaves."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/leg-extension.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Leg Extension",
+    "sku": "FFE014",
+    "leadText": "Ask us to add it to your open gym layout."
    }
   }
  ],
@@ -196,7 +293,7 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
    ],
    [
-    "Leg Extension Outdoor Gym Equipment",
+    "Leg Extension",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-extension.html"
    ]
   ],
@@ -220,5 +317,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

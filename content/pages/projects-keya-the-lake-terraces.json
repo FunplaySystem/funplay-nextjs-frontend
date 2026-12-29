@@ -1,0 +1,188 @@
+{
+ "path": "/projects/keya-the-lake-terraces.html",
+ "type": "project",
+ "header": "light",
+ "seo": {
+  "title": "Keya The Lake Terraces, Bengaluru: Playground | FunPlay",
+  "description": "See the outdoor playground FunPlay Systems designed and installed at Keya The Lake Terraces, Bengaluru: a tree house, slides and climbing equipment.",
+  "canonical": "https://funplaysystems.com/projects/keya-the-lake-terraces.html",
+  "robots": null,
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/keya-the-lake-terraces/tree-house-slide.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "data": {
+  "cardImage": null,
+  "project": {
+   "title": "Keya The Lake Terraces",
+   "location": "KARNATAKA"
+  }
+ },
+ "sections": [
+  {
+   "component": "ProjectHero",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Keya The Lake Terraces"
+     }
+    ],
+    "h1Text": "Keya The Lake Terraces",
+    "introText": "We designed and installed this outdoor playground at Keya The Lake Terraces in Bengaluru. A wooden-look tree house has a red slide, with a tall blue spiral slide and overhead bars beside it. The play area sits on a colourful soft floor inside the garden.",
+    "photo": {
+     "src": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+     "alt": "Tree house with a red slide on a blue play floor at Keya The Lake Terraces, Bengaluru",
+     "position": "50% 38%"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Electronic City, Bengaluru"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProjectPhotos",
+   "props": {
+    "h2Text": "Photos of Keya The Lake Terraces",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "keya-the-lake-terraces",
+    "photos": [
+     {
+      "src": "/images/projects/keya-the-lake-terraces/playground-overview.jpg",
+      "alt": "Playground with slides and overhead bars in the garden at Keya The Lake Terraces"
+     },
+     {
+      "src": "/images/projects/keya-the-lake-terraces/blue-spiral-slide.jpg",
+      "alt": "Blue spiral slide with a ladder at Keya The Lake Terraces, Bengaluru"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Individual Equipment",
+      "text": "Single slides, swings, climbers, see saws, merry-go-rounds and spring riders to build your own playground.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Innovation Garden",
+      "text": "Bengaluru, Karnataka. Our Witch's Enchantment design, with a crooked tree tower and a lantern cabin.",
+      "imgSrc": "/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg",
+      "imgAlt": "Red tree tower with a lantern cabin and spiral slide at Innovation Garden, Bengaluru",
+      "href": "/projects/innovation-garden-bengaluru.html"
+     },
+     {
+      "h3Text": "Rustomjee Bella",
+      "text": "Bhandup West, Mumbai. A slide and climbing tower on a bright rubber floor with a hopscotch game.",
+      "imgSrc": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+      "imgAlt": "Play tower with a green climbing wall and pink spiral slide at Rustomjee Bella, Mumbai",
+      "href": "/projects/rustomjee-bella.html"
+     },
+     {
+      "h3Text": "SWR Railways",
+      "text": "Bengaluru, Karnataka. Safe, inclusive play equipment for a South Western Railway site.",
+      "imgSrc": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "imgAlt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru",
+      "href": "/projects/swr-railways.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/keya-the-lake-terraces.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Keya The Lake Terraces",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
+   }
+  }
+ ],
+ "h1": "Keya The Lake Terraces",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Projects",
+    "https://funplaysystems.com/Projects.html"
+   ],
+   [
+    "Keya The Lake Terraces",
+    "https://funplaysystems.com/projects/keya-the-lake-terraces.html"
+   ]
+  ],
+  "project": {
+   "name": "Keya The Lake Terraces",
+   "location": "Karnataka"
+  }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
+}

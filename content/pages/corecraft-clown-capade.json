@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/clown-capade.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Circus Playground Equipment | Clown Capade | FunPlay",
   "description": "Clown Capade circus-themed multi play stations by FunPlay: colourful towers, slides and climbers for schools and parks. See models and get a quote.",
@@ -26,154 +26,195 @@
  },
  "sections": [
   {
-   "component": "ClownCapadeCircusThemedPlayground",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Clown Capade"
+     }
+    ],
+    "h1Text": [
+     "Clown Capade ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Joyful adventures"
+       "Circus-Themed Playground Equipment"
       ]
      }
     ],
-    "h1Text": "Clown Capade Circus-Themed Playground Equipment"
+    "introText": "Jester-hat canopies and bright colours bring the circus to the playground. Start with Jambore 3, a compact station for children aged 3 to 9, or go up to Jumbo Jive, the largest piece in the series.",
+    "models": [
+     "/corecraft/clown-capade/Jambore-3.html",
+     "/corecraft/clown-capade/chuckle-chums.html",
+     "/corecraft/clown-capade/jambore-5.html",
+     "/corecraft/clown-capade/jumbo-jive.html",
+     "/corecraft/clown-capade/tumble-twin.html"
+    ],
+    "countText": "5 circus play stations",
+    "photo": {
+     "src": "/images/Jumbo-Jive-1-product-image.jpg",
+     "alt": "Jumbo Jive large multi-colour circus playground with jester-hat towers, slides and climbing wall",
+     "ratio": 1.75,
+     "zoom": 144.55,
+     "x": 19.72,
+     "bg": "rgb(255 255 255)",
+     "caption": "Jumbo Jive",
+     "href": "/corecraft/clown-capade/jumbo-jive.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 5 circus play stations",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Jamboree 5 circus play station with spiral slide, trapeze bars and climbing net",
-      "imgSrc": "/images/Jamboree-5-product-catalogue.jpg",
-      "aHref": "/corecraft/clown-capade/jambore-5.html",
-      "aText": " View Product ",
-      "spanText": "Jambore 5",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "12.4M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff385c 50%, #77c6ff 50% )"
-      }
-     },
-     {
-      "imgAlt": "Jamboree clown-themed play station with jester-hat canopy and slide",
-      "imgSrc": "/images/Jamboree-product-catalogue.jpg",
-      "aHref": "/corecraft/clown-capade/Jambore-3.html",
-      "aText": " View Product ",
-      "spanText": "Jambore 3",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "37.7M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff385c 50%, #77c6ff 50% )"
-      }
-     },
-     {
-      "imgAlt": "Tumble Twin twin-tower clown playground in pink and yellow with rope bridge",
-      "imgSrc": "/images/TumbleTwin-product-catalogue.jpg",
-      "aHref": "/corecraft/clown-capade/tumble-twin.html",
-      "aText": " View Product ",
-      "spanText": "Tumble Twin",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "55.6M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff385c 50%, #d0d508 50% )"
-      }
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Chuckle Chums circus play station with net tunnel bridge and slides",
-      "imgSrc": "/images/chuckle-chums--product-catalogue.jpg",
-      "aHref": "/corecraft/clown-capade/chuckle-chums.html",
-      "aText": " View Product ",
-      "spanText": "Chuckle Chums",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "63.3M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
       "items": [
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #e01a48 50%, #d3c3a8 50% )"
-        }
+        "text": "Jambore 3 is a compact circus play station from our Clown Capade series.",
+        "imgSrc": "/images/Jamboree-product-catalogue.jpg",
+        "imgAlt": "Jamboree clown-themed play station with jester-hat canopy and slide",
+        "href": "/corecraft/clown-capade/Jambore-3.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #df1647 50%, #c2cddf 50% )",
-         "marginLeft": "-10px"
-        }
+        "text": "Chuckle Chums is a two-tower circus station for children aged 5 to 12, linked by a tube climber and a net bridge, with three slides coming off the towers.",
+        "imgSrc": "/images/chuckle-chums--product-catalogue.jpg",
+        "imgAlt": "Chuckle Chums circus play station with net tunnel bridge and slides",
+        "href": "/corecraft/clown-capade/chuckle-chums.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #e01547 50%, #44847e 50% )",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
-      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
-      "aHref": "/corecraft/clown-capade/jumbo-jive.html",
-      "aText": " View Product ",
-      "spanText": "Jumbo Jive",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "131.7M",
+        "text": "Jambore 5 is the bigger sibling of Jambore 3, built for children aged 5 to 12 who want more of a challenge.",
+        "imgSrc": "/images/Jamboree-5-product-catalogue.jpg",
+        "imgAlt": "Jamboree 5 circus play station with spiral slide, trapeze bars and climbing net",
+        "href": "/corecraft/clown-capade/jambore-5.html"
+       },
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
+        "text": "Jumbo Jive is the largest piece in our Clown Capade series.",
+        "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+        "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+        "href": "/corecraft/clown-capade/jumbo-jive.html"
+       },
        {
-        "divStyle": {
-         "background": "conic-gradient( #d5010b 0% 33.33%, #60c2e9 33.33% 66.66%, #dac800 66.66% 100% )"
-        }
+        "text": "Tumble Twin has two clown towers in Crazy Pink and Banana Yellow, joined by a rope bridge, with slides on each side and a climbing panel to get up.",
+        "imgSrc": "/images/TumbleTwin-product-catalogue.jpg",
+        "imgAlt": "Tumble Twin twin-tower clown playground in pink and yellow with rope bridge",
+        "href": "/corecraft/clown-capade/tumble-twin.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/clown-capade/Jambore-3.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/chuckle-chums.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/jambore-5.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/jumbo-jive.html"
+     },
+     {
+      "href": "/corecraft/clown-capade/tumble-twin.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Robo Romp",
+      "text": "Robot play stations with tube slides and climbing walls.",
+      "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+      "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+      "href": "/corecraft/robo-romp.html"
+     },
+     {
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/clown-capade.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Clown Capade equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -219,5 +260,10 @@
     "https://funplaysystems.com/corecraft/clown-capade/tumble-twin.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

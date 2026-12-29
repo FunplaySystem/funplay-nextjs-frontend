@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Curve Bench"
   ],
   "line": "corecraft",
@@ -52,119 +52,223 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Curve Bench"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Curve Bench"
+     }
     ],
-    "pText": "FPGD008",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/curve-bench-product-image.jpg"
-       ],
-       "alts": [
-        "Curve Bench curved wooden-slat outdoor bench on black steel legs"
-       ]
-      }
-     ],
-     "name": "Curve Bench"
-    },
-    "items": [
+    "h1Text": "Curve Bench",
+    "introText": "The Curve Bench has a curved seat of wooden slats on black steel legs.",
+    "name": "Curve Bench",
+    "ratio": 1.378,
+    "colours": [
      {
-      "divDataAlts": "[\"Curve Bench curved wooden-slat outdoor bench on black steel legs\"]",
-      "divDataImgs": "[\"/images/curve-bench-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/curve-bench-product-image.jpg",
+        "alt": "Curve Bench curved wooden-slat outdoor bench on black steel legs",
+        "zoom": 183.57,
+        "x": 42.93,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD008"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Curve Bench",
+    "leadText": [
+     "Sand Beige is the listed colour for this ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor"
+      ]
+     },
+     " bench."
+    ],
+    "items": [
+     {
+      "h3Text": "Follows the curve",
+      "pText": "The curve lets it follow the edge of a round lawn, a fountain or a circular play area, and people sitting on it face slightly towards each other, which suits conversation."
+     },
+     {
+      "h3Text": "Around play equipment",
+      "pText": "It works well around a merry-go-round or a multi play station, where parents sit just outside the safe play area."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD008"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "Curve Bench legs are fixed self-standing on a paved base or grouted into soil. If you are placing several in a ring, we set them out on site against the layout drawing. Check the slat screws and leg bolts during maintenance and keep the gaps between slats clear.",
+    "warrantyText": "Ask us for its length, radius, seating capacity and warranty terms."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Deluxe Swing",
+      "text": "Families who sit out in the evening usually head for a covered swing first, and the Deluxe Swing is made for that.",
+      "imgSrc": "/images/deluxe-swing-product-catalogue.jpg",
+      "imgAlt": "Deluxe Swing garden swing seat with red canopy",
+      "href": "/corecraft/garden-decor/deluxe-swing.html"
+     },
+     {
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
+     },
+     {
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Curve Bench",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Leg Press Cum Fun Walker Cum Seating Twister",
+      "text": "This three-in-one frame puts a leg press, an air walker and a seated twister together.",
+      "imgSrc": "/images/Leg-Press-Cum-fun-Walker-Cum-Seating-Twister-product-catalogue.jpg",
+      "imgAlt": "Leg press cum fun walker cum seating outdoor gym combo",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Shoulder Twirl",
+      "text": "The Shoulder Twirl is a single shoulder wheel on a post, finished in Ocean Grey.",
+      "imgSrc": "/images/Shoulder-twirl-product-catalogue.jpg",
+      "imgAlt": "Shoulder twirl outdoor gym wheel in grey",
+      "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Curve Bench"
-      ]
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Curve Bench has a curved seat of wooden slats on black steel legs. The curve lets it follow the edge of a round lawn, a fountain or a circular play area, and people sitting on it face slightly towards each other, which suits conversation. It works well around a merry-go-round or a multi play station, where parents sit just outside the safe play area. Sand Beige is the listed colour for this CoreCraft garden decor bench. Ask us for its length, radius, seating capacity and warranty terms. We will confirm these with the quote, and several Curve Benches can be combined into a larger ring on your layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Curve Bench legs are fixed self-standing on a paved base or grouted into soil. If you are placing several in a ring, we set them out on site against the layout drawing. Check the slat screws and leg bolts during maintenance and keep the gaps between slats clear."
-     }
-    ]
+    "path": "/corecraft/garden-decor/curve-bench.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Curve Bench",
+    "sku": "FPGD008",
+    "leadText": "We will confirm these with the quote, and several Curve Benches can be combined into a larger ring on your layout drawing."
    }
   }
  ],
@@ -183,8 +287,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Curve Bench",
@@ -211,5 +315,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,0 +1,687 @@
+{
+ "path": "/playground-equipment-for-resorts.html",
+ "type": "page",
+ "header": "light",
+ "seo": {
+  "title": "Playground Equipment for Resorts and Hotels | FunPlay",
+  "description": "Play areas for resorts, hotels and clubs in India: tree houses, themed play stations, rope courses and swings that suit your property. Get a free quote.",
+  "canonical": "https://funplaysystems.com/playground-equipment-for-resorts.html",
+  "robots": "index, follow",
+  "og": {
+   "og:type": "website",
+   "og:title": "Playground Equipment for Resorts and Hotels | FunPlay",
+   "og:description": "Play areas for resorts, hotels and clubs in India: tree houses, themed play stations, rope courses and swings that suit your property. Get a free quote.",
+   "og:url": "https://funplaysystems.com/playground-equipment-for-resorts.html",
+   "og:image": "https://funplaysystems.com/images/projects/dindigul-resorts-tamil-nadu/6.webp"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/city-landing.css"
+ ],
+ "h1": "Playground Equipment for Resorts & Hotels in India",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Industries",
+    "https://funplaysystems.com/industry.html"
+   ],
+   [
+    "Resorts and Hotels",
+    "https://funplaysystems.com/playground-equipment-for-resorts.html"
+   ]
+  ],
+  "service": {
+   "name": "Playground Equipment for Resorts & Hotels in India",
+   "serviceType": "Resorts and Hotels supply",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Play areas for resorts, hotels and clubs in India: tree houses, themed play stations, rope courses and swings that suit your property. Get a free quote."
+  },
+  "faq": [
+   [
+    "Can the play area match our theme?",
+    "Yes. You can choose from wooden, natural and themed designs, and select the colours. We also take on custom designs, depending on the scope."
+   ],
+   [
+    "Can you work while the property is open?",
+    "We agree the dates with you, so that the work falls in a quiet period. Production takes at least 3 to 4 weeks, so please plan ahead of the season."
+   ],
+   [
+    "Who looks after the equipment later?",
+    "Your team checks it each day. We offer an Annual Maintenance Contract (AMC) that covers servicing of moving parts, inspection of wooden parts and refinishing if required."
+   ],
+   [
+    "Do you have something for rainy days?",
+    "Yes. Wall panels and compact pieces can go in a lobby, club or covered terrace. See our indoor play equipment."
+   ],
+   [
+    "Which surface suits a resort?",
+    "Artificial grass with a shock pad looks natural. Rubber gives you patterns and colours. Both can cover the full safe play area."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Industries",
+      "href": "/industry.html"
+     },
+     {
+      "label": "Resorts and Hotels"
+     }
+    ],
+    "title": "Playground Equipment for Resorts & Hotels in India",
+    "tagline": "For resorts, hotels, clubs and farm stays",
+    "points": [
+     "Wooden, themed and adventure play areas",
+     "Something for toddlers, children and teenagers",
+     "Delivered and installed across India"
+    ],
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+     "alt": "FunPlay play station, see-saw and benches on a green lawn at a resort in Dindigul, Tamil Nadu"
+    },
+    "formTitle": "Plan Your Resort Play Area",
+    "source": "resorts-page"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "Play station with red and blue slides at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope net course at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/3.webp",
+      "alt": "Net tunnel and climbing frames on artificial grass at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow rock climbing wall and overhead bars at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/2.webp",
+      "alt": "Yellow frame with a climbing ladder at the Dindigul resort"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house with a blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "Wooden play tower with swings and a slide on a lawn"
+     },
+     {
+      "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+      "alt": "Climbing cube in a covered play corner at Royal Mangalam, Mumbai"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "A play area that gives families a reason to stay longer",
+    "paragraphs": [
+     "When children have a good place to play, their parents can sit down, eat and relax. The play area also shows in the photos your guests take home.",
+     "We design and make the equipment at our own factory in Vasai. You choose the look: wooden towers and tree houses, bright play stations, or a rope adventure course."
+    ],
+    "photo": {
+     "src": "/images/g17.webp",
+     "alt": "Wooden tree house play structure with blue slide in a wooded park"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Choose a style for your property",
+    "lead": "The play area is part of the view, so pick a look that belongs there.",
+    "groups": [
+     {
+      "title": "Natural and wooden",
+      "text": "For green, hill and forest properties.",
+      "photo": {
+       "src": "/images/TETON-Img.jpg",
+       "alt": "Teton wooden play tower with green roof"
+      },
+      "links": [
+       {
+        "label": "Teton Wooden Play Equipment",
+        "href": "/nexlev-series/woody/teton.html"
+       },
+       {
+        "label": "Sundarban Wooden Play Equipment",
+        "href": "/nexlev-series/woody/sundarban.html"
+       },
+       {
+        "label": "All Woody towers",
+        "href": "/nexlev-series/woody.html"
+       }
+      ]
+     },
+     {
+      "title": "Adventure",
+      "text": "Nets and climbing that keep older children busy.",
+      "photo": {
+       "src": "/images/AVIATOR-img.jpg",
+       "alt": "Aviator aeroplane-shaped net climber with purple slides"
+      },
+      "links": [
+       {
+        "label": "Aviator Adventure Play Structure",
+        "href": "/nexlev-series/escapade/aviator.html"
+       },
+       {
+        "label": "All Escapade courses",
+        "href": "/nexlev-series/escapade.html"
+       },
+       {
+        "label": "Climbers",
+        "href": "/corecraft/individual-equipment/climber.html"
+       }
+      ]
+     },
+     {
+      "title": "Statement pieces",
+      "text": "Unusual shapes that guests photograph.",
+      "photo": {
+       "src": "/images/Ulta-Ghar-product-catalogue.jpg",
+       "alt": "Ulta Ghar upside-down house play structure with green tube slide"
+      },
+      "links": [
+       {
+        "label": "Ulta Ghar Nature Play Station",
+        "href": "/funplay-originals/nature-sparsh/ulta-ghar.html"
+       },
+       {
+        "label": "Phula Nature Play Station",
+        "href": "/funplay-originals/nature-sparsh/phula.html"
+       },
+       {
+        "label": "All Nature Sparsh",
+        "href": "/funplay-originals/nature-sparsh.html"
+       }
+      ]
+     }
+    ],
+    "square": true
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "Where to place the play area",
+      "paragraphs": [
+       "Put it where parents spend their time: beside the restaurant terrace, the main lawn or near the pool fence. Keep it away from quiet rooms and the spa.",
+       [
+        "Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/kids-play-area-for-resorts-and-hotels.html"
+         },
+         "c": [
+          "guide for resorts and hotels"
+         ]
+        },
+        " helps you plan the size and the place."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "Play station at a resort in Dindigul"
+      }
+     },
+     {
+      "title": "Zones for different ages",
+      "paragraphs": [
+       [
+        "Give the smallest guests a low corner close to seats. See our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/preschool-playground-equipment.html"
+         },
+         "c": [
+          "preschool equipment"
+         ]
+        },
+        " for ages 2 to 6."
+       ],
+       "Place the main play station in the centre for children of 5 to 12 years. Teenagers prefer nets, climbing walls and obstacle courses, a little apart from the small children."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/3.webp",
+       "alt": "Rope net course on artificial grass at a resort in Dindigul"
+      }
+     },
+     {
+      "title": "Matching your landscape",
+      "paragraphs": [
+       "Earthy colours and wooden looks blend into gardens. Bright colours suit a family resort where children should see the play area from far away. We offer 12 plastic and 7 metal colours.",
+       [
+        "Read ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/outdoor-play-equipment-ideas-to-match-your-landscape-design.html"
+         },
+         "c": [
+          "ideas to match your landscape design"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g1.jpg",
+       "alt": "Wooden play tower with swings and a slide on a lawn"
+      }
+     },
+     {
+      "title": "A finished resort in Tamil Nadu",
+      "paragraphs": [
+       [
+        "In Dindigul we supplied a play station, a rope net course, a climbing wall and see-saws on artificial grass."
+       ],
+       [
+        "See the photos of the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dindigul-resorts-tamil-nadu.html"
+         },
+         "c": [
+          "Dindigul resort project"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+       "alt": "Rock climbing wall at a resort in Dindigul"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Resort Outdoor Areas",
+    "cards": [
+     {
+      "title": "Benches and Gazebos",
+      "text": "Seats and shade for parents beside the play area.",
+      "photo": {
+       "src": "/images/comfy-gazebo-1-product-catalogue.jpg",
+       "alt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows"
+      },
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "title": "Swing Sets",
+      "text": "Nest, double and mother-child swings for lawns and gardens.",
+      "photo": {
+       "src": "/images/swing-product-page.jpg",
+       "alt": "Two children on a FunPlay arc swing set"
+      },
+      "href": "/outdoor-playground-swing-sets-manufacturers-in-india.html"
+     },
+     {
+      "title": "Outdoor Gym",
+      "text": "Open-air gym machines for adult guests.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 station multi gym outdoor fitness frame with orange seats"
+      },
+      "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "From your site plan to the first guests",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the site plan, the space you have and a few photos of the property."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can the play area match our theme?",
+      "a": "Yes. You can choose from wooden, natural and themed designs, and select the colours. We also take on custom designs, depending on the scope."
+     },
+     {
+      "q": "Can you work while the property is open?",
+      "a": "We agree the dates with you, so that the work falls in a quiet period. Production takes at least 3 to 4 weeks, so please plan ahead of the season."
+     },
+     {
+      "q": "Who looks after the equipment later?",
+      "a": "Your team checks it each day. We offer an Annual Maintenance Contract (AMC) that covers servicing of moving parts, inspection of wooden parts and refinishing if required."
+     },
+     {
+      "q": "Do you have something for rainy days?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Yes. Wall panels and compact pieces can go in a lobby, club or covered terrace. See our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/soft-play-equipment.html"
+          },
+          "c": [
+           "indoor play equipment"
+          ]
+         },
+         "."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Which surface suits a resort?",
+      "a": "Artificial grass with a shock pad looks natural. Rubber gives you patterns and colours. Both can cover the full safe play area."
+     },
+     {
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Where we supply resorts and hotels",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
+     {
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+     },
+     {
+      "label": "Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+     },
+     {
+      "label": "Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
+     },
+     {
+      "label": "Chandigarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
+     },
+     {
+      "label": "Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
+     },
+     {
+      "label": "Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+     },
+     {
+      "label": "Goa & Andaman and Nicobar Islands",
+      "href": "/outdoor-playground-equipment-manufacturer-in-goa-and-andaman-&-nicobar.html"
+     },
+     {
+      "label": "Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
+     },
+     {
+      "label": "Jharkhand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jharkhand.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
+     },
+     {
+      "label": "Kerala & Tamil Nadu",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kerala-and-tamilnadu.html"
+     },
+     {
+      "label": "Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
+     },
+     {
+      "label": "Manipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-manipur.html"
+     },
+     {
+      "label": "Meghalaya",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mizoram.html"
+     },
+     {
+      "label": "Nagaland",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagaland.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-playground-equipment-manufacturer-in-odisha.html"
+     },
+     {
+      "label": "Puducherry & Lakshadweep",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pondicherry-and-lakshadweep.html"
+     },
+     {
+      "label": "Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
+     },
+     {
+      "label": "Sikkim",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikkim.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
+     },
+     {
+      "label": "West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+     },
+     {
+      "label": "Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hyderabad.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-indore.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhopal.html"
+     },
+     {
+      "label": "Bengaluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chennai.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
+     }
+    ]
+   }
+  }
+ ]
+}

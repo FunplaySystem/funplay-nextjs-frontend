@@ -4,7 +4,7 @@ import { SITE } from "./site";
 
 export type SitemapGroup = "pages" | "products" | "blog" | "locations";
 
-const EXCLUDE = new Set(["/search-result.html", "/thank-you.html", "/thankyou.html", "/thank-you-lp.html", "/thank-you-campaign.html", "/404.html", "/generic.html", "/ads.html", "/campaign.html"]);
+const EXCLUDE = new Set(["/search-result.html", "/thank-you.html", "/404.html", "/generic.html", "/ads.html", "/campaign.html"]);
 
 export function indexable(r: PageMeta) {
   if (EXCLUDE.has(r.path)) return false;

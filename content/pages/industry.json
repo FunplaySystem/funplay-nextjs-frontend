@@ -1,7 +1,7 @@
 {
  "path": "/industry.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment for Schools, Builders & Parks | FunPlay",
   "description": "FunPlay builds playgrounds for schools, residential builders, hotels and resorts, corporates and government projects. See solutions by industry.",
@@ -26,52 +26,187 @@
  },
  "sections": [
   {
-   "component": "PlaygroundSolutionsByIndustry",
+   "component": "ProjectHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Industries"
+     }
+    ],
     "h1Text": "Playground Solutions by Industry",
-    "h2Text": "Industry"
+    "introText": "A school needs something different from a public park or a resort. Choose your kind of site to see what works.",
+    "photo": {
+     "src": "/images/raymond-thane-play-area.webp",
+     "alt": "Rope climbers and slides beside the towers of the Raymond project, Thane"
+    },
+    "facts": [
+     {
+      "label": "Installed in India",
+      "value": "15,000+ play areas"
+     },
+     {
+      "label": "Experience",
+      "value": "24+ years"
+     }
+    ],
+    "buttons": [
+     {
+      "label": "Get a quote",
+      "href": "#quote"
+     },
+     {
+      "label": "See our projects",
+      "href": "/Projects.html"
+     }
+    ]
    }
   },
   {
-   "component": "DownSection",
+   "component": "PhotoBand",
    "props": {
-    "items": [
+    "h2Text": "Developers and architects",
+    "paragraphs": [
      {
-      "divClass": "col text-center interactive-banner-style-01 lg-mb-30px",
-      "imgAlt": "Engineer and client reviewing site plans at a construction site",
-      "imgSrc": "/images/artimage.jpg",
-      "aAriaLabel": "Developers & Architects",
-      "aText": "Developers & Architects"
+      "text": "A play area is one of the first things a family looks at in a housing project."
      },
      {
-      "divClass": "col text-center interactive-banner-style-01 lg-mb-30px",
-      "imgAlt": "Hotel and resort towers at night, representing hospitality clients",
-      "imgSrc": "/images/HOTEL-RESORTS-CLUBS-ind.jpg",
-      "aAriaLabel": "Hotel, Resorts, clubs",
-      "aText": "Hotel, Resorts, clubs"
-     },
-     {
-      "divClass": "col text-center interactive-banner-style-01 lg-mb-30px",
-      "imgAlt": "Red-brick school building representing education clients",
-      "imgSrc": "/images/EDUCATORS-ind.jpg",
-      "aAriaLabel": "Educators",
-      "aText": "Educators"
-     },
-     {
-      "divClass": "col text-center interactive-banner-style-01",
-      "imgAlt": "Indian government building with dome, representing government projects",
-      "imgSrc": "/images/GOVERNMENT-PROJECTS-ind.jpg",
-      "aAriaLabel": "Government Projects",
-      "aText": "Government Projects"
-     },
-     {
-      "divClass": "col text-center interactive-banner-style-01 pt-2",
-      "imgAlt": "Glass high-rise office buildings representing corporate clients",
-      "imgSrc": "/images/CORPORATES-ind.jpg",
-      "aAriaLabel": "Corporates",
-      "aText": "Corporates"
+      "text": "Share your site plan. We fit the play area into it and plan the work around your construction schedule."
      }
-    ]
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "Multi-play station on the podium of Nicon Vista, Mumbai"
+    },
+    "link": {
+     "label": "For builders and societies",
+     "href": "/builders.html"
+    },
+    "more": {
+     "label": "See Nicon Vista",
+     "href": "/projects/nicon-vista.html"
+    }
+   }
+  },
+  {
+   "component": "PhotoBand",
+   "props": {
+    "sky": true,
+    "flip": true,
+    "h2Text": "Schools and educators",
+    "paragraphs": [
+     {
+      "text": "Small and older children need their own zones, and teachers need to see all of them."
+     },
+     {
+      "text": "We plan the zones on your campus drawing and can install in the holidays."
+     }
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with wooden play equipment at St. Andrews High School, Telangana"
+    },
+    "link": {
+     "label": "For schools",
+     "href": "/school.html"
+    },
+    "more": {
+     "label": "See St. Andrews High School",
+     "href": "/projects/st-andrews-school.html"
+    }
+   }
+  },
+  {
+   "component": "PhotoBand",
+   "props": {
+    "h2Text": "Hotels, resorts and clubs",
+    "paragraphs": [
+     {
+      "text": "When children have a place to play, parents can relax and stay longer."
+     },
+     {
+      "text": "We match the colours and theme of the play area to your property."
+     }
+    ],
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+     "alt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu"
+    },
+    "link": {
+     "label": "For resorts and hotels",
+     "href": "/playground-equipment-for-resorts.html"
+    },
+    "more": {
+     "label": "See the Dindigul resort",
+     "href": "/projects/dindigul-resorts-tamil-nadu.html"
+    }
+   }
+  },
+  {
+   "component": "PhotoBand",
+   "props": {
+    "sky": true,
+    "flip": true,
+    "h2Text": "Government projects",
+    "paragraphs": [
+     {
+      "text": "Public parks are used by many children every day, so the equipment has to be strong and easy to look after."
+     },
+     {
+      "text": "We have worked with municipal corporations and other public bodies."
+     }
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "Play station among palm trees at Dighe Garden, Thane"
+    },
+    "link": {
+     "label": "For parks and municipal bodies",
+     "href": "/playground-equipment-for-parks.html"
+    },
+    "more": {
+     "label": "See Dighe Garden",
+     "href": "/projects/dighe-garden.html"
+    }
+   }
+  },
+  {
+   "component": "PhotoBand",
+   "props": {
+    "h2Text": "Corporates",
+    "paragraphs": [
+     {
+      "text": "Company townships and campuses need play areas for the families who live there."
+     },
+     {
+      "text": "Many also add an outdoor gym for the adults."
+     }
+    ],
+    "photo": {
+     "src": "/images/homelp2.jpg",
+     "alt": "Large FunPlay play station with purple and green slides in front of tower blocks"
+    },
+    "link": {
+     "label": "Read our township guide",
+     "href": "/blog/playgrounds-for-townships-and-campuses.html"
+    },
+    "more": {
+     "label": "See outdoor gym machines",
+     "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+    }
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "your site",
+    "leadText": "Tell us what kind of site you have and how big it is.",
+    "range": true,
+    "source": "industry-page",
+    "forText": "a play area"
    }
   }
  ],
@@ -82,9 +217,15 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Playground Solutions by Industry",
+    "Industries",
     "https://funplaysystems.com/industry.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css",
+  "/css/company.css",
+  "/css/landing.css"
+ ]
 }

@@ -52,290 +52,253 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Trampoline"
-    ],
-    "pText": "FFEO28",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Mineral",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #99bebf 50%,\n                    #134d5b 50%\n                  );\n                ",
-       "images": [
-        "/images/TRAMPOLINE-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Trampoline in-ground round trampoline with dark teal surround"
-       ]
-      }
-     ],
-     "name": "Trampoline"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Trampoline in-ground round trampoline with dark teal surround\"]",
-      "divDataImgs": "[\"/images/TRAMPOLINE-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #99bebf 50%, #134d5b 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Trampoline"
+     }
+    ],
+    "h1Text": "Trampoline",
+    "introText": "Our Trampoline is a round bouncing mat set flush into the ground, with a wide dark teal surround.",
+    "name": "Trampoline",
+    "ratio": 1.75,
+    "colours": [
+     {
+      "name": "Mineral",
+      "swatch": "linear-gradient( to right, #99bebf 50%, #134d5b 50% )",
+      "views": [
+       {
+        "src": "/images/TRAMPOLINE-Climber-Product-Image.jpg",
+        "alt": "Trampoline in-ground round trampoline with dark teal surround",
+        "zoom": 117.52,
+        "x": 8.39,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11' x 11'"
+     },
+     {
+      "label": "Product code",
+      "value": "FFEO28"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Trampoline",
+    "leadText": [
+     "It comes in the Mineral colour shade. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Mineral"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "At ground level",
+      "pText": "Because it sits at ground level there is no frame to climb onto, and children step straight on and off."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Legs, rhythm and balance",
+      "pText": "Bouncing builds leg strength, rhythm and balance, and it is one of the few pieces that children of different ages enjoy together."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Trampoline"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Our Trampoline is a round bouncing mat set flush into the ground, with a wide dark teal surround. Because it sits at ground level there is no frame to climb onto, and children step straight on and off. Bouncing builds leg strength, rhythm and balance, and it is one of the few pieces that children of different ages enjoy together. The mat area is 5' x 5' and we recommend a safe play area of 11' x 11'. A compact trampoline like this adds variety to a society garden or school play area beside slides and climbers. It comes in the Mineral colour shade. Tell us about your ground and we will advise on placement in your layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The surround and mat are set into the ground, so the base work needs planning before installation. Ask us about the groundwork for your site. Keep the 11' x 11' zone clear of other equipment. Inspect the mat for wear and clear leaves and water from the edges, especially after heavy rain.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Adds variety",
+      "pText": "A compact trampoline like this adds variety to a society garden or school play area beside slides and climbers."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Trampoline",
+    "area": [
+     5.0,
+     5.0
+    ],
+    "safe": [
+     11.0,
+     11.0
+    ],
+    "areaLabel": "5' x 5'",
+    "safeLabel": "11' x 11'",
+    "leadText": "The mat area is 5' x 5' and we recommend a safe play area of 11' x 11'. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5' x 5'"
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "11' x 11'"
+      "label": "Product area",
+      "value": "5' x 5'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11' x 11'"
+     },
+     {
+      "label": "Colour",
+      "value": "Mineral"
+     },
+     {
+      "label": "Product code",
+      "value": "FFEO28"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The surround and mat are set into the ground, so the base work needs planning before installation. Ask us about the groundwork for your site. Keep the 11' x 11' zone clear of other equipment. Inspect the mat for wear and clear leaves and water from the edges, especially after heavy rain."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Wall Rock Climber",
+      "text": "The Wall Rock Climber is a green freestanding climbing wall dotted with multi-colour holds.",
+      "imgSrc": "/images/wall-rock-climber-product-catalogue.jpg",
+      "imgAlt": "Wall Rock Climber green climbing wall with multi-colour holds",
+      "href": "/corecraft/individual-equipment/climber/wall-rock-climber.html"
+     },
+     {
+      "name": "Wheel Thrill Climber",
+      "text": "Hanging rings, a rope net and a set of spinning wheels all share one A-frame on the Wheel Thrill Climber.",
+      "imgSrc": "/images/wheel-thril-climber-product-catalogue.jpg",
+      "imgAlt": "Wheel Thrill Climber A-frame with rope net, rings and spinning wheels",
+      "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
+     },
+     {
+      "name": "Abstract Climber",
+      "text": "Six moulded panels in orange, green, red, navy, yellow and sky blue make up the Abstract Climber, set in two rows between grey steel posts.",
+      "imgSrc": "/images/abstract-cliimver-product-catalogue.jpg",
+      "imgAlt": "Abstract climber freestanding climbing wall with multi-colour panels",
+      "href": "/corecraft/individual-equipment/climber/abstract-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Trampoline",
+    "leadText": [
+     "Give children more to do around the Trampoline with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/trampoline.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Trampoline",
+    "sku": "FFEO28",
+    "leadText": "Tell us about your ground and we will advise on placement in your layout drawing."
    }
   }
  ],
@@ -390,5 +353,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Relaxed Bench"
   ],
   "line": "corecraft",
@@ -52,119 +52,223 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Relaxed Bench"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Relaxed Bench"
+     }
     ],
-    "pText": "FPGD006",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/relaxed-bench-product-image.jpg"
-       ],
-       "alts": [
-        "Relaxed Bench outdoor wooden-slat bench with black steel frame"
-       ]
-      }
-     ],
-     "name": "Relaxed Bench"
-    },
-    "items": [
+    "h1Text": "Relaxed Bench",
+    "introText": "Seen from the side, the Relaxed Bench has a black steel frame that bends back in one sweep, setting the backrest at a reclined angle.",
+    "name": "Relaxed Bench",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Relaxed Bench outdoor wooden-slat bench with black steel frame\"]",
-      "divDataImgs": "[\"/images/relaxed-bench-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/relaxed-bench-product-image.jpg",
+        "alt": "Relaxed Bench outdoor wooden-slat bench with black steel frame",
+        "zoom": 196.25,
+        "x": 51.19,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD006"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Relaxed Bench",
+    "leadText": [
+     "It sits in the ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor collection"
+      ]
+     },
+     " under the Sand Beige colour listing."
+    ],
+    "items": [
+     {
+      "h3Text": "Slats and curved frame",
+      "pText": "Wooden slats form the seat and back, and the curved frame ends act as low armrests at each side."
+     },
+     {
+      "h3Text": "Made for sitting longer",
+      "pText": "People tend to sit longer on a reclined bench, so it suits a lake edge, a viewpoint in a park or a hotel garden better than a quick stop beside a gate."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD006"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "Its curved steel frame stands on four feet that we fix self-standing on paving or grout into soil. Because the backrest leans back, leave enough walking space behind it if the bench backs onto a path. At service visits, tighten the slat screws and look for chipped paint on the frame, touching it up before rust can start.",
+    "warrantyText": "Measurements and warranty terms come with your quote, and we can mark Relaxed Bench positions on a layout drawing alongside your other equipment."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Repose Gazebo",
+      "text": "A square wooden deck, railings on all sides and a pyramid roof make up the Repose Gazebo.",
+      "imgSrc": "/images/repose-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Repose Gazebo wooden garden gazebo with pyramid roof",
+      "href": "/corecraft/garden-decor/repose-gazebo.html"
+     },
+     {
+      "name": "Stand Out Bench",
+      "text": "The Stand Out Bench gets its name from an unusual frame.",
+      "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+      "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+      "href": "/corecraft/garden-decor/stand-out-bench.html"
+     },
+     {
+      "name": "Atypical Bin",
+      "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+      "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
+      "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+      "href": "/corecraft/garden-decor/atypical-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Relaxed Bench",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Twister Three Way",
+      "text": "The Twister Three Way is a standing waist twister for three people, with orange footplates around a central handle wheel.",
+      "imgSrc": "/images/twister-three-way-product-catalogue.jpg",
+      "imgAlt": "Three-way standing twister outdoor gym station with orange footplates",
+      "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Leg Press Cum Fun Walker Cum Seating Twister",
+      "text": "This three-in-one frame puts a leg press, an air walker and a seated twister together.",
+      "imgSrc": "/images/Leg-Press-Cum-fun-Walker-Cum-Seating-Twister-product-catalogue.jpg",
+      "imgAlt": "Leg press cum fun walker cum seating outdoor gym combo",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Relaxed Bench"
-      ]
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Seen from the side, the Relaxed Bench has a black steel frame that bends back in one sweep, setting the backrest at a reclined angle. Wooden slats form the seat and back, and the curved frame ends act as low armrests at each side. People tend to sit longer on a reclined bench, so it suits a lake edge, a viewpoint in a park or a hotel garden better than a quick stop beside a gate. It sits in the CoreCraft garden decor collection under the Sand Beige colour listing. Measurements and warranty terms come with your quote, and we can mark Relaxed Bench positions on a layout drawing alongside your other equipment."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Its curved steel frame stands on four feet that we fix self-standing on paving or grout into soil. Because the backrest leans back, leave enough walking space behind it if the bench backs onto a path. At service visits, tighten the slat screws and look for chipped paint on the frame, touching it up before rust can start."
-     }
-    ]
+    "path": "/corecraft/garden-decor/relaxed-bench.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Relaxed Bench",
+    "sku": "FPGD006",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -183,8 +287,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Relaxed Bench",
@@ -211,5 +315,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

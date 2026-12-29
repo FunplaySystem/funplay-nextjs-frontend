@@ -42,8 +42,19 @@ const TYPE_ORDER = ["home", "page", "series", "project", "career", "landing", "p
 const order = (m) => (TYPE_ORDER.indexOf(m.type) + 1 || 99);
 
 export function componentFile(family, pageKey, name, type) {
-  if (type === "landing") return path.join(ROOT, "components", "landing", pageKey, name + ".tsx");
-  if (family === "pages") return path.join(ROOT, "components", "pages", pageKey, name + ".tsx");
+  const lp = path.join(ROOT, "components", "landing", pageKey, name + ".tsx");
+  if (type === "landing" && fs.existsSync(lp)) return lp;
+  if (family === "pages") {
+    const own = path.join(ROOT, "components", "pages", pageKey, name + ".tsx");
+    // range, project and company pages share their sections
+    if (fs.existsSync(own)) return own;
+    const dir = (d) => path.join(ROOT, "components", "templates", d);
+    const shared = path.join(dir("range"), name + ".tsx");
+    if (fs.existsSync(shared)) return shared;
+    // a company or landing file holds several sections
+    const files = ["company", "landing"].flatMap((d) => ls(dir(d), ".tsx").map((f) => path.join(dir(d), f)));
+    return files.find((f) => fs.readFileSync(f, "utf8").includes(`export function ${name}(`)) ?? own;
+  }
   return path.join(ROOT, "components", "templates", family, name + ".tsx");
 }
 

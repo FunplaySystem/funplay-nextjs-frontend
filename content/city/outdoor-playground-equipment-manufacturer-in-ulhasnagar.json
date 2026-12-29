@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-ulhasnagar.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Ulhasnagar | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Ulhasnagar. Made in our Vasai factory. Get a free quote.",
@@ -23,261 +23,456 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Ulhasnagar",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Ulhasnagar"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Ulhasnagar",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Ulhasnagar by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Ulhasnagar"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Ulhasnagar"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Many housing societies in Ulhasnagar still have the playground they got when the building was new: a rusted slide, a swing with a cracked seat and bare ground underneath. FunPlay Systems replaces such play areas with new outdoor playground equipment, made at our factory in Vasai East, only about 30 km away. We also supply schools, gardens and new building projects in the town."
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Ulhasnagar sits between Kalyan and Ambarnath in Thane district, a dense trading town where open space is precious. It shares the Mumbai region's heavy monsoon from June to September. With the factory this close, the equipment makes a short road trip, and our installation team or a local dealer fixes it on site. Send us photos of the old equipment and the space around it, and we will plan the new pieces on a layout drawing."
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Replacing an old society playground",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Before ordering, find out whether the old posts were set in concrete. Old footings often sit where the new layout needs open ground, and they may have to be broken out first, so tell us whether the society will arrange this. Ask members to clear the area and store anything worth keeping before installation day."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Use the change to fix the surface too. Bare ground or paver blocks under swings should give way to rubber flooring across the safe play area. Pick galvanised steel and roto-moulded parts, which last through Thane district's wet months far better than painted mild steel. For a project in the region, see our work for ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/raymond-thane.html"
-           },
-           "c": [
-            "Raymond in Thane"
-           ]
-          },
-          ", or our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-kalyan-dombivli.html"
-           },
-           "c": [
-            "Kalyan-Dombivli page"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Ulhasnagar",
+    "paragraphs": [
+     "Many housing societies in Ulhasnagar still have the playground they got when the building was new: a rusted slide, a swing with a cracked seat and bare ground underneath. FunPlay Systems replaces such play areas with new outdoor playground equipment, made at our factory in Vasai East, only about 30 km away. We also supply schools, gardens and new building projects in the town.",
+     "Ulhasnagar sits between Kalyan and Ambarnath in Thane district, a dense trading town where open space is precious. It shares the Mumbai region's heavy monsoon from June to September. With the factory this close, the equipment makes a short road trip, and our installation team or a local dealer fixes it on site. Send us photos of the old equipment and the space around it, and we will plan the new pieces on a layout drawing."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Ulhasnagar",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 31 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Ulhasnagar",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-ulhasnagar.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can the old footings be reused for new equipment?",
-       "a": "Usually not, because new pieces have different post positions. Send us photos and a sketch of where the old footings are, and we will plan the new layout around them where possible."
-      },
-      {
-       "q": "What should replace bare ground under old swings?",
-       "a": "Rubber flooring across the full safe play area. It cushions falls and does not turn to mud in the monsoon, unlike bare soil or a worn lawn."
-      },
-      {
-       "q": "How close is your factory to Ulhasnagar?",
-       "a": "Our factory in Vasai East is about 30 km away. We deliver by road and install through our installation team or a local dealer."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Ulhasnagar Contact Immediately"
+    "topics": [
+     {
+      "title": "Replacing an old society playground",
+      "paragraphs": [
+       "Before ordering, find out whether the old posts were set in concrete. Old footings often sit where the new layout needs open ground, and they may have to be broken out first, so tell us whether the society will arrange this. Ask members to clear the area and store anything worth keeping before installation day.",
+       [
+        "Use the change to fix the surface too. Bare ground or paver blocks under swings should give way to rubber flooring across the safe play area. Pick galvanised steel and roto-moulded parts, which last through Thane district's wet months far better than painted mild steel. For a project in the region, see our work for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond in Thane"
+         ]
+        },
+        ", or our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-kalyan-dombivli.html"
+         },
+         "c": [
+          "Kalyan-Dombivli page"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Ulhasnagar",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       [
+        "For a site in Ulhasnagar, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them. For finished work in Maharashtra, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond, Thane"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment for Ulhasnagar schools",
+      "paragraphs": [
+       [
+        "A school ground is used by many children at once, in short breaks. Equipment with several ways up and down keeps the queue moving. For play schools and nursery classes, choose low pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ", spring riders and toddler swings. Primary classes can use taller slides, rope climbers and monkey bars."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html",
-    "aText": "Maharashtra",
-    "spanText": "Ulhasnagar",
-    "h2Text": "Playground equipment suppliers near Ulhasnagar",
+    "title": "Playground equipment delivery and installation in Ulhasnagar",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 31 km away in a straight line, and goes to Ulhasnagar by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can the old footings be reused for new equipment?",
+      "a": "Usually not, because new pieces have different post positions. Send us photos and a sketch of where the old footings are, and we will plan the new layout around them where possible."
+     },
+     {
+      "q": "What should replace bare ground under old swings?",
+      "a": "Rubber flooring across the full safe play area. It cushions falls and does not turn to mud in the monsoon, unlike bare soil or a worn lawn."
+     },
+     {
+      "q": "How close is your factory to Ulhasnagar?",
+      "a": "Our factory in Vasai East is about 30 km away. We deliver by road and install through our installation team or a local dealer."
+     },
+     {
+      "q": "What is the price of playground equipment in Ulhasnagar?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ambarnath.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Ambarnath"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Ulhasnagar?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Ulhasnagar, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Ulhasnagar take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kalyan-dombivli.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kalyan Dombivli"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhiwandi.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bhiwandi"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
-        },
-        "c": [
-         "Playground equipment in Thane"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
-        },
-        "c": [
-         "Playground equipment in Navi Mumbai"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Ulhasnagar",
+    "lead": "Looking for another location? These pages cover the places around Ulhasnagar.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-        },
-        "c": [
-         "See all cities we serve in Maharashtra"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Ambarnath",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ambarnath.html"
+     },
+     {
+      "label": "Playground equipment in Kalyan Dombivli",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kalyan-dombivli.html"
+     },
+     {
+      "label": "Playground equipment in Bhiwandi",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhiwandi.html"
+     },
+     {
+      "label": "Playground equipment in Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Playground equipment in Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "All cities in Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
      }
     ]
    }
@@ -290,15 +485,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Maharashtra",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Ulhasnagar",
+    "Ulhasnagar",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-ulhasnagar.html"
    ]
   ],
@@ -323,6 +514,42 @@
    [
     "How close is your factory to Ulhasnagar?",
     "Our factory in Vasai East is about 30 km away. We deliver by road and install through our installation team or a local dealer."
+   ],
+   [
+    "What is the price of playground equipment in Ulhasnagar?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Ulhasnagar?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Ulhasnagar, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Ulhasnagar take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

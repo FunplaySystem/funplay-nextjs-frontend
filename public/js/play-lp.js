@@ -1,9 +1,9 @@
 /*
   Play landing pages (builders & societies, schools) and their thank-you pages.
-  - Enquiry form  -> POST /api/contact  -> /thank-you-<audience>-enquiry.html
-  - Catalogue     -> POST /api/download (step=request: 6-digit code emailed; step=verify) -> /thank-you-<audience>-catalogue.html
+  - Enquiry form  -> POST /api/contact  -> /thank-you.html
+  - Catalogue     -> POST /api/download -> /thank-you.html, which starts the PDF download (lib/behaviors.ts)
   - Product range tabs, video player, photo lightbox, WhatsApp clicks.
-  GTM dataLayer events: lp_enquiry_submit, lp_catalogue_code_sent, catalogue_download_verified,
+  GTM dataLayer events: lp_enquiry_submit, catalogue_download_verified,
   lp_thank_you, lp_whatsapp_click, lp_video (action: start | 50 | complete).
   reCAPTCHA v3 is used when <html data-recaptcha="<site key>"> is set, as on the rest of the site.
 */
@@ -116,7 +116,7 @@
       post(form.action, fd, "contact")
         .then(function (d) {
           track("lp_enquiry_submit", { lp_audience: audience(), lp_role: role });
-          var to = d.redirect || form.elements.redirect.value || "/thank-you.html";
+          var to = d.redirect || "/thank-you.html";
           window.location.href = to;
         })
         .catch(function (err) { setError(form, err.message); busy(form, false); });
@@ -148,19 +148,16 @@
     });
   }
 
-  // ---------- catalogue with email code ----------
+  // ---------- catalogue ----------
   function catalogue() {
     var d = document.getElementById("pl-catalogue");
     if (!d) return;
     var req = d.querySelector("form[data-pl-cat-request]");
-    var ver = d.querySelector("form[data-pl-cat-verify]");
-    var intro = d.querySelector("[data-pl-cat-intro]");
-    var introText = intro ? intro.textContent : "";
 
     function open(e) {
       if (e) e.preventDefault();
       openDialog(d);
-      var first = (ver.hidden ? req : ver).querySelector("input:not([type=hidden]):not([tabindex='-1'])");
+      var first = req.querySelector("input:not([type=hidden]):not([tabindex='-1'])");
       if (first) setTimeout(function () { first.focus(); }, 50);
     }
     document.addEventListener("click", function (e) {
@@ -177,39 +174,11 @@
       busy(req, true);
       post(req.action, new FormData(req), "download")
         .then(function (r) {
-          track("lp_catalogue_code_sent", { lp_audience: d.getAttribute("data-audience") });
-          req.hidden = true;
-          ver.hidden = false;
-          busy(req, false);
-          if (intro) intro.textContent = "Almost there. Check your inbox (and the spam folder).";
-          ver.querySelector("[data-pl-code-msg]").textContent = r.message || "We have emailed you a 6-digit code.";
-          ver.elements.code.value = "";
-          ver.elements.code.focus();
+          track("catalogue_download_verified", { lp_audience: d.getAttribute("data-audience") });
+          try { if (r.download) sessionStorage.setItem("fp_download", r.download); } catch (x) { /* storage blocked: no automatic download */ }
+          window.location.href = r.redirect || "/thank-you.html";
         })
         .catch(function (err) { setError(req, err.message); busy(req, false); });
-    });
-
-    ver.addEventListener("submit", function (e) {
-      e.preventDefault();
-      setError(ver, "");
-      var msg = validate(ver);
-      if (msg) return setError(ver, msg);
-      busy(ver, true);
-      post(ver.action, new FormData(ver), "download")
-        .then(function () {
-          track("catalogue_download_verified", { lp_audience: d.getAttribute("data-audience") });
-          try { sessionStorage.setItem("pl_dl", "1"); } catch (x) { /* storage blocked: the thank-you page still has the button */ }
-          window.location.href = d.getAttribute("data-thank-you");
-        })
-        .catch(function (err) { setError(ver, err.message); busy(ver, false); });
-    });
-
-    d.querySelector("[data-pl-restart]").addEventListener("click", function () {
-      ver.hidden = true;
-      req.hidden = false;
-      setError(ver, "");
-      if (intro) intro.textContent = introText;
-      req.elements.email.focus();
     });
   }
 

@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Merry Go Round",
-   "Four Seater MGR"
+   "Four Seater Merry-Go-Round"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/merry-go-round.html",
@@ -52,290 +52,267 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Four Seater Merry-Go-Round"
-    ],
-    "pText": "FPMGR04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #d3da12 0% 33.33%,\n                    #d11337 33.33% 66.66%,\n                    #93bbbb 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Four-Seater-Product-Image.jpg"
-       ],
-       "alts": [
-        "Four Seater MGR four-seater merry-go-round with red and yellow seats"
-       ]
-      }
-     ],
-     "name": "Four Seater Merry-Go-Round"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Four Seater MGR four-seater merry-go-round with red and yellow seats\"]",
-      "divDataImgs": "[\"/images/Four-Seater-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #d3da12 0% 33.33%, #d11337 33.33% 66.66%, #93bbbb 66.66% 100% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Merry Go Round",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "label": "Four Seater Merry-Go-Round"
+     }
+    ],
+    "h1Text": "Four Seater Merry-Go-Round",
+    "introText": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+    "name": "Four Seater Merry-Go-Round",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #d3da12 0% 33.33%, #d11337 33.33% 66.66%, #93bbbb 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Four-Seater-Product-Image.jpg",
+        "alt": "Four Seater MGR four-seater merry-go-round with red and yellow seats",
+        "zoom": 196.25,
+        "x": 48.94,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "4"
+     },
+     {
+      "label": "Safe play area",
+      "value": "12'5\" across"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR04"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Four Seater Merry-Go-Round",
+    "leadText": [
+     "Colours are multi colour. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground merry-go-rounds"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "For ages 3 to 9",
+      "pText": "It suits a wide age band, with a Key User Group of 3 to 9 years, so siblings of different ages can ride together."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Push and ride",
+      "pText": "Older children often push the platform while younger ones sit, which makes this a social piece as much as a ride."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/merry-go-round.html"
-        },
-        "c": [
-         "Merry Go Round"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Four Seater MGR"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children. It suits a wide age band, with a Key User Group of 3 to 9 years, so siblings of different ages can ride together. Older children often push the platform while younger ones sit, which makes this a social piece as much as a ride. The platform is 6'5\" in diameter and the safe play area is a 12'5\" circle. It is a dependable choice for a school, society or public garden that wants one merry-go-round for many children. Colours are multi colour. Our 3-year warranty covers galvanised pipe and roto-moulded seats, and bearings are covered for 1 year. Ask us for a quote and a site layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications5",
-   "props": {
-    "pText": "The Four Seater is built on a galvanised steel frame with roto-moulded seats and a central bearing. On site, we fix it self-standing or by grouting. Children run around the platform to push it, so keep the full 12'5\" circle clear and level, and grease or check the bearing as part of routine maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 to 9 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4"
+      "h3Text": "Where it suits",
+      "pText": "It is a dependable choice for a school, society or public garden that wants one merry-go-round for many children."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Four Seater Merry-Go-Round",
+    "area": [
+     6.4167,
+     6.4167
+    ],
+    "safe": [
+     12.4167,
+     12.4167
+    ],
+    "areaLabel": "6'5\" across",
+    "safeLabel": "12'5\" across",
+    "round": true,
+    "leadText": "The platform is 6'5\" in diameter and the safe play area is a 12'5\" circle. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 6'5\""
+      "label": "Recommended age",
+      "value": "3 to 9 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 12'5\""
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "4 children"
+     },
+     {
+      "label": "Product area",
+      "value": "6'5\" across"
+     },
+     {
+      "label": "Safe play area",
+      "value": "12'5\" across"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR04"
+     },
+     {
+      "label": "Range",
+      "value": "Merry Go Round"
+     }
+    ],
+    "careText": "The Four Seater is built on a galvanised steel frame with roto-moulded seats and a central bearing. On site, we fix it self-standing or by grouting. Children run around the platform to push it, so keep the full 12'5\" circle clear and level, and grease or check the bearing as part of routine maintenance.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipe and roto-moulded seats, and bearings are covered for 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
+      },
+      "c": [
+       "our merry-go-rounds"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+     },
+     {
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Four Seater Merry-Go-Round",
+    "leadText": [
+     "Give children more to do around the Four Seater Merry-Go-Round with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     },
+     {
+      "name": "Double Wave Slide",
+      "text": "The 5 ft Double Wave Slide has two red lanes running side by side, each with a wave profile, and a wide steel ladder so two children can climb together.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue-5.jpg",
+      "imgAlt": "Red double-lane wave slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Four Seater Merry-Go-Round",
+    "sku": "FPMGR04",
+    "leadText": "Ask us for a quote and a site layout."
    }
   }
  ],
@@ -382,7 +359,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 12'5\""
+     "12'5\" across"
     ],
     [
      "Colour options",
@@ -390,5 +367,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-vijayawada.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Vijayawada | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Vijayawada. Made in our Vasai factory. Get a free.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Vijayawada",
  "data": {
@@ -29,298 +29,486 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Vijayawada"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Vijayawada",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For parks, apartments and campuses in Vijayawada",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Vijayawada",
+    "source": "outdoor-gym-equipment-vijayawada"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Vijayawada"
+    "title": "Open gym sets for Vijayawada sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
+     {
+      "title": "Housing society set",
+      "text": "A balance of cardio, strength and mobility for all adults.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       }
+      ]
+     },
+     {
+      "title": "Walking track set",
+      "text": "Stations to space along a path, a few steps apart.",
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Office and campus set",
+      "text": "Short, full-body sessions before or after work.",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       },
+       {
+        "label": "Shoulder Twirl Double",
+        "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Vijayawada",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Vijayawada is among the hottest cities in Andhra Pradesh, with summer afternoons that empty the streets until sunset. The Krishna river, the Prakasam Barrage and the city's parks fill up again in the evening. FunPlay Systems is an outdoor gym equipment supplier in Vijayawada for municipal parks, riverside walkways, schools, colleges, corporate campuses and apartment complexes. Our factory in Vasai, Maharashtra, is about 880 km away."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Heat decides almost everything about an outdoor gym here, from where it goes to what time it is used. We plan for shade and lighting along with the machines. Our sales team suggests a set from your photos, we send a layout drawing, and our team or a dealer in south India installs once you approve."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Planning an open gym around Vijayawada's heat",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Most people here exercise early in the morning and after sunset. Light the gym well, and place it where a building or trees block the afternoon sun. Roto-moulded seats and handles stay cooler than bare metal, which helps in May."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For apartment complexes, the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
-           },
-           "c": [
-            "Twister Three Way"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
-           },
-           "c": [
-            "Chest Press Cum Shoulder Press"
-           ]
-          },
-          " serve several residents at once. A paved base keeps dust out of the bearings. For children's equipment, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
-           },
-           "c": [
-            "playground equipment in Vijayawada"
-           ]
-          },
-          ", or browse ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-           },
-           "c": [
-            "outdoor gym equipment across India"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Vijayawada",
+    "paragraphs": [
+     "Vijayawada is among the hottest cities in Andhra Pradesh, with summer afternoons that empty the streets until sunset. The Krishna river, the Prakasam Barrage and the city's parks fill up again in the evening. FunPlay Systems is an outdoor gym equipment supplier in Vijayawada for municipal parks, riverside walkways, schools, colleges, corporate campuses and apartment complexes. Our factory in Vasai, Maharashtra, is about 880 km away.",
+     "Heat decides almost everything about an outdoor gym here, from where it goes to what time it is used. We plan for shade and lighting along with the machines. Our sales team suggests a set from your photos, we send a layout drawing, and our team or a dealer in south India installs once you approve."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Vijayawada",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 880 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Vijayawada",
-       "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Is an outdoor gym usable in a Vijayawada summer?",
-       "a": "Yes, in the mornings and evenings, which is when people exercise anyway. Shade on the afternoon side and good lighting make a big difference."
-      },
-      {
-       "q": "Can apartment complexes order outdoor gym equipment?",
-       "a": "Yes. Builders and residents' associations can both order. Send the site plan or photos, and we will suggest machines and a layout with clear space marked."
-      },
-      {
-       "q": "How long is the warranty?",
-       "a": "Three years on galvanised pipes and roto-moulded parts, and one year on springs, bearings and spare parts, for manufacturing defects when installed and maintained as we instruct."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Planning an open gym around Vijayawada's heat",
+      "paragraphs": [
+       "Most people here exercise early in the morning and after sunset. Light the gym well, and place it where a building or trees block the afternoon sun. Roto-moulded seats and handles stay cooler than bare metal, which helps in May.",
+       [
+        "For apartment complexes, the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+         },
+         "c": [
+          "Twister Three Way"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+         },
+         "c": [
+          "Chest Press Cum Shoulder Press"
+         ]
+        },
+        " serve several residents at once. A paved base keeps dust out of the bearings. For children's equipment, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
+         },
+         "c": [
+          "playground equipment in Vijayawada"
+         ]
+        },
+        ", or browse ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+         },
+         "c": [
+          "outdoor gym equipment across India"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/twister-three-way-product-catalogue.jpg",
+       "alt": "Twister Three Way outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for riverside walkways",
+      "paragraphs": [
+       [
+        "Evening crowds by the river need machines that work well after dark. Choose a lit stretch, set back from the water and on firm ground. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+         },
+         "c": [
+          "Fun Walker Double"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+         },
+         "c": [
+          "Pendulum Double"
+         ]
+        },
+        " suit pairs who walk together. Keep swinging machines away from the path, with clear space on both sides."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for colleges and corporate campuses",
+      "paragraphs": [
+       [
+        "A campus gym in Vijayawada should be close to a door, because nobody crosses a hot ground to exercise. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+         },
+         "c": [
+          "Fun Rower"
+         ]
+        },
+        " give students and staff a short, hard session. Place them on the shaded side of a building and keep drinking water within reach."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Vijayawada Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Shoulder Press Double",
+      "text": "Upper body training for two people on one frame.",
+      "photo": {
+       "src": "/images/shoulder-press-double-product-catalogue.jpg",
+       "alt": "Shoulder Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+     },
+     {
+      "title": "Fun Cycle",
+      "text": "A seated cycling movement that needs no electricity.",
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+     },
+     {
+      "title": "6 Station Multi Gym",
+      "text": "Six exercise stations around one compact frame, for groups.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Vijayawada",
-    "h2Text": "Outdoor gym equipment suppliers near Vijayawada",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Vijayawada",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-machilipatnam.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Machilipatnam"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-hyderabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Hyderabad"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-chennai.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Chennai"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-srikakulam.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Srikakulam"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-madanapalle.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Madanapalle"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Vijayawada? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Vijayawada by road, about 880 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Is an outdoor gym usable in a Vijayawada summer?",
+      "a": "Yes, in the mornings and evenings, which is when people exercise anyway. Shade on the afternoon side and good lighting make a big difference."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Vijayawada?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "Can apartment complexes order outdoor gym equipment?",
+      "a": "Yes. Builders and residents' associations can both order. Send the site plan or photos, and we will suggest machines and a layout with clear space marked."
+     },
+     {
+      "q": "How long is the warranty?",
+      "a": "Three years on galvanised pipes and roto-moulded parts, and one year on springs, bearings and spare parts, for manufacturing defects when installed and maintained as we instruct."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Vijayawada?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 880 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Vijayawada take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Vijayawada"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Vijayawada",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Machilipatnam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-machilipatnam.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Hyderabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-hyderabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Chennai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-chennai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Srikakulam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-srikakulam.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Vijayawada",
+      "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
      }
     ]
    }
@@ -333,15 +521,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Vijayawada",
+    "Vijayawada",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-vijayawada.html"
    ]
   ],
@@ -360,12 +544,40 @@
     "Yes, in the mornings and evenings, which is when people exercise anyway. Shade on the afternoon side and good lighting make a big difference."
    ],
    [
+    "What is the price of outdoor gym equipment in Vijayawada?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+   ],
+   [
     "Can apartment complexes order outdoor gym equipment?",
     "Yes. Builders and residents' associations can both order. Send the site plan or photos, and we will suggest machines and a layout with clear space marked."
    ],
    [
     "How long is the warranty?",
     "Three years on galvanised pipes and roto-moulded parts, and one year on springs, bearings and spare parts, for manufacturing defects when installed and maintained as we instruct."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Vijayawada?",
+    "Yes. We send the order from our Vasai factory by road (about 880 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Vijayawada take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

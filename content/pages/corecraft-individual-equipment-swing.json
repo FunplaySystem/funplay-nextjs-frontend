@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/swing.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Swings & Swing Sets | FunPlay Systems",
   "description": "Playground swings by FunPlay: double, toddler, mother-child, nest and arc swing sets for parks and schools. Get a quote.",
@@ -26,181 +26,216 @@
  },
  "sections": [
   {
-   "component": "PlaygroundSwingsAndSwing",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Soaring fun"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "Swings"
      }
     ],
-    "h1Text": "Playground Swings and Swing Sets"
+    "h1Text": "Playground Swings and Swing Sets",
+    "introText": "Two-seat swing sets for children aged 6 to 12, bucket swings for toddlers, a nest swing on a giraffe frame, and a mother and child swing that a parent and toddler share.",
+    "models": [
+     "/corecraft/individual-equipment/swing/curve-post-swing.html",
+     "/corecraft/individual-equipment/swing/double-arc-swing.html",
+     "/corecraft/individual-equipment/swing/double-post-swing.html",
+     "/corecraft/individual-equipment/swing/double-swing.html",
+     "/corecraft/individual-equipment/swing/giraffe-swing.html",
+     "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
+     "/corecraft/individual-equipment/swing/mother-child-swing.html",
+     "/corecraft/individual-equipment/swing/toddler-swing.html"
+    ],
+    "countText": "8 swing sets",
+    "photo": {
+     "src": "/images/swing-product-page.jpg",
+     "alt": "Two children on a playground swing set with blue panels",
+     "ratio": 1.4
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 8 swing sets",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Double arc swing with yellow seats and bird figure",
-        "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/double-arc-swing.html",
-        "aText": " View Product ",
-        "spanText": "Double Arc Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       },
-       {
-        "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+        "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
         "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/curve-post-swing.html",
-        "aText": " View Product ",
-        "spanText": "Curve post Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
+        "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+        "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
        },
        {
-        "imgAlt": "Double post swing with yellow seats and bird figure",
+        "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+        "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+        "imgAlt": "Double arc swing with yellow seats and bird figure",
+        "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+       },
+       {
+        "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
         "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/double-post-swing.html",
-        "aText": " View Product ",
-        "spanText": "Double Post Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       }
-      ]
-     },
-     {
-      "items": [
+        "imgAlt": "Double post swing with yellow seats and bird figure",
+        "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+       },
        {
-        "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+        "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+        "imgSrc": "/images/double-swing-product-catalogue.jpg",
+        "imgAlt": "A-frame double swing set with yellow seats",
+        "href": "/corecraft/individual-equipment/swing/double-swing.html"
+       },
+       {
+        "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+        "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+        "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+        "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+       },
+       {
+        "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
         "imgSrc": "/images/crest-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
-        "aText": " View Product ",
-        "spanText": "In-Curve Post Swing",
-        "spanText2": "6+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
+        "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+        "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
        },
        {
-        "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
-        "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/toddler-swing.html",
-        "aText": " View Product ",
-        "spanText": "Toddler Swing",
-        "spanText2": "2+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
-       },
-       {
-        "imgAlt": "Mother and child swing with yellow parent-child seat",
+        "text": "The Mother Child Swing lets a parent and a toddler swing together.",
         "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/swing/mother-child-swing.html",
-        "aText": " View Product ",
-        "spanText": "Mother Child Swing",
-        "spanText2": "2+ YEARS",
-        "spanText3": [
-         "70.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS"
+        "imgAlt": "Mother and child swing with yellow parent-child seat",
+        "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+       },
+       {
+        "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+        "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+        "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+        "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
        }
       ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
-      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/swing/giraffe-swing.html",
-      "aText": " View Product ",
-      "spanText": "Giraffe Swing",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "70.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "1 USERS"
-     },
-     {
-      "imgAlt": "A-frame double swing set with yellow seats",
-      "imgSrc": "/images/double-swing-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/swing/double-swing.html",
-      "aText": " View Product ",
-      "spanText": "Double Swing",
-      "spanText2": "6+ YEARS",
-      "spanText3": [
-       "70.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "2 USERS"
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "Merry-Go-Rounds",
+      "text": "Platforms with seats or rails, and single spinners.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "h3Text": "3 ft Slides",
+      "text": "Low slides for toddlers and pre-schools.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a swing set",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -262,5 +297,10 @@
     "https://funplaysystems.com/corecraft/individual-equipment/swing/toddler-swing.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

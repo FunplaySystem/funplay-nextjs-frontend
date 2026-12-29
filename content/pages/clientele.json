@@ -1,7 +1,7 @@
 {
  "path": "/clientele.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Our Clients: Schools, Builders & Government | FunPlay",
   "description": "FunPlay Systems supplies playground equipment to municipal corporations, PSUs, builders, schools and corporates including NTPC, ONGC, L&T and Tata Steel.",
@@ -20,161 +20,10 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "357b5cf4d4"
- ],
  "h1": "Clients Who Trust FunPlay Systems",
  "data": {
   "cardImage": "/images/Dhamji SHamji.png"
  },
- "sections": [
-  {
-   "component": "ClientsWhoTrustFunplay",
-   "props": {
-    "h1Text": "Clients Who Trust FunPlay Systems",
-    "h2Text": "Clientele"
-   }
-  },
-  {
-   "component": "DownSection",
-   "props": {
-    "h3Text": [
-     "Trusted by ",
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fw-700 text-gradient-fast-blue-purple"
-      },
-      "c": [
-       "15,000+"
-      ]
-     },
-     {
-      "tag": "br"
-     },
-     " Happy customers nationwide"
-    ],
-    "h2Text": "22+",
-    "spanText": "years of expertise",
-    "items": [
-     {
-      "divClass": "col testimonials-style-01 md-mb-30px",
-      "divStyle2": {
-       "minHeight": "350px"
-      },
-      "divText": [
-       {
-        "tag": "span",
-        "c": [
-         "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive."
-        ]
-       }
-      ],
-      "imgAlt": "Damji Shamji Shah Group logo, a FunPlay client",
-      "imgDecoding": "async",
-      "imgHeight": "305",
-      "imgLoading": "lazy",
-      "imgSrc": "/images/Dhamji SHamji.png",
-      "imgWidth": "698",
-      "divText2": "Nayan Shah",
-      "spanText": "Damji Shamji Shah Group"
-     },
-     {
-      "divClass": "col testimonials-style-01 md-mb-30px",
-      "divStyle2": {
-       "minHeight": "350px"
-      },
-      "divText": [
-       {
-        "tag": "span",
-        "c": [
-         "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems."
-        ]
-       }
-      ],
-      "imgAlt": "Jaydeep Group logo, a FunPlay client",
-      "imgDecoding": "async",
-      "imgHeight": "323",
-      "imgLoading": "lazy",
-      "imgSrc": "/images/Jaydeep-Group-Logo.png",
-      "imgWidth": "562",
-      "divText2": "Customer",
-      "spanText": "Jaideep Construction"
-     },
-     {
-      "divClass": "col testimonials-style-01",
-      "divStyle2": {
-       "minHeight": "350px"
-      },
-      "divText": [
-       {
-        "tag": "span",
-        "c": [
-         "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play."
-        ]
-       }
-      ],
-      "imgAlt": "Urjalife's logo, a FunPlay client",
-      "imgHeight": "409",
-      "imgSrc": "/images/urja life logo.png",
-      "imgWidth": "410",
-      "divText2": "Sanjay S. Deshmukh",
-      "spanText": "Urja Hospitality LLP"
-     },
-     {
-      "divClass": "col testimonials-style-01 md-mb-30px",
-      "divStyle": {
-       "width": "50%"
-      },
-      "divStyle2": {
-       "minHeight": "450px"
-      },
-      "divText": [
-       {
-        "tag": "span",
-        "c": [
-         "We prioritize adding top-quality amenities that enhance the value of our projects, and the playground equipment from Funplay Systems Pvt. Ltd. has truly impressed us. The installation was efficient, and the design seamlessly integrated with our community spaces. The equipment is not only robust and safe but also inspires active play and creativity in children. Our clients have been extremely pleased with the playground, making it a significant attraction in our developments. We're thrilled with the product and service, and we look forward to partnering with Funplay on future projects."
-        ]
-       }
-      ],
-      "imgAlt": "Riddhi Siddhi Developers logo, a FunPlay client",
-      "imgDecoding": "async",
-      "imgHeight": "113",
-      "imgLoading": "lazy",
-      "imgSrc": "/images/rIDHI_SIDDHI_DEVLOPER.png",
-      "imgWidth": "512",
-      "divText2": "Customer",
-      "spanText": "Ridhi Sidhi Developers"
-     },
-     {
-      "divClass": "col testimonials-style-01 md-mb-30px",
-      "divStyle": {
-       "width": "50%"
-      },
-      "divStyle2": {
-       "minHeight": "450px"
-      },
-      "divText": [
-       {
-        "tag": "span",
-        "c": [
-         "As developers, we are always on the lookout for high-quality amenities that add value to our projects, and the playground equipment provided by Funplay Systems Pvt. Ltd. has exceeded our expectations. The installation process was seamless, and the design perfectly complements our community spaces. The equipment is not only durable and safe but also encourages active play and creativity among children. Our clients have expressed great satisfaction with the playground, making it a key selling point in our developments. We couldn't be happier with the product and service, and we look forward to working with Funplay on future projects."
-        ]
-       }
-      ],
-      "imgAlt": "Gami logo, a FunPlay client",
-      "imgDecoding": "async",
-      "imgHeight": "156",
-      "imgLoading": "lazy",
-      "imgSrc": "/images/GAMI LOGO.png",
-      "imgWidth": "400",
-      "divText2": "Customer",
-      "spanText": "Gami Group"
-     }
-    ]
-   }
-  }
- ],
  "schema": {
   "breadcrumb": [
    [
@@ -187,5 +36,285 @@
    ]
   ],
   "pageType": "CollectionPage"
- }
+ },
+ "css": [
+  "/css/city-landing.css",
+  "/css/home.css",
+  "/css/inner.css"
+ ],
+ "sections": [
+  {
+   "component": "PageHero",
+   "props": {
+    "crumb": "Clientele",
+    "title": "Clients Who Trust FunPlay Systems",
+    "text": "Government bodies, public sector companies, builders and schools choose FunPlay for their play areas.",
+    "photo": {
+     "src": "/images/projects/ratnakar-prestine-gujrat/feature-image.jpg",
+     "alt": "FunPlay play area between the towers of Ratnakar Prestine, Gujarat"
+    }
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "ClientLogos",
+   "props": {
+    "title": "Our clients",
+    "lead": "Some of the organisations we have supplied.",
+    "groups": [
+     {
+      "title": "Government and public bodies",
+      "logos": [
+       {
+        "src": "/images/corporates/Corporates-12.jpg",
+        "alt": "Indian Air Force logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-13.jpg",
+        "alt": "Indian Navy logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-15.jpg",
+        "alt": "CPWD (Central Public Works Department) logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-14.jpg",
+        "alt": "Thane Municipal Corporation logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-10.jpg",
+        "alt": "Navi Mumbai Municipal Corporation logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-16.jpg",
+        "alt": "Panvel Municipal Corporation logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-11.jpg",
+        "alt": "Vasai-Virar City Municipal Corporation logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-3.jpg",
+        "alt": "ANIIDCO logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-2.jpg",
+        "alt": "IRMRA logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-1.jpg",
+        "alt": "US Consulate General Mumbai logo"
+       }
+      ]
+     },
+     {
+      "title": "Public sector and large companies",
+      "logos": [
+       {
+        "src": "/images/corporates/Corporates-19.jpg",
+        "alt": "NTPC logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-20.jpg",
+        "alt": "ONGC logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-6.jpg",
+        "alt": "Indian Oil Corporation logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-17.jpg",
+        "alt": "Hindustan Petroleum logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-7.jpg",
+        "alt": "POWERGRID logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-8.jpg",
+        "alt": "NMDC Limited logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-4.jpg",
+        "alt": "CMPDI (Coal India) logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-5.jpg",
+        "alt": "Mahanadi Coalfields Limited logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-21.jpg",
+        "alt": "State Bank of India logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-22.jpg",
+        "alt": "Larsen & Toubro logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-24.jpg",
+        "alt": "Tata Steel logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-18.jpg",
+        "alt": "Reliance logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-23.jpg",
+        "alt": "Adani logo"
+       },
+       {
+        "src": "/images/corporates/Corporates-9.jpg",
+        "alt": "Castrol logo"
+       },
+       {
+        "src": "/images/clients-logo/baldato.png",
+        "alt": "Baldota logo"
+       },
+       {
+        "src": "/images/clients-logo/godrej.webp",
+        "alt": "Godrej Industries Group logo"
+       },
+       {
+        "src": "/images/clients-logo/jindal.webp",
+        "alt": "Jindal Textiles logo"
+       },
+       {
+        "src": "/images/clients-logo/schmitten.jpg",
+        "alt": "Schmitten Luxury Chocolates logo"
+       }
+      ]
+     },
+     {
+      "title": "Builders and developers",
+      "logos": [
+       {
+        "src": "/images/clients-logo/abad.webp",
+        "alt": "Abad Builders logo"
+       },
+       {
+        "src": "/images/clients-logo/brigade.png",
+        "alt": "Brigade logo"
+       },
+       {
+        "src": "/images/clients-logo/casagrand.webp",
+        "alt": "Casagrand logo"
+       },
+       {
+        "src": "/images/clients-logo/dac.webp",
+        "alt": "DAC logo"
+       },
+       {
+        "src": "/images/clients-logo/diamond-valley.png",
+        "alt": "Town of Diamond Valley logo"
+       },
+       {
+        "src": "/images/clients-logo/felixa.webp",
+        "alt": "Felixa logo"
+       },
+       {
+        "src": "/images/clients-logo/nanma.webp",
+        "alt": "Nanma by Meeran logo"
+       },
+       {
+        "src": "/images/clients-logo/purva.webp",
+        "alt": "Purva logo"
+       },
+       {
+        "src": "/images/clients-logo/raghuvir.webp",
+        "alt": "Raghuvir Builders logo"
+       },
+       {
+        "src": "/images/clients-logo/sangini.jpg",
+        "alt": "Sangini logo"
+       }
+      ]
+     },
+     {
+      "title": "Schools",
+      "logos": [
+       {
+        "src": "/images/clients-logo/alfeen.webp",
+        "alt": "Alfeen Public School logo"
+       },
+       {
+        "src": "/images/clients-logo/golden-arch.webp",
+        "alt": "Golden Arch Montessori School logo"
+       },
+       {
+        "src": "/images/clients-logo/ryan.webp",
+        "alt": "Ryan Group of Institutions logo"
+       },
+       {
+        "src": "/images/clients-logo/velammal.webp",
+        "alt": "Velammal Vidyalaya logo"
+       },
+       {
+        "src": "/images/clients-logo/welmont.webp",
+        "alt": "Welmont Preschool and Daycare logo"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/Dhamji SHamji.png",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/Jaydeep-Group-Logo.png",
+       "alt": "Jaydeep Group logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay S. Deshmukh, Urja Hospitality LLP",
+      "logo": {
+       "src": "/images/urja life logo.png",
+       "alt": "Urjalife's logo"
+      }
+     },
+     {
+      "quote": "We prioritize adding top-quality amenities that enhance the value of our projects, and the playground equipment from Funplay Systems Pvt. Ltd. has truly impressed us. The installation was efficient, and the design seamlessly integrated with our community spaces. The equipment is not only robust and safe but also inspires active play and creativity in children. Our clients have been extremely pleased with the playground, making it a significant attraction in our developments. We're thrilled with the product and service, and we look forward to partnering with Funplay on future projects.",
+      "name": "Riddhi Siddhi Developers",
+      "logo": {
+       "src": "/images/rIDHI_SIDDHI_DEVLOPER.png",
+       "alt": "Riddhi Siddhi Developers logo"
+      }
+     },
+     {
+      "quote": "As developers, we are always on the lookout for high-quality amenities that add value to our projects, and the playground equipment provided by Funplay Systems Pvt. Ltd. has exceeded our expectations. The installation process was seamless, and the design perfectly complements our community spaces. The equipment is not only durable and safe but also encourages active play and creativity among children. Our clients have expressed great satisfaction with the playground, making it a key selling point in our developments. We couldn't be happier with the product and service, and we look forward to working with Funplay on future projects.",
+      "name": "Gami Group",
+      "logo": {
+       "src": "/images/GAMI LOGO.png",
+       "alt": "Gami logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  }
+ ]
 }

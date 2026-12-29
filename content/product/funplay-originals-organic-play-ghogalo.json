@@ -78,683 +78,389 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "divStyle": {
-     "backgroundColor": "#a2dcd0",
-     "borderRadius": "10px",
-     "paddingBottom": "5px"
-    },
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "label": "Ghogalo"
+     }
+    ],
     "h1Text": [
      "Ghogalo ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Barrel Roller Climber"
       ]
      }
     ],
-    "pText": "FOO01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Mineral",
-       "swatch": "background-color: #388482",
-       "images": [
-        "/images/Ghogalo-1.jpg",
-        "/images/Ghogalo-2.jpg",
-        "/images/Ghogalo-3.jpg",
-        "/images/Ghogalo-4.jpg",
-        "/images/Ghogalo-5.jpg",
-        "/images/Ghogalo-6.jpg"
-       ],
-       "alts": [
-        "Ghogalo snail-shaped play structure with wooden rolling barrel and net climber",
-        "Close view of Ghogalo wooden rolling barrel shell with orange spiral",
-        "Side view of Ghogalo snail climber with barrel shell and rope net",
-        "Ghogalo snail-themed barrel roller with antenna net climber",
-        "Front view of Ghogalo snail with spiral shell and wavy balance trail",
-        "Top-angle view of Ghogalo snail barrel roller with rope net and balance trail"
-       ]
-      },
-      {
-       "name": "Royal Turquoise",
-       "swatch": "background-color: #0d2f41",
-       "images": [
-        "/images/Ghogalo-green1.jpg",
-        "/images/Ghogalo-green2.jpg",
-        "/images/Ghogalo-green3.jpg",
-        "/images/Ghogalo-green4.jpg"
-       ],
-       "alts": [
-        "Ghogalo snail-shaped climber in royal turquoise with wooden spiral shell",
-        "Close view of Ghogalo wooden barrel roller with yellow spiral detail",
-        "Ghogalo turquoise snail play structure with wooden barrel and net climber",
-        "Side view of Ghogalo snail barrel roller with rope net antenna"
-       ]
-      }
-     ],
-     "name": "Ghogalo"
-    },
-    "items": [
+    "introText": "Ghogalo is a snail with a quirky face and a wooden rolling barrel for a shell.",
+    "name": "Ghogalo",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Ghogalo snail-shaped play structure with wooden rolling barrel and net climber\", \"Close view of Ghogalo wooden rolling barrel shell with orange spiral\", \"Side view of Ghogalo snail climber with barrel shell and rope net\", \"Ghogalo snail-themed barrel roller with antenna net climber\", \"Front view of Ghogalo snail with spiral shell and wavy balance trail\", \"Top-angle view of Ghogalo snail barrel roller with rope net and balance trail\"]",
-      "divDataImgs": "[\"/images/Ghogalo-1.jpg\", \"/images/Ghogalo-2.jpg\", \"/images/Ghogalo-3.jpg\", \"/images/Ghogalo-4.jpg\", \"/images/Ghogalo-5.jpg\", \"/images/Ghogalo-6.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#388482"
-      },
-      "divText": "",
-      "spanText": "Mineral"
+      "name": "Mineral",
+      "swatch": "#388482",
+      "views": [
+       {
+        "src": "/images/Ghogalo-1.jpg",
+        "alt": "Ghogalo snail-shaped play structure with wooden rolling barrel and net climber",
+        "zoom": 144.55,
+        "x": 15.95,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Ghogalo-2.jpg",
+        "alt": "Close view of Ghogalo wooden rolling barrel shell with orange spiral",
+        "zoom": 144.55,
+        "x": 22.2,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Ghogalo-3.jpg",
+        "alt": "Side view of Ghogalo snail climber with barrel shell and rope net",
+        "zoom": 144.55,
+        "x": 21.0,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Ghogalo-4.jpg",
+        "alt": "Ghogalo snail-themed barrel roller with antenna net climber",
+        "zoom": 144.55,
+        "x": 18.36,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Ghogalo-5.jpg",
+        "alt": "Front view of Ghogalo snail with spiral shell and wavy balance trail",
+        "zoom": 120.14,
+        "x": 10.01,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Ghogalo-6.jpg",
+        "alt": "Top-angle view of Ghogalo snail barrel roller with rope net and balance trail",
+        "zoom": 143.08,
+        "x": 13.57,
+        "bg": "rgb(162 220 208)"
+       }
+      ]
      },
      {
-      "divDataAlts": "[\"Ghogalo snail-shaped climber in royal turquoise with wooden spiral shell\", \"Close view of Ghogalo wooden barrel roller with yellow spiral detail\", \"Ghogalo turquoise snail play structure with wooden barrel and net climber\", \"Side view of Ghogalo snail barrel roller with rope net antenna\"]",
-      "divDataImgs": "[\"/images/Ghogalo-green1.jpg\", \"/images/Ghogalo-green2.jpg\", \"/images/Ghogalo-green3.jpg\", \"/images/Ghogalo-green4.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#0d2f41"
-      },
-      "divText": "",
-      "spanText": "Royal Turquoise"
+      "name": "Royal Turquoise",
+      "swatch": "#0d2f41",
+      "views": [
+       {
+        "src": "/images/Ghogalo-green1.jpg",
+        "alt": "Ghogalo snail-shaped climber in royal turquoise with wooden spiral shell",
+        "zoom": 116.17,
+        "x": 8.03,
+        "bg": "rgb(221 243 255)"
+       },
+       {
+        "src": "/images/Ghogalo-green2.jpg",
+        "alt": "Close view of Ghogalo wooden barrel roller with yellow spiral detail",
+        "zoom": 144.55,
+        "x": 28.75,
+        "bg": "rgb(221 243 255)"
+       },
+       {
+        "src": "/images/Ghogalo-green3.jpg",
+        "alt": "Ghogalo turquoise snail play structure with wooden barrel and net climber",
+        "zoom": 143.98,
+        "x": 15.77,
+        "bg": "rgb(221 243 255)"
+       },
+       {
+        "src": "/images/Ghogalo-green4.jpg",
+        "alt": "Side view of Ghogalo snail barrel roller with rope net antenna",
+        "zoom": 144.55,
+        "x": 18.44,
+        "bg": "rgb(221 243 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "35'1\" x 11'9\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOO01"
+     },
+     {
+      "label": "Colours",
+      "value": "2 choices"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Ghogalo",
+    "leadText": [
+     "Children aged 5 to 12 use it, up to 15 at a time. It is offered in Mineral and Royal Turquoise. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Run and roll",
+      "pText": "Inside the barrel children can run and roll, and an orange spiral marks the shell from outside."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Net climbers and trail",
+      "pText": "Antenna-shaped net climbers stand at the head and a wavy balance trail runs along the body."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Climbing, crawling, rolling, sitting and balancing build arm strength, hand-eye coordination and imaginative play."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/organic-play.html"
-        },
-        "c": [
-         "Organic Play"
-        ]
-       }
-      ]
+      "text": "Crawling",
+      "icon": "/images/crawling.svg"
      },
      {
-      "liText": [
-       "Ghogalo"
-      ]
+      "text": "Rolling",
+      "icon": "/images/Rolling.svg"
+     },
+     {
+      "text": "Sitting",
+      "icon": "/images/Sitting.svg"
+     },
+     {
+      "text": "Balancing",
+      "icon": "/images/Balancing.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Ghogalo",
+    "area": [
+     31.0833,
+     6.75
+    ],
+    "safe": [
+     35.0833,
+     11.75
+    ],
+    "areaLabel": "31'1\" x 6'9\"",
+    "safeLabel": "35'1\" x 11'9\"",
+    "leadText": "The snail is long and slim, 31'1\" x 6'9\", with a safe play area of 35'1\" x 11'9\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "31'1\" x 6'9\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "35'1\" x 11'9\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "948.23 x 205.74 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, crawling, rolling, sitting, balancing"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imaginative play, cognitive balance, arm strength, hand-eye coordination"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colours",
+      "value": "Mineral; Royal Turquoise"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO01"
+     },
+     {
+      "label": "Range",
+      "value": "Organic Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/snail-top.jpg",
+     "imgAlt": "Top-view line drawing of Ghogalo snail climber"
+    },
+    "careText": "Ghogalo's barrel roller turns on bearings, which carry a 1-year warranty, and should be checked for free movement at each service. The frame is galvanised pipe with composite and rope parts. It is installed self-standing or grouted. Keep the full 35'1\" x 11'9\" zone clear, with impact flooring under the climbers.",
+    "warrantyText": "Our 3-year warranty covers the galvanised pipes, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Ghogalo is a snail with a quirky face and a wooden rolling barrel for a shell. Inside the barrel children can run and roll, and an orange spiral marks the shell from outside. Antenna-shaped net climbers stand at the head and a wavy balance trail runs along the body. Children aged 5 to 12 use it, up to 15 at a time. The snail is long and slim, 31'1\" x 6'9\", with a safe play area of 35'1\" x 11'9\". Climbing, crawling, rolling, sitting and balancing build arm strength, hand-eye coordination and imaginative play. It is offered in Mineral and Royal Turquoise. Our 3-year warranty covers the galvanised pipes, roto-moulded parts, composite laminates and play rope. Call +91 902 830 2266 for a quote."
+      "name": "Hittu",
+      "text": "Hittu, also called the Pink Hen, is a bird-faced play tower with its wings spread as two Sea Green slides.",
+      "imgSrc": "/images/Hittu-product-catalogue.jpg",
+      "imgAlt": "Hittu bird-faced play tower with twin green slides",
+      "href": "/funplay-originals/organic-play/hittu.html"
+     },
+     {
+      "name": "Kukura",
+      "text": "Kukura is a rooster-shaped spring rider from our Organic Play collection, painted in black, yellow and green.",
+      "imgSrc": "/images/Kukura-product-catalogue.jpg",
+      "imgAlt": "Kukura rooster-shaped spring rider",
+      "href": "/funplay-originals/organic-play/kukura.html"
+     },
+     {
+      "name": "Monstera",
+      "text": "Monstera is a twin-tower play station whose frames copy the curved, split leaves of the monstera plant.",
+      "imgSrc": "/images/Monstera-product-catalogue.jpg",
+      "imgAlt": "Monstera leaf-themed twin-tower play station with yellow slides",
+      "href": "/funplay-originals/organic-play/monstera.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/organic-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Ghogalo",
+    "leadText": [
+     "Give children more to do around Ghogalo with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Imaginative Play"
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Cognitve Balance"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Arm Strength"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hand-eye Coordination"
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Ghogalo snail climber",
-    "imgSrc": "/images/snail-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "948.23 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "205.74 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/organic-play/ghogalo.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Ghogalo's barrel roller turns on bearings, which carry a 1-year warranty, and should be checked for free movement at each service. The frame is galvanised pipe with composite and rope parts. It is installed self-standing or grouted. Keep the full 35'1\" x 11'9\" zone clear, with impact flooring under the climbers.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Crawling",
-      "imgSrc": "/images/crawling.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Crawling"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Rolling",
-      "imgSrc": "/images/Rolling.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Rolling"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sitting",
-      "imgSrc": "/images/Sitting.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sitting"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Balancing",
-      "imgSrc": "/images/Balancing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balancing"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imaginative Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cognitve Balance"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Arm Strength"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hand-eye Coordination"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "31'1\" x 6'9\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "35'1\" x 11'9\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Ghogalo",
+    "sku": "FOO01",
+    "leadText": "Call +91 902 830 2266 for a quote."
    }
   }
  ],
@@ -777,7 +483,7 @@
     "https://funplaysystems.com/funplay-originals/organic-play.html"
    ],
    [
-    "Ghogalo Barrel Roller Climber",
+    "Ghogalo",
     "https://funplaysystems.com/funplay-originals/organic-play/ghogalo.html"
    ]
   ],
@@ -835,5 +541,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

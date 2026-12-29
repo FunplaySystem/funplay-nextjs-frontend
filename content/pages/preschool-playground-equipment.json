@@ -1,0 +1,746 @@
+{
+ "path": "/preschool-playground-equipment.html",
+ "type": "page",
+ "header": "light",
+ "seo": {
+  "title": "Preschool Playground Equipment for Ages 2 to 6 | FunPlay",
+  "description": "Preschool playground equipment made in India: toddler swings, 3 ft slides, spring riders and small play stations. Get a free layout and quote.",
+  "canonical": "https://funplaysystems.com/preschool-playground-equipment.html",
+  "robots": "index, follow",
+  "og": {
+   "og:type": "website",
+   "og:title": "Preschool Playground Equipment for Ages 2 to 6 | FunPlay",
+   "og:description": "Preschool playground equipment made in India: toddler swings, 3 ft slides, spring riders and small play stations. Get a free layout and quote.",
+   "og:url": "https://funplaysystems.com/preschool-playground-equipment.html",
+   "og:image": "https://funplaysystems.com/images/projects/st-andrews-school-telengana/6.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/city-landing.css"
+ ],
+ "h1": "Preschool Playground Equipment Manufacturer & Supplier in India",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Products",
+    "https://funplaysystems.com/Products.html"
+   ],
+   [
+    "Preschool Equipment",
+    "https://funplaysystems.com/preschool-playground-equipment.html"
+   ]
+  ],
+  "service": {
+   "name": "Preschool Playground Equipment Manufacturer & Supplier in India",
+   "serviceType": "Preschool Equipment supply",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Preschool playground equipment made in India: toddler swings, 3 ft slides, spring riders and small play stations. Get a free layout and quote."
+  },
+  "faq": [
+   [
+    "From what age can children use the equipment?",
+    "Our Toddler Swing and Mother Child Swing are for ages 2 to 4. Most of the other small pieces start at 3 years. Each product page shows the age group."
+   ],
+   [
+    "Our yard is very small. What fits?",
+    "Start with a spring rider, a small see-saw or a 3 ft slide. Send us the length and width, and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which floor do you suggest?",
+    "Rubber tiles, poured rubber or artificial turf with a shock pad. Read our guide to safety surfaces."
+   ],
+   [
+    "Can we order only one or two pieces?",
+    "Yes. You can order single pieces and add more when your preschool grows."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Preschool Equipment"
+     }
+    ],
+    "title": "Preschool Playground Equipment Manufacturer & Supplier in India",
+    "tagline": "For nurseries, play schools and kindergartens",
+    "points": [
+     "Toddler swings from age 2, and slides only 3 ft high",
+     "Small pieces that fit a compact yard",
+     "Layout drawing with the safe play area marked"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/6.jpg",
+     "alt": "Two small children at the bottom of a wide FunPlay slide at a school"
+    },
+    "formTitle": "Plan Your Preschool Playground",
+    "source": "preschool-page"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Boy riding a yellow horse spring rider"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/1.jpg",
+      "alt": "Girl on a red spring rider at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/8.jpg",
+      "alt": "Boy stepping across round pods at St. Andrews High School"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a wooden play tower with a wide slide"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on nest swings at a school"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with climbers and slides on a rubber floor"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "Small play station with red roof and coloured slides in a garden"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide cream slide on a wooden frame at a school"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Play equipment for the first steps",
+    "paragraphs": [
+     "Children of 2 to 6 years are still learning to climb, balance and wait for a turn. They need low heights, easy steps and equipment that one teacher can watch.",
+     "We make toddler swings, low slides, riders and small play stations at our own factory in Vasai, near Mumbai. You can start with two or three pieces and add more later."
+    ],
+    "photo": {
+     "src": "/images/g14.jpg",
+     "alt": "Boy riding a yellow horse spring rider on a rubber safety surface"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Equipment for ages 2 to 6",
+    "lead": "Open a product to see its photos, age group and safe play area.",
+    "groups": [
+     {
+      "title": "Swings",
+      "text": "Bucket seats and shared seats for the youngest.",
+      "photo": {
+       "src": "/images/mother-child-swing-product-catalogue.jpg",
+       "alt": "Mother and child swing with yellow parent-child seat"
+      },
+      "links": [
+       {
+        "label": "Toddler Swing",
+        "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+       },
+       {
+        "label": "Mother Child Swing",
+        "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+       },
+       {
+        "label": "Giraffe Swing",
+        "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+       }
+      ]
+     },
+     {
+      "title": "See-saws",
+      "text": "Two children learn to play together.",
+      "photo": {
+       "src": "/images/rainbow-see-saw-product-catalogue.jpg",
+       "alt": "Rainbow see saw with two blue seats on an arched frame"
+      },
+      "links": [
+       {
+        "label": "Rainbow See Saw",
+        "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+       },
+       {
+        "label": "Horse See Saw",
+        "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
+       }
+      ]
+     },
+     {
+      "title": "Merry-go-rounds",
+      "text": "Animal seats that turn slowly.",
+      "photo": {
+       "src": "/images/animal-mgr-product-catalogue.jpg",
+       "alt": "Animal merry-go-round with colourful bird-shaped seats"
+      },
+      "links": [
+       {
+        "label": "Animal Merry-Go-Round",
+        "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+       },
+       {
+        "label": "Horse Merry-Go-Round",
+        "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+       }
+      ]
+     },
+     {
+      "title": "Spring riders",
+      "text": "They need little space and suit a small corner.",
+      "photo": {
+       "src": "/images/duck-spring-rider-product-catalogue.jpg",
+       "alt": "Yellow duck-shaped spring rider"
+      },
+      "links": [
+       {
+        "label": "Duck Spring Rider",
+        "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+       },
+       {
+        "label": "Dino Spring Rider",
+        "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+       },
+       {
+        "label": "All spring riders",
+        "href": "/corecraft/individual-equipment/spring-rider.html"
+       }
+      ]
+     },
+     {
+      "title": "Low slides, 3 ft",
+      "text": "A short climb and a gentle ride.",
+      "photo": {
+       "src": "/images/Slides-1-3foot.jpg",
+       "alt": "Straight Open Slide red and yellow straight open slide with steel ladder"
+      },
+      "links": [
+       {
+        "label": "Straight Open Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
+       },
+       {
+        "label": "Curve Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
+       },
+       {
+        "label": "Double Wave Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
+       },
+       {
+        "label": "Shrimp Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
+       }
+      ]
+     },
+     {
+      "title": "First play stations",
+      "text": "Climbing and sliding in one compact unit.",
+      "photo": {
+       "src": "/images/Roo-Pocket-product-catalogue.jpg",
+       "alt": "Roo Pocket kangaroo-themed play tower with trampoline and slide"
+      },
+      "links": [
+       {
+        "label": "Roo Pocket Indian Games Play Equipment",
+        "href": "/funplay-originals/khel-khud/roo-pocket.html"
+       },
+       {
+        "label": "Crown Court 3 Castle Multi Play Station",
+        "href": "/corecraft/castle-crest/crown-court-3.html"
+       },
+       {
+        "label": "Jambore 3 Circus Multi Play Station",
+        "href": "/corecraft/clown-capade/Jambore-3.html"
+       },
+       {
+        "label": "Toddlers Twist Indian Games Play Equipment",
+        "href": "/funplay-originals/khel-khud/toddlers-twist.html"
+       }
+      ]
+     }
+    ],
+    "square": true
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "What to put in a preschool yard",
+      "paragraphs": [
+       [
+        "Give each kind of movement its own place: something to slide on, something that rocks or spins, and something to step or balance on. Keep the middle open for running and circle games."
+       ],
+       [
+        "Our guide on ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/preschool-play-equipment-what-to-choose-and-why-it-matters.html"
+         },
+         "c": [
+          "choosing preschool play equipment"
+         ]
+        },
+        " explains what each piece teaches."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/8.jpg",
+       "alt": "Boy stepping across round pods at a school"
+      }
+     },
+     {
+      "title": "Small yards and terraces",
+      "paragraphs": [
+       [
+        "Small pieces go a long way. A Rainbow See Saw needs 10'4\" x 5'7\" and the Crown Court 3 play station needs 15'2\" x 18'5\", with the free space included."
+       ],
+       "For a terrace, send us photos and the size. Ask your building engineer about the load and the fixing before you order."
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/1.jpg",
+       "alt": "Girl riding a red spring rider at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Safety that teachers can see",
+      "paragraphs": [
+       [
+        "Place the equipment so that one person can see the whole area. Choose platforms with closed sides, and lay a soft surface under every piece."
+       ],
+       [
+        "Look over the area each morning before the children come out. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-safety-inspection-checklist.html"
+         },
+         "c": [
+          "safety inspection checklist"
+         ]
+        },
+        " shows what to check."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "When your school has older children too",
+      "paragraphs": [
+       [
+        "Keep the small children in their own zone, away from big slides and swings. See our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for the older classes."
+       ],
+       [
+        "The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/designing-age-appropriate-zones-in-outdoor-playgrounds.html"
+         },
+         "c": [
+          "age-appropriate zones"
+         ]
+        },
+        " shows how to divide the ground."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+       "alt": "School courtyard with climbers and slides at St. Andrews High School, Telangana"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Sensory Play",
+    "cards": [
+     {
+      "title": "Tactica",
+      "text": "Cartoon faces with hidden textures to feel. Ages 3 to 8, indoor or outdoor. Safe play area 9'5\" x 3'.",
+      "photo": {
+       "src": "/images/tactica-sensory-play.jpg",
+       "alt": "Tactica wall panel with a row of cartoon faces, a child reaching into one"
+      }
+     },
+     {
+      "title": "Texture Zoo",
+      "text": "Animals with raised 3D textures, from scales to wool. Ages 3 to 8, for indoors. Safe play area 6'6\" x 3'.",
+      "photo": {
+       "src": "/images/texture-zoo-sensory-play.jpg",
+       "alt": "Texture Zoo wall panel with textured crocodile, fish, hedgehog and sheep"
+      }
+     },
+     {
+      "title": "Melora",
+      "text": "A turning disc that joins an optical illusion with xylophone-like notes. Ages 3 to 10, indoor or outdoor. Safe play area 2'6\" x 3'.",
+      "photo": {
+       "src": "/images/melora-sensory-play.jpg",
+       "alt": "Melora black and white spiral disc on a wall, turned by a child"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "From your yard to a finished play area",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size of the yard, the age of the children and a few photos."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "From what age can children use the equipment?",
+      "a": "Our Toddler Swing and Mother Child Swing are for ages 2 to 4. Most of the other small pieces start at 3 years. Each product page shows the age group."
+     },
+     {
+      "q": "Our yard is very small. What fits?",
+      "a": "Start with a spring rider, a small see-saw or a 3 ft slide. Send us the length and width, and we will mark what fits on a layout drawing."
+     },
+     {
+      "q": "Which floor do you suggest?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Rubber tiles, poured rubber or artificial turf with a shock pad. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-fall-height-and-safety-surfacing-guide.html"
+          },
+          "c": [
+           "Read our guide to safety surfaces"
+          ]
+         },
+         "."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Can we order only one or two pieces?",
+      "a": "Yes. You can order single pieces and add more when your preschool grows."
+     },
+     {
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Where we supply preschool equipment",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
+     {
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+     },
+     {
+      "label": "Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+     },
+     {
+      "label": "Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
+     },
+     {
+      "label": "Chandigarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
+     },
+     {
+      "label": "Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
+     },
+     {
+      "label": "Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+     },
+     {
+      "label": "Goa & Andaman and Nicobar Islands",
+      "href": "/outdoor-playground-equipment-manufacturer-in-goa-and-andaman-&-nicobar.html"
+     },
+     {
+      "label": "Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
+     },
+     {
+      "label": "Jharkhand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jharkhand.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
+     },
+     {
+      "label": "Kerala & Tamil Nadu",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kerala-and-tamilnadu.html"
+     },
+     {
+      "label": "Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
+     },
+     {
+      "label": "Manipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-manipur.html"
+     },
+     {
+      "label": "Meghalaya",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mizoram.html"
+     },
+     {
+      "label": "Nagaland",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagaland.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-playground-equipment-manufacturer-in-odisha.html"
+     },
+     {
+      "label": "Puducherry & Lakshadweep",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pondicherry-and-lakshadweep.html"
+     },
+     {
+      "label": "Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
+     },
+     {
+      "label": "Sikkim",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikkim.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
+     },
+     {
+      "label": "West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+     },
+     {
+      "label": "Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hyderabad.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-indore.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhopal.html"
+     },
+     {
+      "label": "Bengaluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chennai.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
+     }
+    ]
+   }
+  }
+ ]
+}

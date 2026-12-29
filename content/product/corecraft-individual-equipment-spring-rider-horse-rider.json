@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Horse Rider"
+   "Horse Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,219 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Horse Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Horse Spring Rider"
+     }
     ],
-    "pText": "FPSR07",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange",
-       "swatch": "background-color: #d45d1b",
-       "images": [
-        "/images/Spring-Riders-2.jpg"
-       ],
-       "alts": [
-        "Horse Rider orange horse-shaped spring rider with handlebar"
-       ]
-      }
-     ],
-     "name": "Horse Spring Rider"
-    },
-    "items": [
+    "h1Text": "Horse Spring Rider",
+    "introText": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+    "name": "Horse Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Horse Rider orange horse-shaped spring rider with handlebar\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-2.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#d45d1b"
+      "name": "Play Orange",
+      "swatch": "#d45d1b",
+      "views": [
+       {
+        "src": "/images/Spring-Riders-2.jpg",
+        "alt": "Horse Rider orange horse-shaped spring rider with handlebar",
+        "zoom": 196.25,
+        "x": 51.09,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR07"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Horse Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Play Orange"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Rock to and fro",
+      "pText": "A child sits astride the horse, holds the handlebar and rocks it to and fro, much like a rocking horse."
+     },
+     {
+      "h3Text": "An easy start",
+      "pText": "The horse is a classic shape that most children recognise, and it gives toddlers an easy introduction to balance play."
+     },
+     {
+      "h3Text": "Where it fits",
+      "pText": "It fits a play school, nursery or society garden, and its orange colour adds a warm contrast to green lawns."
+     },
+     {
+      "h3Text": "Place it near",
+      "pText": "Because it takes up so little ground, you can place it near a toddler swing or small slide."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Orange"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR07"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "The horse is roto-moulded and fixed to a steel spring, with a handlebar for grip. It is installed self-standing or grouted, depending on your base. Keep an impact-absorbing surface under the rider and check the handlebar, spring and base bolts at regular intervals.",
+    "warrantyText": "Our warranty covers the roto-moulded horse for 3 years and the spring for 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Horse Spring Rider",
+    "leadText": [
+     "Give children more to do around the Horse Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Horse Rider"
-      ]
+      "name": "Shrimp Slide",
+      "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+      "imgAlt": "Red shrimp slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring. A child sits astride the horse, holds the handlebar and rocks it to and fro, much like a rocking horse. The horse is a classic shape that most children recognise, and it gives toddlers an easy introduction to balance play. It fits a play school, nursery or society garden, and its orange colour adds a warm contrast to green lawns. Because it takes up so little ground, you can place it near a toddler swing or small slide. Our warranty covers the roto-moulded horse for 3 years and the spring for 1 year. Ask us for a quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The horse is roto-moulded and fixed to a steel spring, with a handlebar for grip. It is installed self-standing or grouted, depending on your base. Keep an impact-absorbing surface under the rider and check the handlebar, spring and base bolts at regular intervals."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Horse Spring Rider",
+    "sku": "FPSR07",
+    "leadText": "Ask us for a quote."
    }
   }
  ],
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

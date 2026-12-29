@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-raipur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Raipur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Raipur. Made in our Vasai factory. Get a free quote.",
@@ -23,358 +23,450 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Raipur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection3",
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Raipur"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Raipur",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Raipur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+    },
+    "formTitle": "Plan Your Playground in Raipur"
+   }
+  },
+  {
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDownSection",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Raipur"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Raipur is the capital of Chhattisgarh, and with Nava Raipur rising on its eastern side, the city has new government campuses, public spaces and housing projects that need play areas. FunPlay Systems makes outdoor playground equipment at our factory in Vasai East, about 930 km away, and sends it east by road through Vidarbha."
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We have been designing and manufacturing play equipment since 2002 and have more than 15,000 installations across India. In Raipur, installation is done by our own team or a dealer in central India. Schools, housing societies, builders and municipal bodies all start the same way. Send us the site size, the age group and a few photos, and we reply with a layout drawing and a quote."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Planning a playground for Raipur's heat",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Raipur's summer is long and harsh, and children use outdoor equipment mostly in the early morning and after sunset from March to June. Plan the play area where buildings or trees throw shade in the evening. A shade sail over the main deck extends the hours it can be used."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Choose lighter colours for slides and seats, as dark plastic absorbs more heat. Roto-moulded parts hold their colour well in strong sun. Galvanised posts handle the heavy monsoon that follows without rusting."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "New public spaces in Nava Raipur",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Planned areas usually come with wide gardens and open plots, which leaves room for larger equipment. A circus-themed station from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/clown-capade.html"
-           },
-           "c": [
-            "Clown Capade"
-           ]
-          },
-          " range can anchor a public garden, with swings and see-saws around it for overflow on busy evenings."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Public tenders often ask for a site layout and clear details of materials and warranty. We provide the drawing with safe play areas marked and state the warranty in writing. It runs three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Schools, societies and the steel belt",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Private schools in Raipur often have open grounds where nursery and primary children need separate play corners. Housing societies on the city's growing edges want a compact play station near the entrance or clubhouse."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "The steel towns to the west have their own plant townships and schools. We supply ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
-           },
-           "c": [
-            "Bhilai"
-           ]
-          },
-          " and nearby cities in the same way, and our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
-           },
-           "c": [
-            "Chhattisgarh page"
-           ]
-          },
-          " covers the rest of the state."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Installation over a long distance",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "A Raipur site is a long road trip from Vasai, so we plan the dispatch carefully. Before the truck leaves, confirm that the base is ready, the ground is level and someone on site can receive the material. That avoids a crew waiting on a site that is not prepared."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For residents and walkers who want exercise equipment as well, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
-           },
-           "c": [
-            "outdoor gym equipment in Raipur"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Raipur",
+    "paragraphs": [
+     "Raipur is the capital of Chhattisgarh, and with Nava Raipur rising on its eastern side, the city has new government campuses, public spaces and housing projects that need play areas. FunPlay Systems makes outdoor playground equipment at our factory in Vasai East, about 930 km away, and sends it east by road through Vidarbha.",
+     "We have been designing and manufacturing play equipment since 2002 and have more than 15,000 installations across India. In Raipur, installation is done by our own team or a dealer in central India. Schools, housing societies, builders and municipal bodies all start the same way. Send us the site size, the age group and a few photos, and we reply with a layout drawing and a quote."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Raipur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 930 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Raipur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you supply playground equipment to Raipur?",
-       "a": "Yes. We manufacture at our factory in Vasai East, send the equipment about 930 km by road and install it with our own team or a dealer in central India. We plan dispatch once your site and base are ready."
-      },
-      {
-       "q": "Can you support a government or municipal tender in Raipur?",
-       "a": "We can share a layout drawing with the safe play area marked, the equipment list, material details and our written warranty terms. Send us the tender requirements and site details, and our sales team will tell you what we can provide."
-      },
-      {
-       "q": "Which colours suit strong sun?",
-       "a": "Lighter shades stay cooler to the touch than dark ones, and roto-moulded plastic holds its colour well. We offer more than 15 shades. Pair them with shade over the main deck for afternoon comfort."
-      },
-      {
-       "q": "What should be ready on site before installation?",
-       "a": "A cleared, levelled area of the size shown on our layout, safe access for the truck and someone to receive the material. Where we grout posts, the team needs room to dig and pour concrete."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html",
-    "aText": "Chhattisgarh",
-    "spanText": "Raipur",
-    "h2Text": "Playground equipment suppliers near Raipur",
+    "topics": [
+     {
+      "title": "Planning a playground for Raipur's heat",
+      "paragraphs": [
+       "Raipur's summer is long and harsh, and children use outdoor equipment mostly in the early morning and after sunset from March to June. Plan the play area where buildings or trees throw shade in the evening. A shade sail over the main deck extends the hours it can be used.",
+       "Choose lighter colours for slides and seats, as dark plastic absorbs more heat. Roto-moulded parts hold their colour well in strong sun. Galvanised posts handle the heavy monsoon that follows without rusting."
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "New public spaces in Nava Raipur",
+      "paragraphs": [
+       [
+        "Planned areas usually come with wide gardens and open plots, which leaves room for larger equipment. A circus-themed station from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/clown-capade.html"
+         },
+         "c": [
+          "Clown Capade"
+         ]
+        },
+        " range can anchor a public garden, with swings and see-saws around it for overflow on busy evenings."
+       ],
+       "Public tenders often ask for a site layout and clear details of materials and warranty. We provide the drawing with safe play areas marked and state the warranty in writing. It runs three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts."
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     },
+     {
+      "title": "Schools, societies and the steel belt",
+      "paragraphs": [
+       "Private schools in Raipur often have open grounds where nursery and primary children need separate play corners. Housing societies on the city's growing edges want a compact play station near the entrance or clubhouse.",
+       [
+        "The steel towns to the west have their own plant townships and schools. We supply ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
+         },
+         "c": [
+          "Bhilai"
+         ]
+        },
+        " and nearby cities in the same way, and our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
+         },
+         "c": [
+          "Chhattisgarh page"
+         ]
+        },
+        " covers the rest of the state."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Installation over a long distance",
+      "paragraphs": [
+       "A Raipur site is a long road trip from Vasai, so we plan the dispatch carefully. Before the truck leaves, confirm that the base is ready, the ground is level and someone on site can receive the material. That avoids a crew waiting on a site that is not prepared.",
+       [
+        "For residents and walkers who want exercise equipment as well, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
+         },
+         "c": [
+          "outdoor gym equipment in Raipur"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Raipur",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "If you are not sure what to pick for Raipur, begin with the age group. Low slides and spring riders suit toddlers, while climbers and taller slides keep older children interested. We can suggest a set once we know the plot size."
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Raipur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 930 km away in a straight line, and goes to Raipur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you supply playground equipment to Raipur?",
+      "a": "Yes. We manufacture at our factory in Vasai East, send the equipment about 930 km by road and install it with our own team or a dealer in central India. We plan dispatch once your site and base are ready."
+     },
+     {
+      "q": "Can you support a government or municipal tender in Raipur?",
+      "a": "We can share a layout drawing with the safe play area marked, the equipment list, material details and our written warranty terms. Send us the tender requirements and site details, and our sales team will tell you what we can provide."
+     },
+     {
+      "q": "Which colours suit strong sun?",
+      "a": "Lighter shades stay cooler to the touch than dark ones, and roto-moulded plastic holds its colour well. We offer more than 15 shades. Pair them with shade over the main deck for afternoon comfort."
+     },
+     {
+      "q": "What should be ready on site before installation?",
+      "a": "A cleared, levelled area of the size shown on our layout, safe access for the truck and someone to receive the material. Where we grout posts, the team needs room to dig and pour concrete."
+     },
+     {
+      "q": "How much does playground equipment cost in Raipur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bhilai"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Raipur?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Raipur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Raipur take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-durg.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Durg"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bilaspur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bilaspur"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-korba.html"
-        },
-        "c": [
-         "Playground equipment in Korba"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-sambalpur.html"
-        },
-        "c": [
-         "Playground equipment in Sambalpur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Raipur",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Raipur? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Raipur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bhilai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhilai.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
-        },
-        "c": [
-         "See all cities we serve in Chhattisgarh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Durg",
+      "href": "/outdoor-playground-equipment-manufacturer-in-durg.html"
+     },
+     {
+      "label": "Playground equipment in Bilaspur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bilaspur.html"
+     },
+     {
+      "label": "Playground equipment in Sambalpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sambalpur.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Raipur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
+     },
+     {
+      "label": "All cities in Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
      }
     ]
    }
@@ -387,15 +479,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Chhattisgarh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Raipur",
+    "Raipur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-raipur.html"
    ]
   ],
@@ -424,6 +512,42 @@
    [
     "What should be ready on site before installation?",
     "A cleared, levelled area of the size shown on our layout, safe access for the truck and someone to receive the material. Where we grout posts, the team needs room to dig and pour concrete."
+   ],
+   [
+    "How much does playground equipment cost in Raipur?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Raipur?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Raipur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Raipur take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

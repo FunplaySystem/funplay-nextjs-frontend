@@ -52,128 +52,229 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Parallel Bar"
+     }
+    ],
     "h1Text": [
      "Parallel Bar ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Outdoor Gym Equipment"
       ]
      }
     ],
-    "pText": "FFE026S",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Ocean Grey",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #adbcbb 50%,\n                    #adbcbb 50%\n                  );\n                ",
-       "images": [
-        "/images/Parallel-Bar-product-image.jpg"
-       ],
-       "alts": [
-        "Parallel Bar outdoor parallel bars station in ocean grey"
-       ]
-      }
-     ],
-     "name": "Parallel Bar"
-    },
-    "items": [
+    "introText": "The Parallel Bar is a single station in Ocean Grey: one post with a pair of angled bars that a user grips on either side of the body.",
+    "name": "Parallel Bar",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Parallel Bar outdoor parallel bars station in ocean grey\"]",
-      "divDataImgs": "[\"/images/Parallel-Bar-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )"
+      "name": "Ocean Grey",
+      "swatch": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )",
+      "views": [
+       {
+        "src": "/images/Parallel-Bar-product-image.jpg",
+        "alt": "Parallel Bar outdoor parallel bars station in ocean grey",
+        "zoom": 196.25,
+        "x": 43.32,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE026S"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Parallel Bar is used",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Ocean Grey"
+      "c": [
+       "Fun Fitness outdoor gym equipment"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Dips",
+      "pText": "The main exercise is the dip, where the user lowers and raises the body to work the arms, chest and shoulders."
+     },
+     {
+      "h3Text": "Support for beginners",
+      "pText": "Less experienced users can keep their feet on the ground and use the bars for support during squats or stretches."
+     },
+     {
+      "h3Text": "Low upkeep",
+      "pText": "It has no moving parts, which keeps upkeep low."
+     },
+     {
+      "h3Text": "Where it fits",
+      "pText": "The Parallel Bar fits a small corner of a society gym or a school ground."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Ocean Grey"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE026S"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "A single Parallel Bar is compact, but dips load it heavily, so we grout it unless the base is a solid slab. Lay an impact-absorbing surface under the bars. Inspect the welds and fixings at each service, and touch up the coating wherever it has chipped.",
+    "warrantyText": "We share the exact footprint and warranty terms with every quote. Our sales team will confirm the cover; standard terms give 3 years on galvanised pipes."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Pendulum Double",
+      "text": "The Pendulum Double gives two people a swinging step each.",
+      "imgSrc": "/images/pendulum-double-product-catalogue.jpg",
+      "imgAlt": "Two-user pendulum swing exerciser with orange footplates",
+      "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+     },
+     {
+      "name": "Pendulum",
+      "text": "Our single Pendulum is a one-person swing step with an orange footplate.",
+      "imgSrc": "/images/pendulum-product-catalogue.jpg",
+      "imgAlt": "Single-user pendulum swing exerciser with orange footplate",
+      "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+     },
+     {
+      "name": "Pull Up Station",
+      "text": "The Pull Up Station in Ocean Grey combines an overhead bar for pull-ups with bars for dips.",
+      "imgSrc": "/images/pull-up-station-product-catalogue.jpg",
+      "imgAlt": "Pull-up station outdoor gym frame in grey",
+      "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Parallel Bar",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Stand Out Bench",
+      "text": "The Stand Out Bench gets its name from an unusual frame.",
+      "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+      "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+      "href": "/corecraft/garden-decor/stand-out-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Pyramid Pergola",
+      "text": "The Pyramid Pergola stands on four tall wooden posts and carries a stepped pyramid roof finished in wood.",
+      "imgSrc": "/images/pyramid-pergola-1-product-catalogue.jpg",
+      "imgAlt": "Pyramid Pergola wooden garden pergola with pyramid roof",
+      "href": "/corecraft/garden-decor/pyramid-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Parallel Bar"
-      ]
+      "name": "Atypical Bin",
+      "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+      "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
+      "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+      "href": "/corecraft/garden-decor/atypical-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Parallel Bar is a single station in Ocean Grey: one post with a pair of angled bars that a user grips on either side of the body. The main exercise is the dip, where the user lowers and raises the body to work the arms, chest and shoulders. Less experienced users can keep their feet on the ground and use the bars for support during squats or stretches. It has no moving parts, which keeps upkeep low. The Parallel Bar fits a small corner of a society gym or a school ground. We share the exact footprint and warranty terms with every quote. Our sales team will confirm the cover; standard terms give 3 years on galvanised pipes. Ask us for a layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "A single Parallel Bar is compact, but dips load it heavily, so we grout it unless the base is a solid slab. Lay an impact-absorbing surface under the bars. Inspect the welds and fixings at each service, and touch up the coating wherever it has chipped."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Parallel Bar",
+    "sku": "FFE026S",
+    "leadText": "Ask us for a layout drawing."
    }
   }
  ],
@@ -196,7 +297,7 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
    ],
    [
-    "Parallel Bar Outdoor Gym Equipment",
+    "Parallel Bar",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/parallel-bar.html"
    ]
   ],
@@ -220,5 +321,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

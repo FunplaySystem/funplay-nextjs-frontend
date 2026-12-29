@@ -1,17 +1,20 @@
 {
  "path": "/projects/ratnakar-aravali.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Ratnakar Aravali, Gujarat: Playground Project | FunPlay",
   "description": "Photos of the playground FunPlay Systems supplied and installed at Ratnakar Aravali in Gujarat: outdoor play equipment for a residential community.",
   "canonical": "https://funplaysystems.com/projects/ratnakar-aravali.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/ratnakar-aravali-gujrat/1.jpeg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": "/images/PRIME-Img.jpg",
@@ -22,77 +25,133 @@
  },
  "sections": [
   {
-   "component": "RatnakarAravali",
+   "component": "ProjectHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Ratnakar Aravali"
+     }
+    ],
     "h1Text": "Ratnakar Aravali",
-    "items": [
+    "introText": "A family play space for the Ratnakar Aravali residential project in Gujarat. Twin tepee towers with a blue slide share the space with swings and a see saw.",
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "Tepee play towers and a blue slide at Ratnakar Aravali, Gujarat"
+    },
+    "facts": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "GUJARAT"
+      "label": "Place",
+      "value": "Gujarat"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "A family play space for the Ratnakar Aravali residential project in Gujarat."
+      "label": "Type of site",
+      "value": "Housing"
+     },
+     {
+      "label": "Products installed",
+      "value": "Prime, Crestro"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Ratnakar Aravali",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "ratnakar-aravali",
+    "photos": [
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "alt": "Tepee play towers and a blue slide at Ratnakar Aravali, Gujarat"
+     },
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/feature-image.png",
+      "alt": "Ratnakar Aravali house front, Gujarat"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeModels",
    "props": {
-    "pText": "Products Installed",
+    "h2Text": "Products installed here",
+    "leadText": "Open a product for its size, colours and full specifications.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Prime is the Sea Green twin-tower piece in our Pinnacle series.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/PRIME-Img.jpg",
+        "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+        "href": "/nexlev-series/pinnacle/prime.html"
+       },
+       {
+        "text": "Crestro is a four-seat see saw in Lemon Green, with two parallel beams on one shared pivot.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/CRESTRO-Img.jpg",
+        "imgAlt": "Crestro four-seat see saw in lemon green",
+        "href": "/nexlev-series/pinnacle/crestro.html"
+       }
+      ]
+     }
+    ],
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
     "items": [
      {
-      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
-      "imgSrc": "/images/PRIME-Img.jpg",
-      "aHref": "/nexlev-series/pinnacle/prime.html",
-      "aText": " View Product ",
-      "spanText": "Prime",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "89.7M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "55 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #509544 50%, #40150f 50% )"
-      }
+      "h3Text": "Ratnakar Prestine",
+      "text": "Gujarat. A play area that suits the style of the residences.",
+      "imgSrc": "/images/projects/ratnakar-prestine-gujrat/feature-image.jpg",
+      "imgAlt": "Play equipment between the towers of Ratnakar Prestine, Gujarat",
+      "href": "/projects/ratnakar-prestine.html"
      },
      {
-      "imgAlt": "Crestro four-seat see saw in lemon green",
-      "imgSrc": "/images/CRESTRO-Img.jpg",
-      "aHref": "/nexlev-series/pinnacle/crestro.html",
-      "aText": " View Product ",
-      "spanText": "Crestro",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "2.6M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "04 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #a1e230 50%, #151412 50% )"
-      }
+      "h3Text": "Raymond",
+      "text": "Thane, Maharashtra. Planned with the project team from the site plan stage.",
+      "imgSrc": "/images/projects/raymond-thane/1.webp",
+      "imgAlt": "Rope climbers and slides beside the towers of the Raymond project, Thane",
+      "href": "/projects/raymond-thane.html"
+     },
+     {
+      "h3Text": "Royal Mangalam",
+      "text": "Mumbai, Maharashtra. Play, fitness and leisure side by side in a shared space.",
+      "imgSrc": "/images/projects/royal-mangalam-mumbai/2.jpg",
+      "imgAlt": "Indoor climbing cube with yellow bars at Royal Mangalam, Mumbai",
+      "href": "/projects/royal-mangalam.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/ratnakar-aravali.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Ratnakar Aravali",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -116,5 +175,6 @@
    "name": "Ratnakar Aravali",
    "location": "GUJARAT"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

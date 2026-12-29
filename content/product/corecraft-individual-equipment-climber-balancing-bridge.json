@@ -52,290 +52,250 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Balancing Bridge"
-    ],
-    "pText": "FPCL15",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange & Knight Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #ff6400 50%,\n                    #182f58 50%\n                  );\n                ",
-       "images": [
-        "/images/BALANCING-BRIDGE-Product-Image.jpg"
-       ],
-       "alts": [
-        "Balancing Bridge suspended balancing bridge with colourful stepping pads"
-       ]
-      }
-     ],
-     "name": "Balancing Bridge"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Balancing Bridge suspended balancing bridge with colourful stepping pads\"]",
-      "divDataImgs": "[\"/images/BALANCING-BRIDGE-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff6400 50%, #182f58 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Balancing Bridge"
+     }
+    ],
+    "h1Text": "Balancing Bridge",
+    "introText": "Balancing Bridge is a long, low crossing of round stepping pads in blue and orange, hung between steel end frames.",
+    "name": "Balancing Bridge",
+    "ratio": 1.538,
+    "colours": [
+     {
+      "name": "Play Orange & Knight Blue",
+      "swatch": "linear-gradient( to right, #ff6400 50%, #182f58 50% )",
+      "views": [
+       {
+        "src": "/images/BALANCING-BRIDGE-Product-Image.jpg",
+        "alt": "Balancing Bridge suspended balancing bridge with colourful stepping pads",
+        "zoom": 164.44,
+        "x": 30.68,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "29'2\" x 7'11\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL15"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Balancing Bridge",
+    "leadText": [
+     "Colours are Play Orange and Knight Blue. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Play Orange & Knight Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Hand rope and ladder",
+      "pText": "A hand rope runs above the pads, and a short ladder at the end helps children get on."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Balancing Bridge"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Balancing Bridge is a long, low crossing of round stepping pads in blue and orange, hung between steel end frames. A hand rope runs above the pads, and a short ladder at the end helps children get on. As they cross, the pads move under their feet, so they learn to shift their weight, hold the rope and steady themselves. At 24'2\" x 2'11\" it is long and narrow, which makes it a good link between two parts of a playground or a run along a boundary. The safe play area is 29'2\" x 7'11\". Colours are Play Orange and Knight Blue. A 3-year warranty covers its galvanised pipe, roto-moulded parts, composite laminates and play rope. Share your site plan and we will place it on a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The pads are linked and suspended, so the links holding them take most of the wear. Inspect them and the hand rope at every service, and tighten the end-frame fixings. The frames are grouted or installed self-standing. Keep the 29'2\" x 7'11\" zone clear and lay rubber flooring under the full length of the bridge.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Pads that move",
+      "pText": "As they cross, the pads move under their feet, so they learn to shift their weight, hold the rope and steady themselves."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Balancing Bridge",
+    "area": [
+     24.1667,
+     2.9167
+    ],
+    "safe": [
+     29.1667,
+     7.9167
+    ],
+    "areaLabel": "24'2\" x 2'11\"",
+    "safeLabel": "29'2\" x 7'11\"",
+    "leadText": "At 24'2\" x 2'11\" it is long and narrow, which makes it a good link between two parts of a playground or a run along a boundary. The safe play area is 29'2\" x 7'11\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "24'2\" x 2'11\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "29'2\" x 7'11\""
+      "label": "Product area",
+      "value": "24'2\" x 2'11\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "29'2\" x 7'11\""
+     },
+     {
+      "label": "Colour",
+      "value": "Play Orange & Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL15"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The pads are linked and suspended, so the links holding them take most of the wear. Inspect them and the hand rope at every service, and tighten the end-frame fixings. The frames are grouted or installed self-standing. Keep the 29'2\" x 7'11\" zone clear and lay rubber flooring under the full length of the bridge.",
+    "warrantyText": "A 3-year warranty covers its galvanised pipe, roto-moulded parts, composite laminates and play rope."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Crawling Tunnel",
+      "text": "Crawling through a tube and popping out at the far end is one of the first games small children invent, and the Crawling Tunnel is built around it.",
+      "imgSrc": "/images/crawling-tunnel-product-catalogue.jpg",
+      "imgAlt": "Crawling tunnel play unit in orange and blue",
+      "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html"
+     },
+     {
+      "name": "Crest Climber",
+      "text": "The Crest Climber is an overhead ladder with an upright ladder at each end, finished in Play Red and Play Yellow.",
+      "imgSrc": "/images/loop-climber-product-catalogue.jpg",
+      "imgAlt": "Loop Climber overhead ladder in red with bird figure",
+      "href": "/corecraft/individual-equipment/climber/crest-climber.html"
+     },
+     {
+      "name": "Disc Challenger",
+      "text": "Five coloured discs hang on chains from a steel frame, just above the ground, and the Disc Challenger asks children to cross from one to the next without stepping down.",
+      "imgSrc": "/images/disc-challenger-product-catalogue.jpg",
+      "imgAlt": "Disc Challenger hanging disc stepping frame",
+      "href": "/corecraft/individual-equipment/climber/disc-challenger.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Balancing Bridge",
+    "leadText": [
+     "Give children more to do around the Balancing Bridge with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/balancing-bridge.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Balancing Bridge",
+    "sku": "FPCL15",
+    "leadText": "Share your site plan and we will place it on a layout drawing."
    }
   }
  ],
@@ -390,5 +350,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

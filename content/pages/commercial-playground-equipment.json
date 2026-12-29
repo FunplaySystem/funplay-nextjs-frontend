@@ -1,0 +1,611 @@
+{
+ "path": "/commercial-playground-equipment.html",
+ "type": "page",
+ "header": "light",
+ "seo": {
+  "title": "Commercial Playground Equipment in India | FunPlay",
+  "description": "Commercial playground equipment for schools, societies, resorts, malls and parks in India, made in our own factory. Get a site layout and a quote.",
+  "canonical": "https://funplaysystems.com/commercial-playground-equipment.html",
+  "robots": "index, follow",
+  "og": {
+   "og:type": "website",
+   "og:title": "Commercial Playground Equipment in India | FunPlay",
+   "og:description": "Commercial playground equipment for schools, societies, resorts, malls and parks in India, made in our own factory. Get a site layout and a quote.",
+   "og:url": "https://funplaysystems.com/commercial-playground-equipment.html",
+   "og:image": "https://funplaysystems.com/images/projects/keya-the-lake-terraces/tree-house-slide.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/city-landing.css"
+ ],
+ "h1": "Commercial Playground Equipment Manufacturer & Supplier in India",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Products",
+    "https://funplaysystems.com/Products.html"
+   ],
+   [
+    "Commercial",
+    "https://funplaysystems.com/commercial-playground-equipment.html"
+   ]
+  ],
+  "service": {
+   "name": "Commercial Playground Equipment Manufacturer & Supplier in India",
+   "serviceType": "Commercial Playground Equipment supply",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Commercial playground equipment for schools, societies, resorts, malls and parks in India, made in our own factory. Get a site layout and a quote."
+  },
+  "faq": [
+   [
+    "What is commercial playground equipment?",
+    "It is play equipment made for shared places such as schools, housing societies, parks, resorts and malls, where many children use it every day."
+   ],
+   [
+    "Can a small society use a home play set?",
+    "We do not suggest it. Even a small shared play area gets much more use than a family garden. See the differences."
+   ],
+   [
+    "How much does a commercial playground cost?",
+    "It depends on the pieces, the size of the site and the floor surface. Send us your details for a quote, or read our guide to comparing quotes first."
+   ],
+   [
+    "How long does the equipment last?",
+    "Around 10 years, depending on how much it is used. Regular maintenance makes the biggest difference."
+   ],
+   [
+    "Which certificates do you have?",
+    "We are ISO 9001 and CE certified. Ask for copies with your quote."
+   ],
+   [
+    "Can we choose the colours or a theme?",
+    "Yes. We offer 12 plastic and 7 metal colours, and we take on custom designs, depending on the scope."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Commercial"
+     }
+    ],
+    "title": "Commercial Playground Equipment Manufacturer & Supplier in India",
+    "tagline": "For schools, housing societies, resorts, malls and parks",
+    "points": [
+     "Built for many children, every day",
+     "Galvanised steel and UV-stabilised, roto-moulded plastic",
+     "Made, delivered and installed by one company"
+    ],
+    "photo": {
+     "src": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+     "alt": "Tree house with a red slide in a FunPlay playground at Keya The Lake Terraces, Bengaluru"
+    },
+    "formTitle": "Get a Quote for Your Site",
+    "source": "commercial-page"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg",
+      "alt": "Play station and merry-go-round at Gami Ved, Nerul"
+     },
+     {
+      "src": "/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg",
+      "alt": "Tree tower with a lantern cabin at Innovation Garden, Bengaluru"
+     },
+     {
+      "src": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+      "alt": "Climbing wall and spiral slide at Rustomjee Bella, Mumbai"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "Rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School playground at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "Play station among palm trees at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "Play station and dome climber at the SWR Railways project, Bengaluru"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Strong enough for shared use",
+    "paragraphs": [
+     "A home play set is made for a few children in one garden. A school, society or mall needs equipment that many children can use every day, in the sun and the rain, for years.",
+     "That is the only kind we make. We design each structure, mould the plastic and build the steel frames at our own 45,000 sq. ft. factory in Vasai, near Mumbai."
+    ],
+    "photo": {
+     "src": "/images/projects/raymond-thane/3.webp",
+     "alt": "Pink slide and rock climbing wall at the Raymond project, Thane"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Equipment for commercial sites",
+    "lead": "Open a product to see its size, safe play area and age group.",
+    "square": true,
+    "groups": [
+     {
+      "title": "Multi play stations",
+      "text": "Slides, climbers and towers on one structure.",
+      "photo": {
+       "src": "/images/Thrill-Trail-product-catalogue.jpg",
+       "alt": "Thrill Trail pink and sand playground with mushroom canopies, slides and swings"
+      },
+      "links": [
+       {
+        "label": "Thrill Trail",
+        "href": "/corecraft/play-lands/thrill-trail.html"
+       },
+       {
+        "label": "We Wonderland",
+        "href": "/corecraft/play-lands/we-wonderland.html"
+       },
+       {
+        "label": "All Play Lands",
+        "href": "/corecraft/play-lands.html"
+       },
+       {
+        "label": "Castle Crest",
+        "href": "/corecraft/castle-crest.html"
+       }
+      ]
+     },
+     {
+      "title": "Single pieces",
+      "text": "Build your playground one piece at a time.",
+      "photo": {
+       "src": "/images/girrafe-swing-product-catalogue.jpg",
+       "alt": "Giraffe swing with curved teal frame and orange nest seat"
+      },
+      "links": [
+       {
+        "label": "Slides",
+        "href": "/playground-slides.html"
+       },
+       {
+        "label": "Swing sets",
+        "href": "/outdoor-playground-swing-sets-manufacturers-in-india.html"
+       },
+       {
+        "label": "See-saws",
+        "href": "/corecraft/individual-equipment/see-saw.html"
+       },
+       {
+        "label": "Merry-go-rounds",
+        "href": "/corecraft/individual-equipment/merry-go-round.html"
+       },
+       {
+        "label": "Spring riders",
+        "href": "/corecraft/individual-equipment/spring-rider.html"
+       }
+      ]
+     },
+     {
+      "title": "Climbing and wooden towers",
+      "text": "Nets, domes and natural-looking towers.",
+      "photo": {
+       "src": "/images/TETON-Img.jpg",
+       "alt": "Teton wooden play tower with green roof, double slide and monkey bars"
+      },
+      "links": [
+       {
+        "label": "Teton",
+        "href": "/nexlev-series/woody/teton.html"
+       },
+       {
+        "label": "All Woody towers",
+        "href": "/nexlev-series/woody.html"
+       },
+       {
+        "label": "All climbers",
+        "href": "/corecraft/individual-equipment/climber.html"
+       },
+       {
+        "label": "Escapade courses",
+        "href": "/nexlev-series/escapade.html"
+       },
+       {
+        "label": "Concept designs",
+        "href": "/funplay-originals/conceptual.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "How commercial equipment differs",
+      "paragraphs": [
+       "Look at the parts, not only at the picture. Steel should be galvanised and powder coated. Plastic should be roto-moulded and UV-stabilised. The posts should be fixed firmly to the ground.",
+       [
+        "Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/commercial-vs-residential-playground-equipment.html"
+         },
+         "c": [
+          "commercial and home play equipment"
+         ]
+        },
+        " compares them side by side."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Choose by type of site",
+      "paragraphs": [
+       [
+        "Schools need equipment that a full class can share at break time. See ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playgrounds"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/preschool-playground-equipment.html"
+         },
+         "c": [
+          "preschool equipment"
+         ]
+        },
+        ". Builders and societies can start with ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "play areas for housing"
+         ]
+        },
+        "."
+       ],
+       [
+        "We also have pages for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/playground-equipment-for-resorts.html"
+         },
+         "c": [
+          "resorts and hotels"
+         ]
+        },
+        " and for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/playground-equipment-for-parks.html"
+         },
+         "c": [
+          "parks and municipal bodies"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/gami-ved-nerul/play-station-climbing-wall.jpg",
+       "alt": "Play station with an orange spiral slide and yellow climbing wall at Gami Ved, Nerul"
+      }
+     },
+     {
+      "title": "Malls, restaurants and offices",
+      "paragraphs": [
+       "A small play corner gives families a place to stop. Choose compact pieces, and keep them in view of the seats.",
+       [
+        "For a lobby or a covered area, look at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/soft-play-equipment.html"
+         },
+         "c": [
+          "indoor play equipment"
+         ]
+        },
+        ". Wall panels leave the floor free."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+       "alt": "Climbing cube in a covered play corner at Royal Mangalam, Mumbai"
+      }
+     },
+     {
+      "title": "What to compare in a quote",
+      "paragraphs": [
+       "Ask every supplier for the same details: materials, age group, safe play area, floor surface, installation, warranty, GST and transport. Then the prices mean the same thing.",
+       [
+        "Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/quote-guide-for-playground-equipment-what-to-consider-before-purchasing.html"
+         },
+         "c": [
+          "quote guide"
+         ]
+        },
+        " has the full list."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/rustomjee-bella/hopscotch-floor.jpg",
+       "alt": "Hopscotch on a blue rubber floor in front of the slides at Rustomjee Bella, Mumbai"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Commercial Sites",
+    "cards": [
+     {
+      "title": "Outdoor Gym",
+      "text": "Open-air gym machines for adults and teenagers.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 station multi gym outdoor fitness frame with orange seats"
+      },
+      "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+     },
+     {
+      "title": "Benches and Gazebos",
+      "text": "Seats and shade that face the play area.",
+      "photo": {
+       "src": "/images/comfy-gazebo-1-product-catalogue.jpg",
+       "alt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows"
+      },
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "title": "Swing Sets",
+      "text": "Double, toddler, nest and arc swings.",
+      "photo": {
+       "src": "/images/swing-product-page.jpg",
+       "alt": "Two children on a FunPlay arc swing set"
+      },
+      "href": "/outdoor-playground-swing-sets-manufacturers-in-india.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "From your enquiry to a finished playground",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size of the site, the age groups and a few photos."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "What is commercial playground equipment?",
+      "a": "It is play equipment made for shared places such as schools, housing societies, parks, resorts and malls, where many children use it every day."
+     },
+     {
+      "q": "Can a small society use a home play set?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "We do not suggest it. Even a small shared play area gets much more use than a family garden. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/commercial-vs-residential-playground-equipment.html"
+          },
+          "c": [
+           "See the differences"
+          ]
+         },
+         "."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "How much does a commercial playground cost?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "It depends on the pieces, the size of the site and the floor surface. Send us your details for a quote, or read our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/quote-guide-for-playground-equipment-what-to-consider-before-purchasing.html"
+          },
+          "c": [
+           "guide to comparing quotes"
+          ]
+         },
+         " first."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "How long does the equipment last?",
+      "a": "Around 10 years, depending on how much it is used. Regular maintenance makes the biggest difference."
+     },
+     {
+      "q": "Which certificates do you have?",
+      "a": "We are ISO 9001 and CE certified. Ask for copies with your quote."
+     },
+     {
+      "q": "Can we choose the colours or a theme?",
+      "a": "Yes. We offer 12 plastic and 7 metal colours, and we take on custom designs, depending on the scope."
+     },
+     {
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  }
+ ]
+}

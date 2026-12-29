@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-srikakulam.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Srikakulam | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Srikakulam. Made in our Vasai factory. Get a free.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Srikakulam",
  "data": {
@@ -29,298 +29,486 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Srikakulam"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Srikakulam",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For schools, parks and seafronts in Srikakulam",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Srikakulam",
+    "source": "outdoor-gym-equipment-srikakulam"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Srikakulam"
+    "title": "Open gym sets for Srikakulam sites",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
+     {
+      "title": "Coastal site set",
+      "text": "Fixed frames and few joints for salty air.",
+      "photo": {
+       "src": "/images/Leg-Lift-Post-product-catalogue.jpg",
+       "alt": "Leg Lift Post outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Seating Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       }
+      ]
+     },
+     {
+      "title": "School set",
+      "text": "Simple strength stations for older students, with a teacher nearby.",
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       }
+      ]
+     },
+     {
+      "title": "Public garden set",
+      "text": "Shared machines that keep the queue short.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Srikakulam",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Srikakulam is the northernmost district of Andhra Pradesh, on a coast that takes the full force of Bay of Bengal cyclones every few years. Wind and salt air are what we plan for first as an outdoor gym equipment supplier in Srikakulam. We supply schools, colleges, municipal parks, beachside spaces and government offices from our factory in Vasai, Maharashtra, about 1,160 km away by road."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "An outdoor gym here has to stay firmly in the ground through a storm and keep working in humid, salty air for years. That means grouted posts in a solid concrete base, galvanised frames and roto-moulded parts that do not rust. Our team or a dealer in south India installs every machine according to a layout drawing you approve first. Beach roads and seafront parks get the strongest wind, so we take extra care with the foundation at such sites."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Anchoring machines on a cyclone-prone coast",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "For coastal sites we recommend grouting every post rather than using self-standing frames. A deeper concrete foundation holds the machine steady in high winds. Keep the gym away from tall trees that could fall in a storm, and away from loose sand that drifts over the base."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Stations with compact frames sit low and stay stable. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
-           },
-           "c": [
-            "Seating Twister Single"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
-           },
-           "c": [
-            "Leg Lift Post"
-           ]
-          },
-          " are good examples. Rinse salt off the frames with fresh water now and then, and check bolts after any storm. For the children's area, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
-           },
-           "c": [
-            "playground equipment in Srikakulam"
-           ]
-          },
-          ", or browse ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-           },
-           "c": [
-            "outdoor gym equipment across India"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Srikakulam",
+    "paragraphs": [
+     "Srikakulam is the northernmost district of Andhra Pradesh, on a coast that takes the full force of Bay of Bengal cyclones every few years. Wind and salt air are what we plan for first as an outdoor gym equipment supplier in Srikakulam. We supply schools, colleges, municipal parks, beachside spaces and government offices from our factory in Vasai, Maharashtra, about 1,160 km away.",
+     "An outdoor gym here has to stay firmly in the ground through a storm and keep working in humid, salty air for years. That means grouted posts in a solid concrete base, galvanised frames and roto-moulded parts that do not rust. Our team or a dealer in south India installs every machine according to a layout drawing you approve first. Beach roads and seafront parks get the strongest wind, so we take extra care with the foundation at such sites."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Srikakulam",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,160 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Srikakulam",
-       "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "How are outdoor gym machines secured against cyclones?",
-       "a": "We grout the posts into a concrete foundation on coastal sites. After a storm, check bolts and frames, and call our after-sales team if anything has moved."
-      },
-      {
-       "q": "Does salt air damage the equipment?",
-       "a": "Galvanised steel and roto-moulded plastic resist corrosion far better than painted mild steel. Rinsing the frames with fresh water from time to time helps them last longer."
-      },
-      {
-       "q": "Can you supply a school in a small town in Srikakulam district?",
-       "a": "Yes. We deliver by road anywhere in India. Send us the ground size and photos, and we will suggest machines suitable for students and staff."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Anchoring machines on a cyclone-prone coast",
+      "paragraphs": [
+       "For coastal sites we recommend grouting every post rather than using self-standing frames. A deeper concrete foundation holds the machine steady in high winds. Keep the gym away from tall trees that could fall in a storm, and away from loose sand that drifts over the base.",
+       [
+        "Stations with compact frames sit low and stay stable. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+         },
+         "c": [
+          "Seating Twister Single"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+         },
+         "c": [
+          "Leg Lift Post"
+         ]
+        },
+        " are good examples. Rinse salt off the frames with fresh water now and then, and check bolts after any storm. For the children's area, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
+         },
+         "c": [
+          "playground equipment in Srikakulam"
+         ]
+        },
+        ", or browse ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+         },
+         "c": [
+          "outdoor gym equipment across India"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Seating-Twister-Single-product-catalogue.jpg",
+       "alt": "Seating Twister Single outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools and colleges in Srikakulam",
+      "paragraphs": [
+       [
+        "Students can train on fixed bars through most of the year. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "Parallel Bar"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " have no bearings, so salt air has less to attack. Set them on a concrete pad near the sports ground, and stop using them when a storm warning is in force."
+       ]
+      ],
+      "photo": {
+       "src": "/images/parallel-bar-product-catalogue.jpg",
+       "alt": "Parallel Bar outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for town parks",
+      "paragraphs": [
+       [
+        "Parks away from the beach can use a wider choice of machines. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "Fun Walker Single"
+         ]
+        },
+        " and a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+         },
+         "c": [
+          "Tai Chi Double"
+         ]
+        },
+        " give older visitors an easy routine. Raise the base above the lawn, because heavy rain on this coast can leave a park under water for hours."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Srikakulam Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Fun Rower",
+      "text": "A seated rowing motion for the arms, back and legs.",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+     },
+     {
+      "title": "Leg Press Cum Pendulum",
+      "text": "Two exercises on one base, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg Press Cum Pendulum outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+     },
+     {
+      "title": "Chest Press Cum Shoulder Press",
+      "text": "Pressing exercises for the chest and shoulders on one frame.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Srikakulam",
-    "h2Text": "Outdoor gym equipment suppliers near Srikakulam",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Srikakulam",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-berhampore.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Berhampore"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-machilipatnam.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Machilipatnam"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-vijayawada.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Vijayawada"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Raipur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-mango.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Mango"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Srikakulam? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Srikakulam by road, about 1,160 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "How are outdoor gym machines secured against cyclones?",
+      "a": "We grout the posts into a concrete foundation on coastal sites. After a storm, check bolts and frames, and call our after-sales team if anything has moved."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Srikakulam?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Srikakulam and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "Does salt air damage the equipment?",
+      "a": "Galvanised steel and roto-moulded plastic resist corrosion far better than painted mild steel. Rinsing the frames with fresh water from time to time helps them last longer."
+     },
+     {
+      "q": "Can you supply a school in a small town in Srikakulam district?",
+      "a": "Yes. We deliver by road anywhere in India. Send us the ground size and photos, and we will suggest machines suitable for students and staff."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Srikakulam?",
+      "a": "Yes. The machines are made at our factory in Vasai, Maharashtra, about 1,160 km away in a straight line, and travel by road. Our own team or a dealer in the region installs them at your site."
+     },
+     {
+      "q": "How long will an order for Srikakulam take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Srikakulam"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Srikakulam",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Berhampore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-berhampore.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Machilipatnam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-machilipatnam.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Vijayawada",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-vijayawada.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Raipur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Srikakulam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
      }
     ]
    }
@@ -333,15 +521,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Srikakulam",
+    "Srikakulam",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-srikakulam.html"
    ]
   ],
@@ -360,12 +544,40 @@
     "We grout the posts into a concrete foundation on coastal sites. After a storm, check bolts and frames, and call our after-sales team if anything has moved."
    ],
    [
+    "What is the price of outdoor gym equipment in Srikakulam?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Srikakulam and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "Does salt air damage the equipment?",
     "Galvanised steel and roto-moulded plastic resist corrosion far better than painted mild steel. Rinsing the frames with fresh water from time to time helps them last longer."
    ],
    [
     "Can you supply a school in a small town in Srikakulam district?",
     "Yes. We deliver by road anywhere in India. Send us the ground size and photos, and we will suggest machines suitable for students and staff."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Srikakulam?",
+    "Yes. The machines are made at our factory in Vasai, Maharashtra, about 1,160 km away in a straight line, and travel by road. Our own team or a dealer in the region installs them at your site."
+   ],
+   [
+    "How long will an order for Srikakulam take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

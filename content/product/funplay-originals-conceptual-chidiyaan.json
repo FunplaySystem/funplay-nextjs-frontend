@@ -54,136 +54,232 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Conceptual",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "label": "Chidiyaan"
+     }
+    ],
     "h1Text": [
      "Chidiyaan ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Concept Play Structure"
       ]
      }
     ],
-    "pText": "FOC004",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #d5003e 0% 33.33%,\n                    #2765c9 33.33% 66.66%,\n                    #e0ca47 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Chidiya-1.jpg",
-        "/images/Chidiya-2.jpg"
-       ],
-       "alts": [
-        "Chidiyaan bird-themed play area on grass with dome climber, red slides and yellow tower",
-        "Chidiyaan play area with dome tent climber, twin slides and bird spring riders"
-       ]
-      }
-     ],
-     "name": "Chidiyaan"
-    },
-    "items": [
+    "introText": "Chidiyaan is a concept play area from Funplay Originals, the range our own design team develops.",
+    "name": "Chidiyaan",
+    "ratio": 2.1,
+    "colours": [
      {
-      "divDataAlts": "[\"Chidiyaan bird-themed play area on grass with dome climber, red slides and yellow tower\", \"Chidiyaan play area with dome tent climber, twin slides and bird spring riders\"]",
-      "divDataImgs": "[\"/images/Chidiya-1.jpg\", \"/images/Chidiya-2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #d5003e 0% 33.33%, #2765c9 33.33% 66.66%, #e0ca47 66.66% 100% )"
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #d5003e 0% 33.33%, #2765c9 33.33% 66.66%, #e0ca47 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Chidiya-1.jpg",
+        "alt": "Chidiyaan bird-themed play area on grass with dome climber, red slides and yellow tower",
+        "zoom": 120.46,
+        "x": 10.23,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Chidiya-2.jpg",
+        "alt": "Chidiyaan play area with dome tent climber, twin slides and bird spring riders",
+        "zoom": 120.46,
+        "x": 10.23,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FOC004"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play at Chidiyaan",
+    "leadText": [
+     "Because it is a concept, the pieces and size are worked out for your site, and the layout drawing will show the age group and safe play area. At the heart of Chiddiyaan lies a unique double seesaw, designed to mimic the movements of sparrows in flight. Children can engage in pretend play, imagining themselves soaring through the skies on the backs of these delightful birds. Join us as we journey into the enchanting world of birds, where every moment is filled with wonder and the joy of discovery. Let your imagination take flight with Chiddiyaan! See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
+      "c": [
+       "Funplay Originals conceptual play areas"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "The house sparrow",
+      "pText": "It takes the house sparrow, a familiar bird around Indian homes and courtyards, and turns its shape into simple pieces children can play on."
+     },
+     {
+      "h3Text": "Dome, tower and riders",
+      "pText": "The renders show a dome climber shaped like a tent, a yellow tower with twin red slides and bird-shaped spring riders, set out on a lawn."
+     },
+     {
+      "h3Text": "Climb, race and rock",
+      "pText": "Children can climb over the dome, race each other down the slides and rock on the riders."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOC004"
+     },
+     {
+      "label": "Range",
+      "value": "Conceptual"
+     }
+    ],
+    "careText": "We prepare the specification for Chidiyaan with you, using the galvanised steel frames, roto-moulded parts and springs found across our range. Installation is self-standing or grouted to suit the ground. The dome, slides and spring riders each need their own safe zone, which the layout will mark. Spring riders need a spring check at each maintenance visit.",
+    "warrantyText": "Our standard warranty gives 3 years on galvanised pipe and roto-moulded parts and 1 year on springs."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
+      },
+      "c": [
+       "our Conceptual collection"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "City Strange",
+      "text": "City Strange is a multi-level concept structure from Funplay Originals, built on a city theme.",
+      "imgSrc": "/images/City-Strange-product-catalogue2.jpg",
+      "imgAlt": "City Strange concept illustration with tube slides, cage tower and house panels",
+      "href": "/funplay-originals/conceptual/city-strange.html"
+     },
+     {
+      "name": "Flamingo Park",
+      "text": "Flamingo Park uses tall red curved frames shaped like flamingo necks to hold swings, a hammock swing and a net climber.",
+      "imgSrc": "/images/Flamingo-Park-product-catalogue2.jpg",
+      "imgAlt": "Flamingo Park concept sketch with red curved climbers, net and seating on a blue base",
+      "href": "/funplay-originals/conceptual/flamingo-park.html"
+     },
+     {
+      "name": "Ground Hogs",
+      "text": "Ground Hogs is a set of play pods on raised platforms, designed by our team as public seating that children can also play in.",
+      "imgSrc": "/images/Ground-Hogs-product-catalogue.jpg",
+      "imgAlt": "Ground Hogs play pods on raised green platforms with child figures for scale",
+      "href": "/funplay-originals/conceptual/ground-hogs.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Chidiyaan",
+    "leadText": [
+     "Give children more to do around Chidiyaan with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/conceptual.html"
-        },
-        "c": [
-         "Conceptual"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Chidiyaan"
-      ]
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Chidiyaan is a concept play area from Funplay Originals, the range our own design team develops. It takes the house sparrow, a familiar bird around Indian homes and courtyards, and turns its shape into simple pieces children can play on. The renders show a dome climber shaped like a tent, a yellow tower with twin red slides and bird-shaped spring riders, set out on a lawn. Children can climb over the dome, race each other down the slides and rock on the riders. Because it is a concept, the pieces and size are worked out for your site, and the layout drawing will show the age group and safe play area. Our standard warranty gives 3 years on galvanised pipe and roto-moulded parts and 1 year on springs. Write to us if you would like it planned into your park or school."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "We prepare the specification for Chidiyaan with you, using the galvanised steel frames, roto-moulded parts and springs found across our range. Installation is self-standing or grouted to suit the ground. The dome, slides and spring riders each need their own safe zone, which the layout will mark. Spring riders need a spring check at each maintenance visit."
-     },
-     {
-      "pText": "At the heart of Chiddiyaan lies a unique double seesaw, designed to mimic the movements of sparrows in flight. Children can engage in pretend play, imagining themselves soaring through the skies on the backs of these delightful birds."
-     },
-     {
-      "pText": "Join us as we journey into the enchanting world of birds, where every moment is filled with wonder and the joy of discovery. Let your imagination take flight with Chiddiyaan!"
-     }
-    ]
+    "path": "/funplay-originals/conceptual/chidiyaan.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Chidiyaan",
+    "sku": "FOC004",
+    "leadText": "Write to us if you would like it planned into your park or school."
    }
   }
  ],
@@ -206,7 +302,7 @@
     "https://funplaysystems.com/funplay-originals/conceptual.html"
    ],
    [
-    "Chidiyaan Concept Play Structure",
+    "Chidiyaan",
     "https://funplaysystems.com/funplay-originals/conceptual/chidiyaan.html"
    ]
   ],
@@ -231,5 +327,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

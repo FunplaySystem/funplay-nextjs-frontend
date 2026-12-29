@@ -56,590 +56,318 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "divStyle": {
-     "backgroundColor": "#e3f1fa",
-     "borderRadius": "10px",
-     "paddingBottom": "5px"
-    },
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Nature Sparsh",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "label": "Barrel Barrel"
+     }
+    ],
     "h1Text": [
      "Barrel Barrel ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Nature Play Station"
       ]
      }
     ],
-    "pText": "FONS05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Baby Blue",
-       "swatch": "\n                  background: conic-gradient(\n                    #000000 0% 33.33%,\n                    #7aadc7 33.33% 66.66%,\n                    #6b410d 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Barrel.jpg",
-        "/images/Barrel-2.jpg",
-        "/images/Barrel3.jpg"
-       ],
-       "alts": [
-        "Barrel Barrel wooden barrel play tower with blue wavy slide and cage top on grass",
-        "Close view of Barrel Barrel wooden barrel tower with blue climbing holds and arch opening",
-        "Inside view of Barrel Barrel rope net climber within the wooden barrel"
-       ]
-      }
-     ],
-     "name": "Barrel Barrel"
-    },
-    "items": [
+    "introText": "Barrel Barrel is a play tower in the shape of a wooden barrel, with a Baby Blue wavy slide and a cage on top.",
+    "name": "Barrel Barrel",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Barrel Barrel wooden barrel play tower with blue wavy slide and cage top on grass\", \"Close view of Barrel Barrel wooden barrel tower with blue climbing holds and arch opening\", \"Inside view of Barrel Barrel rope net climber within the wooden barrel\"]",
-      "divDataImgs": "[\"/images/Barrel.jpg\", \"/images/Barrel-2.jpg\", \"/images/Barrel3.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #000000 0% 33.33%, #7aadc7 33.33% 66.66%, #6b410d 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Baby Blue"
+      "name": "Baby Blue",
+      "swatch": "conic-gradient( #000000 0% 33.33%, #7aadc7 33.33% 66.66%, #6b410d 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Barrel.jpg",
+        "alt": "Barrel Barrel wooden barrel play tower with blue wavy slide and cage top on grass",
+        "zoom": 134.65,
+        "x": 17.4,
+        "bg": "rgb(227 240 249)"
+       },
+       {
+        "src": "/images/Barrel-2.jpg",
+        "alt": "Close view of Barrel Barrel wooden barrel tower with blue climbing holds and arch opening",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(227 240 249)"
+       },
+       {
+        "src": "/images/Barrel3.jpg",
+        "alt": "Inside view of Barrel Barrel rope net climber within the wooden barrel",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(227 240 249)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "19'2\" x 10'4\""
+     },
+     {
+      "label": "Product code",
+      "value": "FONS05"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Barrel Barrel",
+    "leadText": [
+     "It suits ages 5 to 12. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh play stations"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Up through the barrel",
+      "pText": "Children climb in through an arch opening, up a rope net inside the barrel and out onto the top, then slide down."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Climbing holds",
+      "pText": "Blue climbing holds on the outside give a second way up."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Parents join in",
+      "pText": "Parents can join in at the base, and the design invites play between children and adults."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/nature-sparsh.html"
-        },
-        "c": [
-         "Nature Sparsh"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "It builds arm strength, coordination and interactive play."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       "Barrel Barrel"
-      ]
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Barrel Barrel",
+    "area": [
+     13.5833,
+     5.3333
+    ],
+    "safe": [
+     19.1667,
+     10.3333
+    ],
+    "areaLabel": "13'7\" x 5'4\"",
+    "safeLabel": "19'2\" x 10'4\"",
+    "leadText": "The tower is small, with a product area of 13'7\" x 5'4\" and a safe play area of 19'2\" x 10'4\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "13'7\" x 5'4\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "19'2\" x 10'4\""
+     },
+     {
+      "label": "Activities",
+      "value": "Sliding, climbing"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Coordination, interactive play, arm strength"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Baby Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FONS05"
+     },
+     {
+      "label": "Range",
+      "value": "Nature Sparsh"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Barrel-Barrel-top.jpg",
+     "imgAlt": "Top-view line drawing of Barrel Barrel play tower and slide"
+    },
+    "careText": "Barrel Barrel combines a galvanised pipe frame, composite panels and an internal play rope net. Installation is self-standing or grouted. The inside of the barrel should be checked during cleaning for leaves and water, especially after the monsoon. Keep impact flooring at the slide exit and around the climbing holds.",
+    "warrantyText": "Up to 15 children can use it at once, and the main structure carries a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Barrel Barrel is a play tower in the shape of a wooden barrel, with a Baby Blue wavy slide and a cage on top. Children climb in through an arch opening, up a rope net inside the barrel and out onto the top, then slide down. Blue climbing holds on the outside give a second way up. Parents can join in at the base, and the design invites play between children and adults. It suits ages 5 to 12. The tower is small, with a product area of 13'7\" x 5'4\" and a safe play area of 19'2\" x 10'4\". It builds arm strength, coordination and interactive play. Up to 15 children can use it at once, and the main structure carries a 3-year warranty. Tell us your corner size for a fit check."
+      "name": "Card Cook",
+      "text": "Card Cook is a card-themed play station in Sea Green and blue, built from folded panels with cut-outs.",
+      "imgSrc": "/images/card-crook-product-catalogue.jpg",
+      "imgAlt": "Card Cook play station with red slide and net climber",
+      "href": "/funplay-originals/nature-sparsh/card-cook.html"
+     },
+     {
+      "name": "Card Pyramid",
+      "text": "Card Pyramid builds a house of playing cards at child scale.",
+      "imgSrc": "/images/card-pyramid-product-catalogue.webp",
+      "imgAlt": "Card Pyramid triangular play tower in yellow and red",
+      "href": "/funplay-originals/nature-sparsh/card-pyramid.html"
+     },
+     {
+      "name": "Fun",
+      "text": "Fun is a Nature Sparsh play frame built on wooden posts, with a red slide, monkey bars, overhead rings and coloured climbers.",
+      "imgSrc": "/images/fun-thumb.jpg",
+      "imgAlt": "Fun wooden play frame with red slide, monkey bars and climbers",
+      "href": "/funplay-originals/nature-sparsh/fun.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/nature-sparsh/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Barrel Barrel",
+    "leadText": [
+     "Give children more to do around Barrel Barrel with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Coordination"
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Interactive Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Arm Strength"
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Barrel Barrel play tower and slide",
-    "imgSrc": "/images/Barrel-Barrel-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1740 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "824 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/nature-sparsh/barrel-barrel.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Barrel Barrel combines a galvanised pipe frame, composite panels and an internal play rope net. Installation is self-standing or grouted. The inside of the barrel should be checked during cleaning for leaves and water, especially after the monsoon. Keep impact flooring at the slide exit and around the climbing holds.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Coordination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Interactive Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Arm Strength"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "13'7\" x 5'4\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "19'2\" x 10'4\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Barrel Barrel",
+    "sku": "FONS05",
+    "leadText": "Tell us your corner size for a fit check."
    }
   }
  ],
@@ -662,7 +390,7 @@
     "https://funplaysystems.com/funplay-originals/nature-sparsh.html"
    ],
    [
-    "Barrel Barrel Nature Play Station",
+    "Barrel Barrel",
     "https://funplaysystems.com/funplay-originals/nature-sparsh/barrel-barrel.html"
    ]
   ],
@@ -699,14 +427,6 @@
      "19'2\" x 10'4\""
     ],
     [
-     "Length",
-     "1740 cm"
-    ],
-    [
-     "Width",
-     "824 cm"
-    ],
-    [
      "Activities",
      "Sliding Climbing"
     ],
@@ -720,5 +440,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

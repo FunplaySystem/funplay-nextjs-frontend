@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-gudivada.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Gudivada | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Gudivada. Made in our Vasai factory. Get a free quote.",
@@ -23,267 +23,501 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Gudivada",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Gudivada"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Gudivada",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Gudivada by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Gudivada"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Gudivada"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Gudivada is a market town in the Krishna delta, ringed by paddy fields, canals and fish ponds. Schools, colleges and new residential layouts are the main buyers of play equipment here, and many of them collect two or three quotes before they decide. FunPlay Systems supplies Gudivada from our factory in Vasai, about 920 km away, and sends every order to Andhra Pradesh by road."
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Two quotes for the same slide can look identical on paper and turn out very different on the ground. A single price line rarely shows what the frame is made of, whether installation is included or which parts the warranty covers. We set these out item by item, so you can compare like with like. In a hot, humid delta town with a heavy monsoon, the material of each piece matters far more than the catalogue photo."
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+      "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Four checks before you compare quotes",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "ul",
-         "items": [
-          [
-           "Is the frame galvanised steel, or painted mild steel that will rust once the paint chips?"
-          ],
-          [
-           "Are the slides and panels roto-moulded plastic, or painted sheet metal?"
-          ],
-          [
-           "Does the price cover delivery, installation and foundation work, or only the equipment?"
-          ],
-          [
-           "Which parts does the warranty cover, and for how long?"
-          ]
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Our quote answers each of these. Galvanised pipes and roto-moulded parts carry 3 years against manufacturing defects, and springs and bearings carry 1 year. For nearby towns, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-machilipatnam.html"
-           },
-           "c": [
-            "playground equipment in Machilipatnam"
-           ]
-          },
-          " or ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-eluru.html"
-           },
-           "c": [
-            "Eluru"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment made in our own factory for Gudivada",
+    "paragraphs": [
+     "Gudivada is a market town in the Krishna delta, ringed by paddy fields, canals and fish ponds. Schools, colleges and new residential layouts are the main buyers of play equipment here, and many of them collect two or three quotes before they decide. FunPlay Systems supplies Gudivada from our factory in Vasai, about 920 km away, and sends every order to Andhra Pradesh by road.",
+     "Two quotes for the same slide can look identical on paper and turn out very different on the ground. A single price line rarely shows what the frame is made of, whether installation is included or which parts the warranty covers. We set these out item by item, so you can compare like with like. In a hot, humid delta town with a heavy monsoon, the material of each piece matters far more than the catalogue photo."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Gudivada",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 920 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Gudivada",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-gudivada.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can your quote include installation and flooring?",
-       "a": "Yes. Tell us what you want included, such as installation, foundation work or rubber flooring, and we will list each item separately so you can compare our quote with others."
-      },
-      {
-       "q": "Why does galvanised steel matter in the Krishna delta?",
-       "a": "The air here stays humid for most of the year. Galvanised steel has a zinc coating that protects it from rust, while painted mild steel starts rusting wherever the paint gets scratched."
-      },
-      {
-       "q": "Can we get a layout drawing along with the quote?",
-       "a": "Yes. Share the site size, a few photos and the age group of the children. We will send a layout drawing with the safe play area marked together with an itemised quote."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Gudivada Contact Immediately"
+    "topics": [
+     {
+      "title": "Four checks before you compare quotes",
+      "paragraphs": [
+       {
+        "tag": "ul",
+        "items": [
+         [
+          "Is the frame galvanised steel, or painted mild steel that will rust once the paint chips?"
+         ],
+         [
+          "Are the slides and panels roto-moulded plastic, or painted sheet metal?"
+         ],
+         [
+          "Does the price cover delivery, installation and foundation work, or only the equipment?"
+         ],
+         [
+          "Which parts does the warranty cover, and for how long?"
+         ]
+        ]
+       },
+       [
+        "Our quote answers each of these. Galvanised pipes and roto-moulded parts carry 3 years against manufacturing defects, and springs and bearings carry 1 year. For nearby towns, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-machilipatnam.html"
+         },
+         "c": [
+          "playground equipment in Machilipatnam"
+         ]
+        },
+        " or ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-eluru.html"
+         },
+         "c": [
+          "Eluru"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Gudivada",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Gudivada, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Play equipment for Gudivada schools",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Gudivada."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Play areas for parks, societies and layouts in Gudivada",
+      "paragraphs": [
+       [
+        "In a housing society, the play area is often close to parking, paths or a clubhouse. The layout drawing shows the clear ground each piece needs, so nothing swings into a walkway. Adults who come along can use ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " placed a little away from the children."
+       ],
+       [
+        "Developers in Gudivada can share the site plan early, so the play area is drawn before services are laid. See our page for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        ". If the land is public, our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " covers users, upkeep and what a tender should say."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+       "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html",
-    "aText": "Karnataka & Andhra Pradesh",
-    "spanText": "Gudivada",
-    "h2Text": "Playground equipment suppliers near Gudivada",
+    "title": "Playground equipment delivery and installation in Gudivada",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 920 km away in a straight line, and goes to Gudivada by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can your quote include installation and flooring?",
+      "a": "Yes. Tell us what you want included, such as installation, foundation work or rubber flooring, and we will list each item separately so you can compare our quote with others."
+     },
+     {
+      "q": "Why does galvanised steel matter in the Krishna delta?",
+      "a": "The air here stays humid for most of the year. Galvanised steel has a zinc coating that protects it from rust, while painted mild steel starts rusting wherever the paint gets scratched."
+     },
+     {
+      "q": "Can we get a layout drawing along with the quote?",
+      "a": "Yes. Share the site size, a few photos and the age group of the children. We will send a layout drawing with the safe play area marked together with an itemised quote."
+     },
+     {
+      "q": "How much does playground equipment cost in Gudivada?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-machilipatnam.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Machilipatnam"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Gudivada?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Gudivada, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Gudivada take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-eluru.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Eluru"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Vijayawada"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tenali.html"
-        },
-        "c": [
-         "Playground equipment in Tenali"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhimavaram.html"
-        },
-        "c": [
-         "Playground equipment in Bhimavaram"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Gudivada",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
-        },
-        "c": [
-         "See all cities we serve in Karnataka & Andhra Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Machilipatnam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-machilipatnam.html"
+     },
+     {
+      "label": "Playground equipment in Eluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-eluru.html"
+     },
+     {
+      "label": "Playground equipment in Vijayawada",
+      "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
+     },
+     {
+      "label": "Playground equipment in Tenali",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tenali.html"
+     },
+     {
+      "label": "Playground equipment in Bhimavaram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhimavaram.html"
+     },
+     {
+      "label": "All cities in Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
      }
     ]
    }
@@ -296,15 +530,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Karnataka & Andhra Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Gudivada",
+    "Gudivada",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-gudivada.html"
    ]
   ],
@@ -329,6 +559,38 @@
    [
     "Can we get a layout drawing along with the quote?",
     "Yes. Share the site size, a few photos and the age group of the children. We will send a layout drawing with the safe play area marked together with an itemised quote."
+   ],
+   [
+    "How much does playground equipment cost in Gudivada?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Gudivada?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Gudivada, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Gudivada take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

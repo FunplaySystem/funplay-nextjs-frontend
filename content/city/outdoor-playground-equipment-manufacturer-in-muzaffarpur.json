@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-muzaffarpur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Muzaffarpur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Muzaffarpur. Made in our Vasai factory. Get a free quote.",
@@ -23,256 +23,495 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Muzaffarpur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Muzaffarpur"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Muzaffarpur",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Muzaffarpur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+     "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Muzaffarpur"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Muzaffarpur"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Muzaffarpur is litchi country, and many school compounds, colony gardens and private grounds in and around the city already have mature trees on them. Those trees give welcome shade in the humid north Bihar summer, but they also drop leaves, fruit and twigs, and their roots lift the soil. Where you put playground equipment on a tree-lined plot matters as much as what you buy."
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "FunPlay Systems makes outdoor playground equipment at our factory in Vasai, about 1,480 km from Muzaffarpur, and sends it to Bihar by road. Our installation team or a dealer in the region installs it on your ground. Send us a photo of the site that shows the trees, its rough length and width, and the age group of the children. We will return a layout drawing with the safe play area marked around each piece."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Placing equipment under and around trees",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Keep the outer edge of each safe play area clear of trunks and low branches. A child coming off a swing or a slide should never meet a tree. We also avoid grouting right next to a big trunk, because cutting through large roots weakens the tree and the roots can crack the base later."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Light shade from the side suits ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/spring-rider.html"
-           },
-           "c": [
-            "spring riders"
-           ]
-          },
-          " and see-saws, which younger children use for long spells. Taller pieces such as a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands.html"
-           },
-           "c": [
-            "multi play system"
-           ]
-          },
-          " are better in the open part of the plot, away from overhanging branches. In litchi season, sweep fallen fruit off decks and steps every morning, as it makes them slippery."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Muzaffarpur",
+    "paragraphs": [
+     "Muzaffarpur is litchi country, and many school compounds, colony gardens and private grounds in and around the city already have mature trees on them. Those trees give welcome shade in the humid north Bihar summer, but they also drop leaves, fruit and twigs, and their roots lift the soil. Where you put playground equipment on a tree-lined plot matters as much as what you buy.",
+     "FunPlay Systems makes outdoor playground equipment at our factory in Vasai, about 1,480 km from Muzaffarpur, and sends it to Bihar by road. Our installation team or a dealer in the region installs it on your ground. Send us a photo of the site that shows the trees, its rough length and width, and the age group of the children. We will return a layout drawing with the safe play area marked around each piece."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Muzaffarpur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,480 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Muzaffarpur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-muzaffarpur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can playground equipment go under the trees on our Muzaffarpur school ground?",
-       "a": "Yes, as long as the safe play area stays clear of trunks and low branches. We mark this on the layout drawing so you can see the gap before anything is made."
-      },
-      {
-       "q": "Do you install equipment in Muzaffarpur and nearby towns?",
-       "a": "Yes. The equipment is made in Vasai, sent by road and installed by our own team or a dealer who works in Bihar. Towns such as Hajipur and Darbhanga are covered the same way."
-      },
-      {
-       "q": "Will leaves and fallen fruit damage the equipment?",
-       "a": "Not if they are swept off regularly. Roto-moulded plastic and galvanised steel do not stain or rot, but wet leaves left on decks make them slippery and hold moisture against the fixings."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+     "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Muzaffarpur Contact Immediately"
+    "topics": [
+     {
+      "title": "Placing equipment under and around trees",
+      "paragraphs": [
+       "Keep the outer edge of each safe play area clear of trunks and low branches. A child coming off a swing or a slide should never meet a tree. We also avoid grouting right next to a big trunk, because cutting through large roots weakens the tree and the roots can crack the base later.",
+       [
+        "Light shade from the side suits ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        " and see-saws, which younger children use for long spells. Taller pieces such as a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play system"
+         ]
+        },
+        " are better in the open part of the plot, away from overhanging branches. In litchi season, sweep fallen fruit off decks and steps every morning, as it makes them slippery."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Muzaffarpur",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Muzaffarpur, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Muzaffarpur",
+      "paragraphs": [
+       [
+        "A school ground is used by many children at once, in short breaks. Equipment with several ways up and down keeps the queue moving. For play schools and nursery classes, choose low pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ", spring riders and toddler swings. Primary classes can use taller slides, rope climbers and monkey bars."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Muzaffarpur."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+       "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play areas for parks, societies and layouts in Muzaffarpur",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Developers in Muzaffarpur can share the site plan early, so the play area is drawn before services are laid. See our page for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        ". If the land is public, our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " covers users, upkeep and what a tender should say."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+       "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-bihar.html",
-    "aText": "Bihar",
-    "spanText": "Muzaffarpur",
-    "h2Text": "Playground equipment suppliers near Muzaffarpur",
+    "title": "Playground equipment delivery and installation in Muzaffarpur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,480 km away in a straight line, and goes to Muzaffarpur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can playground equipment go under the trees on our Muzaffarpur school ground?",
+      "a": "Yes, as long as the safe play area stays clear of trunks and low branches. We mark this on the layout drawing so you can see the gap before anything is made."
+     },
+     {
+      "q": "Do you install equipment in Muzaffarpur and nearby towns?",
+      "a": "Yes. The equipment is made in Vasai, sent by road and installed by our own team or a dealer who works in Bihar. Towns such as Hajipur and Darbhanga are covered the same way."
+     },
+     {
+      "q": "Will leaves and fallen fruit damage the equipment?",
+      "a": "Not if they are swept off regularly. Roto-moulded plastic and galvanised steel do not stain or rot, but wet leaves left on decks make them slippery and hold moisture against the fixings."
+     },
+     {
+      "q": "How much does playground equipment cost in Muzaffarpur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-darbhanga.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Darbhanga"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Muzaffarpur?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Muzaffarpur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Muzaffarpur take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-hajipur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Hajipur"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-danapur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Danapur"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-patna.html"
-        },
-        "c": [
-         "Playground equipment in Patna"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-chapra.html"
-        },
-        "c": [
-         "Playground equipment in Chapra"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Muzaffarpur",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
-        },
-        "c": [
-         "See all cities we serve in Bihar"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Darbhanga",
+      "href": "/outdoor-playground-equipment-manufacturer-in-darbhanga.html"
+     },
+     {
+      "label": "Playground equipment in Hajipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hajipur.html"
+     },
+     {
+      "label": "Playground equipment in Danapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-danapur.html"
+     },
+     {
+      "label": "Playground equipment in Patna",
+      "href": "/outdoor-playground-equipment-manufacturer-in-patna.html"
+     },
+     {
+      "label": "All cities in Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
      }
     ]
    }
@@ -285,15 +524,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Bihar",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-bihar.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Muzaffarpur",
+    "Muzaffarpur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-muzaffarpur.html"
    ]
   ],
@@ -318,6 +553,42 @@
    [
     "Will leaves and fallen fruit damage the equipment?",
     "Not if they are swept off regularly. Roto-moulded plastic and galvanised steel do not stain or rot, but wet leaves left on decks make them slippery and hold moisture against the fixings."
+   ],
+   [
+    "How much does playground equipment cost in Muzaffarpur?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Muzaffarpur?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Muzaffarpur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Muzaffarpur take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

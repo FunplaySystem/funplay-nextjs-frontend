@@ -44,32 +44,130 @@ export const CUSTOMER_TYPES = [
   "Architect", "Builder", "Clubs and Resort", "Corporate", "Dealer", "Government", "Hotels", "Society", "School", "Others",
 ];
 
+type NavLink = { href: string; label: string; sub?: string };
+/** A main menu item. With `groups` it gets a dropdown, one column per group; `all` is the link under the columns. */
+export type NavItem = NavLink & { groups?: { title?: string; links: NavLink[] }[]; all?: NavLink };
+
 export const NAV = {
-  products: [
-    { href: "/corecraft.html", icon: "icon-feather-users", label: "CoreCraft", sub: "Strength Redefined" },
-    { href: "/funplay-originals.html", icon: "icon-feather-send", label: "Funplay Originals", sub: "Joyful Active Play" },
-    { href: "/nexlev-series.html", icon: "icon-feather-briefcase", label: "Nexlev Series", sub: "Advanced Play Solutions" },
-  ],
   main: [
-    { href: "/about-us.html", label: "About Us" },
-    { href: "/Products.html", label: "Products", dropdown: true },
-    { href: "/Projects.html", label: "Projects" },
-    { href: "/clientele.html", label: "Clientele" },
-    { href: "/careers.html", label: "Careers" },
-    { href: "/contact-us.html", label: "Contact Us" },
-  ],
-  footerCompany: [
-    { href: "/about-us.html", label: "About Us" },
-    { href: "/Projects.html", label: "Projects" },
-    { href: "/industry.html", label: "Industry" },
-    { href: "/clientele.html", label: "Clientele" },
-    { href: "/careers.html", label: "Careers" },
-    { href: "/our-network.html", label: "Our Network" },
-  ],
-  footerCustomer: [
+    {
+      href: "/Products.html",
+      label: "Products",
+      groups: [
+        {
+          title: "By range",
+          links: [
+            { href: "/corecraft.html", label: "CoreCraft", sub: "Strength Redefined" },
+            { href: "/funplay-originals.html", label: "Funplay Originals", sub: "Joyful Active Play" },
+            { href: "/nexlev-series.html", label: "NexLev Series", sub: "Advanced Play Solutions" },
+          ],
+        },
+        {
+          title: "By type",
+          links: [
+            { href: "/outdoor-play-equipment.html", label: "Outdoor Playground Equipment" },
+            { href: "/commercial-playground-equipment.html", label: "Commercial Playground Equipment" },
+            { href: "/corecraft/play-lands.html", label: "Multi Play Stations" },
+            { href: "/corecraft/individual-equipment/swing.html", label: "Swings" },
+            { href: "/playground-slides.html", label: "Slides" },
+            { href: "/corecraft/individual-equipment/climber.html", label: "Climbers" },
+            { href: "/corecraft/individual-equipment/see-saw.html", label: "See-Saws" },
+            { href: "/preschool-playground-equipment.html", label: "Preschool Equipment" },
+            { href: "/soft-play-equipment.html", label: "Indoor and Soft Play" },
+            { href: "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html", label: "Outdoor Gym" },
+            { href: "/corecraft/garden-decor.html", label: "Benches and Gazebos" },
+          ],
+        },
+      ],
+      all: { href: "/Products.html", label: "All Products" },
+    },
+    {
+      href: "/industry.html",
+      label: "Industries",
+      groups: [
+        {
+          links: [
+            { href: "/industry.html", label: "All Industries" },
+            { href: "/school.html", label: "Schools" },
+            { href: "/builders.html", label: "Builders and Societies" },
+            { href: "/playground-equipment-for-resorts.html", label: "Resorts and Hotels" },
+            { href: "/playground-equipment-for-parks.html", label: "Parks and Municipal" },
+          ],
+        },
+      ],
+    },
+    {
+      href: "/Projects.html",
+      label: "Projects",
+      groups: [
+        {
+          links: [
+            { href: "/Projects.html", label: "All Projects" },
+            { href: "/clientele.html", label: "Clientele" },
+            { href: "/gallery.html", label: "Gallery" },
+          ],
+        },
+      ],
+    },
+    {
+      href: "/about-us.html",
+      label: "About",
+      groups: [
+        {
+          links: [
+            { href: "/about-us.html", label: "About Us" },
+            { href: "/careers.html", label: "Careers" },
+            { href: "/faq.html", label: "FAQs" },
+            { href: "/contact-us.html", label: "Contact Us" },
+          ],
+        },
+      ],
+    },
     { href: "/blog.html", label: "Blog" },
-    { href: "/gallery.html", label: "Gallery" },
-    { href: "/contact-us.html", label: "Contact us" },
-    { href: "/faq.html", label: "FAQ's" },
-  ],
+  ] as NavItem[],
+  footer: [
+    {
+      title: "Our Services",
+      links: [
+        { href: "/outdoor-play-equipment.html", label: "Outdoor Playground Equipment" },
+        { href: "/commercial-playground-equipment.html", label: "Commercial Playgrounds" },
+        { href: "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html", label: "Outdoor Gym Equipment" },
+        { href: "/preschool-playground-equipment.html", label: "Preschool Equipment" },
+        { href: "/soft-play-equipment.html", label: "Indoor and Soft Play" },
+        { href: "/playground-equipment-for-resorts.html", label: "Resorts and Hotels" },
+        { href: "/playground-equipment-for-parks.html", label: "Parks and Municipal" },
+      ],
+    },
+    {
+      title: "Our Products",
+      links: [
+        { href: "/corecraft.html", label: "CoreCraft" },
+        { href: "/funplay-originals.html", label: "Funplay Originals" },
+        { href: "/nexlev-series.html", label: "NexLev Series" },
+        { href: "/corecraft/play-lands.html", label: "Multi Play Stations" },
+        { href: "/outdoor-playground-swing-sets-manufacturers-in-india.html", label: "Swing Sets" },
+        { href: "/playground-slides.html", label: "Slides" },
+        { href: "/Products.html", label: "All Products", strong: true },
+      ],
+    },
+    {
+      title: "Quick Links",
+      links: [
+        { href: "/Projects.html", label: "Projects" },
+        { href: "/clientele.html", label: "Clientele" },
+        { href: "/industry.html", label: "Industries" },
+        { href: "/gallery.html", label: "Gallery" },
+        { href: "/blog.html", label: "Blog" },
+        { href: "/faq.html", label: "FAQs" },
+      ],
+    },
+    {
+      title: "Company",
+      links: [
+        { href: "/about-us.html", label: "About Us" },
+        { href: "/careers.html", label: "Careers" },
+        { href: "/contact-us.html", label: "Contact Us" },
+      ],
+    },
+  ] as { title: string; links: { href: string; label: string; strong?: boolean }[] }[],
 };

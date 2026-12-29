@@ -54,696 +54,323 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Timeless Play",
+      "href": "/funplay-originals/timeless-play.html"
+     },
+     {
+      "label": "Chausar"
+     }
+    ],
     "h1Text": [
      "Chausar ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Play Structure"
       ]
      }
     ],
-    "pText": "FOTP02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #9d0003 0% 20%,\n                    #dbd900 20% 40%,\n                    #4ca5c1 40% 60%,\n                    #17584b 60% 80%,\n                    #46527b 80% 100%\n                  );\n                ",
-       "images": [
-        "/images/Chausar-1.jpg",
-        "/images/Chausar-2.jpg"
-       ],
-       "alts": [
-        "Chausar board-game-inspired play structure with central tower, slides and climbers",
-        "Top view of Chausar with cross-shaped layout on a patterned surface"
-       ]
-      }
-     ],
-     "name": "Chausar"
-    },
-    "items": [
+    "introText": "Chausar takes the old board game of chausar and lays it out as a playground.",
+    "name": "Chausar",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Chausar board-game-inspired play structure with central tower, slides and climbers\", \"Top view of Chausar with cross-shaped layout on a patterned surface\"]",
-      "divDataImgs": "[\"/images/Chausar-1.jpg\", \"/images/Chausar-2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #9d0003 0% 20%, #dbd900 20% 40%, #4ca5c1 40% 60%, #17584b 60% 80%, #46527b 80% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #9d0003 0% 20%, #dbd900 20% 40%, #4ca5c1 40% 60%, #17584b 60% 80%, #46527b 80% 100% )",
+      "views": [
+       {
+        "src": "/images/Chausar-1.jpg",
+        "alt": "Chausar board-game-inspired play structure with central tower, slides and climbers",
+        "zoom": 113.29,
+        "x": 6.71,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Chausar-2.jpg",
+        "alt": "Top view of Chausar with cross-shaped layout on a patterned surface",
+        "zoom": 144.55,
+        "x": 22.05,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "40'7\" x 33'5\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOTP02"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Chausar",
+    "leadText": [
+     "Chausar is sized for ages 5 to 12, with a capacity of 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/timeless-play.html"
+      },
+      "c": [
+       "Timeless Play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Tower and four arms",
+      "pText": "The cross-shaped structure has a central tower at the meeting point and four arms with slides and climbers, each arm in its own colour."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Race to the top",
+      "pText": "A team of four can each take a colour and race to the top, or children can make up their own rules."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Climbing, hanging, crawling, balancing and sliding build agility, body strength, strategy and confidence."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/timeless-play.html"
-        },
-        "c": [
-         "Timeless Play"
-        ]
-       }
-      ]
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
      },
      {
-      "liText": [
-       "Chausar"
-      ]
+      "text": "Crawling",
+      "icon": "/images/crawling.svg"
+     },
+     {
+      "text": "Balancing",
+      "icon": "/images/Balancing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Chausar",
+    "area": [
+     34.5833,
+     27.4167
+    ],
+    "safe": [
+     40.5833,
+     33.4167
+    ],
+    "areaLabel": "34'7\" x 27'5\"",
+    "safeLabel": "40'7\" x 33'5\"",
+    "leadText": "The product area is 34'7\" x 27'5\", with a safe play area of 40'7\" x 33'5\", so it needs a large park or school ground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "34'7\" x 27'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "40'7\" x 33'5\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1054.1 x 835.66 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, hanging, crawling, balancing, sliding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Hand-leg coordination, parallel play, body strength, strategy making, pretend and play, confidence, agility skills"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOTP02"
+     },
+     {
+      "label": "Range",
+      "value": "Timeless Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Chausar-Top.jpg",
+     "imgAlt": "Top-view line drawing of Chausar play structure"
+    },
+    "careText": "Chausar is our largest Timeless Play structure, so the 40'7\" x 33'5\" safe zone usually decides where it can go. It is fixed self-standing or grouted, and a patterned safety surface can carry the board game theme across the ground. Check each arm's slide and climber fixings on a regular schedule.",
+    "warrantyText": "Galvanised pipes, roto-moulded parts, composite laminates and play rope carry a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/timeless-play.html"
+      },
+      "c": [
+       "Timeless Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Chausar takes the old board game of chausar and lays it out as a playground. The cross-shaped structure has a central tower at the meeting point and four arms with slides and climbers, each arm in its own colour. A team of four can each take a colour and race to the top, or children can make up their own rules. Chausar is sized for ages 5 to 12, with a capacity of 15 children. The product area is 34'7\" x 27'5\", with a safe play area of 40'7\" x 33'5\", so it needs a large park or school ground. Climbing, hanging, crawling, balancing and sliding build agility, body strength, strategy and confidence. Galvanised pipes, roto-moulded parts, composite laminates and play rope carry a 3-year warranty. Call us to discuss your ground."
+      "name": "Fugadi",
+      "text": "Fugadi is a revolving play pole named after fugdi, the spinning game played in Maharashtra and Goa.",
+      "imgSrc": "/images/Fugadi-product-image.jpg",
+      "imgAlt": "Fugadi revolving dance pole in play red and baby blue with handgrips",
+      "href": "/funplay-originals/timeless-play/fugadi.html"
+     },
+     {
+      "name": "Paheli",
+      "text": "Paheli is a puzzle-themed play structure where jigsaw pieces become the climbing route.",
+      "imgSrc": "/images/Paheli-product-catalogue.jpg",
+      "imgAlt": "Paheli puzzle-themed play structure with purple tower and two slides",
+      "href": "/funplay-originals/timeless-play/paheli.html"
+     },
+     {
+      "name": "Patang",
+      "text": "Patang is a kite swing set. An arched frame joins four kite sections with a loop climber, and from the front the whole thing reads as one kite.",
+      "imgSrc": "/images/Patang-product-catalogue.jpg",
+      "imgAlt": "Patang kite-themed swing set with colourful canopy panels",
+      "href": "/funplay-originals/timeless-play/patang.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/timeless-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Chausar",
+    "leadText": [
+     "Give children more to do around Chausar with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hand-Leg Coordination"
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Parallel Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Body Strength"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Strategy Making"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Pretend and Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Confidence"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Agility Skills"
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Chausar play structure",
-    "imgSrc": "/images/Chausar-Top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1054.1 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "835.66 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/timeless-play/chausar.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Chausar is our largest Timeless Play structure, so the 40'7\" x 33'5\" safe zone usually decides where it can go. It is fixed self-standing or grouted, and a patterned safety surface can carry the board game theme across the ground. Check each arm's slide and climber fixings on a regular schedule.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Crawling",
-      "imgSrc": "/images/crawling.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Crawling"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Balancing",
-      "imgSrc": "/images/Balancing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balancing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hand-Leg Coordination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Parallel Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Body Strength"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Strategy Making"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Pretend and Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Confidence"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Agility Skills"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "34'7\" x 27'5\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "40'7\" x 33'5\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Chausar",
+    "sku": "FOTP02",
+    "leadText": "Call us to discuss your ground."
    }
   }
  ],
@@ -766,7 +393,7 @@
     "https://funplaysystems.com/funplay-originals/timeless-play.html"
    ],
    [
-    "Chausar Play Structure",
+    "Chausar",
     "https://funplaysystems.com/funplay-originals/timeless-play/chausar.html"
    ]
   ],
@@ -819,5 +446,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

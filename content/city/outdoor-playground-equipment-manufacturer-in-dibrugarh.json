@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-dibrugarh.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Dibrugarh | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Dibrugarh. Made in our Vasai factory. Get a free quote.",
@@ -23,256 +23,485 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Dibrugarh",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Dibrugarh"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Dibrugarh",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Dibrugarh by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Dibrugarh"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Dibrugarh"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Dibrugarh, in Upper Assam, gets some of the heaviest rain we plan for anywhere in India. Tea estates, schools and housing colonies around the town ask us for equipment that can stand outdoors through months of wet weather. FunPlay Systems manufactures everything in Vasai, Maharashtra, about 2,410 km away, and sends each order to Assam by road."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "On a site this far from the factory, careful planning matters more than speed. We go through the layout drawing and the packing list with you before dispatch, so you know exactly what is coming and where each piece will stand. A dealer in the Northeast or our own installation team then installs it. Ask about rubber flooring at the same stage, since sending it with the equipment avoids a second shipment."
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+      "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Building for Dibrugarh's long rains",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "The rains here start early and last for much of the year, and low ground near the Brahmaputra can flood. Raise the play area above the surrounding ground and give it a slope towards a drain. Grouted posts on a concrete base hold better in soft, saturated soil than posts set in earth. Galvanised pipe resists rust and roto-moulded plastic does not absorb water, so both suit a wet climate. Check bolts and spring riders after each monsoon, since springs and bearings need regular care."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For school and estate grounds, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands.html"
-           },
-           "c": [
-            "Play Lands"
-           ]
-          },
-          " multi play stations, and for adults, our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-dibrugarh.html"
-           },
-           "c": [
-            "outdoor gym equipment in Dibrugarh"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Dibrugarh",
+    "paragraphs": [
+     "Dibrugarh, in Upper Assam, gets some of the heaviest rain we plan for anywhere in India. Tea estates, schools and housing colonies around the town ask us for equipment that can stand outdoors through months of wet weather. FunPlay Systems manufactures everything in Vasai, Maharashtra, about 2,410 km away, and sends each order to Assam by road.",
+     "On a site this far from the factory, careful planning matters more than speed. We go through the layout drawing and the packing list with you before dispatch, so you know exactly what is coming and where each piece will stand. A dealer in the Northeast or our own installation team then installs it. Ask about rubber flooring at the same stage, since sending it with the equipment avoids a second shipment."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Dibrugarh",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 2,410 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Dibrugarh",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-dibrugarh.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can you deliver playground equipment to Upper Assam?",
-       "a": "Yes. We send orders from our Vasai factory to Dibrugarh by road. Installation is done by our own team or by a dealer who serves the Northeast."
-      },
-      {
-       "q": "What should a tea estate school consider for its playground?",
-       "a": "Plan a raised, well-drained base, choose galvanised and roto-moulded equipment, and keep the play zone clear of open drains and slopes. We can suggest pieces for the age groups in your school."
-      },
-      {
-       "q": "Is wooden play equipment suitable for Dibrugarh?",
-       "a": "Our wooden and composite ranges need more care in a climate this wet. For most sites here we suggest galvanised steel and roto-moulded plastic, which do not rot or soak up water."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+     "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Dibrugarh Contact Immediately"
+    "topics": [
+     {
+      "title": "Building for Dibrugarh's long rains",
+      "paragraphs": [
+       "The rains here start early and last for much of the year, and low ground near the Brahmaputra can flood. Raise the play area above the surrounding ground and give it a slope towards a drain. Grouted posts on a concrete base hold better in soft, saturated soil than posts set in earth. Galvanised pipe resists rust and roto-moulded plastic does not absorb water, so both suit a wet climate. Check bolts and spring riders after each monsoon, since springs and bearings need regular care.",
+       [
+        "For school and estate grounds, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "Play Lands"
+         ]
+        },
+        " multi play stations."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+      }
+     },
+     {
+      "title": "Swings, slides and climbers for Dibrugarh",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Dibrugarh, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment for Dibrugarh schools",
+      "paragraphs": [
+       [
+        "Schools usually ask for equipment that is easy to watch over. One open zone per age group, with clear sight lines for the teacher on duty, works better than pieces scattered over the ground. Low ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "slides"
+         ]
+        },
+        " go near the nursery block and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " further out."
+       ],
+       [
+        "Each age group gets its own zone on the layout drawing, so small children are not in the path of older ones. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "School playground equipment"
+         ]
+        },
+        " also has to survive daily use, which is why the posts are galvanised steel. The slides and climbers at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " show how a school courtyard can hold several activities at once."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Dibrugarh",
+      "paragraphs": [
+       [
+        "A park in a residential area has to work for toddlers, older children and the adults who bring them. We plan children's park equipment around a central play station, with swings to one side and benches in view of both. Paths stay outside the safe play area of each piece. If there is room for adults to exercise too, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ],
+       [
+        "The base matters as much as the equipment, so plan drainage and flooring together with the layout. Our pages for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " and on ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " are a useful start for a project in Dibrugarh."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-assam.html",
-    "aText": "Assam",
-    "spanText": "Dibrugarh",
-    "h2Text": "Playground equipment suppliers near Dibrugarh",
+    "title": "Playground equipment delivery and installation in Dibrugarh",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 2,410 km away in a straight line, and goes to Dibrugarh by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can you deliver playground equipment to Upper Assam?",
+      "a": "Yes. We send orders from our Vasai factory to Dibrugarh by road. Installation is done by our own team or by a dealer who serves the Northeast."
+     },
+     {
+      "q": "What should a tea estate school consider for its playground?",
+      "a": "Plan a raised, well-drained base, choose galvanised and roto-moulded equipment, and keep the play zone clear of open drains and slopes. We can suggest pieces for the age groups in your school."
+     },
+     {
+      "q": "Is wooden play equipment suitable for Dibrugarh?",
+      "a": "Our wooden and composite ranges need more care in a climate this wet. For most sites here we suggest galvanised steel and roto-moulded plastic, which do not rot or soak up water."
+     },
+     {
+      "q": "How much does playground equipment cost in Dibrugarh?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tinsukia.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Tinsukia"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Dibrugarh?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Dibrugarh, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Dibrugarh take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jorhat.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Jorhat"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-itanagar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Itanagar"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kohima.html"
-        },
-        "c": [
-         "Playground equipment in Kohima"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tezpur.html"
-        },
-        "c": [
-         "Playground equipment in Tezpur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Dibrugarh",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
-        },
-        "c": [
-         "See all cities we serve in Assam"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Tinsukia",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tinsukia.html"
+     },
+     {
+      "label": "Playground equipment in Itanagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-itanagar.html"
+     },
+     {
+      "label": "Playground equipment in Kohima",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kohima.html"
+     },
+     {
+      "label": "Playground equipment in Tezpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tezpur.html"
+     },
+     {
+      "label": "All cities in Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
      }
     ]
    }
@@ -285,15 +514,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Assam",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-assam.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Dibrugarh",
+    "Dibrugarh",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-dibrugarh.html"
    ]
   ],
@@ -318,6 +543,42 @@
    [
     "Is wooden play equipment suitable for Dibrugarh?",
     "Our wooden and composite ranges need more care in a climate this wet. For most sites here we suggest galvanised steel and roto-moulded plastic, which do not rot or soak up water."
+   ],
+   [
+    "How much does playground equipment cost in Dibrugarh?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Dibrugarh?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Dibrugarh, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Dibrugarh take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-jabalpur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Jabalpur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Jabalpur. Made in our Vasai factory. Get a free quote.",
@@ -23,274 +23,475 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Jabalpur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection3",
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Jabalpur"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Jabalpur",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Jabalpur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+    },
+    "formTitle": "Plan Your Playground in Jabalpur"
+   }
+  },
+  {
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDownSection",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Jabalpur"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Jabalpur stands on the Narmada, with the marble rocks of Bhedaghat close by, and it has long been a cantonment city with defence establishments and their housing estates. Many of our enquiries here come from estate offices, schools and colonies that employ their own maintenance staff. FunPlay Systems makes playground equipment for these buyers at our factory in Vasai, about 840 km away, and delivers it by road."
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Where a site has a permanent maintenance team, the handover matters as much as the installation. Those staff will look after the equipment for years after our crew has left. So at handover we take them through the maintenance steps, show which parts to check and explain what the warranty expects of them. Jabalpur's hot summers and strong monsoon make that routine a big part of how long the equipment lasts."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "What your maintenance staff should know",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Bolts and fixings on every piece should be checked and tightened on a fixed schedule. Springs, swing hangers and bearings carry a 1-year warranty and wear fastest, so they need the closest watch. Plastic parts and slides only need washing with water and a soft cloth, never harsh scrubbing pads or solvents. Keep a simple register of each check and every part replaced. Before and after the monsoon, inspect the foundations for any loosening."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For estate parks, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands/joy-ridge.html"
-           },
-           "c": [
-            "Joy Ridge"
-           ]
-          },
-          " play station, or ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-katni.html"
-           },
-           "c": [
-            "playground equipment in Katni"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Jabalpur",
+    "paragraphs": [
+     "Jabalpur stands on the Narmada, with the marble rocks of Bhedaghat close by, and it has long been a cantonment city with defence establishments and their housing estates. Many of our enquiries here come from estate offices, schools and colonies that employ their own maintenance staff. FunPlay Systems makes playground equipment for these buyers at our factory in Vasai, about 840 km away, and delivers it by road.",
+     "Where a site has a permanent maintenance team, the handover matters as much as the installation. Those staff will look after the equipment for years after our crew has left. So at handover we take them through the maintenance steps, show which parts to check and explain what the warranty expects of them. Jabalpur's hot summers and strong monsoon make that routine a big part of how long the equipment lasts."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Jabalpur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 840 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Jabalpur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-jabalpur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "What maintenance does playground equipment need?",
-       "a": "Regular checks of bolts and moving parts, washing of plastic parts with water and a soft cloth, and an inspection of foundations around the monsoon. We explain these steps to your staff at handover."
-      },
-      {
-       "q": "Can cantonment and defence estates order from you?",
-       "a": "Yes. Estate offices, schools and colonies can order directly. We share a layout drawing and itemised quote for approval, then manufacture at Vasai, deliver by road and install."
-      },
-      {
-       "q": "Why keep a maintenance register?",
-       "a": "It shows when each part was checked or replaced, which helps your staff plan the next round. It is also useful when you contact our after-sales team about a warranty claim. A copy of the register also helps a new caretaker pick up the routine."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html",
-    "aText": "Madhya Pradesh",
-    "spanText": "Jabalpur",
-    "h2Text": "Playground equipment suppliers near Jabalpur",
+    "topics": [
+     {
+      "title": "What your maintenance staff should know",
+      "paragraphs": [
+       "Bolts and fixings on every piece should be checked and tightened on a fixed schedule. Springs, swing hangers and bearings carry a 1-year warranty and wear fastest, so they need the closest watch. Plastic parts and slides only need washing with water and a soft cloth, never harsh scrubbing pads or solvents. Keep a simple register of each check and every part replaced. Before and after the monsoon, inspect the foundations for any loosening.",
+       [
+        "For estate parks, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands/joy-ridge.html"
+         },
+         "c": [
+          "Joy Ridge"
+         ]
+        },
+        " play station."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Swings, slides and climbers for Jabalpur",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Jabalpur site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+       "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "School playground equipment for Jabalpur",
+      "paragraphs": [
+       [
+        "Schools usually ask for equipment that is easy to watch over. One open zone per age group, with clear sight lines for the teacher on duty, works better than pieces scattered over the ground. Low ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "slides"
+         ]
+        },
+        " go near the nursery block and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " further out."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Children's park equipment for Jabalpur",
+      "paragraphs": [
+       [
+        "A park in a residential area has to work for toddlers, older children and the adults who bring them. We plan children's park equipment around a central play station, with swings to one side and benches in view of both. Paths stay outside the safe play area of each piece. If there is room for adults to exercise too, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-jabalpur.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Jabalpur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 840 km away in a straight line, and goes to Jabalpur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "What maintenance does playground equipment need?",
+      "a": "Regular checks of bolts and moving parts, washing of plastic parts with water and a soft cloth, and an inspection of foundations around the monsoon. We explain these steps to your staff at handover."
+     },
+     {
+      "q": "Can cantonment and defence estates order from you?",
+      "a": "Yes. Estate offices, schools and colonies can order directly. We share a layout drawing and itemised quote for approval, then manufacture at Vasai, deliver by road and install."
+     },
+     {
+      "q": "Why keep a maintenance register?",
+      "a": "It shows when each part was checked or replaced, which helps your staff plan the next round. It is also useful when you contact our after-sales team about a warranty claim. A copy of the register also helps a new caretaker pick up the routine."
+     },
+     {
+      "q": "What is the price of playground equipment in Jabalpur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-katni.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Katni"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Jabalpur?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Jabalpur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Jabalpur take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-sagar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Sagar"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-satna.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Satna"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rewa.html"
-        },
-        "c": [
-         "Playground equipment in Rewa"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
-        },
-        "c": [
-         "Playground equipment in Nagpur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Jabalpur",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Jabalpur? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-jabalpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Jabalpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Sagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sagar.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html"
-        },
-        "c": [
-         "See all cities we serve in Madhya Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Satna",
+      "href": "/outdoor-playground-equipment-manufacturer-in-satna.html"
+     },
+     {
+      "label": "Playground equipment in Rewa",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rewa.html"
+     },
+     {
+      "label": "Playground equipment in Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Jabalpur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-jabalpur.html"
      }
     ]
    }
@@ -303,15 +504,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Madhya Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-madhya-pradesh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Jabalpur",
+    "Jabalpur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-jabalpur.html"
    ]
   ],
@@ -336,6 +533,42 @@
    [
     "Why keep a maintenance register?",
     "It shows when each part was checked or replaced, which helps your staff plan the next round. It is also useful when you contact our after-sales team about a warranty claim. A copy of the register also helps a new caretaker pick up the routine."
+   ],
+   [
+    "What is the price of playground equipment in Jabalpur?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Jabalpur?",
+    "Yes. Schools, builders, societies and municipal bodies in Jabalpur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Jabalpur take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

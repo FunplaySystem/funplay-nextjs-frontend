@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-morbi.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Morbi | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Morbi. Made in our Vasai factory. Get a free quote.",
@@ -23,278 +23,502 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Morbi",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Morbi"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Morbi",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Morbi by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Morbi"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Morbi"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Morbi is the ceramic tile capital of India, and when a factory colony or school here builds a play area, the first instinct is often to finish the ground with tiles. Under playground equipment, that is the wrong choice. FunPlay Systems manufactures outdoor playground equipment at our factory in Vasai, about 440 km from Morbi, and supplies schools, societies and industrial townships across Saurashtra."
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We help you plan the surface along with the equipment. Share the site size, the age group and a few photos, and we will suggest equipment and mark the safe play area on a layout drawing. Once you approve the layout and quote, we manufacture and dispatch by road, and our team or a dealer in Gujarat installs it."
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "What should go under playground equipment",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Tiles, granite and plain concrete are hard and slippery when wet, and a fall from a swing or slide onto them can cause serious injury. Inside the safe play area, use an impact-absorbing surface instead. We supply ",
-          {
-           "tag": "strong",
-           "c": [
-            "rubber flooring"
-           ]
-          },
-          " that cushions falls, drains well and does not get slippery after rain."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Tiles still have a place. Use them for the walkway around the play area, for seating zones and for the paths that reach it. Morbi's summers are hot, and rubber flooring stays more comfortable than stone in the sun. Popular first pieces include ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/swing.html"
-           },
-           "c": [
-            "swing sets"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/merry-go-round.html"
-           },
-           "c": [
-            "merry-go-rounds"
-           ]
-          },
-          ". For workers and residents, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-morbi.html"
-           },
-           "c": [
-            "Morbi outdoor gym page"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Morbi",
+    "paragraphs": [
+     "Morbi is the ceramic tile capital of India, and when a factory colony or school here builds a play area, the first instinct is often to finish the ground with tiles. Under playground equipment, that is the wrong choice. FunPlay Systems manufactures outdoor playground equipment at our factory in Vasai, about 440 km from Morbi, and supplies schools, societies and industrial townships across Saurashtra.",
+     "We help you plan the surface along with the equipment. Share the site size, the age group and a few photos, and we will suggest equipment and mark the safe play area on a layout drawing. Once you approve the layout and quote, we manufacture and dispatch by road, and our team or a dealer in Gujarat installs it."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Morbi",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 440 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Gujarat",
-       "value": "Praharsh Highland",
-       "href": "/projects/praharsh-highland.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Morbi",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-morbi.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can we use tiles under playground equipment?",
-       "a": "Not inside the safe play area. Tiles are hard and slippery when wet. Use rubber flooring under the equipment and keep tiles for paths and seating areas around it."
-      },
-      {
-       "q": "Do you supply rubber flooring with the equipment?",
-       "a": "Yes. We supply rubber flooring for play areas along with the playground equipment, and we show where it should go on the layout drawing."
-      },
-      {
-       "q": "Do you install playground equipment in Morbi?",
-       "a": "Yes. We send it by road from Vasai and install with our team or a dealer in Gujarat, grouted or self-standing."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+     "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Morbi Contact Immediately"
+    "topics": [
+     {
+      "title": "What should go under playground equipment",
+      "paragraphs": [
+       [
+        "Tiles, granite and plain concrete are hard and slippery when wet, and a fall from a swing or slide onto them can cause serious injury. Inside the safe play area, use an impact-absorbing surface instead. We supply ",
+        {
+         "tag": "strong",
+         "c": [
+          "rubber flooring"
+         ]
+        },
+        " that cushions falls, drains well and does not get slippery after rain."
+       ],
+       [
+        "Tiles still have a place. Use them for the walkway around the play area, for seating zones and for the paths that reach it. Morbi's summers are hot, and rubber flooring stays more comfortable than stone in the sun. Popular first pieces include ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swing sets"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "Kids play equipment for Morbi playgrounds",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       [
+        "For a site in Morbi, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them. For finished work in Gujarat, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/praharsh-highland.html"
+         },
+         "c": [
+          "Praharsh Highland"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Morbi",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Morbi."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+       "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+      }
+     },
+     {
+      "title": "Children's park equipment for Morbi",
+      "paragraphs": [
+       [
+        "A park in a residential area has to work for toddlers, older children and the adults who bring them. We plan children's park equipment around a central play station, with swings to one side and benches in view of both. Paths stay outside the safe play area of each piece. If there is room for adults to exercise too, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-gujarat.html",
-    "aText": "Gujarat",
-    "spanText": "Morbi",
-    "h2Text": "Playground equipment suppliers near Morbi",
+    "title": "Playground equipment delivery and installation in Morbi",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 440 km away in a straight line, and goes to Morbi by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can we use tiles under playground equipment?",
+      "a": "Not inside the safe play area. Tiles are hard and slippery when wet. Use rubber flooring under the equipment and keep tiles for paths and seating areas around it."
+     },
+     {
+      "q": "Do you supply rubber flooring with the equipment?",
+      "a": "Yes. We supply rubber flooring for play areas along with the playground equipment, and we show where it should go on the layout drawing."
+     },
+     {
+      "q": "Do you install playground equipment in Morbi?",
+      "a": "Yes. We send it by road from Vasai and install with our team or a dealer in Gujarat, grouted or self-standing."
+     },
+     {
+      "q": "How much does playground equipment cost in Morbi?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rajkot.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Rajkot"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Morbi?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Morbi can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Morbi take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gandhidham.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Gandhidham"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-surendranagar-dudhrej.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Surendranagar Dudhrej"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jamnagar.html"
-        },
-        "c": [
-         "Playground equipment in Jamnagar"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-junagadh.html"
-        },
-        "c": [
-         "Playground equipment in Junagadh"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Morbi",
+    "lead": "Looking for another location? These pages cover the places around Morbi.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
-        },
-        "c": [
-         "See all cities we serve in Gujarat"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Rajkot",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajkot.html"
+     },
+     {
+      "label": "Playground equipment in Gandhidham",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gandhidham.html"
+     },
+     {
+      "label": "Playground equipment in Jamnagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jamnagar.html"
+     },
+     {
+      "label": "Playground equipment in Junagadh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-junagadh.html"
+     },
+     {
+      "label": "All cities in Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
      }
     ]
    }
@@ -307,15 +531,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Gujarat",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-gujarat.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Morbi",
+    "Morbi",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-morbi.html"
    ]
   ],
@@ -340,6 +560,38 @@
    [
     "Do you install playground equipment in Morbi?",
     "Yes. We send it by road from Vasai and install with our team or a dealer in Gujarat, grouted or self-standing."
+   ],
+   [
+    "How much does playground equipment cost in Morbi?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Morbi?",
+    "Yes. Schools, builders, societies and municipal bodies in Morbi can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Morbi take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

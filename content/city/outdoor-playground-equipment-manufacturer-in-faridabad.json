@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-faridabad.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Faridabad | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Faridabad. Made in our Vasai factory. Get a free quote.",
@@ -23,284 +23,495 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Faridabad",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection3",
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Faridabad"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Faridabad",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Faridabad by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+    },
+    "formTitle": "Plan Your Playground in Faridabad"
+   }
+  },
+  {
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDownSection",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Faridabad"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Most playground enquiries from Faridabad come from housing societies, and many of the newer projects put the play area on a podium above basement parking. FunPlay Systems designs and manufactures playground equipment at our factory in Vasai, Maharashtra, about 1,100 km away, and sends it to the NCR by road. Our installation team or a dealer in North India then sets it up on your site."
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "A podium changes how equipment is fixed. You cannot dig into a waterproofed slab, so the equipment has to stand on its own base or be fixed in a way your structural consultant approves. We plan for this from the first drawing and share the base details with your architect. Faridabad's dusty summers and smoggy winters also leave a film on outdoor surfaces, so a regular wash keeps the equipment looking fresh."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer & Supplier of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Play areas on a podium slab",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "On a podium we usually choose the self-standing installation method, where the equipment sits on its own base frame without breaking the waterproofing. Rubber flooring over the slab gives a cushioned surface and protects the membrane underneath. Check the drainage points before the layout is fixed, because a play deck over a drain outlet makes cleaning hard. Keep swings and spinning pieces well away from parapets and planters."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Compact ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands.html"
-           },
-           "c": [
-            "Play Lands"
-           ]
-          },
-          " stations fit podium spaces well. For nearby sites, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
-           },
-           "c": [
-            "playground equipment in Gurgaon"
-           ]
-          },
-          " and our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
-           },
-           "c": [
-            "outdoor gym equipment in Faridabad"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Faridabad",
+    "paragraphs": [
+     "Most playground enquiries from Faridabad come from housing societies, and many of the newer projects put the play area on a podium above basement parking. FunPlay Systems designs and manufactures playground equipment at our factory in Vasai, Maharashtra, about 1,100 km away, and sends it to the NCR by road. Our installation team or a dealer in North India then sets it up on your site.",
+     "A podium changes how equipment is fixed. You cannot dig into a waterproofed slab, so the equipment has to stand on its own base or be fixed in a way your structural consultant approves. We plan for this from the first drawing and share the base details with your architect. Faridabad's dusty summers and smoggy winters also leave a film on outdoor surfaces, so a regular wash keeps the equipment looking fresh."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Faridabad",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,100 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Faridabad",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can playground equipment be installed on a podium without drilling the slab?",
-       "a": "Yes. We use the self-standing method, so the equipment rests on its own base frame. Your structural consultant should still review the layout before installation begins."
-      },
-      {
-       "q": "Which surface do you suggest over a podium?",
-       "a": "Rubber flooring. It cushions falls, protects the waterproofing layer and lets water drain to the outlets. We can supply it along with the play equipment."
-      },
-      {
-       "q": "Do you supply housing societies across Faridabad?",
-       "a": "Yes. We supply societies, schools and parks across Faridabad and the rest of the NCR, delivering from Vasai by road and installing with our team or a dealer."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+     "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-haryana.html",
-    "aText": "Haryana",
-    "spanText": "Faridabad",
-    "h2Text": "Playground equipment suppliers near Faridabad",
+    "topics": [
+     {
+      "title": "Play areas on a podium slab",
+      "paragraphs": [
+       "On a podium we usually choose the self-standing installation method, where the equipment sits on its own base frame without breaking the waterproofing. Rubber flooring over the slab gives a cushioned surface and protects the membrane underneath. Check the drainage points before the layout is fixed, because a play deck over a drain outlet makes cleaning hard. Keep swings and spinning pieces well away from parapets and planters.",
+       [
+        "Compact ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "Play Lands"
+         ]
+        },
+        " stations fit podium spaces well. For nearby sites, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+         },
+         "c": [
+          "playground equipment in Gurgaon"
+         ]
+        },
+        " and our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
+         },
+         "c": [
+          "outdoor gym equipment in Faridabad"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Faridabad",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "If you are not sure what to pick for Faridabad, begin with the age group. Low slides and spring riders suit toddlers, while climbers and taller slides keep older children interested. We can suggest a set once we know the plot size."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+       "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Faridabad",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Faridabad."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Children's park equipment for Faridabad",
+      "paragraphs": [
+       [
+        "A park in a residential area has to work for toddlers, older children and the adults who bring them. We plan children's park equipment around a central play station, with swings to one side and benches in view of both. Paths stay outside the safe play area of each piece. If there is room for adults to exercise too, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Faridabad",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,100 km away in a straight line, and goes to Faridabad by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can playground equipment be installed on a podium without drilling the slab?",
+      "a": "Yes. We use the self-standing method, so the equipment rests on its own base frame. Your structural consultant should still review the layout before installation begins."
+     },
+     {
+      "q": "Which surface do you suggest over a podium?",
+      "a": "Rubber flooring. It cushions falls, protects the waterproofing layer and lets water drain to the outlets. We can supply it along with the play equipment."
+     },
+     {
+      "q": "Do you supply housing societies across Faridabad?",
+      "a": "Yes. We supply societies, schools and parks across Faridabad and the rest of the NCR, delivering from Vasai by road and installing with our team or a dealer."
+     },
+     {
+      "q": "How much does playground equipment cost in Faridabad?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-noida.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Noida"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Faridabad?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Faridabad, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Faridabad take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Khora, Ghaziabad"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Gurgaon"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
-        },
-        "c": [
-         "Playground equipment in Ghaziabad"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-karawal-nagar.html"
-        },
-        "c": [
-         "Playground equipment in Karawal Nagar"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Faridabad",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Faridabad? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Faridabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Noida",
+      "href": "/outdoor-playground-equipment-manufacturer-in-noida.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-haryana.html"
-        },
-        "c": [
-         "See all cities we serve in Haryana"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Khora, Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
+     },
+     {
+      "label": "Playground equipment in Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Playground equipment in Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
+     },
+     {
+      "label": "Playground equipment in Karawal Nagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karawal-nagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Faridabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
      }
     ]
    }
@@ -313,15 +524,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Haryana",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-haryana.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Faridabad",
+    "Faridabad",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-faridabad.html"
    ]
   ],
@@ -346,6 +553,38 @@
    [
     "Do you supply housing societies across Faridabad?",
     "Yes. We supply societies, schools and parks across Faridabad and the rest of the NCR, delivering from Vasai by road and installing with our team or a dealer."
+   ],
+   [
+    "How much does playground equipment cost in Faridabad?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Faridabad?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Faridabad, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Faridabad take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

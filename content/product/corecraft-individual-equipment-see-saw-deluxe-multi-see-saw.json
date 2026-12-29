@@ -52,290 +52,264 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Deluxe Multi See Saw"
-    ],
-    "pText": "FPSS02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Knight Blue",
-       "swatch": "background-color: #2b3d6f",
-       "images": [
-        "/images/DX-MULTI-SEE-SAW-Product-Image.jpg"
-       ],
-       "alts": [
-        "Deluxe Multi See Saw four-seat see saw with blue seats for group play"
-       ]
-      }
-     ],
-     "name": "Deluxe Multi See Saw"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Deluxe Multi See Saw four-seat see saw with blue seats for group play\"]",
-      "divDataImgs": "[\"/images/DX-MULTI-SEE-SAW-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#2b3d6f"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "See Saw",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "label": "Deluxe Multi See Saw"
+     }
+    ],
+    "h1Text": "Deluxe Multi See Saw",
+    "introText": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+    "name": "Deluxe Multi See Saw",
+    "ratio": 1.75,
+    "colours": [
+     {
+      "name": "Knight Blue",
+      "swatch": "#2b3d6f",
+      "views": [
+       {
+        "src": "/images/DX-MULTI-SEE-SAW-Product-Image.jpg",
+        "alt": "Deluxe Multi See Saw four-seat see saw with blue seats for group play",
+        "zoom": 106.07,
+        "x": 4.03,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "4"
+     },
+     {
+      "label": "Safe play area",
+      "value": "13'8\" x 6'3\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS02"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Deluxe Multi See Saw",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
       },
-      "divText": "",
-      "spanText": "Knight Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
+      "c": [
+       ""
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/see-saw.html"
-        },
-        "c": [
-         "See Saw"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Deluxe Multi See Saw"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats. That doubles the number of children a single see saw can keep busy, which matters on a school ground at break time or a society garden in the evening. It suits the 3 to 9 years Key User Group. Children at the same end learn to push together, which adds a teamwork element to a familiar ride. The see saw measures 9'8\" x 2'3\", with a safe play area of 13'8\" x 6'3\". Our 3-year warranty covers galvanised pipe and roto-moulded parts, and bearings carry a 1-year warranty. Send us your site size and we will mark it on a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "A longer galvanised beam carries four roto-moulded seats on the Deluxe Multi See Saw. Our installers grout it in or fix it self-standing, depending on the base. With four riders, check the central pivot more often than on a two-seat model, and keep a soft surface under both ends.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 9 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4"
      }
     ],
-    "items2": [
+    "items": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 9'8\" x 2'3\""
+      "h3Text": "Twice the riders",
+      "pText": "That doubles the number of children a single see saw can keep busy, which matters on a school ground at break time or a society garden in the evening."
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 13'8\" x 6'3\""
+      "h3Text": "For ages 3 to 9",
+      "pText": "It suits the 3 to 9 years Key User Group."
+     },
+     {
+      "h3Text": "Teamwork",
+      "pText": "Children at the same end learn to push together, which adds a teamwork element to a familiar ride."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Deluxe Multi See Saw",
+    "area": [
+     9.6667,
+     2.25
+    ],
+    "safe": [
+     13.6667,
+     6.25
+    ],
+    "areaLabel": "9'8\" x 2'3\"",
+    "safeLabel": "13'8\" x 6'3\"",
+    "leadText": "The see saw measures 9'8\" x 2'3\", with a safe play area of 13'8\" x 6'3\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "4 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'8\" x 2'3\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "13'8\" x 6'3\""
+     },
+     {
+      "label": "Colour",
+      "value": "Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS02"
+     },
+     {
+      "label": "Range",
+      "value": "See Saw"
+     }
+    ],
+    "careText": "A longer galvanised beam carries four roto-moulded seats on the Deluxe Multi See Saw. Our installers grout it in or fix it self-standing, depending on the base. With four riders, check the central pivot more often than on a two-seat model, and keep a soft surface under both ends.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipe and roto-moulded parts, and bearings carry a 1-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
+      },
+      "c": [
+       "our see saws"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Horse See Saw",
+      "text": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children.",
+      "imgSrc": "/images/horse-see-saw-product-catalogue.jpg",
+      "imgAlt": "Horse see saw with two blue horse-shaped seats",
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
+     },
+     {
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Deluxe Multi See Saw",
+    "leadText": [
+     "Give children more to do around the Deluxe Multi See Saw with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     },
+     {
+      "name": "Double Wave Slide",
+      "text": "The 5 ft Double Wave Slide has two red lanes running side by side, each with a wave profile, and a wide steel ladder so two children can climb together.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue-5.jpg",
+      "imgAlt": "Red double-lane wave slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Deluxe Multi See Saw",
+    "sku": "FPSS02",
+    "leadText": "Send us your site size and we will mark it on a layout drawing."
    }
   }
  ],
@@ -390,7 +364,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 13'8\" x 6'3\""
+     "13'8\" x 6'3\""
     ],
     [
      "Colour options",
@@ -398,5 +372,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

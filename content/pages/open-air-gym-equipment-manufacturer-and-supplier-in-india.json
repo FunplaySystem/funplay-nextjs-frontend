@@ -1,7 +1,7 @@
 {
  "path": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Open Air Gym Equipment Manufacturer in India | FunPlay",
   "description": "FunPlay Systems supplies open-air gym equipment to schools, societies and parks in India. Made in our Vasai factory. Get a free quote.",
@@ -20,133 +20,10 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
- ],
  "h1": "Open Air Gym Equipment Manufacturer in India",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
- "sections": [
-  {
-   "component": "OpenAirGymEquipment",
-   "props": {
-    "h1Text": "Open Air Gym Equipment Manufacturer in India",
-    "h2Text": "Outdoor Gym Equipment"
-   }
-  },
-  {
-   "component": "OutdoorGymEquipmentManufacturer",
-   "props": {
-    "h2Text": [
-     "Outdoor Gym Equipment manufacturer and supplier in India",
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "text-light-gray"
-      }
-     }
-    ],
-    "items": [
-     {
-      "pText": "We are the leading Open Air Gym Equipment manufacturer and supplier in India with over 15+ years of experience. We excel in offering specially structured and designed equipment for the gym. The open air gym equipment allows all to do the work outs in the open spaces."
-     },
-     {
-      "pText": "We have got all range of equipment to choose from. All of them are available in different shapes and sizes and comes at an affordable rate. Just list out your requirements and we will send your deliveries on time."
-     }
-    ]
-   }
-  },
-  {
-   "component": "HowWouldYouLike",
-   "props": {
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality",
-    "items": [
-     {
-      "aHref": "/corecraft.html",
-      "imgAlt": "FunPlay CoreCraft product catalogue booklet open on a table",
-      "imgSrc": "/images/CoreCraft-cat1.jpg",
-      "spanText": "CoreCraft",
-      "pText": "Strength Redefined"
-     },
-     {
-      "aHref": "/funplay-originals.html",
-      "imgAlt": "FunPlay Originals product catalogue booklet open on a teal background",
-      "imgSrc": "/images/Funplay-Originals-cat1.jpg",
-      "spanText": "Funplay Originals",
-      "pText": "Unique Play Experiences"
-     },
-     {
-      "aHref": "/nexlev-series.html",
-      "imgAlt": "FunPlay NexLev product catalogue booklets on a brown background",
-      "imgSrc": "/images/Nexlev-Series-cat1.jpg",
-      "spanText": "Nexlev Series",
-      "pText": "Advanced Play Solutions"
-     }
-    ]
-   }
-  },
-  {
-   "component": "TopFactorsWhichMake",
-   "props": {
-    "h2Text": "Top factors which make us the best Open Air Gym Equipment manufacturer and supplier in India",
-    "items": [
-     {
-      "pText": "All our open gym equipment are suitable for people of all the age group. These help proactively in developing the strong muscles and thus assist in improving the coordination of the body. Our 100% dedication towards the work and constant exposure to the latest technologies has let us gained a good reputation in the market."
-     },
-     {
-      "pText": "Let’s take a look at some of the major reasons why you can trust and choose us as the best Open Air Gym Equipment manufacturer and supplier in India are as follows"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ContactUs",
-   "props": {
-    "items": [
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-1-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Happy and satisfied customers",
-      "pText": "We have served with many customers till now and they are completely happy with our products. You can check the reviews provided by them and you will come to know better about our services."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-2-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "After-sales services",
-      "pText": "We offer the after-sales services to each and every customer. We always try to maintain a healthy relationship with all of them and are available to assist in whatever way we can."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-3-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Top in Google search results",
-      "pText": "This is the world of Google and we always prefer to take the best advice before hiring any services or products. So, you just need to type ‘best Open Air Gym Equipment manufacturer and supplier in India’ and our name will be listed in the first three search results."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-4-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Happy and satisfied customers",
-      "pText": "We have served with many customers till now and they are completely happy with our products. You can check the reviews provided by them and you will come to know better about our services."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-5-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "After-sales services",
-      "pText": "We offer the after-sales services to each and every customer. We always try to maintain a healthy relationship with all of them and are available to assist in whatever way we can."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-6-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Top in Google search results",
-      "pText": "This is the world of Google and we always prefer to take the best advice before hiring any services or products. So, you just need to type ‘best Open Air Gym Equipment manufacturer and supplier in India’ and our name will be listed in the first three search results."
-     }
-    ],
-    "h2Text": "Contact Us",
-    "pText": "If you are planning to hire the most reliable Open Air Gym Equipment manufacturer and supplier in India, then give us a call on +91 902 830 2266. You can also send the order details on sales@funplaysystems.com. In case of any other concerns, you can directly come to our office. We also provide discounts and offers on bulk orders."
-   }
-  }
- ],
  "schema": {
   "breadcrumb": [
    [
@@ -154,13 +31,562 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
     "Open Air Gym Equipment Manufacturer in India",
     "https://funplaysystems.com/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
    ]
-  ]
- }
+  ],
+  "faq": [
+   [
+    "What is an open air gym?",
+    "It is a group of fitness machines fixed outdoors, in a park, society garden or campus. Anyone can use them without a membership. The machines work on the user's own body weight, so they need no electricity and no loose weights."
+   ],
+   [
+    "Who can use open air gym equipment?",
+    "Adults and older teenagers, at their own pace. Low-impact machines such as walkers, tai chi wheels and twisters are popular with older people. See our guide to outdoor gym equipment for senior citizens."
+   ],
+   [
+    "How many machines should I start with?",
+    "Four stations are enough for a small corner. Most parks and societies do well with six to eight: two cardio, two strength, two for mobility and one or two for the upper body."
+   ],
+   [
+    "Can the gym be next to a children's playground?",
+    "Yes, if the two areas are separate but close enough for parents to watch. Children need playground equipment made for their age and should not climb on the machines."
+   ],
+   [
+    "How are the machines looked after?",
+    "Check bearings, handles and pivots every month. After the first year of free service you can take a yearly maintenance contract. Read about warranty and maintenance contracts."
+   ]
+  ],
+  "itemList": [
+   [
+    "Fun Walker Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-double.html"
+   ],
+   [
+    "Fun Cycle",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-cycle.html"
+   ],
+   [
+    "Fun Rower",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-rower.html"
+   ],
+   [
+    "Leg Press Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-double.html"
+   ],
+   [
+    "Chest and Shoulder Press",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+   ],
+   [
+    "Tai Chi",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi.html"
+   ],
+   [
+    "Twister Three Way",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/twister-three-way.html"
+   ],
+   [
+    "8 Station Multi Gym",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+   ]
+  ],
+  "service": {
+   "name": "Open Air Gym Equipment Manufacturer in India",
+   "serviceType": "Open air gym equipment supply and installation",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "FunPlay Systems supplies open-air gym equipment to schools, societies and parks in India. Made in our Vasai factory. Get a free quote."
+  }
+ },
+ "css": [
+  "/css/city-landing.css",
+  "/css/home.css",
+  "/css/inner.css"
+ ],
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Open Air Gym Equipment"
+     }
+    ],
+    "title": "Open Air Gym Equipment Manufacturer in India",
+    "tagline": "Fitness for everyone, in the open",
+    "points": [
+     "No electricity, no loose weights and no membership",
+     "Cardio, strength and mobility machines from our own factory",
+     "Delivered and installed across India"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay open air gym under palm trees at Dighe Garden, Thane"
+    },
+    "formTitle": "Plan Your Open Air Gym",
+    "source": "open-air-gym"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "ProductGrid",
+   "props": {
+    "title": "Popular open air gym machines",
+    "lead": "A mix of cardio, strength and mobility machines suits most sites.",
+    "items": [
+     {
+      "name": "Fun Walker Double",
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Cardio"
+       },
+       {
+        "label": "Works on",
+        "value": "Whole body"
+       }
+      ]
+     },
+     {
+      "name": "Fun Cycle",
+      "href": "/corecraft/fun-fitness-equipment/fun-cycle.html",
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Cardio"
+       },
+       {
+        "label": "Works on",
+        "value": "Legs"
+       }
+      ]
+     },
+     {
+      "name": "Fun Rower",
+      "href": "/corecraft/fun-fitness-equipment/fun-rower.html",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Cardio"
+       },
+       {
+        "label": "Works on",
+        "value": "Whole body"
+       }
+      ]
+     },
+     {
+      "name": "Leg Press Double",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Strength"
+       },
+       {
+        "label": "Works on",
+        "value": "Legs"
+       }
+      ]
+     },
+     {
+      "name": "Chest and Shoulder Press",
+      "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest and Shoulder Press outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Strength"
+       },
+       {
+        "label": "Works on",
+        "value": "Upper body"
+       }
+      ]
+     },
+     {
+      "name": "Tai Chi",
+      "href": "/corecraft/fun-fitness-equipment/tai-chi.html",
+      "photo": {
+       "src": "/images/Tai-chi-product-catalogue.jpg",
+       "alt": "Tai Chi outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Mobility"
+       },
+       {
+        "label": "Works on",
+        "value": "Shoulders"
+       }
+      ]
+     },
+     {
+      "name": "Twister Three Way",
+      "href": "/corecraft/fun-fitness-equipment/twister-three-way.html",
+      "photo": {
+       "src": "/images/twister-three-way-product-catalogue.jpg",
+       "alt": "Twister Three Way outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Mobility"
+       },
+       {
+        "label": "Works on",
+        "value": "Waist"
+       }
+      ]
+     },
+     {
+      "name": "8 Station Multi Gym",
+      "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym machine"
+      },
+      "specs": [
+       {
+        "label": "Type",
+        "value": "Multi gym"
+       },
+       {
+        "label": "Works on",
+        "value": "Whole body"
+       }
+      ]
+     }
+    ],
+    "more": {
+     "label": "See every outdoor gym machine",
+     "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+    }
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "What is an open air gym?",
+    "paragraphs": [
+     "An open air gym is a set of fitness machines fixed outdoors, where people already walk and meet. It is free to use at any time of day, and beginners and regular users can share the same machines.",
+     [
+      "FunPlay makes this equipment at our own factory in Vasai, near Mumbai. We have been making play and fitness equipment since 2002. All our machines are in the ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "/corecraft/fun-fitness-equipment.html"
+       },
+       "c": [
+        "Fun Fitness range"
+       ]
+      },
+      "."
+     ]
+    ],
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym made by FunPlay Systems"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Three ready sets to start from",
+    "lead": "Use one of these as a starting point. We adjust it to your space and the people who will use it.",
+    "groups": [
+     {
+      "title": "Small corner: 4 stations",
+      "text": "For a society garden or a terrace with limited space.",
+      "photo": {
+       "src": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+       "alt": "Leg press cum standing twister"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       }
+      ]
+     },
+     {
+      "title": "Park or society: 8 stations",
+      "text": "A balanced circuit for people of different ages.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double air walker"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Fun Cycle",
+        "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press.html"
+       }
+      ]
+     },
+     {
+      "title": "School, college or office campus",
+      "text": "More strength work for younger users.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym"
+      },
+      "links": [
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Cross Fit",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "Planning the space",
+      "paragraphs": [
+       "Group similar machines so that people can follow a circuit, and leave a walking route between them. Allow the full safe area of each machine, not just the size of its frame.",
+       [
+        "Trees or a shade structure make the gym comfortable in summer, and lights help early walkers. A simple sign at each station should show how to use it and the minimum age. Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/how-to-plan-an-outdoor-gym-in-a-park.html"
+         },
+         "c": [
+          "planning an outdoor gym in a park"
+         ]
+        },
+        " covers each step."
+       ]
+      ],
+      "photo": {
+       "src": "/images/outdoor-gym-equipment-manufacturers-in-city.jpg",
+       "alt": "Person warming up beside outdoor gym machines on a lawn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "What is an open air gym?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "It is a group of fitness machines fixed outdoors, in a park, society garden or campus. Anyone can use them without a membership. The machines work on the user's own body weight, so they need no electricity and no loose weights."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Who can use open air gym equipment?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Adults and older teenagers, at their own pace. Low-impact machines such as walkers, tai chi wheels and twisters are popular with older people. See our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         "."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "How many machines should I start with?",
+      "a": "Four stations are enough for a small corner. Most parks and societies do well with six to eight: two cardio, two strength, two for mobility and one or two for the upper body."
+     },
+     {
+      "q": "Can the gym be next to a children's playground?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Yes, if the two areas are separate but close enough for parents to watch. Children need ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/outdoor-play-equipment.html"
+          },
+          "c": [
+           "playground equipment"
+          ]
+         },
+         " made for their age and should not climb on the machines."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "How are the machines looked after?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Check bearings, handles and pivots every month. After the first year of free service you can take a yearly maintenance contract. Read about ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-warranty-and-amc.html"
+          },
+          "c": [
+           "warranty and maintenance contracts"
+          ]
+         },
+         "."
+        ]
+       }
+      ]
+     }
+    ],
+    "heading": "Questions about open air gyms",
+    "id": "faq"
+   }
+  }
+ ]
 }

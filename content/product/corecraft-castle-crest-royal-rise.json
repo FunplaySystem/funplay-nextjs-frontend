@@ -58,576 +58,325 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Castle Crest",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "label": "Royal Rise"
+     }
+    ],
     "h1Text": [
      "Royal Rise ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Castle Multi Play Station"
       ]
      }
     ],
-    "pText": "CASMPFS05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Crazy Pink & Sky Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d7233a 50%,\n                    #80bad7 50%\n                  );\n                ",
-       "images": [
-        "/images/castle-crest-royal-rise-pink.jpg",
-        "/images/castle-crest-royal-rise-pink1.jpg",
-        "/images/castle-crest-royal-rise-pink2.jpg",
-        "/images/castle-crest-royal-rise-pink3.jpg"
-       ],
-       "alts": [
-        "Royal Rise castle playground in crazy pink and sky blue with multiple towers and tube slides",
-        "Royal Rise castle multi play station in pink and blue with climbing net, swings and spiral slides",
-        "Front view of Royal Rise castle playground with three turrets, two tube slides and rope bridge",
-        "Top view of Royal Rise castle playground showing central tower with radiating slides and bridges"
-       ]
-      }
-     ],
-     "name": "Royal Rise"
-    },
-    "items": [
+    "introText": "Royal Rise is the largest station in our Castle Crest series. In Crazy Pink and Sky Blue, it has a central tower with three turrets, tube and spiral slides running outward, rope bridges, a climbing net and swings.",
+    "name": "Royal Rise",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Royal Rise castle playground in crazy pink and sky blue with multiple towers and tube slides\", \"Royal Rise castle multi play station in pink and blue with climbing net, swings and spiral slides\", \"Front view of Royal Rise castle playground with three turrets, two tube slides and rope bridge\", \"Top view of Royal Rise castle playground showing central tower with radiating slides and bridges\"]",
-      "divDataImgs": "[\"/images/castle-crest-royal-rise-pink.jpg\", \"/images/castle-crest-royal-rise-pink1.jpg\", \"/images/castle-crest-royal-rise-pink2.jpg\", \"/images/castle-crest-royal-rise-pink3.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d7233a 50%, #80bad7 50% )"
-      },
-      "divText": "",
-      "spanText": "Crazy Pink & Sky Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Crazy Pink & Sky Blue",
+      "swatch": "linear-gradient( to right, #d7233a 50%, #80bad7 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/castle-crest.html"
-        },
-        "c": [
-         "Castle Crest"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Royal Rise"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Royal Rise is the largest station in our Castle Crest series. In Crazy Pink and Sky Blue, it has a central tower with three turrets, tube and spiral slides running outward, rope bridges, a climbing net and swings. From above, the slides and bridges radiate from the middle like spokes, so children spread out instead of queuing at one ladder. It is meant for ages 3 to 12, and play covers climbing, sliding, swinging and hanging. The product area is 42'6\" x 40'5\" and the safe play area is 48'6\" x 46'5\", so plan for a large park, resort or township play zone. Capacity is listed as 15 children. The 3-year warranty covers galvanised pipes, roto-moulded parts, composite laminates and play rope. We can prepare a layout drawing showing paths and seating around it."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/castle-crest/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Swinging"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hanging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Royal Rise castle playground",
-    "imgSrc": "/images/Royal-Rise.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1295.4 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1231.9 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "A structure this size is normally grouted into a prepared base. It combines galvanised pipe towers, roto-moulded slides and panels, composite laminates and play rope nets. Mark the 48'6\" x 46'5\" safe area on the ground before work starts, lay rubber flooring across it, and plan regular checks of nets, bridges and swing chains.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/castle-crest-royal-rise-pink.jpg",
+        "alt": "Royal Rise castle playground in crazy pink and sky blue with multiple towers and tube slides",
+        "zoom": 144.21,
+        "x": 22.71,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/castle-crest-royal-rise-pink1.jpg",
+        "alt": "Royal Rise castle multi play station in pink and blue with climbing net, swings and spiral slides",
+        "zoom": 127.16,
+        "x": 12.19,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
+        "src": "/images/castle-crest-royal-rise-pink2.jpg",
+        "alt": "Front view of Royal Rise castle playground with three turrets, two tube slides and rope bridge",
+        "zoom": 103.19,
+        "x": 1.27,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
+        "src": "/images/castle-crest-royal-rise-pink3.jpg",
+        "alt": "Top view of Royal Rise castle playground showing central tower with radiating slides and bridges",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "42'6\" x 40'5\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "48'6\" x 46'5\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "48'6\" x 46'5\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "CASMPFS05"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Royal Rise",
+    "leadText": [
+     "Capacity is listed as 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/castle-crest.html"
+      },
+      "c": [
+       "Castle Crest castle play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Room to spread out",
+      "pText": "From above, the slides and bridges radiate from the middle like spokes, so children spread out instead of queuing at one ladder."
+     },
+     {
+      "h3Text": "Four kinds of play",
+      "pText": "It is meant for ages 3 to 12, and play covers climbing, sliding, swinging and hanging."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     },
+     {
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Royal Rise",
+    "area": [
+     42.5,
+     40.4167
+    ],
+    "safe": [
+     48.5,
+     46.4167
+    ],
+    "areaLabel": "42'6\" x 40'5\"",
+    "safeLabel": "48'6\" x 46'5\"",
+    "leadText": "The product area is 42'6\" x 40'5\" and the safe play area is 48'6\" x 46'5\", so plan for a large park, resort or township play zone. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "42'6\" x 40'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "48'6\" x 46'5\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1295.4 x 1231.9 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, swinging, hanging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Crazy Pink & Sky Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "CASMPFS05"
+     },
+     {
+      "label": "Range",
+      "value": "Castle Crest"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Royal-Rise.jpg",
+     "imgAlt": "Top-view line drawing of Royal Rise castle playground"
+    },
+    "careText": "A structure this size is normally grouted into a prepared base. It combines galvanised pipe towers, roto-moulded slides and panels, composite laminates and play rope nets. Mark the 48'6\" x 46'5\" safe area on the ground before work starts, lay rubber flooring across it, and plan regular checks of nets, bridges and swing chains.",
+    "warrantyText": "The 3-year warranty covers galvanised pipes, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/castle-crest.html"
+      },
+      "c": [
+       "Castle Crest"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Crown Court 3",
+      "text": "Crown Court 3 is the smallest piece in our Castle Crest series, a single castle tower in Knight Blue and Baby Blue with a pointed spire canopy and one straight slide.",
+      "imgSrc": "/images/Crown-Court-product-catalogue.jpg",
+      "imgAlt": "Crown Court castle play station in knight blue with spire canopy and slide",
+      "href": "/corecraft/castle-crest/crown-court-3.html"
+     },
+     {
+      "name": "Crown Court 7",
+      "text": "Crown Court 7 takes the castle theme up a level for older children.",
+      "imgSrc": "/images/Crown-Court-7-product-catalogue.jpg",
+      "imgAlt": "Crown Court 7 castle play station with spiral slide, swing and climbing wall",
+      "href": "/corecraft/castle-crest/crown-court-7.html"
+     },
+     {
+      "name": "Fortress Fun",
+      "text": "Fortress Fun is a twin-tower castle with a tube slide and a climbing wall.",
+      "imgSrc": "/images/fortress-fun-product-catalogue.jpg",
+      "imgAlt": "Fortress Fun castle playground with tube slide, twin towers and climbing wall",
+      "href": "/corecraft/castle-crest/fortress-fun.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Royal Rise",
+    "leadText": [
+     "Give children more to do around Royal Rise with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/castle-crest/royal-rise.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Royal Rise",
+    "sku": "CASMPFS05",
+    "leadText": "We can prepare a layout drawing showing paths and seating around it."
    }
   }
  ],
@@ -650,7 +399,7 @@
     "https://funplaysystems.com/corecraft/castle-crest.html"
    ],
    [
-    "Royal Rise Castle Multi Play Station",
+    "Royal Rise",
     "https://funplaysystems.com/corecraft/castle-crest/royal-rise.html"
    ]
   ],
@@ -701,5 +450,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-assam.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Assam | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Assam. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Assam",
  "data": {
@@ -29,178 +29,488 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Assam"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Assam",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For tea estates, townships and parks in Assam",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Assam",
+    "source": "outdoor-gym-equipment-assam"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Assam"
+    "title": "Open gym sets for Assam",
+    "lead": "Three sets for three kinds of site. Each can be changed before you approve the layout.",
+    "groups": [
+     {
+      "title": "Township set",
+      "text": "A full gym for families, staff and visitors.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       }
+      ]
+     },
+     {
+      "title": "Public garden set",
+      "text": "Shared machines that keep the queue short.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       }
+      ]
+     },
+     {
+      "title": "University campus set",
+      "text": "Strength and cardio for a large group.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Assam",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Parks, river-front walkways, tea estate colonies and housing societies in Assam all make good sites for an outdoor gym, and FunPlay supplies the machines for them. Every station uses the person's own body weight, so it suits walkers, students and senior citizens alike. We build our Fun Fitness range at our factory in Vasai, Maharashtra, and send it to Assam by road. Our own installation team or a dealer in the region fixes the stations, on a grouted or self-standing base to suit the ground."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Buyers differ from one part of the state to another. In Guwahati and Dispur they are mostly housing societies, schools and city parks. Upper Assam adds tea estates and the oil towns around Digboi and Duliajan, where company townships run their own parks and clubs. In the Barak valley, schools and colleges in Silchar often have open grounds where a row of stations can sit beside a walking track. Jorhat, Tezpur and Dibrugarh have colleges and municipal parks that follow the same pattern on a smaller scale."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Rain, floods and choosing the site",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Assam gets heavy rain through the monsoon, and parts of the Brahmaputra valley flood most years. Pick the highest corner of your ground for the gym, raise the base a little and give it a slope so water runs off. Our galvanised frames handle the humidity well, and roto-moulded seats and grips do not rust."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For a society or estate colony, a good first set is the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
-           },
-           "c": [
-            "Tai Chi Double"
-           ]
-          },
-          " for older residents, the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
-           },
-           "c": [
-            "Chest Press Double"
-           ]
-          },
-          " and a Fun Rower. Each station stands on its own base, so you can add more later. Guwahati buyers can also see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-guwahati.html"
-           },
-           "c": [
-            "outdoor gym page for Guwahati"
-           ]
-          },
-          ", and for children there is our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
-           },
-           "c": [
-            "playground equipment in Assam"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Assam",
+    "paragraphs": [
+     "Parks, river-front walkways, tea estate colonies and housing societies in Assam all make good sites for an outdoor gym, and FunPlay supplies the machines for them. Every station uses the person's own body weight, so it suits walkers, students and senior citizens alike. We build our Fun Fitness range at our factory in Vasai, Maharashtra, and send it to Assam by road. Our own installation team or a dealer in the region fixes the stations, on a grouted or self-standing base to suit the ground.",
+     "Buyers differ from one part of the state to another. In Guwahati and Dispur they are mostly housing societies, schools and city parks. Upper Assam adds tea estates and the oil towns around Digboi and Duliajan, where company townships run their own parks and clubs. In the Barak valley, schools and colleges in Silchar often have open grounds where a row of stations can sit beside a walking track. Jorhat, Tezpur and Dibrugarh have colleges and municipal parks that follow the same pattern on a smaller scale."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Assam",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Assam",
-       "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you supply outdoor gym equipment to tea estates in Assam?",
-       "a": "Yes. Estate managers can send us the size of the ground in the staff colony and the number of people likely to use it. We suggest a set of machines and send a layout drawing before you place an order."
-      },
-      {
-       "q": "Will the machines rust in Assam's humid weather?",
-       "a": "The frames are galvanised pipe and the seats and grips are roto-moulded plastic, both chosen to resist rust. Frames carry a 3-year warranty and bearings carry 1 year when the equipment is maintained as per our instructions."
-      },
-      {
-       "q": "How do I get a quote for a park in Assam?",
-       "a": "Call our sales team on +91 902 830 2266 or email sales@funplaysystems.com with photos of the site, its rough size and the town. We reply with suggested machines and a layout."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/cross-fit-product-catalogue.jpg",
+     "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Rain, floods and choosing the site",
+      "paragraphs": [
+       "Assam gets heavy rain through the monsoon, and parts of the Brahmaputra valley flood most years. Pick the highest corner of your ground for the gym, raise the base a little and give it a slope so water runs off. Our galvanised frames handle the humidity well, and roto-moulded seats and grips do not rust.",
+       [
+        "For a society or estate colony, a good first set is the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+         },
+         "c": [
+          "Tai Chi Double"
+         ]
+        },
+        " for older residents, the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+         },
+         "c": [
+          "Chest Press Double"
+         ]
+        },
+        " and a Fun Rower. Each station stands on its own base, so you can add more later. For children, there is our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+         },
+         "c": [
+          "playground equipment in Assam"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for river-front walkways",
+      "paragraphs": [
+       [
+        "Walkways along the river draw people of every age in the evening. Space the machines along the path so that a family can stop together without blocking it. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+         },
+         "c": [
+          "Fun Walker Double"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+         },
+         "c": [
+          "Twister Three Way"
+         ]
+        },
+        " take more than one user at a time. Choose ground above the usual flood line."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor gyms for company townships and colleges",
+      "paragraphs": [
+       [
+        "Townships and colleges have younger users who want harder work. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+         },
+         "c": [
+          "6 Station Multi Gym"
+         ]
+        },
+        " gives a group one meeting point, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "parallel bars"
+         ]
+        },
+        " add strength training with nothing to grease. Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/how-to-plan-an-outdoor-gym-in-a-park.html"
+         },
+         "c": [
+          "planning an outdoor gym"
+         ]
+        },
+        " explains how to separate the gentle machines from the strength area."
+       ]
+      ],
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Assam Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     },
+     {
+      "title": "Fun Rower",
+      "text": "A seated rowing motion for the arms, back and legs.",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+     },
+     {
+      "title": "Leg Press Cum Pendulum",
+      "text": "Two exercises on one base, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg Press Cum Pendulum outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers2",
+   "component": "CitySteps",
    "props": {
-    "spanText": "Assam",
-    "h2Text": "Outdoor gym equipment suppliers near Assam"
+    "title": "Outdoor gym delivery and installation in Assam",
+    "lead": [
+     "The factory, the layout and the installation are all handled for you. The ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site ends with a safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
+      ]
+     },
+     {
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and sent to your site in Assam by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Do you supply outdoor gym equipment to tea estates in Assam?",
+      "a": "Yes. Estate managers can send us the size of the ground in the staff colony and the number of people likely to use it. We suggest a set of machines and send a layout drawing before you place an order."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Assam?",
+      "a": "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+     },
+     {
+      "q": "Will the machines rust in Assam's humid weather?",
+      "a": "The frames are galvanised pipe and the seats and grips are roto-moulded plastic, both chosen to resist rust. Frames carry a 3-year warranty and bearings carry 1 year when the equipment is maintained as per our instructions."
+     },
+     {
+      "q": "How do I get a quote for a park in Assam?",
+      "a": "Call our sales team on +91 902 830 2266 or email sales@funplaysystems.com with photos of the site, its rough size and the town. We reply with suggested machines and a layout."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Assam?",
+      "a": "Yes. We send the order from our Vasai factory by road and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Assam take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment in and around Assam",
+    "lead": "See the local page for another place we supply.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Shillong",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-shillong.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Arunachal Pradesh",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-arunachal-pradesh.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Agartala",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-agartala.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Mizoram",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-mizoram.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+     }
+    ]
    }
   }
  ],
@@ -211,15 +521,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Assam",
+    "Assam",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-assam.html"
    ]
   ],
@@ -237,12 +543,40 @@
     "Yes. Estate managers can send us the size of the ground in the staff colony and the number of people likely to use it. We suggest a set of machines and send a layout drawing before you place an order."
    ],
    [
+    "What is the price of outdoor gym equipment in Assam?",
+    "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+   ],
+   [
     "Will the machines rust in Assam's humid weather?",
     "The frames are galvanised pipe and the seats and grips are roto-moulded plastic, both chosen to resist rust. Frames carry a 3-year warranty and bearings carry 1 year when the equipment is maintained as per our instructions."
    ],
    [
     "How do I get a quote for a park in Assam?",
     "Call our sales team on +91 902 830 2266 or email sales@funplaysystems.com with photos of the site, its rough size and the town. We reply with suggested machines and a layout."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Assam?",
+    "Yes. We send the order from our Vasai factory by road and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Assam take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

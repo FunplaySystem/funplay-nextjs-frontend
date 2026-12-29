@@ -52,305 +52,268 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Mother Child Swing"
-    ],
-    "pText": "FPSW07",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "background-color: #99bebf;",
-       "images": [
-        "/images/MOTHER-CHILD-SWING-Product-Image.jpg"
-       ],
-       "alts": [
-        "Mother Child Swing A-frame swing with yellow parent and toddler seat"
-       ]
-      }
-     ],
-     "name": "Mother Child Swing"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Mother Child Swing A-frame swing with yellow parent and toddler seat\"]",
-      "divDataImgs": "[\"/images/MOTHER-CHILD-SWING-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#99bebf"
-      },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/swing.html"
-        },
-        "c": [
-         "Swing"
-        ]
-       }
-      ]
+      "label": "Swing",
+      "href": "/corecraft/individual-equipment/swing.html"
      },
      {
-      "liText": [
-       "Mother Child Swing"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Mother Child Swing lets a parent and a toddler swing together. A Horizon Teal A-frame holds a yellow seat for the adult and a toddler seat facing it, so the two ride face to face. It is meant for the 2 to 4 years Key User Group, with capacity for two. The frame is 5'5\" x 7'6\" and needs a safe play area of 7'5\" x 12'9\". This is a thoughtful addition for a society garden or public park where parents bring very young children. Swinging face to face keeps the child close and calm. The galvanised frame carries a 3-year warranty, and bearings carry 1 year. Ask us how it fits next to your other play pieces."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications4",
-   "props": {
-    "pText": "The frame is galvanised pipe on a splayed A-frame base. It can be fixed self-standing or grouted in. Keep the swing path clear and surfaced with rubber flooring. An adult rider adds load, so check the toddler seat, chains and bearings regularly.",
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2+"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2 - 4 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "label": "Mother Child Swing"
      }
     ],
-    "items2": [
+    "h1Text": "Mother Child Swing",
+    "introText": "The Mother Child Swing lets a parent and a toddler swing together.",
+    "name": "Mother Child Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
+      "name": "Horizon Teal",
+      "swatch": "#99bebf",
+      "views": [
        {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
+        "src": "/images/MOTHER-CHILD-SWING-Product-Image.jpg",
+        "alt": "Mother Child Swing A-frame swing with yellow parent and toddler seat",
+        "zoom": 196.25,
+        "x": 47.0,
+        "bg": "rgb(255 255 255)"
        }
-      ],
-      "pText": "Diameter 5'5\" x 7'6\""
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "2 to 4 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 7'5\" x 12'9\""
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "7'5\" x 12'9\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW07"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Mother Child Swing",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Face to face",
+      "pText": "A Horizon Teal A-frame holds a yellow seat for the adult and a toddler seat facing it, so the two ride face to face."
+     },
+     {
+      "h3Text": "For ages 2 to 4",
+      "pText": "It is meant for the 2 to 4 years Key User Group, with capacity for two."
+     },
+     {
+      "h3Text": "Close and calm",
+      "pText": "Swinging face to face keeps the child close and calm."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "This is a thoughtful addition for a society garden or public park where parents bring very young children."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Mother Child Swing",
+    "area": [
+     7.5,
+     5.4167
+    ],
+    "safe": [
+     12.75,
+     7.4167
+    ],
+    "areaLabel": "5'5\" x 7'6\"",
+    "safeLabel": "7'5\" x 12'9\"",
+    "leadText": "The frame is 5'5\" x 7'6\" and needs a safe play area of 7'5\" x 12'9\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "2 to 4 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "2 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "5'5\" x 7'6\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "7'5\" x 12'9\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW07"
+     },
+     {
+      "label": "Range",
+      "value": "Swing"
+     }
+    ],
+    "careText": "The frame is galvanised pipe on a splayed A-frame base. It can be fixed self-standing or grouted in. Keep the swing path clear and surfaced with rubber flooring. An adult rider adds load, so check the toddler seat, chains and bearings regularly.",
+    "warrantyText": "The galvanised frame carries a 3-year warranty, and bearings carry 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "our swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     },
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Mother Child Swing",
+    "leadText": [
+     "Give children more to do around the Mother Child Swing with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Cage Spinner",
+      "text": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around.",
+      "imgSrc": "/images/cage-spinner-product-catalogue.jpg",
+      "imgAlt": "Cage spinner with orange seat inside a steel basket",
+      "href": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
+     },
+     {
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     },
+     {
+      "name": "Shrimp Slide",
+      "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+      "imgAlt": "Red shrimp slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Mother Child Swing",
+    "sku": "FPSW07",
+    "leadText": "Ask us how it fits next to your other play pieces."
    }
   }
  ],
@@ -401,7 +364,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 7'5\" x 12'9\""
+     "7'5\" x 12'9\""
     ],
     [
      "Colour options",
@@ -409,5 +372,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

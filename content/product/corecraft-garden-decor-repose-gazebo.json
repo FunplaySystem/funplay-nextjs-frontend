@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Repose Gazebo"
   ],
   "line": "corecraft",
@@ -52,119 +52,227 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Repose Gazebo"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Repose Gazebo"
+     }
     ],
-    "pText": "FPGD002",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/repose-gazebo-1-product-image.jpg"
-       ],
-       "alts": [
-        "Repose Gazebo wooden garden gazebo with pyramid roof and railing"
-       ]
-      }
-     ],
-     "name": "Repose Gazebo"
-    },
-    "items": [
+    "h1Text": "Repose Gazebo",
+    "introText": "A square wooden deck, railings on all sides and a pyramid roof make up the Repose Gazebo.",
+    "name": "Repose Gazebo",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Repose Gazebo wooden garden gazebo with pyramid roof and railing\"]",
-      "divDataImgs": "[\"/images/repose-gazebo-1-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/repose-gazebo-1-product-image.jpg",
+        "alt": "Repose Gazebo wooden garden gazebo with pyramid roof and railing",
+        "zoom": 196.25,
+        "x": 48.64,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD002"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Repose Gazebo",
+    "leadText": [
+     "Repose Gazebo is part of our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor range"
+      ]
+     },
+     " and is listed in Sand Beige."
+    ],
+    "items": [
+     {
+      "h3Text": "Wooden roof",
+      "pText": "The roof is wood, with coloured triangles in blue, green and yellow set into its upper part, and the front view shows an open entry between the railings."
+     },
+     {
+      "h3Text": "Shaded sitting",
+      "pText": "It gives a resort, school garden or society lawn a shaded sitting area that parents can use while their children play nearby."
+     },
+     {
+      "h3Text": "Easy in a corner",
+      "pText": "Compared with our eight-sided Comfy Gazebo, the square plan is easier to fit into a corner or along a straight boundary wall."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD002"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "The Repose Gazebo sits on its own raised deck, so the base under it must be level and drain well. We grout or fix it according to the ground and how exposed the site is to wind. Check deck boards and railing joints for loose screws, keep the floor clear of leaves and recoat the wood as part of regular upkeep.",
+    "warrantyText": "Ask for size, seating and warranty terms with your quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Stand Out Bench",
+      "text": "The Stand Out Bench gets its name from an unusual frame.",
+      "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+      "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+      "href": "/corecraft/garden-decor/stand-out-bench.html"
+     },
+     {
+      "name": "Atypical Bin",
+      "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+      "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
+      "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+      "href": "/corecraft/garden-decor/atypical-bin.html"
+     },
+     {
+      "name": "Bastion Bench",
+      "text": "The Bastion Bench is a park bench with wooden slats on a black steel frame.",
+      "imgSrc": "/images/bastion-bench-product-catalogue.jpg",
+      "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+      "href": "/corecraft/garden-decor/bastion-bench.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Repose Gazebo",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "6 Station Multi Gym",
+      "text": "The 6 Station Multi Gym is a hexagonal frame with six exercise stations around it, finished in orange and grey.",
+      "imgSrc": "/images/6-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "6 station multi gym outdoor fitness frame with orange seats and handles",
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Leg Press Cum Standing Twister",
+      "text": "On the Leg Press Cum Standing Twister, one user sits and pushes the footplates of the leg press while another stands on the twister and turns the hips from side to side.",
+      "imgSrc": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+      "imgAlt": "Leg press cum standing twister outdoor gym combo with orange seat and wheel",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Repose Gazebo"
-      ]
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "A square wooden deck, railings on all sides and a pyramid roof make up the Repose Gazebo. The roof is wood, with coloured triangles in blue, green and yellow set into its upper part, and the front view shows an open entry between the railings. It gives a resort, school garden or society lawn a shaded sitting area that parents can use while their children play nearby. Compared with our eight-sided Comfy Gazebo, the square plan is easier to fit into a corner or along a straight boundary wall. Repose Gazebo is part of our CoreCraft garden decor range and is listed in Sand Beige. Ask for size, seating and warranty terms with your quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The Repose Gazebo sits on its own raised deck, so the base under it must be level and drain well. We grout or fix it according to the ground and how exposed the site is to wind. Check deck boards and railing joints for loose screws, keep the floor clear of leaves and recoat the wood as part of regular upkeep."
-     }
-    ]
+    "path": "/corecraft/garden-decor/repose-gazebo.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Repose Gazebo",
+    "sku": "FPGD002",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -183,8 +291,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Repose Gazebo",
@@ -211,5 +319,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

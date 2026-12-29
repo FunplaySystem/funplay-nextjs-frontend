@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-kurnool.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Kurnool | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Kurnool. Made in our Vasai factory. Get a free quote.",
@@ -23,256 +23,481 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Kurnool",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Kurnool"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Kurnool",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Kurnool by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Kurnool"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Kurnool"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Kurnool stands on the Tungabhadra at the gateway to Rayalaseema, and it is hot and dry for most of the year. Schools, colonies and municipal parks here need playground equipment that copes with strong sun and dust rather than constant rain. FunPlay Systems manufactures outdoor play equipment at Vasai, Maharashtra, about 670 km from Kurnool, and delivers it by road."
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "A common question from Kurnool schools is how to serve both small children and older students without buying two playgrounds. We answer that on the layout drawing, which shows the equipment we suggest and the safe play area around each piece. Once you approve the layout and the quote, we build, dispatch and install through our team or a dealer in south India."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "One ground, two age groups",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Most school playgrounds in Kurnool serve children from about 3 to 12 years old. Split the space into two clear areas with a walkway between them. The younger side needs low slides, spring riders and a toddler swing. The older side can take climbers, a taller slide and a larger structure from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/robo-romp.html"
-           },
-           "c": [
-            "Robo Romp"
-           ]
-          },
-          " or ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/clown-capade.html"
-           },
-           "c": [
-            "Clown Capade"
-           ]
-          },
-          " ranges."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "In the summer months, plant or build shade on the younger side first, since small children play closer to the ground and surfaces heat up quickly. Rubber flooring stays cooler and safer underfoot than concrete or hard-packed earth, and it does not need watering like a lawn."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Kurnool",
+    "paragraphs": [
+     "Kurnool stands on the Tungabhadra at the gateway to Rayalaseema, and it is hot and dry for most of the year. Schools, colonies and municipal parks here need playground equipment that copes with strong sun and dust rather than constant rain. FunPlay Systems manufactures outdoor play equipment at Vasai, Maharashtra, about 670 km from Kurnool, and delivers it by road.",
+     "A common question from Kurnool schools is how to serve both small children and older students without buying two playgrounds. We answer that on the layout drawing, which shows the equipment we suggest and the safe play area around each piece. Once you approve the layout and the quote, we build, dispatch and install through our team or a dealer in south India."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Kurnool",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 670 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Kurnool",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-kurnool.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can one playground serve nursery and primary students in Kurnool?",
-       "a": "Yes, if you split the ground into a younger zone and an older zone with a walkway between them. We mark both on the layout drawing."
-      },
-      {
-       "q": "How is the equipment delivered to Kurnool?",
-       "a": "It is manufactured at our Vasai factory and sent by road. Our installation team or a dealer in south India then installs it, grouted or self-standing."
-      },
-      {
-       "q": "Which surface is best in hot, dry weather?",
-       "a": "Rubber flooring. It absorbs impact, stays cooler than concrete and does not turn to dust in the dry season the way bare earth does."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Kurnool Contact Immediately"
+    "topics": [
+     {
+      "title": "One ground, two age groups",
+      "paragraphs": [
+       [
+        "Most school playgrounds in Kurnool serve children from about 3 to 12 years old. Split the space into two clear areas with a walkway between them. The younger side needs low slides, spring riders and a toddler swing. The older side can take climbers, a taller slide and a larger structure from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/robo-romp.html"
+         },
+         "c": [
+          "Robo Romp"
+         ]
+        },
+        " or ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/clown-capade.html"
+         },
+         "c": [
+          "Clown Capade"
+         ]
+        },
+        " ranges."
+       ],
+       "In the summer months, plant or build shade on the younger side first, since small children play closer to the ground and surfaces heat up quickly. Rubber flooring stays cooler and safer underfoot than concrete or hard-packed earth, and it does not need watering like a lawn."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Swings, slides and climbers for Kurnool",
+      "paragraphs": [
+       [
+        "The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft.html"
+         },
+         "c": [
+          "CoreCraft range"
+         ]
+        },
+        " holds most of what a playground needs: ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides in three heights, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". Each product page lists the size of the piece and the safe play area it needs, which helps when you plan the plot."
+       ],
+       "For a site in Kurnool, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Kurnool",
+      "paragraphs": [
+       [
+        "A school ground is used by many children at once, in short breaks. Equipment with several ways up and down keeps the queue moving. For play schools and nursery classes, choose low pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ", spring riders and toddler swings. Primary classes can use taller slides, rope climbers and monkey bars."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+       "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+      }
+     },
+     {
+      "title": "Children's park equipment for Kurnool",
+      "paragraphs": [
+       [
+        "In a housing society, the play area is often close to parking, paths or a clubhouse. The layout drawing shows the clear ground each piece needs, so nothing swings into a walkway. Adults who come along can use ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " placed a little away from the children."
+       ],
+       [
+        "Developers in Kurnool can share the site plan early, so the play area is drawn before services are laid. See our page for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        ". If the land is public, our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " covers users, upkeep and what a tender should say."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html",
-    "aText": "Karnataka & Andhra Pradesh",
-    "spanText": "Kurnool",
-    "h2Text": "Playground equipment suppliers near Kurnool",
+    "title": "Playground equipment delivery and installation in Kurnool",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 670 km away in a straight line, and goes to Kurnool by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can one playground serve nursery and primary students in Kurnool?",
+      "a": "Yes, if you split the ground into a younger zone and an older zone with a walkway between them. We mark both on the layout drawing."
+     },
+     {
+      "q": "How is the equipment delivered to Kurnool?",
+      "a": "It is manufactured at our Vasai factory and sent by road. Our installation team or a dealer in south India then installs it, grouted or self-standing."
+     },
+     {
+      "q": "Which surface is best in hot, dry weather?",
+      "a": "Rubber flooring. It absorbs impact, stays cooler than concrete and does not turn to dust in the dry season the way bare earth does."
+     },
+     {
+      "q": "What is the price of playground equipment in Kurnool?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nandyal.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Nandyal"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Kurnool?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Kurnool, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Kurnool take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raichur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Raichur"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-adoni.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Adoni"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tadipatri.html"
-        },
-        "c": [
-         "Playground equipment in Tadipatri"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-guntakal.html"
-        },
-        "c": [
-         "Playground equipment in Guntakal"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Kurnool",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
-        },
-        "c": [
-         "See all cities we serve in Karnataka & Andhra Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Nandyal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nandyal.html"
+     },
+     {
+      "label": "Playground equipment in Raichur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raichur.html"
+     },
+     {
+      "label": "Playground equipment in Adoni",
+      "href": "/outdoor-playground-equipment-manufacturer-in-adoni.html"
+     },
+     {
+      "label": "Playground equipment in Tadipatri",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tadipatri.html"
+     },
+     {
+      "label": "Playground equipment in Guntakal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-guntakal.html"
+     },
+     {
+      "label": "All cities in Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
      }
     ]
    }
@@ -285,15 +510,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Karnataka & Andhra Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Kurnool",
+    "Kurnool",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-kurnool.html"
    ]
   ],
@@ -318,6 +539,34 @@
    [
     "Which surface is best in hot, dry weather?",
     "Rubber flooring. It absorbs impact, stays cooler than concrete and does not turn to dust in the dry season the way bare earth does."
+   ],
+   [
+    "What is the price of playground equipment in Kurnool?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Kurnool?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Kurnool, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Kurnool take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/climber.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Climbers & Climbing Frames | FunPlay",
   "description": "22 playground climbers by FunPlay: rope nets, monkey bars, rock walls, domes and balance trails for schools and parks. Get a quote.",
@@ -26,513 +26,414 @@
  },
  "sections": [
   {
-   "component": "PlaygroundClimbersAndClimbing",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Adventure climb"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "Climbers"
      }
     ],
-    "h1Text": "Playground Climbers and Climbing Frames"
+    "h1Text": "Playground Climbers and Climbing Frames",
+    "introText": "Rope nets, domes, rock walls, monkey bars and balance trails. Place one on its own as a challenge for older children, or set a few in a row and children get a climbing course.",
+    "models": [
+     "/corecraft/individual-equipment/climber/orbit-climber.html",
+     "/corecraft/individual-equipment/climber/Igloo-climber.html",
+     "/corecraft/individual-equipment/climber/straight-net.html",
+     "/corecraft/individual-equipment/climber/net-rock-climber.html",
+     "/corecraft/individual-equipment/climber/wall-rock-climber.html",
+     "/corecraft/individual-equipment/climber/abstract-climber.html",
+     "/corecraft/individual-equipment/climber/leo-climber.html",
+     "/corecraft/individual-equipment/climber/tornado-climber.html",
+     "/corecraft/individual-equipment/climber/monkey-climber.html",
+     "/corecraft/individual-equipment/climber/crest-climber.html",
+     "/corecraft/individual-equipment/climber/loop-climber.html",
+     "/corecraft/individual-equipment/climber/mushroom-climber.html",
+     "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+     "/corecraft/individual-equipment/climber/droopy-climber.html",
+     "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+     "/corecraft/individual-equipment/climber/balancing-beam.html",
+     "/corecraft/individual-equipment/climber/balancing-bridge.html",
+     "/corecraft/individual-equipment/climber/disc-challenger.html",
+     "/corecraft/individual-equipment/climber/hopping-pod.html",
+     "/corecraft/individual-equipment/climber/jumping-jacks.html",
+     "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+     "/corecraft/individual-equipment/climber/trampoline.html"
+    ],
+    "countText": "22 climbers",
+    "photo": {
+     "src": "/images/Climber-product-page.jpg",
+     "alt": "Two children on a rope net climber and slide at a playground",
+     "ratio": 1.4
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
+    "h2Text": "All 22 climbers",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "id": "nets",
+      "h3Text": "Nets, domes and walls",
+      "items": [
+       {
+        "text": "Shaped like a dome and strung like a spider web, the Orbit Climber gives a group of children a rope frame they can climb from any side.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+        "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+        "href": "/corecraft/individual-equipment/climber/orbit-climber.html"
+       },
+       {
+        "text": "Igloo Climber is a round frame of curved grey steel arches with a rope net stretched across the top and down the sides.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/igloo-climber-product-catalogue.jpg",
+        "imgAlt": "Igloo Climber dome rope net climber with hanging seats",
+        "href": "/corecraft/individual-equipment/climber/Igloo-climber.html"
+       },
+       {
+        "text": "The Straight Net is a vertical rope net held in an upright frame, finished in New Black and Horizon Teal.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/st-net-product-catalogue.jpg",
+        "imgAlt": "Straight Net vertical rope net climbing frame",
+        "href": "/corecraft/individual-equipment/climber/straight-net.html"
+       },
+       {
+        "text": "Two ways up, one compact frame. The Net Rock Climber is an A-frame with a green rock wall on one face and a rope net on the other.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/net-rock-climber-product-catalogue.jpg",
+        "imgAlt": "Net Rock Climber A-frame with green climbing wall and rope net",
+        "href": "/corecraft/individual-equipment/climber/net-rock-climber.html"
+       },
+       {
+        "text": "The Wall Rock Climber is a green freestanding climbing wall dotted with multi-colour holds.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/wall-rock-climber-product-catalogue.jpg",
+        "imgAlt": "Wall Rock Climber green climbing wall with multi-colour holds",
+        "href": "/corecraft/individual-equipment/climber/wall-rock-climber.html"
+       },
+       {
+        "text": "Six moulded panels in orange, green, red, navy, yellow and sky blue make up the Abstract Climber, set in two rows between grey steel posts.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/abstract-cliimver-product-catalogue.jpg",
+        "imgAlt": "Abstract climber freestanding climbing wall with multi-colour panels",
+        "href": "/corecraft/individual-equipment/climber/abstract-climber.html"
+       },
+       {
+        "text": "Leo Climber is a long yellow caterpillar of steel hoops with a rope net stretched over its back, rising into tall humps and dipping low between them.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/leo-climber-product-catalogue.jpg",
+        "imgAlt": "Leo Climber yellow caterpillar-shaped rope net climbing tunnel",
+        "href": "/corecraft/individual-equipment/climber/leo-climber.html"
+       },
+       {
+        "text": "The Tornado Climber is a long rope net course that children work through from start to finish.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/tornado-twist-product-catalogue.jpg",
+        "imgAlt": "Tornado Twist long rope net climbing course with slide",
+        "href": "/corecraft/individual-equipment/climber/tornado-climber.html"
+       }
+      ]
+     },
+     {
+      "id": "bars",
+      "h3Text": "Monkey bars and rings",
+      "items": [
+       {
+        "text": "Monkey bars are a familiar sight on school grounds, and the Monkey Climber is our straight version.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/monkey-climber-product-catalogue.jpg",
+        "imgAlt": "Monkey Climber with yellow overhead rungs and side ladders",
+        "href": "/corecraft/individual-equipment/climber/monkey-climber.html"
+       },
+       {
+        "text": "The Crest Climber is an overhead ladder with an upright ladder at each end, finished in Play Red and Play Yellow.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/loop-climber-product-catalogue.jpg",
+        "imgAlt": "Loop Climber overhead ladder in red with bird figure",
+        "href": "/corecraft/individual-equipment/climber/crest-climber.html"
+       },
+       {
+        "text": "The Loop Climber is an overhead monkey bar frame with a row of yellow rings hung along the top and a ladder at each end.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/loop-climber2-product-catalogue.jpg",
+        "imgAlt": "Loop Climber overhead ladder in blue with yellow rings",
+        "href": "/corecraft/individual-equipment/climber/loop-climber.html"
+       },
+       {
+        "text": "The Mushroom Climber is an arched overhead ladder in Play Red and Play Yellow, with a small bird figure as a decorative touch.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/mushroom-climber-product-catalogue.jpg",
+        "imgAlt": "Mushroom Climber arched overhead ladder in red and yellow",
+        "href": "/corecraft/individual-equipment/climber/mushroom-climber.html"
+       },
+       {
+        "text": "The S Bridge Climber bends its overhead ladder into an S curve, so children must change direction halfway across.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/s-bridge-ladder-product-catalogue.jpg",
+        "imgAlt": "S Bridge ladder climber with red S-shaped overhead ladder",
+        "href": "/corecraft/individual-equipment/climber/s-bridge-climber.html"
+       },
+       {
+        "text": "A red bird perched on the top bar gives the Droopy Climber its character.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/droopy-climber-product-catalogue.jpg",
+        "imgAlt": "Droopy Climber teal overhead ladder with bird figure",
+        "href": "/corecraft/individual-equipment/climber/droopy-climber.html"
+       },
+       {
+        "text": "Hanging rings, a rope net and a set of spinning wheels all share one A-frame on the Wheel Thrill Climber.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/wheel-thril-climber-product-catalogue.jpg",
+        "imgAlt": "Wheel Thrill Climber A-frame with rope net, rings and spinning wheels",
+        "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
+       }
+      ]
+     },
+     {
+      "id": "balance",
+      "h3Text": "Balance, jump and crawl",
+      "items": [
+       {
+        "text": "Three low beams make up this set, each a rounded rail on short legs, in teal, yellow and red.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/balancing-beam-product-catalogue.jpg",
+        "imgAlt": "Set of three low balancing beams in teal, yellow and red",
+        "href": "/corecraft/individual-equipment/climber/balancing-beam.html"
+       },
+       {
+        "text": "Balancing Bridge is a long, low crossing of round stepping pads in blue and orange, hung between steel end frames.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/balancing-bridge-product-catalogue.jpg",
+        "imgAlt": "Balancing bridge with colourful stepping pads on a steel frame",
+        "href": "/corecraft/individual-equipment/climber/balancing-bridge.html"
+       },
+       {
+        "text": "Five coloured discs hang on chains from a steel frame, just above the ground, and the Disc Challenger asks children to cross from one to the next without stepping down.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/disc-challenger-product-catalogue.jpg",
+        "imgAlt": "Disc Challenger hanging disc stepping frame",
+        "href": "/corecraft/individual-equipment/climber/disc-challenger.html"
+       },
+       {
+        "text": "Hopping Pod is a line of five round pods on single posts, stepping up and down in height along the row, in green, mustard, navy, yellow and red.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/hopping-pod-product-catalogue.jpg",
+        "imgAlt": "Hopping Pod set of colourful stepping pods on posts",
+        "href": "/corecraft/individual-equipment/climber/hopping-pod.html"
+       },
+       {
+        "text": "Jumping Jacks is a cluster of round bounce pads, each mounted on a coil spring above a square base plate.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/jumping-jacks-product-catalogue.jpg",
+        "imgAlt": "Jumping Jacks set of spring bounce pads in assorted colours",
+        "href": "/corecraft/individual-equipment/climber/jumping-jacks.html"
+       },
+       {
+        "text": "Crawling through a tube and popping out at the far end is one of the first games small children invent, and the Crawling Tunnel is built around it.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/crawling-tunnel-product-catalogue.jpg",
+        "imgAlt": "Crawling tunnel play unit in orange and blue",
+        "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html"
+       },
+       {
+        "text": "Our Trampoline is a round bouncing mat set flush into the ground, with a wide dark teal surround.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/trampoline-product-catalogue.jpg",
+        "imgAlt": "In-ground round trampoline",
+        "href": "/corecraft/individual-equipment/climber/trampoline.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/individual-equipment/climber/orbit-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/Igloo-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/straight-net.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/net-rock-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/wall-rock-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/abstract-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/leo-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/tornado-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/monkey-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/crest-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/loop-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/mushroom-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/droopy-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/balancing-beam.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/balancing-bridge.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/disc-challenger.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/hopping-pod.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/jumping-jacks.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/trampoline.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
     "items": [
      {
-      "items": [
-       {
-        "imgAlt": "Abstract climber freestanding climbing wall with multi-colour panels",
-        "imgSrc": "/images/abstract-cliimver-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/abstract-climber.html",
-        "aText": " View Product ",
-        "spanText": "Abstract Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "4.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Net Rock Climber A-frame with green climbing wall and rope net",
-        "imgSrc": "/images/net-rock-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/net-rock-climber.html",
-        "aText": " View Product ",
-        "spanText": "Net Rock Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "2.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #7c8ca0 50%, #7c8ca0 50% )"
-        }
-       },
-       {
-        "imgAlt": "Igloo Climber dome rope net climber with hanging seats",
-        "imgSrc": "/images/igloo-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/Igloo-climber.html",
-        "aText": " View Product ",
-        "spanText": "Igloo Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "15.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #7c8ca0 0% 33.33%, #3b6d64 33.33% 66.66%, #e1e300 66.66% 100% )"
-        }
-       }
-      ]
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
      },
      {
-      "items": [
-       {
-        "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
-        "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/orbit-climber.html",
-        "aText": " View Product ",
-        "spanText": "Orbit Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "9.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )"
-        }
-       },
-       {
-        "imgAlt": "Droopy Climber teal overhead ladder with bird figure",
-        "imgSrc": "/images/droopy-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/droopy-climber.html",
-        "aText": " View Product ",
-        "spanText": "Droopy Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "3.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #99bebf 50%, #99bebf 50% )"
-        }
-       },
-       {
-        "imgAlt": "Loop Climber overhead ladder in red with bird figure",
-        "imgSrc": "/images/loop-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/crest-climber.html",
-        "aText": " View Product ",
-        "spanText": "Crest Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "4.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )"
-        }
-       }
-      ]
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
      },
      {
-      "items": [
-       {
-        "imgAlt": "Mushroom Climber arched overhead ladder in red and yellow",
-        "imgSrc": "/images/mushroom-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/mushroom-climber.html",
-        "aText": " View Product ",
-        "spanText": "Mushroom Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )"
-        }
-       },
-       {
-        "imgAlt": "Monkey Climber with yellow overhead rungs and side ladders",
-        "imgSrc": "/images/monkey-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/monkey-climber.html",
-        "aText": " View Product ",
-        "spanText": "Monkey Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "3.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #000000 50%, #fce300 50% )"
-        }
-       },
-       {
-        "imgAlt": "Wheel Thrill Climber A-frame with rope net, rings and spinning wheels",
-        "imgSrc": "/images/wheel-thril-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
-        "aText": " View Product ",
-        "spanText": "Wheel Thrill Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "4.8M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "S Bridge ladder climber with red S-shaped overhead ladder",
-        "imgSrc": "/images/s-bridge-ladder-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/s-bridge-climber.html",
-        "aText": " View Product ",
-        "spanText": "S Bridge Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "8.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )"
-        }
-       },
-       {
-        "imgAlt": "Straight Net vertical rope net climbing frame",
-        "imgSrc": "/images/st-net-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/straight-net.html",
-        "aText": " View Product ",
-        "spanText": "Straight Net",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "0.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #99bebf 50%, #313238 50% )"
-        }
-       },
-       {
-        "imgAlt": "Wall Rock Climber green climbing wall with multi-colour holds",
-        "imgSrc": "/images/wall-rock-climber-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/wall-rock-climber.html",
-        "aText": " View Product ",
-        "spanText": "Wall Rock Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "0.32M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "In-ground round trampoline",
-        "imgSrc": "/images/trampoline-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/trampoline.html",
-        "aText": " View Product ",
-        "spanText": "Trampoline",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "2.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #99bebf 50%, #134d5b 50% )"
-        }
-       },
-       {
-        "imgAlt": "Crawling tunnel play unit in orange and blue",
-        "imgSrc": "/images/crawling-tunnel-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/crawling-tunnel.html",
-        "aText": " View Product ",
-        "spanText": "Crawling Tunnel",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "3.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #ff6400 50%, #79c7ee 50% )"
-        }
-       },
-       {
-        "imgAlt": "Balancing bridge with colourful stepping pads on a steel frame",
-        "imgSrc": "/images/balancing-bridge-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/balancing-bridge.html",
-        "aText": " View Product ",
-        "spanText": "Balancing Bridge",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "6.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #ff6400 50%, #182f58 50% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Set of three low balancing beams in teal, yellow and red",
-        "imgSrc": "/images/balancing-beam-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/balancing-beam.html",
-        "aText": " View Product ",
-        "spanText": "Balancing Beam",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "3.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #7c8ca0 0% 33.33%, #bb1e10 33.33% 66.66%, #e1e300 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Disc Challenger hanging disc stepping frame",
-        "imgSrc": "/images/disc-challenger-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/disc-challenger.html",
-        "aText": " View Product ",
-        "spanText": "Disc Challanger",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.8M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Hopping Pod set of colourful stepping pods on posts",
-        "imgSrc": "/images/hopping-pod-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/hopping-pod.html",
-        "aText": " View Product ",
-        "spanText": "Hopping pod",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "0.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Jumping Jacks set of spring bounce pads in assorted colours",
-        "imgSrc": "/images/jumping-jacks-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/jumping-jacks.html",
-        "aText": " View Product ",
-        "spanText": "Jumping Jacks",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "3.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Loop Climber overhead ladder in blue with yellow rings",
-        "imgSrc": "/images/loop-climber2-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/loop-climber.html",
-        "aText": " View Product ",
-        "spanText": "Loop climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "4.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #fce300 50%, #7c8ca0 50% )"
-        }
-       },
-       {
-        "imgAlt": "Tornado Twist long rope net climbing course with slide",
-        "imgSrc": "/images/tornado-twist-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/climber/tornado-climber.html",
-        "aText": " View Product ",
-        "spanText": "Tornado Climber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "94.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #134d5b 50%, #99bebf 50% )"
-        }
-       }
-      ]
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
      }
     ],
-    "aText": " View Product ",
-    "spanText": "Leo Climber",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "94.3M",
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
-      ]
+      "h3Text": "Merry-Go-Rounds",
+      "text": "Platforms with seats or rails, and single spinners.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "h3Text": "3 ft Slides",
+      "text": "Low slides for toddlers and pre-schools.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+     },
+     {
+      "h3Text": "5 ft Slides",
+      "text": "Open, spiral and tunnel slides for ages 3 to 8.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
      }
-    ],
-    "spanText4": "21 USERS",
-    "items2": [
-     {},
-     {}
     ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a climber",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -562,12 +463,64 @@
   "pageType": "CollectionPage",
   "itemList": [
    [
+    "Orbit Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/orbit-climber.html"
+   ],
+   [
     "Igloo Climber",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/Igloo-climber.html"
    ],
    [
+    "Straight Net Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/straight-net.html"
+   ],
+   [
+    "Net Rock Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/net-rock-climber.html"
+   ],
+   [
+    "Wall Rock Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/wall-rock-climber.html"
+   ],
+   [
     "Abstract Climber",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/abstract-climber.html"
+   ],
+   [
+    "Leo Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/leo-climber.html"
+   ],
+   [
+    "Tornado Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/tornado-climber.html"
+   ],
+   [
+    "Monkey Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/monkey-climber.html"
+   ],
+   [
+    "Crest Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/crest-climber.html"
+   ],
+   [
+    "Loop Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/loop-climber.html"
+   ],
+   [
+    "Mushroom Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/mushroom-climber.html"
+   ],
+   [
+    "S Bridge Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/s-bridge-climber.html"
+   ],
+   [
+    "Droopy Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/droopy-climber.html"
+   ],
+   [
+    "Wheel Thrill Climber",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
    ],
    [
     "Balancing Beam",
@@ -578,20 +531,8 @@
     "https://funplaysystems.com/corecraft/individual-equipment/climber/balancing-bridge.html"
    ],
    [
-    "Crawling Tunnel",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/crawling-tunnel.html"
-   ],
-   [
-    "Crest Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/crest-climber.html"
-   ],
-   [
-    "Disc Challanger Playground Climber",
+    "Disc Challenger Playground Climber",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/disc-challenger.html"
-   ],
-   [
-    "Droopy Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/droopy-climber.html"
    ],
    [
     "Hopping Pod Playground Climber",
@@ -602,53 +543,18 @@
     "https://funplaysystems.com/corecraft/individual-equipment/climber/jumping-jacks.html"
    ],
    [
-    "Leo Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/leo-climber.html"
-   ],
-   [
-    "Loop Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/loop-climber.html"
-   ],
-   [
-    "Monkey Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/monkey-climber.html"
-   ],
-   [
-    "Mushroom Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/mushroom-climber.html"
-   ],
-   [
-    "Net Rock Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/net-rock-climber.html"
-   ],
-   [
-    "Orbit Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/orbit-climber.html"
-   ],
-   [
-    "S Bridge Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/s-bridge-climber.html"
-   ],
-   [
-    "Straight Net Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/straight-net.html"
-   ],
-   [
-    "Tornado Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/tornado-climber.html"
+    "Crawling Tunnel",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber/crawling-tunnel.html"
    ],
    [
     "Trampoline",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/trampoline.html"
-   ],
-   [
-    "Wall Rock Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/wall-rock-climber.html"
-   ],
-   [
-    "Wheel Thrill Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

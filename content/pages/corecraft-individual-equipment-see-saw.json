@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/see-saw.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground See Saws | FunPlay Systems",
   "description": "Playground see saws by FunPlay: two-seat, four-seat, horse and standing models on steel frames. Made in India. Get a quote.",
@@ -26,165 +26,196 @@
  },
  "sections": [
   {
-   "component": "PlaygroundSeeSaws",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Balanced play"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "See Saws"
      }
     ],
-    "h1Text": "Playground See Saws"
+    "h1Text": "Playground See Saws",
+    "introText": "Two-seat and four-seat see saws on steel frames, with horse and rainbow designs for younger children and a standing model they ride on their feet.",
+    "models": [
+     "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/double-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/horse-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+    ],
+    "countText": "6 see saws",
+    "photo": {
+     "src": "/images/See-Saw-product-page.jpg",
+     "alt": "Two children on a brown see saw at a school playground",
+     "ratio": 1.4
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 6 see saws",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Deluxe junior see saw with two blue seats",
+        "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
         "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html",
-        "aText": " View Product ",
-        "spanText": "Deluxe Junior See Saw",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS",
-        "divStyle": {
-         "backgroundColor": "#253661"
-        }
+        "imgAlt": "Deluxe junior see saw with two blue seats",
+        "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
        },
        {
-        "imgAlt": "Deluxe multi see saw with four blue seats",
+        "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
         "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html",
-        "aText": " View Product ",
-        "spanText": "Deluxe Multi See Saw",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "2.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "backgroundColor": "#253661"
-        }
+        "imgAlt": "Deluxe multi see saw with four blue seats",
+        "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
        },
        {
-        "imgAlt": "Double see saw with four blue seats in a cross layout",
+        "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
         "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/see-saw/double-see-saw.html",
-        "aText": " View Product ",
-        "spanText": "Double See Saw",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "5.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "backgroundColor": "#253661"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
-        "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html",
-        "aText": " View Product ",
-        "spanText": "Rainbow See Saw",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "0.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS",
-        "divStyle": {
-         "backgroundColor": "#253661"
-        }
+        "imgAlt": "Double see saw with four blue seats in a cross layout",
+        "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
        },
        {
-        "imgAlt": "Horse see saw with two blue horse-shaped seats",
+        "text": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children.",
         "imgSrc": "/images/horse-see-saw-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/see-saw/horse-see-saw.html",
-        "aText": " View Product ",
-        "spanText": "Horse See Saw",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #253661 50%, #cf571b 50% )"
-        }
+        "imgAlt": "Horse see saw with two blue horse-shaped seats",
+        "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
        },
        {
-        "imgAlt": "Standing see saw with steel hoops and blue footrests",
+        "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+        "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+        "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+        "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+       },
+       {
+        "text": "On the Standing See Saw, children ride on their feet.",
         "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/see-saw/standing-see-saw.html",
-        "aText": " View Product ",
-        "spanText": "Standing See Saw",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "2 USERS",
-        "divStyle": {
-         "backgroundColor": "#253661"
-        }
+        "imgAlt": "Standing see saw with steel hoops and blue footrests",
+        "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
        }
       ]
      }
-    ],
-    "items2": [
-     {},
-     {}
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
+     {
+      "h3Text": "3 ft Slides",
+      "text": "Low slides for toddlers and pre-schools.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+     },
+     {
+      "h3Text": "5 ft Slides",
+      "text": "Open, spiral and tunnel slides for ages 3 to 8.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+     },
+     {
+      "h3Text": "7 ft Slides",
+      "text": "Tall open and tunnel slides for ages 5 to 12.",
+      "imgSrc": "/images/Spiral-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow spiral tunnel slide on a steel tower with ladder",
+      "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+     },
+     {
+      "h3Text": "Spring Riders",
+      "text": "Animals and vehicles on springs, for small children.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/see-saw.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a see saw",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -238,5 +269,10 @@
     "https://funplaysystems.com/corecraft/individual-equipment/see-saw/standing-see-saw.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

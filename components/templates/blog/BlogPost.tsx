@@ -2,9 +2,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { articles } from "@/content/blog/articles";
 import Img from "@/components/ui/Img";
+import PersonSocial from "@/components/ui/PersonSocial";
 import { blogMdx } from "@/components/blog/mdx";
 import { Crumbs, EnquiryBand, LinkCards, PostGrid, TopicPill } from "@/components/blog/parts";
-import { BLOG_PATH, fmtDate, getAuthor, getHub, relatedPosts, allPosts, type PostProps } from "@/lib/blog";
+import { BLOG_PATH, fmtDate, getAuthor, getHub, relatedPosts, allPosts, type Author, type PostProps } from "@/lib/blog";
+import { SITE } from "@/lib/site";
 
 /**
  * A blog post. Its JSON (content/blog/blog-<slug>.json) holds these props; the article body is
@@ -35,15 +37,9 @@ export default function BlogPost(p: PostProps) {
           <h1 className="fpb-title">{p.title}</h1>
           <p className="fpb-standfirst">{p.summaryText}</p>
           <div className="fpb-meta">
-            <span className="fpb-avatar" aria-hidden="true">
-              {author.name
-                .split(" ")
-                .map((w) => w[0])
-                .join("")
-                .slice(0, 2)}
-            </span>
+            <Avatar author={author} />
             <span>
-              <span className="fpb-meta-name">{author.name}</span>
+              <a className="fpb-meta-name" href="#author">{author.name}</a>
               <span className="fpb-meta-role">{author.role ? `${author.role}, FunPlay Systems` : "FunPlay Systems"}</span>
             </span>
             <span className="fpb-meta-dates">
@@ -121,19 +117,17 @@ export default function BlogPost(p: PostProps) {
               </section>
             ) : null}
 
-            <footer className="fpb-author">
-              <span className="fpb-avatar" aria-hidden="true">
-                {author.name
-                  .split(" ")
-                  .map((w) => w[0])
-                  .join("")
-                  .slice(0, 2)}
-              </span>
-              <p>
-                <strong>{author.name}</strong>
-                {author.role ? `, ${author.role}` : ""}. {author.bio}
-              </p>
-            </footer>
+            <section className="fpb-author" id="author" aria-labelledby="author-name">
+              <Avatar author={author} alt={`${author.name}${author.role ? `, ${author.role}` : ""} of ${SITE.name}`} />
+              <div>
+                <p className="fpb-author-label">About the author</p>
+                <h2 id="author-name">{author.name}</h2>
+                <p className="fpb-author-role">{author.role ? `${author.role}, FunPlay Systems` : "FunPlay Systems"}</p>
+                {author.bio ? <p>{author.bio}</p> : null}
+                <PersonSocial name={author.name} links={author.links} />
+                {author.url ? <a href={author.url}>More about FunPlay Systems</a> : null}
+              </div>
+            </section>
           </article>
 
           <aside className="fpb-side" aria-label="In this guide">
@@ -179,6 +173,20 @@ export default function BlogPost(p: PostProps) {
         </section>
       ) : null}
     </>
+  );
+}
+
+/** Photo of the author, or the initials when there is no photo. */
+function Avatar({ author, alt = "" }: { author: Author; alt?: string }) {
+  if (author.photo) return <Img className="fpb-avatar" src={author.photo} alt={alt} loading={alt ? "lazy" : "eager"} sizes={alt ? "132px" : "52px"} />;
+  return (
+    <span className="fpb-avatar" aria-hidden="true">
+      {author.name
+        .split(" ")
+        .map((w) => w[0])
+        .join("")
+        .slice(0, 2)}
+    </span>
   );
 }
 

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-ballia.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Ballia | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Ballia. Made in our Vasai factory. Get a free quote.",
@@ -23,266 +23,436 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Ballia",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Ballia"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Ballia",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Ballia by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+     "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Ballia"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Ballia"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Ballia is the easternmost district town of Uttar Pradesh, where the Ganga and the Ghaghara meet near the Bihar border. Most playground enquiries from towns of this size come from private schools, coaching campuses and a few residential colonies. FunPlay Systems makes outdoor playground equipment at our factory in Vasai, about 1,530 km from Ballia, and sends it by road for installation by our team or a dealer."
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "A school in Ballia rarely sets out to build a full playground in one go. More often the management has a budget for this year and wants to add more pieces later. That approach works well if the first layout is planned for the finished ground. We draw the full plan with every safe play area marked, then you pick which pieces to buy first. Later additions slot into spaces already kept free, so nothing has to be moved."
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Planning a school playground in phases",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Start with pieces that many children can use at once. A pair of swings, a see-saw and a slide cover the basics for a primary section. In the second phase, add a climber or a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/merry-go-round.html"
-           },
-           "c": [
-            "merry-go-round"
-           ]
-          },
-          " for older children."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Keep the rubber flooring plan in the first phase too, even if you lay it in parts. Mark future post positions on the layout so nobody plants trees or builds a stage there. Ballia gets very hot before the monsoon, so put the first pieces where they will have shade after lunch. See our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-           },
-           "c": [
-            "Delhi and Uttar Pradesh page"
-           ]
-          },
-          " or our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-ballia.html"
-           },
-           "c": [
-            "outdoor gym equipment in Ballia"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Ballia",
+    "paragraphs": [
+     "Ballia is the easternmost district town of Uttar Pradesh, where the Ganga and the Ghaghara meet near the Bihar border. Most playground enquiries from towns of this size come from private schools, coaching campuses and a few residential colonies. FunPlay Systems makes outdoor playground equipment at our factory in Vasai, about 1,530 km from Ballia, and sends it by road for installation by our team or a dealer.",
+     "A school in Ballia rarely sets out to build a full playground in one go. More often the management has a budget for this year and wants to add more pieces later. That approach works well if the first layout is planned for the finished ground. We draw the full plan with every safe play area marked, then you pick which pieces to buy first. Later additions slot into spaces already kept free, so nothing has to be moved."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Ballia",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,530 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Ballia",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-ballia.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can we buy playground equipment in stages?",
-       "a": "Yes. We prepare a full layout first and mark the safe play area for every piece. You buy the first set now and add the rest later without moving anything already installed."
-      },
-      {
-       "q": "Which pieces should a small school buy first?",
-       "a": "Swings, a see-saw and a slide suit most primary sections because several children can use them together. Share the age groups and number of students, and we will suggest a first list."
-      },
-      {
-       "q": "Is the warranty the same for later additions?",
-       "a": "Yes. Each piece carries 3 years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and 1 year on springs, bearings and spare parts, counted from its own installation."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+     "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Ballia Contact Immediately"
+    "topics": [
+     {
+      "title": "Planning a school playground in phases",
+      "paragraphs": [
+       [
+        "Start with pieces that many children can use at once. A pair of swings, a see-saw and a slide cover the basics for a primary section. In the second phase, add a climber or a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-round"
+         ]
+        },
+        " for older children."
+       ],
+       [
+        "Keep the rubber flooring plan in the first phase too, even if you lay it in parts. Mark future post positions on the layout so nobody plants trees or builds a stage there. Ballia gets very hot before the monsoon, so put the first pieces where they will have shade after lunch. See our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+         },
+         "c": [
+          "Delhi and Uttar Pradesh page"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+       "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Ballia",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "For a site in Ballia, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+       "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Ballia",
+      "paragraphs": [
+       [
+        "A park in a residential area has to work for toddlers, older children and the adults who bring them. We plan children's park equipment around a central play station, with swings to one side and benches in view of both. Paths stay outside the safe play area of each piece. If there is room for adults to exercise too, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures and simple moving parts are the practical choice. For a new project, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "playground equipment for builders and developers"
+         ]
+        },
+        " is best fixed at the drawing stage, before roads and drains are laid. For municipal land, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " starts with who will use it and how it will be maintained."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-bihar.html",
-    "aText": "Bihar",
-    "spanText": "Ballia",
-    "h2Text": "Playground equipment suppliers near Ballia",
+    "title": "Playground equipment delivery and installation in Ballia",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,530 km away in a straight line, and goes to Ballia by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can we buy playground equipment in stages?",
+      "a": "Yes. We prepare a full layout first and mark the safe play area for every piece. You buy the first set now and add the rest later without moving anything already installed."
+     },
+     {
+      "q": "Which pieces should a small school buy first?",
+      "a": "Swings, a see-saw and a slide suit most primary sections because several children can use them together. Share the age groups and number of students, and we will suggest a first list."
+     },
+     {
+      "q": "Is the warranty the same for later additions?",
+      "a": "Yes. Each piece carries 3 years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and 1 year on springs, bearings and spare parts, counted from its own installation."
+     },
+     {
+      "q": "How much does playground equipment cost in Ballia?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-munger.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Munger"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Ballia?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Ballia, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Ballia take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-begusarai.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Begusarai"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jamalpur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Jamalpur"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-saharsa.html"
-        },
-        "c": [
-         "Playground equipment in Saharsa"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhagalpur.html"
-        },
-        "c": [
-         "Playground equipment in Bhagalpur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Ballia",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
-        },
-        "c": [
-         "See all cities we serve in Bihar"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Munger",
+      "href": "/outdoor-playground-equipment-manufacturer-in-munger.html"
+     },
+     {
+      "label": "Playground equipment in Begusarai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-begusarai.html"
+     },
+     {
+      "label": "Playground equipment in Jamalpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jamalpur.html"
+     },
+     {
+      "label": "Playground equipment in Saharsa",
+      "href": "/outdoor-playground-equipment-manufacturer-in-saharsa.html"
+     },
+     {
+      "label": "Playground equipment in Bhagalpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhagalpur.html"
+     },
+     {
+      "label": "All cities in Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
      }
     ]
    }
@@ -295,15 +465,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Bihar",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-bihar.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Ballia",
+    "Ballia",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-ballia.html"
    ]
   ],
@@ -328,6 +494,42 @@
    [
     "Is the warranty the same for later additions?",
     "Yes. Each piece carries 3 years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and 1 year on springs, bearings and spare parts, counted from its own installation."
+   ],
+   [
+    "How much does playground equipment cost in Ballia?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Ballia?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Ballia, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Ballia take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

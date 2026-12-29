@@ -54,617 +54,311 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Wall Play",
+      "href": "/funplay-originals/wall-play.html"
+     },
+     {
+      "label": "Geo Board"
+     }
+    ],
     "h1Text": [
      "Geo Board ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Play Panel"
       ]
      }
     ],
-    "pText": "FOWP04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #4c332b 50%,\n                    #e9dcc7 50%\n                  );\n                ",
-       "images": [
-        "/images/Geoboard-1.jpg",
-        "/images/Geoboard-2.jpg"
-       ],
-       "alts": [
-        "Geo Board brown peg-board play panel with string for shape drawing",
-        "Front view of Geo Board geo peg board activity wall"
-       ]
-      }
-     ],
-     "name": "Geo Board"
-    },
-    "items": [
+    "introText": "Geo Board is a long play panel in Sand Beige set with pegs, where children stretch string between the pegs to make shapes.",
+    "name": "Geo Board",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Geo Board brown peg-board play panel with string for shape drawing\", \"Front view of Geo Board geo peg board activity wall\"]",
-      "divDataImgs": "[\"/images/Geoboard-1.jpg\", \"/images/Geoboard-2.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #4c332b 50%, #e9dcc7 50% )"
-      },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #4c332b 50%, #e9dcc7 50% )",
+      "views": [
+       {
+        "src": "/images/Geoboard-1.jpg",
+        "alt": "Geo Board brown peg-board play panel with string for shape drawing",
+        "zoom": 196.25,
+        "x": 45.67,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Geoboard-2.jpg",
+        "alt": "Front view of Geo Board geo peg board activity wall",
+        "zoom": 196.25,
+        "x": 48.33,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "23'8\" x 4'5\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOWP04"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Geo Board",
+    "leadText": [
+     "It suits ages 5 to 12. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/wall-play.html"
+      },
+      "c": [
+       "Wall Play panels"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "A giant geoboard",
+      "pText": "It works like the classroom geoboard at a size children can climb on and hang from."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Alone or together",
+      "pText": "A group can stand along it and each make their own pattern, or work together on one picture."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Play here builds visual thinking, critical thinking and upper body strength, and children of different abilities can use it side by side."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/wall-play.html"
-        },
-        "c": [
-         "Wall Play"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Geo Board"
-      ]
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Geo Board",
+    "area": [
+     19.6667,
+     1.4167
+    ],
+    "safe": [
+     23.6667,
+     4.4167
+    ],
+    "areaLabel": "19'8\" x 1'5\"",
+    "safeLabel": "23'8\" x 4'5\"",
+    "leadText": "The panel is 19'8\" long but only 1'5\" deep, with a safe play area of 23'8\" x 4'5\", so it can line a wall or divide two play zones. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "19'8\" x 1'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "23'8\" x 4'5\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "599.44 x 43.18 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, hanging"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Inclusivity, upper body strength, cognitive skills, visual communication, critical thinking"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FOWP04"
+     },
+     {
+      "label": "Range",
+      "value": "Wall Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/GEOBOARD-INTERACTIVE-TOP.jpg",
+     "imgAlt": "Top-view line drawing of Geo Board interactive peg wall"
+    },
+    "careText": "Geo Board is a composite panel on a galvanised pipe frame, installed self-standing or grouted. Because it is so thin, it can run along a boundary wall without blocking a path. Check the pegs and replace worn string during routine maintenance, and keep soft flooring below where children climb.",
+    "warrantyText": "It carries a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/wall-play.html"
+      },
+      "c": [
+       "Wall Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Geo Board is a long play panel in Sand Beige set with pegs, where children stretch string between the pegs to make shapes. It works like the classroom geoboard at a size children can climb on and hang from. A group can stand along it and each make their own pattern, or work together on one picture. It suits ages 5 to 12. The panel is 19'8\" long but only 1'5\" deep, with a safe play area of 23'8\" x 4'5\", so it can line a wall or divide two play zones. Play here builds visual thinking, critical thinking and upper body strength, and children of different abilities can use it side by side. It carries a 3-year warranty. Ask us where it fits."
+      "name": "Ghar Ghar",
+      "text": "Ghar Ghar is a play house built partly into a wall, a twist on the tree house for sites that are short of space.",
+      "imgSrc": "/images/ghar-ghar-product-catalogue.jpg",
+      "imgAlt": "Ghar Ghar purple play house with yellow slide and tunnel",
+      "href": "/funplay-originals/wall-play/ghar-ghar.html"
+     },
+     {
+      "name": "Udanchu",
+      "text": "Udanchu is a giant fly scaled up for children to climb, with net wings on either side of a Play Yellow body and a yellow slide.",
+      "imgSrc": "/images/udanchu-product-catalogue.jpg",
+      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+      "href": "/funplay-originals/wall-play/udanchu.html"
+     },
+     {
+      "name": "Dahi Handi",
+      "text": "Dahi Handi is a figure climber modelled on the human pyramid formed during Janmashtami.",
+      "imgSrc": "/images/Dahi-Handi-product-catalogue.jpg",
+      "imgAlt": "Dahi Handi stacked figure climber in multi-colour",
+      "href": "/funplay-originals/wall-play/dahi-handi.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/wall-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Geo Board",
+    "leadText": [
+     "Give children more to do around Geo Board with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Inclusivity"
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Upper Body Strength"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Cognitive Skills"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Visual Communication"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Critical Thinking"
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Geo Board interactive peg wall",
-    "imgSrc": "/images/GEOBOARD-INTERACTIVE-TOP.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "599.44 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "43.18 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/wall-play/geoboard.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Geo Board is a composite panel on a galvanised pipe frame, installed self-standing or grouted. Because it is so thin, it can run along a boundary wall without blocking a path. Check the pegs and replace worn string during routine maintenance, and keep soft flooring below where children climb.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Inclusivity"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Upper Body Strength"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cognitive Skills"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Visual Communication"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Critical Thinking"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "19'8\" x 1'5\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "23'8\" x 4'5\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Geo Board",
+    "sku": "FOWP04",
+    "leadText": "Ask us where it fits."
    }
   }
  ],
@@ -687,7 +381,7 @@
     "https://funplaysystems.com/funplay-originals/wall-play.html"
    ],
    [
-    "Geo Board Play Panel",
+    "Geo Board",
     "https://funplaysystems.com/funplay-originals/wall-play/geoboard.html"
    ]
   ],
@@ -740,5 +434,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

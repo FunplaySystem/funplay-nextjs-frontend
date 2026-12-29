@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-meerut.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Meerut | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Meerut. Made in our Vasai factory. Get a free quote.",
@@ -23,284 +23,515 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Meerut",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection3",
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Meerut"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Meerut",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Meerut by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+    },
+    "formTitle": "Plan Your Playground in Meerut"
+   }
+  },
+  {
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDownSection",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Meerut"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Meerut makes a large share of India's sports goods, from cricket bats to footballs, and its schools and cantonment colonies take outdoor activity seriously. Older children here quickly outgrow toddler slides and spring riders, and they want something that tests strength and balance. FunPlay Systems designs and manufactures outdoor playground equipment at our Vasai factory, about 1,170 km away, and sends it to western UP by road."
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We supply schools, societies, clubs and public parks across Meerut. Tell us the age group, the size of the space and how many children play at once. We will propose equipment with the safe play area marked on a layout drawing, and once you approve the layout and quote, our team or a dealer in north India installs it."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+      "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Active play for children aged 8 to 12",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "For older children, climbing equipment does the most work. Rope nets, rock climbing walls and balance bridges build grip, coordination and confidence, and several children can use them at once. Our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/climber.html"
-           },
-           "c": [
-            "climbers range"
-           ]
-          },
-          " includes nets, rock climbers and balancing beams, and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/nexlev-series/escapade.html"
-           },
-           "c": [
-            "NexLev Escapade"
-           ]
-          },
-          " structures add adventure routes for larger grounds."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Meerut swings from hot summers to cold, foggy winters. Galvanised frames and roto-moulded holds cope with both, and play rope carries our 3-year warranty against manufacturing defects. Lay rubber flooring under every climber. For teenagers and adults, add machines from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
-           },
-           "c": [
-            "outdoor gym range in Meerut"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Meerut",
+    "paragraphs": [
+     "Meerut makes a large share of India's sports goods, from cricket bats to footballs, and its schools and cantonment colonies take outdoor activity seriously. Older children here quickly outgrow toddler slides and spring riders, and they want something that tests strength and balance. FunPlay Systems designs and manufactures outdoor playground equipment at our Vasai factory, about 1,170 km away, and sends it to western UP by road.",
+     "We supply schools, societies, clubs and public parks across Meerut. Tell us the age group, the size of the space and how many children play at once. We will propose equipment with the safe play area marked on a layout drawing, and once you approve the layout and quote, our team or a dealer in north India installs it."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Meerut",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,170 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Meerut",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "What playground equipment suits older children in Meerut?",
-       "a": "Climbers, rope nets, rock walls and balance equipment. They build strength and coordination and hold the interest of children aged roughly 8 to 12, who find toddler pieces too easy."
-      },
-      {
-       "q": "Do you install equipment in Meerut Cantonment and the city?",
-       "a": "Yes. We deliver by road from Vasai and install through our own team or a dealer in north India, grouted or self-standing."
-      },
-      {
-       "q": "Is the play rope covered by warranty?",
-       "a": "Yes. Play rope carries a 3-year warranty against manufacturing defects, along with galvanised pipes, roto-moulded parts and composite laminates."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html",
-    "aText": "Delhi & Uttar Pradesh",
-    "spanText": "Meerut",
-    "h2Text": "Playground equipment suppliers near Meerut",
+    "topics": [
+     {
+      "title": "Active play for children aged 8 to 12",
+      "paragraphs": [
+       [
+        "For older children, climbing equipment does the most work. Rope nets, rock climbing walls and balance bridges build grip, coordination and confidence, and several children can use them at once. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers range"
+         ]
+        },
+        " includes nets, rock climbers and balancing beams, and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series/escapade.html"
+         },
+         "c": [
+          "NexLev Escapade"
+         ]
+        },
+        " structures add adventure routes for larger grounds."
+       ],
+       [
+        "Meerut swings from hot summers to cold, foggy winters. Galvanised frames and roto-moulded holds cope with both, and play rope carries our 3-year warranty against manufacturing defects. Lay rubber flooring under every climber. For teenagers and adults, add machines from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
+         },
+         "c": [
+          "outdoor gym range in Meerut"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+       "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Meerut",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Meerut, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     },
+     {
+      "title": "School playground equipment for Meerut",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house play structure with blue slide in a wooded park"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Meerut",
+      "paragraphs": [
+       [
+        "Good park equipment is simple to look after. We suggest fixed structures with few moving parts, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "seating for parents"
+         ]
+        },
+        " and clear paths around the play area. Where space allows, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can share the same park."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures and simple moving parts are the practical choice. For a new project, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "playground equipment for builders and developers"
+         ]
+        },
+        " is best fixed at the drawing stage, before roads and drains are laid. For municipal land, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " starts with who will use it and how it will be maintained."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Meerut",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,170 km away in a straight line, and goes to Meerut by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "What playground equipment suits older children in Meerut?",
+      "a": "Climbers, rope nets, rock walls and balance equipment. They build strength and coordination and hold the interest of children aged roughly 8 to 12, who find toddler pieces too easy."
+     },
+     {
+      "q": "Do you install equipment in Meerut Cantonment and the city?",
+      "a": "Yes. We deliver by road from Vasai and install through our own team or a dealer in north India, grouted or self-standing."
+     },
+     {
+      "q": "Is the play rope covered by warranty?",
+      "a": "Yes. Play rope carries a 3-year warranty against manufacturing defects, along with galvanised pipes, roto-moulded parts and composite laminates."
+     },
+     {
+      "q": "What is the price of playground equipment in Meerut?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-hapur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Hapur"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Meerut?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Meerut, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Meerut take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Ghaziabad"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-loni.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Loni"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-karawal-nagar.html"
-        },
-        "c": [
-         "Playground equipment in Karawal Nagar"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
-        },
-        "c": [
-         "Playground equipment in Khora, Ghaziabad"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Meerut",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Meerut? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Meerut"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Hapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hapur.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-        },
-        "c": [
-         "See all cities we serve in Delhi & Uttar Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
+     },
+     {
+      "label": "Playground equipment in Loni",
+      "href": "/outdoor-playground-equipment-manufacturer-in-loni.html"
+     },
+     {
+      "label": "Playground equipment in Karawal Nagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karawal-nagar.html"
+     },
+     {
+      "label": "Playground equipment in Khora, Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Meerut",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
+     },
+     {
+      "label": "All cities in Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
      }
     ]
    }
@@ -313,15 +544,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Delhi & Uttar Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Meerut",
+    "Meerut",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-meerut.html"
    ]
   ],
@@ -346,6 +573,42 @@
    [
     "Is the play rope covered by warranty?",
     "Yes. Play rope carries a 3-year warranty against manufacturing defects, along with galvanised pipes, roto-moulded parts and composite laminates."
+   ],
+   [
+    "What is the price of playground equipment in Meerut?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Meerut?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Meerut, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Meerut take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

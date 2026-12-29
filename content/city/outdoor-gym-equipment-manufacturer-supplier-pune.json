@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-pune.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Pune | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Pune. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Pune",
  "data": {
@@ -29,303 +29,543 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Pune"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Pune",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For societies, campuses, colleges and public gardens in Pune",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Pune",
+    "source": "outdoor-gym-equipment-pune"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Pune"
+    "title": "Open gym sets for Pune sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
+     {
+      "title": "Campus and office set",
+      "text": "Short, full-body workouts before or after work.",
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor exercise bike for a corporate campus"
+      },
+      "links": [
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Fun Cycle",
+        "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       },
+       {
+        "label": "Shoulder Twirl Double",
+        "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       }
+      ]
+     },
+     {
+      "title": "Housing society set",
+      "text": "A balance of cardio, strength and mobility for all adults.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest press cum shoulder press for a housing society"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       }
+      ]
+     },
+     {
+      "title": "Garden and walking track set",
+      "text": "Easy machines for morning walkers and senior citizens.",
+      "photo": {
+       "src": "/images/Tai-chi-product-catalogue.jpg",
+       "alt": "Tai Chi wheels for a public garden"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Pune",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Pune walks uphill. Every morning, groups climb Parvati, Taljai and Vetal Tekdi, and the city's gardens and riverside paths fill with walkers and runners. FunPlay Systems is an outdoor gym equipment supplier in Pune for housing societies, IT and corporate campuses, schools, colleges and the gardens of the Pune Municipal Corporation. Our Vasai factory is about 140 km away, so equipment reaches Pune by road with little fuss."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Our installation team or a dealer fixes the machines at your site. Pune's weather is kind to an outdoor gym. Summers are warm, the monsoon from June to September is steady and winters are cool and dry. Buyers here tend to ask detailed questions about each machine and who will use it. We answer with a layout drawing that marks every station and its clear space before anything is made."
-         ]
-        }
+    "title": "Outdoor gym equipment supplier in Pune",
+    "paragraphs": [
+     "FunPlay Systems makes outdoor gym equipment for housing societies, IT and corporate campuses, schools, colleges and public gardens in Pune. The machines come from our own factory in Vasai, about 140 km away, so you deal directly with the manufacturer from the first drawing to the handover.",
+     [
+      "Buyers in Pune tend to ask detailed questions about each machine and who will use it. We answer with a layout drawing that marks every station and its clear space before anything is made. You can choose from the full ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+       },
+       "c": [
+        "outdoor gym equipment range"
        ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "A corporate campus or society gym in Pune",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Campus staff in Pune usually want a quick workout before or after work, close to the parking or cafeteria. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
-           },
-           "c": [
-            "Fun Rower"
-           ]
-          },
-          " gives a full-body session in a few minutes. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
-           },
-           "c": [
-            "ABB Trainer"
-           ]
-          },
-          " works the core, which desk workers often neglect. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
-           },
-           "c": [
-            "Shoulder Twirl Double"
-           ]
-          },
-          " loosens tight shoulders for two people at once."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Housing societies can use the same three near the walking track, and add gentler stations for senior members later. Keep the gym on paving or rubber flooring rather than lawn, so it stays usable through the monsoon. For children's equipment, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
-           },
-           "c": [
-            "playground equipment in Pune"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
-    ],
-    "cityFacts": {
-     "heading": "FunPlay in Pune",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
       },
-      {
-       "label": "Distance",
-       "value": "About 140 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Pune",
-       "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
+      ", with 41 machines from single stations to multi gyms."
      ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can an IT campus in Pune order an outdoor gym for employees?",
-       "a": "Yes. Send the space available, photos and the number of employees likely to use it. We suggest machines and send a layout drawing and quote for your facilities team."
-      },
-      {
-       "q": "Can the gym be placed on a hill slope or uneven ground?",
-       "a": "Each machine needs a level footing. On a slope, a small levelled pad for each machine works. Share photos and rough levels, and we plan positions on the layout."
-      },
-      {
-       "q": "Do you offer custom colours for a society gym?",
-       "a": "Our roto-moulded parts come in more than 15 colour shades, and design customisation is available on request. Mention your preferred colours when you ask for a quote."
-      }
-     ],
-     "id": "city-faq"
+    ],
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym made by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Open gym equipment for Pune campuses and offices",
+      "paragraphs": [
+       [
+        "Campus staff usually want a quick workout before or after work, close to the parking or the cafeteria. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+         },
+         "c": [
+          "Fun Rower"
+         ]
+        },
+        " gives a full-body session in a few minutes, and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+         },
+         "c": [
+          "ABB Trainer"
+         ]
+        },
+        " works the core, which desk workers often neglect. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+         },
+         "c": [
+          "Shoulder Twirl Double"
+         ]
+        },
+        " loosens tight shoulders for two people at once."
+       ],
+       [
+        "Colleges can add strength stations such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "parallel bars"
+         ]
+        },
+        " or the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+         },
+         "c": [
+          "Cross Fit frame"
+         ]
+        },
+        ". Send your facilities team's site plan and we will mark each machine on it."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor rowing machine for a campus gym"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for housing societies",
+      "paragraphs": [
+       "In gated communities in Baner, Wakad, Kharadi and Hadapsar, the open gym often sits next to the walking track. Start with a few machines that suit most residents, and add gentler stations for senior members later. Combination machines save space where the garden is small.",
+       [
+        "Keep the gym on paving or rubber flooring instead of lawn, so it stays usable through the monsoon. Children need their own area, and our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+         },
+         "c": [
+          "playground equipment in Pune"
+         ]
+        },
+        " can be planned on the same drawing."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+       "alt": "Leg press cum standing twister for a housing society garden"
+      }
+     },
+     {
+      "title": "Park gym equipment for gardens and walking routes",
+      "paragraphs": [
+       "Pune walks uphill. Every morning, groups climb Parvati, Taljai and Vetal Tekdi, and the city's gardens fill with walkers and runners. A park gym works best where these people already pass, beside the track or near the entrance.",
+       [
+        "For a public garden, simple machines that need little explanation are the practical choice, such as an ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+         },
+         "c": [
+          "air walker"
+         ]
+        },
+        " and a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+         },
+         "c": [
+          "three-seat twister"
+         ]
+        },
+        ". Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/how-to-plan-an-outdoor-gym-in-a-park.html"
+         },
+         "c": [
+          "planning an outdoor gym in a park"
+         ]
+        },
+        " covers layout, surface and signs."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way for a public garden"
+      }
+     },
+     {
+      "title": "Machines for Pune's monsoon, slopes and black soil",
+      "paragraphs": [
+       "Pune has warm summers, steady rain from June to September and cool, dry winters. The frames are galvanised steel, and the zinc coating protects the pipe from rust in the wet months. Good drainage around the base keeps the area clean and safe to step on.",
+       [
+        "Black soil in parts of the city swells when wet and cracks in summer, so there we grout the posts into a proper concrete base. On a slope, each machine gets its own small levelled pad. After the free service period, an ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-equipment-warranty-and-amc.html"
+         },
+         "c": [
+          "annual maintenance contract"
+         ]
+        },
+        " can cover regular checks of the moving parts."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double with a galvanised steel frame"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Pune Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Fun Walker Double",
+      "text": "An air walker for two people, with a low-impact walking movement for all adults.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double air walker"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+     },
+     {
+      "title": "Leg Press Double",
+      "text": "Two seated leg presses on one frame, for thighs, hips and calves.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+     },
+     {
+      "title": "6 Station Multi Gym",
+      "text": "Six exercise stations around one compact frame, for groups in a park or layout.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym in orange and grey"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Pune",
-    "h2Text": "Outdoor gym equipment suppliers near Pune",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Pune",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Pimpri Chinchwad"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Navi Mumbai"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kalyan Dombivli"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Ahmednagar"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Thane"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Pune? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Pune by road, about 140 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can an IT campus in Pune order an outdoor gym for employees?",
+      "a": "Yes. Send the space available, photos and the number of employees likely to use it. We suggest machines and send a layout drawing and quote for your facilities team."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Pune?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "Can the gym be placed on a hill slope or uneven ground?",
+      "a": "Each machine needs a level footing. On a slope, a small levelled pad for each machine works. Share photos and rough levels, and we plan positions on the layout."
+     },
+     {
+      "q": "Do you offer custom colours for a society gym?",
+      "a": "Our roto-moulded parts come in more than 15 colour shades, and design customisation is available on request. Mention your preferred colours when you ask for a quote."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Pune?",
+      "a": "Yes. The machines are made at our factory in Vasai, about 140 km from Pune in a straight line, and travel by road. Our own team or a local dealer installs them at your site."
+     },
+     {
+      "q": "How long will an order for Pune take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. The dates for your order are given with the quote."
+     },
+     {
+      "q": "How many machines does a housing society need?",
+      "a": "Six to eight stations suit most societies, with a mix of cardio, strength and mobility. A small garden can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Pune"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Can we use an open gym during the monsoon?",
+      "a": "The machines can stay outside all year. Avoid using them during heavy rain or lightning, and wipe the seats, handles and footplates before use, because wet surfaces can be slippery."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Pune",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Pimpri Chinchwad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Navi Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Thane",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Ahmednagar",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Nashik",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
      }
     ]
    }
@@ -338,15 +578,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Pune",
+    "Pune",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-pune.html"
    ]
   ],
@@ -365,12 +601,40 @@
     "Yes. Send the space available, photos and the number of employees likely to use it. We suggest machines and send a layout drawing and quote for your facilities team."
    ],
    [
+    "What is the price of outdoor gym equipment in Pune?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+   ],
+   [
     "Can the gym be placed on a hill slope or uneven ground?",
     "Each machine needs a level footing. On a slope, a small levelled pad for each machine works. Share photos and rough levels, and we plan positions on the layout."
    ],
    [
     "Do you offer custom colours for a society gym?",
     "Our roto-moulded parts come in more than 15 colour shades, and design customisation is available on request. Mention your preferred colours when you ask for a quote."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Pune?",
+    "Yes. The machines are made at our factory in Vasai, about 140 km from Pune in a straight line, and travel by road. Our own team or a local dealer installs them at your site."
+   ],
+   [
+    "How long will an order for Pune take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. The dates for your order are given with the quote."
+   ],
+   [
+    "How many machines does a housing society need?",
+    "Six to eight stations suit most societies, with a mix of cardio, strength and mobility. A small garden can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Can we use an open gym during the monsoon?",
+    "The machines can stay outside all year. Avoid using them during heavy rain or lightning, and wipe the seats, handles and footplates before use, because wet surfaces can be slippery."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

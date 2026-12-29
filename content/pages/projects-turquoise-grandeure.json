@@ -1,17 +1,20 @@
 {
  "path": "/projects/turquoise-grandeure.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Turquoise Grandeure, Gujarat: Playground Project | FunPlay",
   "description": "Photos of the outdoor play and leisure area FunPlay Systems built for Turquoise Grandeure in Gujarat. Playground equipment for a residential project.",
   "canonical": "https://funplaysystems.com/projects/turquoise-grandeure.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/turquoise-grandeure-gujrat/1.jpg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": "/images/JungleJive-Level1-product-catalogue.jpg",
@@ -22,46 +25,125 @@
  },
  "sections": [
   {
-   "component": "TurquoiseGrandeure",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Turquoise Grandeure",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "GUJARAT"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "An outdoor play and leisure space that brings families together at Turquoise Grandeure in Gujarat."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Turquoise Grandeure"
+     }
+    ],
+    "h1Text": "Turquoise Grandeure",
+    "introText": "An outdoor play and leisure space that brings families together at Turquoise Grandeure in Gujarat. A jungle play station fits into the courtyard between the buildings.",
+    "photo": {
+     "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+     "alt": "Play station with palm-tree posts between buildings at Turquoise Grandeure, Gujarat"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Gujarat"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
+     },
+     {
+      "label": "Products installed",
+      "value": "Jungle Jive-l1"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Turquoise Grandeure",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "turquoise-grandeure",
+    "photos": [
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/2.jpg",
+      "alt": "Jungle play station with a dark green slide at Turquoise Grandeure"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/feature-image.jpg",
+      "alt": "Turquoise Grandeure residential building, Gujarat"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeModels",
    "props": {
-    "pText": "Products Installed",
-    "aText": " View Product ",
-    "spanText": "Jungle Jive l1",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "18.3M",
+    "h2Text": "Products installed here",
+    "leadText": "Open a product for its size, colours and full specifications.",
+    "groups": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
+      "items": [
+       {
+        "text": "Jungle Jive-l1 is the entry piece of our Forestia jungle series, built for children aged 3 to 9.",
+        "imgSrc": "/images/JungleJive-Level1-product-catalogue.jpg",
+        "imgAlt": "Jungle Jive Level 1 play station with flower canopy, slide and swings",
+        "href": "/corecraft/forestia/jungle-jive-l1.html"
+       }
       ]
      }
     ],
-    "spanText4": "21 USERS"
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Nicon Vista",
+      "text": "Mumbai, Maharashtra. A modern play zone for the residents.",
+      "imgSrc": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "imgAlt": "Multi play station with tube slides at Nicon Vista, Mumbai",
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "h3Text": "Praharsh Highland",
+      "text": "Gujarat. An outdoor play area that residents can use every day.",
+      "imgSrc": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "imgAlt": "Play towers with a striped tube slide at Praharsh Highland, Gujarat",
+      "href": "/projects/praharsh-highland.html"
+     },
+     {
+      "h3Text": "Dighe Garden",
+      "text": "Thane, Maharashtra. A public garden with play equipment for children and gym machines for adults.",
+      "imgSrc": "/images/projects/dighe-garden-thane/5.jpg",
+      "imgAlt": "Play station among palm trees at Dighe Garden, Thane",
+      "href": "/projects/dighe-garden.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/turquoise-grandeure.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Turquoise Grandeure",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -85,5 +167,6 @@
    "name": "Turquoise Grandeure",
    "location": "GUJARAT"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

@@ -3,14 +3,14 @@
  "type": "product",
  "header": "light",
  "seo": {
-  "title": "Disc Challanger Playground Climber | CoreCraft | FunPlay",
-  "description": "Disc Challanger Playground Climber (FPCL17) from the CoreCraft Climbers range. Made in India, 3-year warranty. Get a quote.",
+  "title": "Disc Challenger Playground Climber | CoreCraft | FunPlay",
+  "description": "Disc Challenger Playground Climber (FPCL17) from the CoreCraft Climbers range. Made in India, 3-year warranty. Get a quote.",
   "canonical": "https://funplaysystems.com/corecraft/individual-equipment/climber/disc-challenger.html",
   "robots": null,
   "og": {
    "og:type": "product",
-   "og:title": "Disc Challanger Playground Climber | CoreCraft | FunPlay",
-   "og:description": "Disc Challanger Playground Climber (FPCL17) from the CoreCraft Climbers range. Made in India, 3-year warranty. Get a quote.",
+   "og:title": "Disc Challenger Playground Climber | CoreCraft | FunPlay",
+   "og:description": "Disc Challenger Playground Climber (FPCL17) from the CoreCraft Climbers range. Made in India, 3-year warranty. Get a quote.",
    "og:url": "https://funplaysystems.com/corecraft/individual-equipment/climber/disc-challenger.html",
    "og:image": "https://funplaysystems.com/images/DISC-CHALLENGER-Climber-Product-Image.jpg",
    "og:site_name": "FunPlay Systems",
@@ -21,9 +21,9 @@
   }
  },
  "popupTitle": "Request Your Custom Quote Today!",
- "h1": "Disc Challanger Playground Climber",
+ "h1": "Disc Challenger Playground Climber",
  "data": {
-  "name": "Disc Challanger",
+  "name": "Disc Challenger",
   "sku": "FPCL17",
   "colours": [
    {
@@ -33,7 +33,7 @@
      "/images/DISC-CHALLENGER-Climber-Product-Image.jpg"
     ],
     "alts": [
-     "Disc Challanger hanging disc stepping challenge on a steel frame"
+     "Disc Challenger hanging disc stepping challenge on a steel frame"
     ]
    }
   ],
@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Climber",
-   "Disc Challanger"
+   "Disc Challenger"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/climber.html",
@@ -52,299 +52,258 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Disc Challenger"
+     }
+    ],
     "h1Text": [
-     "Disc Challanger ",
+     "Disc Challenger ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Playground Climber"
       ]
      }
     ],
-    "pText": "FPCL17",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #e27100 0% 20%,\n                    #dbd900 20% 40%,\n                    #0093d2 40% 60%,\n                    #227138 60% 80%,\n                    #b4f1f9 80% 100%\n                  );\n                ",
-       "images": [
-        "/images/DISC-CHALLENGER-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Disc Challanger hanging disc stepping challenge on a steel frame"
-       ]
-      }
-     ],
-     "name": "Disc Challanger"
-    },
-    "items": [
+    "introText": "Five coloured discs hang on chains from a steel frame, just above the ground, and the Disc Challenger asks children to cross from one to the next without stepping down.",
+    "name": "Disc Challenger",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Disc Challanger hanging disc stepping challenge on a steel frame\"]",
-      "divDataImgs": "[\"/images/DISC-CHALLENGER-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
+        "src": "/images/DISC-CHALLENGER-Climber-Product-Image.jpg",
+        "alt": "Disc Challanger hanging disc stepping challenge on a steel frame",
+        "zoom": 196.25,
+        "x": 49.35,
+        "bg": "rgb(255 255 255)"
        }
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Disc Challanger"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Five coloured discs hang on chains from a steel frame, just above the ground, and the Disc Challenger asks children to cross from one to the next without stepping down. Each disc swings as it takes weight, so children hold the chains, shift their feet and plan the next step before they make it. It is a short challenge course in a footprint of 6'6\" x 3', with a safe play area of 11'6\" x 8', so it fits into a gap on an existing playground. Teachers can use it for turn-taking games and simple races. Colour is listed as Multi Color. The 3-year warranty on this unit covers galvanised pipe, roto-moulded parts, composite laminates and play rope. We can show it on your layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The hanging discs swing all the time, so their chains and top fixings need checking at every maintenance visit, with worn parts replaced promptly. The steel frame is grouted or installed self-standing. Lay rubber flooring under the discs and keep the 11'6\" x 8' zone clear, as the discs swing outward when children step off.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "facts": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6'6\" x 3'"
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "11'6\" x 8'"
+      "label": "Safe play area",
+      "value": "11'6\" x 8'"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL17"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Disc Challenger",
+    "leadText": [
+     "Colour is listed as Multi Color. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Discs that swing",
+      "pText": "Each disc swings as it takes weight, so children hold the chains, shift their feet and plan the next step before they make it."
+     },
+     {
+      "h3Text": "Games and races",
+      "pText": "Teachers can use it for turn-taking games and simple races."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Disc Challenger",
+    "area": [
+     6.5,
+     3.0
+    ],
+    "safe": [
+     11.5,
+     8.0
+    ],
+    "areaLabel": "6'6\" x 3'",
+    "safeLabel": "11'6\" x 8'",
+    "leadText": "It is a short challenge course in a footprint of 6'6\" x 3', with a safe play area of 11'6\" x 8', so it fits into a gap on an existing playground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "6'6\" x 3'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'6\" x 8'"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL17"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The hanging discs swing all the time, so their chains and top fixings need checking at every maintenance visit, with worn parts replaced promptly. The steel frame is grouted or installed self-standing. Lay rubber flooring under the discs and keep the 11'6\" x 8' zone clear, as the discs swing outward when children step off.",
+    "warrantyText": "The 3-year warranty on this unit covers galvanised pipe, roto-moulded parts, composite laminates and play rope."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Droopy Climber",
+      "text": "A red bird perched on the top bar gives the Droopy Climber its character.",
+      "imgSrc": "/images/droopy-climber-product-catalogue.jpg",
+      "imgAlt": "Droopy Climber teal overhead ladder with bird figure",
+      "href": "/corecraft/individual-equipment/climber/droopy-climber.html"
+     },
+     {
+      "name": "Hopping Pod",
+      "text": "Hopping Pod is a line of five round pods on single posts, stepping up and down in height along the row, in green, mustard, navy, yellow and red.",
+      "imgSrc": "/images/hopping-pod-product-catalogue.jpg",
+      "imgAlt": "Hopping Pod set of colourful stepping pods on posts",
+      "href": "/corecraft/individual-equipment/climber/hopping-pod.html"
+     },
+     {
+      "name": "Igloo Climber",
+      "text": "Igloo Climber is a round frame of curved grey steel arches with a rope net stretched across the top and down the sides.",
+      "imgSrc": "/images/igloo-climber-product-catalogue.jpg",
+      "imgAlt": "Igloo Climber dome rope net climber with hanging seats",
+      "href": "/corecraft/individual-equipment/climber/Igloo-climber.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Disc Challenger",
+    "leadText": [
+     "Give children more to do around the Disc Challenger with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/disc-challenger.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Disc Challenger",
+    "sku": "FPCL17",
+    "leadText": "We can show it on your layout drawing."
    }
   }
  ],
@@ -367,12 +326,12 @@
     "https://funplaysystems.com/corecraft/individual-equipment/climber.html"
    ],
    [
-    "Disc Challanger Playground Climber",
+    "Disc Challenger",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/disc-challenger.html"
    ]
   ],
   "product": {
-   "name": "Disc Challanger",
+   "name": "Disc Challenger",
    "sku": "FPCL17",
    "images": [
     "/images/DISC-CHALLENGER-Climber-Product-Image.jpg"
@@ -399,5 +358,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

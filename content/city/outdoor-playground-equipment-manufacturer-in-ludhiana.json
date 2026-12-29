@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Ludhiana | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Ludhiana. Made in our Vasai factory. Get a free quote.",
@@ -23,385 +23,437 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Ludhiana",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Ludhiana"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Ludhiana",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Ludhiana by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+     "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Ludhiana"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Ludhiana"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Ludhiana is Punjab's industrial centre, known for hosiery, bicycles and machine parts, and its buyers tend to look closely at how a product is built. FunPlay Systems welcomes that. Our outdoor playground equipment is designed, roto-moulded and fabricated in-house at our 45,000 sq ft factory in Vasai. We send it about 1,320 km by road to Ludhiana."
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Enquiries from the city come from private schools, gated colonies, farmhouse owners and clubs, along with the parks and gardens maintained by the municipal corporation. Our installation team or a dealer in north India sets the equipment up on site. We have been making play equipment since 2002. Every project starts with a layout drawing that marks the safe play area."
+      "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+      "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityTopFactorsWhichMake",
-   "props": {
-    "h3Text": "Top Factors Which Make Us the Best Outdoor Playground Equipment Manufacturer in Ludhiana, Punjab?",
-    "items": [
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-1-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Premium quality materials",
-      "pText": "Being in this field from long, we know the value of raw materials for creating Outdoor Playground Equipment. For this reason, our designers make use of high-quality raw materials for manufacturing Outdoor Playground Equipment in Ludhiana, Punjab. We have tie-ups with some of the most leading manufacturers of Outdoor Playground Equipment. Apart from that, we test the materials in our industry before taking them into use. After keeping them under observation for some days, we check whether they are weatherproof or not."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-2-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Variety of colors and patterns",
-      "pText": "Every place requires a different type of Outdoor Playground Equipment from another. The Outdoor Playground Equipment manufactured in Ludhiana, Punjab by our company never look alike. They all have different sizes and colors. We give the most refined look to each Outdoor Playground Equipment so that it serves the purpose of the place well. In addition to that, we select the unique colors in making Outdoor Playground Equipment. Our Outdoor Playground Equipment look classy wherever you place it."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-3-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Always at top in Google search",
-      "pText": "Whenever you will search in Google for the canopy manufacturer in Ludhiana, Punjab you will always find the name of Shelter enterprises prevailing at the top."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-3-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Good After-sales services",
-      "pText": "One of the main things which make us a top-notch Outdoor Playground Equipment manufacturer in Ludhiana, Punjab is the after-sales service. Our skilled team of technicians believes in helping the customers even after selling the products. We promise to work again if you are not satisfied with our project for the first time. Our company sends a team of professionals again in case the Outdoor Playground Equipment get damaged due to rainwater or heat."
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "How our equipment is made",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Posts and frames are made from galvanised steel pipe, cut and welded in our own fabrication unit. Slides, panels and seats are roto-moulded from plastic in more than 15 colour shades. Raw materials are tested, and each piece goes through quality inspection before dispatch."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "That is why we can give three years of warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts. The warranty covers manufacturing defects when the equipment is installed and maintained as per our instructions."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Punjab's hot summers and cold winters",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Ludhiana swings from very hot, dry summers to cold winters with dense fog. Metal and plastic expand and contract with these changes, so have the joints and fixings checked at the end of each season. Rubber flooring under the equipment stays softer than packed earth, which turns hard in both extremes."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Slides in full sun get hot in May and June. Face them north or east where you can, or add shade over the deck."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Picking equipment for your site",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "A school with several sections can use a large play station from the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/nexlev-series.html"
-           },
-           "c": [
-            "NexLev series"
-           ]
-          },
-          " alongside individual swings and see-saws. A colony park often needs sturdy single pieces, and a farmhouse lawn might suit a wooden or themed structure."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "We also serve ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-jalandhar.html"
-           },
-           "c": [
-            "Jalandhar"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-patiala.html"
-           },
-           "c": [
-            "Patiala"
-           ]
-          },
-          ". For fitness equipment for adults, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-ludhiana.html"
-           },
-           "c": [
-            "outdoor gym equipment in Ludhiana"
-           ]
-          },
-          "."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For a large school campus, we can split the order into phases and keep the full layout in one drawing."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Who we supply in Ludhiana",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "ul",
-         "items": [
-          [
-           "Private schools in the city and along the highways that need equipment for several age groups."
-          ],
-          [
-           "Gated colonies and housing projects on the outskirts."
-          ],
-          [
-           "Farmhouses and clubs that want a play corner for families."
-          ]
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "City parks also need sturdy pieces that can stand daily use without much attention. Whatever the site, we begin with a layout drawing so you can see the space each piece needs before you commit."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Committees often ask for equipment that needs little care. Galvanised steel and roto-moulded plastic need only cleaning and periodic bolt checks."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Ludhiana",
+    "paragraphs": [
+     "Ludhiana is Punjab's industrial centre, known for hosiery, bicycles and machine parts, and its buyers tend to look closely at how a product is built. FunPlay Systems welcomes that. Our outdoor playground equipment is designed, roto-moulded and fabricated in-house at our 45,000 sq ft factory in Vasai. We send it about 1,320 km by road to Ludhiana.",
+     "Enquiries from the city come from private schools, gated colonies, farmhouse owners and clubs, along with the parks and gardens maintained by the municipal corporation. Our installation team or a dealer in north India sets the equipment up on site. We have been making play equipment since 2002. Every project starts with a layout drawing that marks the safe play area."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Ludhiana",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,320 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Ludhiana",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-ludhiana.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you supply playground equipment in Ludhiana?",
-       "a": "Yes. We manufacture at our factory in Vasai, Maharashtra, send the equipment to Ludhiana by road and install it with our own team or a dealer in north India. The process starts with your site size, age group and a few photos."
-      },
-      {
-       "q": "Is the equipment made in your own factory?",
-       "a": "Yes. Design, roto-moulding and fabrication are all done in-house at our Vasai factory, and every piece is inspected before it is dispatched. You deal directly with the manufacturer, from the first drawing to after sales support."
-      },
-      {
-       "q": "Can you make equipment in our school colours?",
-       "a": "We offer more than 15 roto-moulded colour shades and can customise designs on request. Tell us your colours and we will suggest the closest match. Colour changes are confirmed on the layout before manufacture begins."
-      },
-      {
-       "q": "How is the equipment fixed to the ground?",
-       "a": "We use either the self-standing method or grouting into concrete, depending on your ground. We decide this after seeing the site photos and the type of surface. Grouting is common on open lawns, while self-standing suits paved or podium areas."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+     "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-punjab-and-jammukashmir.html",
-    "aText": "Punjab & Jammu and Kashmir",
-    "spanText": "Ludhiana",
-    "h2Text": "Playground equipment suppliers near Ludhiana",
+    "topics": [
+     {
+      "title": "How our equipment is made",
+      "paragraphs": [
+       "Posts and frames are made from galvanised steel pipe, cut and welded in our own fabrication unit. Slides, panels and seats are roto-moulded from plastic in more than 15 colour shades. Raw materials are tested, and each piece goes through quality inspection before dispatch.",
+       "That is why we can give three years of warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts. The warranty covers manufacturing defects when the equipment is installed and maintained as per our instructions."
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     },
+     {
+      "title": "Punjab's hot summers and cold winters",
+      "paragraphs": [
+       "Ludhiana swings from very hot, dry summers to cold winters with dense fog. Metal and plastic expand and contract with these changes, so have the joints and fixings checked at the end of each season. Rubber flooring under the equipment stays softer than packed earth, which turns hard in both extremes.",
+       "Slides in full sun get hot in May and June. Face them north or east where you can, or add shade over the deck."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+       "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Picking equipment for your site",
+      "paragraphs": [
+       [
+        "A school with several sections can use a large play station from the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series.html"
+         },
+         "c": [
+          "NexLev series"
+         ]
+        },
+        " alongside individual swings and see-saws. A colony park often needs sturdy single pieces, and a farmhouse lawn might suit a wooden or themed structure."
+       ],
+       [
+        "We also serve ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-jalandhar.html"
+         },
+         "c": [
+          "Jalandhar"
+         ]
+        },
+        " and Patiala."
+       ],
+       "For a large school campus, we can split the order into phases and keep the full layout in one drawing."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+       "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Who we supply in Ludhiana",
+      "paragraphs": [
+       {
+        "tag": "ul",
+        "items": [
+         [
+          "Private schools in the city and along the highways that need equipment for several age groups."
+         ],
+         [
+          "Gated colonies and housing projects on the outskirts."
+         ],
+         [
+          "Farmhouses and clubs that want a play corner for families."
+         ]
+        ]
+       },
+       "City parks also need sturdy pieces that can stand daily use without much attention. Whatever the site, we begin with a layout drawing so you can see the space each piece needs before you commit.",
+       "Committees often ask for equipment that needs little care. Galvanised steel and roto-moulded plastic need only cleaning and periodic bolt checks."
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "Swings, slides and climbers for Ludhiana",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       "For a site in Ludhiana, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Ludhiana",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,320 km away in a straight line, and goes to Ludhiana by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you supply playground equipment in Ludhiana?",
+      "a": "Yes. We manufacture at our factory in Vasai, Maharashtra, send the equipment to Ludhiana by road and install it with our own team or a dealer in north India. The process starts with your site size, age group and a few photos."
+     },
+     {
+      "q": "Is the equipment made in your own factory?",
+      "a": "Yes. Design, roto-moulding and fabrication are all done in-house at our Vasai factory, and every piece is inspected before it is dispatched. You deal directly with the manufacturer, from the first drawing to after sales support."
+     },
+     {
+      "q": "Can you make equipment in our school colours?",
+      "a": "We offer more than 15 roto-moulded colour shades and can customise designs on request. Tell us your colours and we will suggest the closest match. Colour changes are confirmed on the layout before manufacture begins."
+     },
+     {
+      "q": "How is the equipment fixed to the ground?",
+      "a": "We use either the self-standing method or grouting into concrete, depending on your ground. We decide this after seeing the site photos and the type of surface. Grouting is common on open lawns, while self-standing suits paved or podium areas."
+     },
+     {
+      "q": "What is the price of playground equipment in Ludhiana?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-phagwara.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Phagwara"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Ludhiana?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Ludhiana, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Ludhiana take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jalandhar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Jalandhar"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-patiala.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Patiala"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-panchkula.html"
-        },
-        "c": [
-         "Playground equipment in Panchkula"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ambala.html"
-        },
-        "c": [
-         "Playground equipment in Ambala"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Ludhiana",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-punjab-and-jammukashmir.html"
-        },
-        "c": [
-         "See all cities we serve in Punjab & Jammu and Kashmir"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Jalandhar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jalandhar.html"
+     },
+     {
+      "label": "Playground equipment in Ambala",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ambala.html"
      }
     ]
    }
@@ -414,15 +466,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Punjab & Jammu and Kashmir",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-punjab-and-jammukashmir.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Ludhiana",
+    "Ludhiana",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
    ]
   ],
@@ -451,6 +499,42 @@
    [
     "How is the equipment fixed to the ground?",
     "We use either the self-standing method or grouting into concrete, depending on your ground. We decide this after seeing the site photos and the type of surface. Grouting is common on open lawns, while self-standing suits paved or podium areas."
+   ],
+   [
+    "What is the price of playground equipment in Ludhiana?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Ludhiana?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Ludhiana, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Ludhiana take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

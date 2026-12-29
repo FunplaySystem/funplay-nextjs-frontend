@@ -29,6 +29,7 @@ export async function uploadToWixMedia(file: { filename: string; data: ArrayBuff
     method: "POST",
     headers: { ...headers, "Content-Type": "application/json" },
     body: JSON.stringify({ mimeType, fileName: file.filename, parentFolderId: process.env.WIX_MEDIA_FOLDER_ID || undefined }),
+    signal: AbortSignal.timeout(15000),
   });
   if (!urlRes.ok) throw new Error(`Wix generate-upload-url failed: ${urlRes.status} ${await urlRes.text()}`);
   const { uploadUrl } = (await urlRes.json()) as { uploadUrl: string };
@@ -38,6 +39,7 @@ export async function uploadToWixMedia(file: { filename: string; data: ArrayBuff
     method: "PUT",
     headers: { "Content-Type": mimeType },
     body,
+    signal: AbortSignal.timeout(15000),
   });
   if (!upRes.ok) throw new Error(`Wix media upload failed: ${upRes.status} ${await upRes.text()}`);
 

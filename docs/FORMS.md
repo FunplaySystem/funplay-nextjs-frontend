@@ -12,6 +12,9 @@ runtime, never caches (`dynamic = "force-dynamic"`), and always answers with JSO
 `{ "ok": false, "message": "<friendly text>" }` with a 4xx/5xx status; the message is shown to
 the visitor under the form.
 
+After a successful submission every form goes to `/thank-you.html` (`THANK_YOU_PAGE` in
+`lib/server/validate.ts`). After a catalogue request that page also starts the PDF download.
+
 ## How the client side works
 
 `lib/behaviors.ts` (`forms()`) handles every `<form data-fp-form="<kind>">`. Forms stored in
@@ -33,7 +36,7 @@ pretends to succeed and sends nothing.
 | Enquiry / quote | Contact popup, contact page, landing pages | `POST /api/contact` | name, email, phone (10 digits), location, state, customerType, comment (max 300), source; landing pages may add typeOfProject, companyname, institutionname | Email to LEAD_RECIPIENT, then redirect to `/thank-you.html` |
 | Job application | `/careers/*` pages | `POST /api/career` | name, email, phone, title (hidden, the position), career-cv-resume-file | Email with the CV attached, then redirect to `/thank-you.html` |
 | Newsletter | Footer | `POST /api/newsletter` | email | Added to Mailchimp (if configured) and emailed to LEAD_RECIPIENT; success message in place |
-| Catalogue download | Homepage popup (`components/DownloadPopup.tsx`) | `POST /api/download` | see below | Verified lead emailed to LEAD_RECIPIENT, visitor gets the PDF link |
+| Catalogue download | Popup on the homepage and service pages after 30 seconds (`components/DownloadPopup.tsx`); builders and schools playground landing pages (`public/js/play-lp.js`) | `POST /api/download` | name, email, phone, location, state, customerType, comment | Lead emailed to LEAD_RECIPIENT, then `/thank-you.html` starts the PDF download |
 
 ### Career form and CVs
 
@@ -45,23 +48,15 @@ pretends to succeed and sends nothing.
   submission is too large. Please attach a smaller file." If this becomes a problem, switch the
   upload to direct-to-storage (for example Vercel Blob) and email a link instead.
 
-### Catalogue download (homepage popup)
+### Catalogue download
 
-The popup appears about one second after the homepage has loaded, once per browser session
-(remembered in `sessionStorage`; if storage is blocked it may show again on the next visit).
-Escape, the close button or a click on the dark background closes it.
+The popup appears 30 seconds after the homepage or a service page has loaded, once per browser
+session (remembered in `sessionStorage`). It waits while the visitor is filling in another form and
+is not shown to someone who has already sent one. Escape, the close button or a click on the dark
+background closes it.
 
-1. **Request** (`step=request`): name, email, phone, location, state, customerType, comment.
-   The server emails a 6-digit code to the visitor and sets an httpOnly, signed cookie
-   `fp_dl` (path `/api/download`, 10 minutes). Response: `{ ok: true, step: "verify" }`.
-2. **Verify** (`step=verify`, `code`): the code is checked against the cookie (max 5 wrong
-   tries, then a new code is needed). On success the lead is emailed to LEAD_RECIPIENT, the
-   cookie is cleared and the response is `{ ok: true, download: "/files/Funplay-Originals.pdf" }`.
-   The popup then shows a **Download Now** link and pushes a `catalogue_download_verified`
-   event to the GTM `dataLayer`.
-
-The old PHP version had every lead recipient commented out, so catalogue leads were lost.
-They now arrive at LEAD_RECIPIENT with the email marked "(verified)".
+One step: `POST /api/download` emails the lead to LEAD_RECIPIENT and answers with the catalogue's
+address. The visitor goes to `/thank-you.html`, which starts the download.
 
 ## Protection built in
 

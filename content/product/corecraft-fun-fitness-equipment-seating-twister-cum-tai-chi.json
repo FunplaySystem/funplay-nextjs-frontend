@@ -52,128 +52,225 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Seating Twister Cum Tai Chi"
+     }
+    ],
     "h1Text": [
      "Seating Twister Cum Tai Chi ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Outdoor Gym Equipment"
       ]
      }
     ],
-    "pText": "FFE020",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #ff6400 50%,\n                    #ff6400 50%\n                  );\n                ",
-       "images": [
-        "/images/Seating-Twister-Cum-Tai-Chi-product-image.jpg"
-       ],
-       "alts": [
-        "Seating Twister Cum Tai Chi outdoor gym combo with seated twister and tai chi spinner wheels"
-       ]
-      }
-     ],
-     "name": "Seating Twister Cum Tai Chi"
-    },
-    "items": [
+    "introText": "The Seating Twister Cum Tai Chi puts two gentle exercises on one frame.",
+    "name": "Seating Twister Cum Tai Chi",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Seating Twister Cum Tai Chi outdoor gym combo with seated twister and tai chi spinner wheels\"]",
-      "divDataImgs": "[\"/images/Seating-Twister-Cum-Tai-Chi-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff6400 50%, #ff6400 50% )"
+      "name": "Play Orange",
+      "swatch": "linear-gradient( to right, #ff6400 50%, #ff6400 50% )",
+      "views": [
+       {
+        "src": "/images/Seating-Twister-Cum-Tai-Chi-product-image.jpg",
+        "alt": "Seating Twister Cum Tai Chi outdoor gym combo with seated twister and tai chi spinner wheels",
+        "zoom": 196.25,
+        "x": 41.48,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE020"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Seating Twister Cum Tai Chi is used",
+    "leadText": [
+     "It comes in Play Orange and is part of our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Play Orange"
+      "c": [
+       "Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Seated twister",
+      "pText": "On the seated twister, the user sits and turns the hips from side to side while holding a handle."
+     },
+     {
+      "h3Text": "Tai chi wheels",
+      "pText": "On the tai chi side, the user stands and turns two spinner wheels with the hands, working the shoulders and arms."
+     },
+     {
+      "h3Text": "Slow and controlled",
+      "pText": "Both movements are slow and controlled, which makes this a good choice for a senior citizens' corner or a society garden where older residents gather."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Orange"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE020"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "The twister seat and the two tai chi wheels all turn on bearings, so check them for free movement at each service. This combination goes in self-standing or grouted. Position it so the standing user at the wheels has room behind them, and keep the seat dry.",
+    "warrantyText": "Exact dimensions and warranty terms are shared with the layout drawing. For the Seating Twister Cum Tai Chi, standard terms of 3 years on galvanised pipes and 1 year on bearings will be confirmed in your quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Seating Twister Single",
+      "text": "The Seating Twister Single is a one-person seated waist twister with an orange seat and a handle wheel.",
+      "imgSrc": "/images/Seating-Twister-Single-product-catalogue.jpg",
+      "imgAlt": "Seating twister single outdoor gym station with orange seat and wheel",
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+     },
+     {
+      "name": "Seating Twister Three Way",
+      "text": "The Seating Twister Three Way has three orange seats arranged around one frame, each with its own handle, so three people can do seated waist twists at the same time.",
+      "imgSrc": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+      "imgAlt": "Three-way seating twister outdoor gym station with orange seats",
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+     },
+     {
+      "name": "Shoulder Press Double",
+      "text": "The Shoulder Press Double has two seats with handles above shoulder height, so two users can press upward side by side.",
+      "imgSrc": "/images/shoulder-press-double-product-catalogue.jpg",
+      "imgAlt": "Two-user shoulder press outdoor gym station with orange seats",
+      "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Seating Twister Cum Tai Chi",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Bastion Bench",
+      "text": "The Bastion Bench is a park bench with wooden slats on a black steel frame.",
+      "imgSrc": "/images/bastion-bench-product-catalogue.jpg",
+      "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+      "href": "/corecraft/garden-decor/bastion-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Maestro Bench",
+      "text": "Round, looped armrests in black steel give the Maestro Bench a more traditional look than our straight-legged benches.",
+      "imgSrc": "/images/maestro-bench-product-catalogue.jpg",
+      "imgAlt": "Maestro Bench wooden park bench with curved black armrests",
+      "href": "/corecraft/garden-decor/maestro-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Pyramid Pergola",
+      "text": "The Pyramid Pergola stands on four tall wooden posts and carries a stepped pyramid roof finished in wood.",
+      "imgSrc": "/images/pyramid-pergola-1-product-catalogue.jpg",
+      "imgAlt": "Pyramid Pergola wooden garden pergola with pyramid roof",
+      "href": "/corecraft/garden-decor/pyramid-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Seating Twister Cum Tai Chi"
-      ]
+      "name": "Atypical Bin",
+      "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+      "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
+      "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+      "href": "/corecraft/garden-decor/atypical-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Seating Twister Cum Tai Chi puts two gentle exercises on one frame. On the seated twister, the user sits and turns the hips from side to side while holding a handle. On the tai chi side, the user stands and turns two spinner wheels with the hands, working the shoulders and arms. Both movements are slow and controlled, which makes this a good choice for a senior citizens' corner or a society garden where older residents gather. It comes in Play Orange and is part of our Fun Fitness range. Exact dimensions and warranty terms are shared with the layout drawing. For the Seating Twister Cum Tai Chi, standard terms of 3 years on galvanised pipes and 1 year on bearings will be confirmed in your quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The twister seat and the two tai chi wheels all turn on bearings, so check them for free movement at each service. This combination goes in self-standing or grouted. Position it so the standing user at the wheels has room behind them, and keep the seat dry."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Seating Twister Cum Tai Chi",
+    "sku": "FFE020",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -196,7 +293,7 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
    ],
    [
-    "Seating Twister Cum Tai Chi Outdoor Gym Equipment",
+    "Seating Twister Cum Tai Chi",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
    ]
   ],
@@ -220,5 +317,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

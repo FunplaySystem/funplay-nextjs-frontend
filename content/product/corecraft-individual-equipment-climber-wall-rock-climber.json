@@ -4,13 +4,13 @@
  "header": "light",
  "seo": {
   "title": "Wall Rock Climber | CoreCraft | FunPlay Systems",
-  "description": "Wall Rock Climber (FPCL12) from the CoreCraft Climbers range: 15 kids at a time, safe play area 14' x 3'. Made in India, 3-year warranty. Get a quote.",
+  "description": "Wall Rock Climber (FPCL12) from the CoreCraft Climbers range: 15 kids at a time. Made in India, 3-year warranty. Get a quote.",
   "canonical": "https://funplaysystems.com/corecraft/individual-equipment/climber/wall-rock-climber.html",
   "robots": null,
   "og": {
    "og:type": "product",
    "og:title": "Wall Rock Climber | CoreCraft | FunPlay Systems",
-   "og:description": "Wall Rock Climber (FPCL12) from the CoreCraft Climbers range: 15 kids at a time, safe play area 14' x 3'. Made in India, 3-year warranty. Get a quote.",
+   "og:description": "Wall Rock Climber (FPCL12) from the CoreCraft Climbers range: 15 kids at a time. Made in India, 3-year warranty. Get a quote.",
    "og:url": "https://funplaysystems.com/corecraft/individual-equipment/climber/wall-rock-climber.html",
    "og:image": "https://funplaysystems.com/images/wall-climber-product-image.jpg",
    "og:site_name": "FunPlay Systems",
@@ -52,290 +52,239 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Wall Rock Climber"
-    ],
-    "pText": "FPCL12",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #e27100 0% 20%,\n                    #dbd900 20% 40%,\n                    #0093d2 40% 60%,\n                    #227138 60% 80%,\n                    #b4f1f9 80% 100%\n                  );\n                ",
-       "images": [
-        "/images/wall-climber-product-image.jpg"
-       ],
-       "alts": [
-        "Wall Rock Climber green freestanding rock climbing wall with multi-colour holds"
-       ]
-      }
-     ],
-     "name": "Wall Rock Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Wall Rock Climber green freestanding rock climbing wall with multi-colour holds\"]",
-      "divDataImgs": "[\"/images/wall-climber-product-image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Wall Rock Climber"
+     }
+    ],
+    "h1Text": "Wall Rock Climber",
+    "introText": "The Wall Rock Climber is a green freestanding climbing wall dotted with multi-colour holds.",
+    "name": "Wall Rock Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )",
+      "views": [
+       {
+        "src": "/images/wall-climber-product-image.jpg",
+        "alt": "Wall Rock Climber green freestanding rock climbing wall with multi-colour holds",
+        "zoom": 196.25,
+        "x": 49.04,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Product area",
+      "value": "12' x 3\" (8' high)"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL12"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Wall Rock Climber",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
+      "c": [
+       ""
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Wall Rock Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Wall Rock Climber is a green freestanding climbing wall dotted with multi-colour holds. At 8 ft tall and 12 ft long, it gives several children room to climb side by side, each picking a route across the coloured holds. Rock climbing asks children to plan the next move, test their footing and use their legs as much as their arms. Schools often use a wall like this for structured play during games periods, while societies place it as a standalone challenge for older children. Because it is freestanding, it can go near a boundary or in the middle of a lawn. Our 3-year warranty covers galvanised pipes, roto-moulded parts and composite laminates against manufacturing defects. Ask us for a layout drawing with the wall marked on your site."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The wall stands on its own frame and is made from weather-proof, corrosion-resistant materials. We install it self-standing or grouted. Lay an impact-absorbing surface along the full climbing face, check every hold for tightness during maintenance, and replace any hold that turns or cracks before children use the wall again.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "items": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "12' x 3\" (8' Ht)"
+      "h3Text": "Room for several",
+      "pText": "At 8 ft tall and 12 ft long, it gives several children room to climb side by side, each picking a route across the coloured holds."
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "14' x 3'"
+      "h3Text": "Plan the next move",
+      "pText": "Rock climbing asks children to plan the next move, test their footing and use their legs as much as their arms."
+     },
+     {
+      "h3Text": "Schools and societies",
+      "pText": "Schools often use a wall like this for structured play during games periods, while societies place it as a standalone challenge for older children."
+     },
+     {
+      "h3Text": "Freestanding",
+      "pText": "Because it is freestanding, it can go near a boundary or in the middle of a lawn."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "12' x 3\" (8' high)"
+     },
+     {
+      "label": "Safe play area",
+      "value": "Confirmed with your layout drawing"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL12"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The wall stands on its own frame and is made from weather-proof, corrosion-resistant materials. We install it self-standing or grouted. Lay an impact-absorbing surface along the full climbing face, check every hold for tightness during maintenance, and replace any hold that turns or cracks before children use the wall again.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipes, roto-moulded parts and composite laminates against manufacturing defects."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Wheel Thrill Climber",
+      "text": "Hanging rings, a rope net and a set of spinning wheels all share one A-frame on the Wheel Thrill Climber.",
+      "imgSrc": "/images/wheel-thril-climber-product-catalogue.jpg",
+      "imgAlt": "Wheel Thrill Climber A-frame with rope net, rings and spinning wheels",
+      "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
+     },
+     {
+      "name": "Abstract Climber",
+      "text": "Six moulded panels in orange, green, red, navy, yellow and sky blue make up the Abstract Climber, set in two rows between grey steel posts.",
+      "imgSrc": "/images/abstract-cliimver-product-catalogue.jpg",
+      "imgAlt": "Abstract climber freestanding climbing wall with multi-colour panels",
+      "href": "/corecraft/individual-equipment/climber/abstract-climber.html"
+     },
+     {
+      "name": "Balancing Beam",
+      "text": "Three low beams make up this set, each a rounded rail on short legs, in teal, yellow and red.",
+      "imgSrc": "/images/balancing-beam-product-catalogue.jpg",
+      "imgAlt": "Set of three low balancing beams in teal, yellow and red",
+      "href": "/corecraft/individual-equipment/climber/balancing-beam.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Wall Rock Climber",
+    "leadText": [
+     "Give children more to do around the Wall Rock Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/wall-rock-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Wall Rock Climber",
+    "sku": "FPCL12",
+    "leadText": "Ask us for a layout drawing with the wall marked on your site."
    }
   }
  ],
@@ -381,14 +330,13 @@
      "15"
     ],
     [
-     "Safe play area",
-     "14' x 3'"
-    ],
-    [
      "Colour options",
      "Multi Color"
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

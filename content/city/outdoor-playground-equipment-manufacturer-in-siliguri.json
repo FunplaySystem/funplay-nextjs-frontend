@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-siliguri.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Siliguri | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Siliguri. Made in our Vasai factory. Get a free quote.",
@@ -23,256 +23,463 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Siliguri",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Siliguri"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Siliguri",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Siliguri by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Siliguri"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Siliguri"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "From Siliguri, a school in the plains and a resort in the Darjeeling hills can both be reached within a few hours, yet they need quite different playgrounds. FunPlay Systems supplies outdoor playground equipment to buyers on both sides of that line: schools, housing complexes and parks in the city, and hotels and campuses up in the hills. We make it at our factory in Vasai East, Maharashtra, about 1,780 km away."
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Siliguri is the main road and rail gateway to the Northeast, Sikkim and the Darjeeling hills. The plains around it are hot and very wet in the monsoon, while the hills are cool, misty and steep. Tell us where your site is, how big it is and who will use it, and send a few photos. We will suggest equipment and a layout drawing with the safe play area marked."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Plains sites and hill sites around Siliguri",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "On the plains, the main concerns are heat, humidity and standing water after heavy rain. Raise the play area slightly, slope it towards a drain and lay rubber flooring on top. Shade over slides helps from April to June."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "In the hills, flat ground is the challenge. Plan a levelled terrace with a drain on the uphill side, and grout posts into firm ground rather than loose fill. Mist and damp encourage moss on shaded decks, so scrub them now and then. Galvanised steel and roto-moulded plastic suit both settings. For Sikkim, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-gangtok.html"
-           },
-           "c": [
-            "Gangtok page"
-           ]
-          },
-          ", or our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-           },
-           "c": [
-            "West Bengal page"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Siliguri",
+    "paragraphs": [
+     "From Siliguri, a school in the plains and a resort in the Darjeeling hills can both be reached within a few hours, yet they need quite different playgrounds. FunPlay Systems supplies outdoor playground equipment to buyers on both sides of that line: schools, housing complexes and parks in the city, and hotels and campuses up in the hills. We make it at our factory in Vasai East, Maharashtra, about 1,780 km away.",
+     "Siliguri is the main road and rail gateway to the Northeast, Sikkim and the Darjeeling hills. The plains around it are hot and very wet in the monsoon, while the hills are cool, misty and steep. Tell us where your site is, how big it is and who will use it, and send a few photos. We will suggest equipment and a layout drawing with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Siliguri",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,780 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Siliguri",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-siliguri.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you install playground equipment in the Darjeeling hills?",
-       "a": "Yes, once a level area is ready. We deliver by road and install through our own team or a dealer in eastern India. Share photos of the slope and the road access first."
-      },
-      {
-       "q": "What surface works on the plains around Siliguri?",
-       "a": "Rubber flooring on a slightly raised, well-drained base. It dries quickly after heavy rain and cushions falls better than soil or grass."
-      },
-      {
-       "q": "Do you supply outdoor gym equipment in Siliguri too?",
-       "a": "Yes. Our Fun Fitness range suits parks, societies and campuses. See our outdoor gym page for Siliguri, or ask us to add a fitness corner to your layout."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Siliguri Contact Immediately"
+    "topics": [
+     {
+      "title": "Plains sites and hill sites around Siliguri",
+      "paragraphs": [
+       "On the plains, the main concerns are heat, humidity and standing water after heavy rain. Raise the play area slightly, slope it towards a drain and lay rubber flooring on top. Shade over slides helps from April to June.",
+       [
+        "In the hills, flat ground is the challenge. Plan a levelled terrace with a drain on the uphill side, and grout posts into firm ground rather than loose fill. Mist and damp encourage moss on shaded decks, so scrub them now and then. Galvanised steel and roto-moulded plastic suit both settings. See also our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+         },
+         "c": [
+          "West Bengal page"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+       "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Siliguri",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Siliguri site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Siliguri",
+      "paragraphs": [
+       [
+        "Schools usually ask for equipment that is easy to watch over. One open zone per age group, with clear sight lines for the teacher on duty, works better than pieces scattered over the ground. Low ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "slides"
+         ]
+        },
+        " go near the nursery block and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " further out."
+       ],
+       [
+        "Each age group gets its own zone on the layout drawing, so small children are not in the path of older ones. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "School playground equipment"
+         ]
+        },
+        " also has to survive daily use, which is why the posts are galvanised steel. The slides and climbers at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " show how a school courtyard can hold several activities at once."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     },
+     {
+      "title": "Children's park equipment for Siliguri",
+      "paragraphs": [
+       [
+        "In a housing society, the play area is often close to parking, paths or a clubhouse. The layout drawing shows the clear ground each piece needs, so nothing swings into a walkway. Adults who come along can use ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " placed a little away from the children."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures and simple moving parts are the practical choice. For a new project, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "playground equipment for builders and developers"
+         ]
+        },
+        " is best fixed at the drawing stage, before roads and drains are laid. For municipal land, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " starts with who will use it and how it will be maintained."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-westbengal.html",
-    "aText": "West Bengal",
-    "spanText": "Siliguri",
-    "h2Text": "Playground equipment suppliers near Siliguri",
+    "title": "Playground equipment delivery and installation in Siliguri",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,780 km away in a straight line, and goes to Siliguri by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you install playground equipment in the Darjeeling hills?",
+      "a": "Yes, once a level area is ready. We deliver by road and install through our own team or a dealer in eastern India. Share photos of the slope and the road access first."
+     },
+     {
+      "q": "What surface works on the plains around Siliguri?",
+      "a": "Rubber flooring on a slightly raised, well-drained base. It dries quickly after heavy rain and cushions falls better than soil or grass."
+     },
+     {
+      "q": "Do you supply outdoor gym equipment in Siliguri too?",
+      "a": "Yes. Our Fun Fitness range suits parks, societies and campuses. See our outdoor gym page for Siliguri, or ask us to add a fitness corner to your layout."
+     },
+     {
+      "q": "What is the price of playground equipment in Siliguri?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gangtok.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Gangtok"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Siliguri?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Siliguri can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Siliguri take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kishanganj.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kishanganj"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raiganj.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Raiganj"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-purnia.html"
-        },
-        "c": [
-         "Playground equipment in Purnia"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-katihar.html"
-        },
-        "c": [
-         "Playground equipment in Katihar"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Siliguri",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-        },
-        "c": [
-         "See all cities we serve in West Bengal"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Raiganj",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raiganj.html"
+     },
+     {
+      "label": "Playground equipment in Purnia",
+      "href": "/outdoor-playground-equipment-manufacturer-in-purnia.html"
+     },
+     {
+      "label": "All cities in West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
      }
     ]
    }
@@ -285,15 +492,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "West Bengal",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Siliguri",
+    "Siliguri",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-siliguri.html"
    ]
   ],
@@ -318,6 +521,38 @@
    [
     "Do you supply outdoor gym equipment in Siliguri too?",
     "Yes. Our Fun Fitness range suits parks, societies and campuses. See our outdoor gym page for Siliguri, or ask us to add a fitness corner to your layout."
+   ],
+   [
+    "What is the price of playground equipment in Siliguri?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Siliguri?",
+    "Yes. Schools, builders, societies and municipal bodies in Siliguri can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Siliguri take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

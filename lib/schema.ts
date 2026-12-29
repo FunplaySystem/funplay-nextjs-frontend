@@ -1,3 +1,4 @@
+import authors from "@/content/blog-authors.json";
 import { SITE } from "./site";
 import type { PageMeta } from "./page";
 
@@ -19,9 +20,11 @@ export type SchemaData = {
   faq?: Pair[];
   product?: { name: string; sku?: string; images?: string[]; description?: string; category?: string; line?: string; series?: string; colours?: string[]; specs?: Pair[] };
   service?: { name: string; serviceType: string; areaServed: { city?: string; state?: string; country?: string; name?: string }; description?: string };
-  article?: { headline: string; description?: string; image?: string; datePublished?: string; dateModified?: string; author?: string; authorRole?: string };
+  article?: { headline: string; description?: string; image?: string; datePublished?: string; dateModified?: string; author?: string; authorRole?: string; authorUrl?: string; authorImage?: string; authorLinks?: string[] };
   job?: { title: string; description: string; employmentType?: string; email?: string; datePosted?: string };
   project?: { name: string; location?: string };
+  /** a YouTube video shown on the page */
+  video?: { id: string; name: string; description: string; thumbnail: string; uploadDate: string; duration: string };
 };
 
 type Node = Record<string, unknown>;
@@ -52,7 +55,7 @@ export function siteGraph(): Node[] {
       description:
         "FunPlay Systems designs, manufactures and installs outdoor playground equipment, outdoor gym equipment and garden furniture in India. In-house design, roto-moulding and fabrication at a 45,000 sq ft factory in Vasai, Maharashtra.",
       foundingDate: String(SITE.foundingYear),
-      founder: { "@type": "Person", name: "Suraj Shetty", jobTitle: "Director" },
+      founder: { "@type": "Person", name: "Suraj Shetty", jobTitle: "Director", sameAs: Object.values(authors.find((x) => x.id === "suraj-shetty")?.links ?? {}) },
       numberOfEmployees: { "@type": "QuantitativeValue", minValue: 150 },
       award: "Red Dot Design Award 2024",
       address,
@@ -174,7 +177,7 @@ export function pageGraph(page: PageMeta & { schema?: SchemaData }): Node[] {
       datePublished: a.datePublished,
       dateModified: a.dateModified || a.datePublished,
       author: a.authorRole
-        ? { "@type": "Person", name: a.author, jobTitle: a.authorRole, worksFor: { "@id": ORG } }
+        ? { "@type": "Person", name: a.author, jobTitle: a.authorRole, ...(a.authorUrl ? { url: SITE.url + a.authorUrl } : {}), ...(a.authorImage ? { image: abs(a.authorImage) } : {}), ...(a.authorLinks?.length ? { sameAs: a.authorLinks } : {}), worksFor: { "@id": ORG } }
         : { "@type": "Organization", name: a.author || SITE.name, url: `${SITE.url}/about-us.html` },
       publisher: { "@id": ORG },
       mainEntityOfPage: { "@id": id("webpage") },
@@ -198,6 +201,10 @@ export function pageGraph(page: PageMeta & { schema?: SchemaData }): Node[] {
   }
   if (s.project) {
     webPage.about = { "@type": "Place", name: s.project.name, ...(s.project.location ? { address: { "@type": "PostalAddress", addressRegion: s.project.location, addressCountry: "IN" } } : {}) };
+  }
+  if (s.video) {
+    const v = s.video;
+    out.push({ "@type": "VideoObject", "@id": id("video"), name: v.name, description: v.description, thumbnailUrl: abs(v.thumbnail), uploadDate: v.uploadDate, duration: v.duration, embedUrl: `https://www.youtube.com/embed/${v.id}`, publisher: { "@id": ORG } });
   }
   if (s.faq?.length) {
     const questions = s.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } }));

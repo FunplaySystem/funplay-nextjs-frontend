@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Merry Go Round",
-   "Roto Platform MGR"
+   "Roto Platform Merry-Go-Round"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/merry-go-round.html",
@@ -52,290 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Roto Platform Merry-Go-Round"
-    ],
-    "pText": "FPMGR01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sea Green & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #62a292 50%,\n                    #ebdc4d 50%\n                  );\n                ",
-       "images": [
-        "/images/Roto-Platform-MGR-Product-Image.jpg"
-       ],
-       "alts": [
-        "Roto Platform MGR green rotating platform merry-go-round with yellow hand rails"
-       ]
-      }
-     ],
-     "name": "Roto Platform Merry-Go-Round"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Roto Platform MGR green rotating platform merry-go-round with yellow hand rails\"]",
-      "divDataImgs": "[\"/images/Roto-Platform-MGR-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #62a292 50%, #ebdc4d 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Merry Go Round",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "label": "Roto Platform Merry-Go-Round"
+     }
+    ],
+    "h1Text": "Roto Platform Merry-Go-Round",
+    "introText": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+    "name": "Roto Platform Merry-Go-Round",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Sea Green & Play Yellow",
+      "swatch": "linear-gradient( to right, #62a292 50%, #ebdc4d 50% )",
+      "views": [
+       {
+        "src": "/images/Roto-Platform-MGR-Product-Image.jpg",
+        "alt": "Roto Platform MGR green rotating platform merry-go-round with yellow hand rails",
+        "zoom": 196.25,
+        "x": 49.35,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 10 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "4 to 6"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 10'"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR01"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Roto Platform Merry-Go-Round",
+    "leadText": [
+     "Colours are Sea Green and Play Yellow. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
       },
-      "divText": "",
-      "spanText": "Sea Green & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground merry-go-rounds"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Stand or sit",
+      "pText": "Children stand or sit on the deck and hold the rails as it turns."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Carries 4 to 6 children",
+      "pText": "It carries 4 to 6 children, the largest group among our 4' x 4' merry-go-rounds, and is meant for the 5 to 10 years Key User Group."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/merry-go-round.html"
-        },
-        "c": [
-         "Merry Go Round"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Roto Platform MGR"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails. Children stand or sit on the deck and hold the rails as it turns. It carries 4 to 6 children, the largest group among our 4' x 4' merry-go-rounds, and is meant for the 5 to 10 years Key User Group. The open deck lets children choose how they ride, which keeps older children interested for longer. The safe play area is 10' x 10'. Colours are Sea Green and Play Yellow. The roto-moulded platform and galvanised rails are covered by our 3-year warranty, with 1 year on bearings. Tell us how many children use your play area and we will suggest the right merry-go-round."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The platform is roto-moulded and the hand rails are galvanised steel, a pairing that copes with sun and rain. It goes in self-standing or grouted. With up to six children on board, check the central bearing regularly and keep the 10' x 10' zone free of benches, edging and other equipment.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 to 10 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4 - 6"
+      "h3Text": "Children choose how to ride",
+      "pText": "The open deck lets children choose how they ride, which keeps older children interested for longer."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Roto Platform Merry-Go-Round",
+    "area": [
+     4.0,
+     4.0
+    ],
+    "safe": [
+     10.0,
+     10.0
+    ],
+    "areaLabel": "4' x 4'",
+    "safeLabel": "10' x 10'",
+    "leadText": "The safe play area is 10' x 10'. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4' x 4'"
+      "label": "Recommended age",
+      "value": "5 to 10 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10' x 10'"
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "4 to 6 children"
+     },
+     {
+      "label": "Product area",
+      "value": "4' x 4'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 10'"
+     },
+     {
+      "label": "Colour",
+      "value": "Sea Green & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR01"
+     },
+     {
+      "label": "Range",
+      "value": "Merry Go Round"
+     }
+    ],
+    "careText": "The platform is roto-moulded and the hand rails are galvanised steel, a pairing that copes with sun and rain. It goes in self-standing or grouted. With up to six children on board, check the central bearing regularly and keep the 10' x 10' zone free of benches, edging and other equipment.",
+    "warrantyText": "The roto-moulded platform and galvanised rails are covered by our 3-year warranty, with 1 year on bearings."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
+      },
+      "c": [
+       "our merry-go-rounds"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Animal Merry-Go-Round",
+      "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
+      "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
+      "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Roto Platform Merry-Go-Round",
+    "leadText": [
+     "Give children more to do around the Roto Platform Merry-Go-Round with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+     },
+     {
+      "name": "Straight Tunnel Slide",
+      "text": "Our 5 ft Straight Tunnel Slide runs a red and yellow enclosed tube straight down from a steel tower.",
+      "imgSrc": "/images/Straight-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow straight tunnel slide on a steel tower",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Roto Platform Merry-Go-Round",
+    "sku": "FPMGR01",
+    "leadText": "Tell us how many children use your play area and we will suggest the right merry-go-round."
    }
   }
  ],
@@ -394,5 +370,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -52,290 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Standing See Saw"
-    ],
-    "pText": "FPSS06",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Knight Blue",
-       "swatch": "background-color: #2b3d6f",
-       "images": [
-        "/images/STANDING-SEE-SAW-Product-Image.jpg"
-       ],
-       "alts": [
-        "Standing See Saw standing see saw with grey steel hoops and blue footrests"
-       ]
-      }
-     ],
-     "name": "Standing See Saw"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Standing See Saw standing see saw with grey steel hoops and blue footrests\"]",
-      "divDataImgs": "[\"/images/STANDING-SEE-SAW-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#2b3d6f"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "See Saw",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "label": "Standing See Saw"
+     }
+    ],
+    "h1Text": "Standing See Saw",
+    "introText": "On the Standing See Saw, children ride on their feet.",
+    "name": "Standing See Saw",
+    "ratio": 1.682,
+    "colours": [
+     {
+      "name": "Knight Blue",
+      "swatch": "#2b3d6f",
+      "views": [
+       {
+        "src": "/images/STANDING-SEE-SAW-Product-Image.jpg",
+        "alt": "Standing See Saw standing see saw with grey steel hoops and blue footrests",
+        "zoom": 150.38,
+        "x": 24.87,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'10\" x 5'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS06"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Standing See Saw",
+    "leadText": [
+     "It is listed for the 3 to 6 years Key User Group and carries two. The colour is Knight Blue. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
       },
-      "divText": "",
-      "spanText": "Knight Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground see saws"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Hoop and footrest",
+      "pText": "Each end has a blue footrest inside a grey steel hoop, and the child holds the hoop while rocking up and down."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Legs and core",
+      "pText": "Standing makes children use their legs and core to stay balanced, which is a different feel from a seated see saw."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/see-saw.html"
-        },
-        "c": [
-         "See Saw"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Standing See Saw"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "On the Standing See Saw, children ride on their feet. Each end has a blue footrest inside a grey steel hoop, and the child holds the hoop while rocking up and down. Standing makes children use their legs and core to stay balanced, which is a different feel from a seated see saw. It is listed for the 3 to 6 years Key User Group and carries two. The see saw measures 6'10\" x 1'7\" and needs a safe play area of 10'10\" x 5'7\". The hoops give a firm grip all round, so children feel held even while standing. The colour is Knight Blue. Galvanised pipe on this see saw carries our 3-year warranty. Ask us for a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "Steel hoops and the beam are galvanised, and the footrests are moulded to give a grip underfoot. We grout it or install it self-standing. Keep an impact-absorbing surface below both ends, check the hoops and footrests for loose fittings, and inspect the pivot bearing during routine maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 6 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "h3Text": "A firm grip",
+      "pText": "The hoops give a firm grip all round, so children feel held even while standing."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Standing See Saw",
+    "area": [
+     6.8333,
+     1.5833
+    ],
+    "safe": [
+     10.8333,
+     5.5833
+    ],
+    "areaLabel": "6'10\" x 1'7\"",
+    "safeLabel": "10'10\" x 5'7\"",
+    "leadText": "The see saw measures 6'10\" x 1'7\" and needs a safe play area of 10'10\" x 5'7\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6'10\" x 1'7\""
+      "label": "Recommended age",
+      "value": "3 to 6 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10'10\" x 5'7\""
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "6'10\" x 1'7\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'10\" x 5'7\""
+     },
+     {
+      "label": "Colour",
+      "value": "Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS06"
+     },
+     {
+      "label": "Range",
+      "value": "See Saw"
+     }
+    ],
+    "careText": "Steel hoops and the beam are galvanised, and the footrests are moulded to give a grip underfoot. We grout it or install it self-standing. Keep an impact-absorbing surface below both ends, check the hoops and footrests for loose fittings, and inspect the pivot bearing during routine maintenance.",
+    "warrantyText": "Galvanised pipe on this see saw carries our 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
+      },
+      "c": [
+       "our see saws"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Standing See Saw",
+    "leadText": [
+     "Give children more to do around the Standing See Saw with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+     },
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+     },
+     {
+      "name": "Double Wave Slide",
+      "text": "Two lanes side by side make the 3 ft Double Wave Slide a favourite for small children who like to slide with a friend.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Standing See Saw",
+    "sku": "FPSS06",
+    "leadText": "Ask us for a layout drawing."
    }
   }
  ],
@@ -398,5 +374,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

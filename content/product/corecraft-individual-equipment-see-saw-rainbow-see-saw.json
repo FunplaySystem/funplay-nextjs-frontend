@@ -52,290 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Rainbow See Saw"
-    ],
-    "pText": "FPSS04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Knight Blue",
-       "swatch": "background-color: #2b3d6f",
-       "images": [
-        "/images/RAINBOW-SEE-SAW-Product-Image.jpg"
-       ],
-       "alts": [
-        "Rainbow See Saw arched rainbow see saw with two blue seats"
-       ]
-      }
-     ],
-     "name": "Rainbow See Saw"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Rainbow See Saw arched rainbow see saw with two blue seats\"]",
-      "divDataImgs": "[\"/images/RAINBOW-SEE-SAW-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#2b3d6f"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "See Saw",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "label": "Rainbow See Saw"
+     }
+    ],
+    "h1Text": "Rainbow See Saw",
+    "introText": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+    "name": "Rainbow See Saw",
+    "ratio": 1.75,
+    "colours": [
+     {
+      "name": "Knight Blue",
+      "swatch": "#2b3d6f",
+      "views": [
+       {
+        "src": "/images/RAINBOW-SEE-SAW-Product-Image.jpg",
+        "alt": "Rainbow See Saw arched rainbow see saw with two blue seats",
+        "zoom": 118.58,
+        "x": 8.74,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'4\" x 5'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS04"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Rainbow See Saw",
+    "leadText": [
+     "Two children ride at a time. Its colour is Knight Blue. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
       },
-      "divText": "",
-      "spanText": "Knight Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground see saws"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Gentle and low",
+      "pText": "The curved beam keeps the ride gentle and low, which suits the 3 to 6 years Key User Group."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Fits narrow spots",
+      "pText": "That lets it fit along a narrow path or between two larger pieces."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/see-saw.html"
-        },
-        "c": [
-         "See Saw"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Rainbow See Saw"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow. The curved beam keeps the ride gentle and low, which suits the 3 to 6 years Key User Group. Two children ride at a time. It measures 6'4\" x 1'7\", the shortest of our see saws, with a safe play area of 10'4\" x 5'7\". That lets it fit along a narrow path or between two larger pieces. Its colour is Knight Blue. Parents of small children often look for a see saw with a modest height, and the rainbow arch gives exactly that. Our 3-year warranty covers galvanised pipes and roto-moulded parts. Tell us your site size and we will check the fit."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The arched beam is galvanised steel and the seats are roto-moulded. Fixing is by grouting or on a self-standing base. Even a low see saw needs a soft landing, so keep impact-absorbing flooring under the seats, and check the pivot, which has a 1-year warranty, during routine maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 6 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "h3Text": "A modest height",
+      "pText": "Parents of small children often look for a see saw with a modest height, and the rainbow arch gives exactly that."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Rainbow See Saw",
+    "area": [
+     6.3333,
+     1.5833
+    ],
+    "safe": [
+     10.3333,
+     5.5833
+    ],
+    "areaLabel": "6'4\" x 1'7\"",
+    "safeLabel": "10'4\" x 5'7\"",
+    "leadText": "It measures 6'4\" x 1'7\", the shortest of our see saws, with a safe play area of 10'4\" x 5'7\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6'4\" x 1'7\""
+      "label": "Recommended age",
+      "value": "3 to 6 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10'4\" x 5'7\""
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "6'4\" x 1'7\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'4\" x 5'7\""
+     },
+     {
+      "label": "Colour",
+      "value": "Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS04"
+     },
+     {
+      "label": "Range",
+      "value": "See Saw"
+     }
+    ],
+    "careText": "The arched beam is galvanised steel and the seats are roto-moulded. Fixing is by grouting or on a self-standing base. Even a low see saw needs a soft landing, so keep impact-absorbing flooring under the seats, and check the pivot, which has a 1-year warranty, during routine maintenance.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipes and roto-moulded parts."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
+      },
+      "c": [
+       "our see saws"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Rainbow See Saw",
+    "leadText": [
+     "Give children more to do around the Rainbow See Saw with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     },
+     {
+      "name": "Flower Spinner",
+      "text": "Shaped like a flower and finished in Royal Turquoise, the Flower Spinner is a single-seat spinner for children in the 3 to 6 years Key User Group.",
+      "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
+      "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
+      "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     },
+     {
+      "name": "Curve Slide",
+      "text": "Our 3 ft Curve Slide is a low red and yellow slide that bends to one side as the child comes down, with a short steel ladder at the back.",
+      "imgSrc": "/images/curve-slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow curved slide, 3 ft, with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Rainbow See Saw",
+    "sku": "FPSS04",
+    "leadText": "Tell us your site size and we will check the fit."
    }
   }
  ],
@@ -398,5 +374,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

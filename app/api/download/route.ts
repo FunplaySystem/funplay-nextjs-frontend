@@ -5,7 +5,7 @@ import { fail, guard, handleError, json, methodNotAllowed } from "@/lib/server/h
 import { leadEmail, replyTo } from "@/lib/server/leadEmail";
 import { sendLead } from "@/lib/server/mailgun";
 import { verifyRecaptcha } from "@/lib/server/recaptcha";
-import { choice, clean, email, pageUrl, phone, text } from "@/lib/server/validate";
+import { choice, clean, email, pageUrl, phone, text, THANK_YOU_PAGE } from "@/lib/server/validate";
 import { insertContactForm, wixSafe } from "@/lib/server/wix";
 
 export const runtime = "nodejs";
@@ -60,7 +60,7 @@ export async function POST(req: NextRequest) {
       }),
     );
 
-    return json({ ok: true, message: "Thank you. Your catalogue is ready.", download: catalogueUrl() });
+    return json({ ok: true, message: "Thank you. Your catalogue is ready.", download: catalogueUrl(), redirect: THANK_YOU_PAGE });
   } catch (e) {
     return handleError(e, "download");
   }

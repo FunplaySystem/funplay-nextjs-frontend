@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-mangalore.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Mangalore | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Mangalore. Made in our Vasai factory. Get a free quote.",
@@ -23,261 +23,507 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Mangalore",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Mangalore"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Mangalore",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Mangalore by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+     "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Mangalore"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Mangalore"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Mangalore receives some of the heaviest monsoon rain of any city on the west coast, from June well into September. Add the port, the sea breeze and the laterite soil, and you have a site that tests every outdoor material. FunPlay Systems manufactures outdoor playground equipment at our Vasai factory, about 750 km up the coast, and sends it to Dakshina Kannada by road."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "The city's colleges, schools, housing projects and seaside hotels make up most of our enquiries here. Send us your site size, the age group and a few photos taken in both dry and wet weather if you have them. We will suggest equipment and a layout with the safe play area marked, then install through our own team or a dealer once you approve."
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Drainage first in a Mangalore monsoon",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "With this much rain, drainage decides whether a playground is usable for four months of the year. Build the play area on a raised base with a clear slope towards a drain, and avoid corners where runoff from roofs collects. Laterite is firm when dry and holds grouted posts well, but loose fill around the footings washes out quickly in heavy rain, so compact it properly."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "We use galvanised pipe and roto-moulded parts that do not rust in salty, humid air. A larger structure from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/nexlev-series.html"
-           },
-           "c": [
-            "NexLev Series"
-           ]
-          },
-          " suits a college or hotel with space, while a society garden might start with ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/spring-rider.html"
-           },
-           "c": [
-            "spring riders"
-           ]
-          },
-          " and swings."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for schools, societies and parks in Mangalore",
+    "paragraphs": [
+     "Mangalore receives some of the heaviest monsoon rain of any city on the west coast, from June well into September. Add the port, the sea breeze and the laterite soil, and you have a site that tests every outdoor material. FunPlay Systems manufactures outdoor playground equipment at our Vasai factory, about 750 km up the coast, and sends it to Dakshina Kannada by road.",
+     "The city's colleges, schools, housing projects and seaside hotels make up most of our enquiries here. Send us your site size, the age group and a few photos taken in both dry and wet weather if you have them. We will suggest equipment and a layout with the safe play area marked, then install through our own team or a dealer once you approve."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Mangalore",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 750 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Karnataka",
-       "value": "SWR Railways, Bengaluru",
-       "href": "/projects/swr-railways.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Mangalore",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-mangalore.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "How do we keep a Mangalore playground usable in the monsoon?",
-       "a": "Raise the base, slope it towards a drain and lay rubber flooring. Keep the play area away from roof runoff, which floods low corners in heavy rain."
-      },
-      {
-       "q": "Does FunPlay supply hotels and colleges in Mangalore?",
-       "a": "Yes. We supply hotels, colleges, schools and housing projects. The equipment is made in Vasai and installed by our team or a regional dealer."
-      },
-      {
-       "q": "Is laterite soil suitable for grouted installation?",
-       "a": "Yes, laterite holds concrete footings well when it is compacted. Loose fill around the posts should be avoided, since heavy rain washes it out."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+     "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Mangalore Contact Immediately"
+    "topics": [
+     {
+      "title": "Drainage first in a Mangalore monsoon",
+      "paragraphs": [
+       "With this much rain, drainage decides whether a playground is usable for four months of the year. Build the play area on a raised base with a clear slope towards a drain, and avoid corners where runoff from roofs collects. Laterite is firm when dry and holds grouted posts well, but loose fill around the footings washes out quickly in heavy rain, so compact it properly.",
+       [
+        "We use galvanised pipe and roto-moulded parts that do not rust in salty, humid air. A larger structure from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series.html"
+         },
+         "c": [
+          "NexLev Series"
+         ]
+        },
+        " suits a college or hotel with space, while a society garden might start with ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        " and swings."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Mangalore",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       [
+        "For a site in Mangalore, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them. For finished work in Karnataka, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/swr-railways.html"
+         },
+         "c": [
+          "SWR Railways, Bengaluru"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+       "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play equipment for Mangalore schools",
+      "paragraphs": [
+       [
+        "Schools usually ask for equipment that is easy to watch over. One open zone per age group, with clear sight lines for the teacher on duty, works better than pieces scattered over the ground. Low ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "slides"
+         ]
+        },
+        " go near the nursery block and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " further out."
+       ],
+       [
+        "Send us the number of students and a photo of the ground, and we will draw the zones for your school in Mangalore. For an example, see the courtyard we equipped at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        ", or read more about our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+       "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Mangalore",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures and simple moving parts are the practical choice. For a new project, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "playground equipment for builders and developers"
+         ]
+        },
+        " is best fixed at the drawing stage, before roads and drains are laid. For municipal land, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " starts with who will use it and how it will be maintained."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html",
-    "aText": "Karnataka & Andhra Pradesh",
-    "spanText": "Mangalore",
-    "h2Text": "Playground equipment suppliers near Mangalore",
+    "title": "Playground equipment delivery and installation in Mangalore",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 750 km away in a straight line, and goes to Mangalore by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "How do we keep a Mangalore playground usable in the monsoon?",
+      "a": "Raise the base, slope it towards a drain and lay rubber flooring. Keep the play area away from roof runoff, which floods low corners in heavy rain."
+     },
+     {
+      "q": "Does FunPlay supply hotels and colleges in Mangalore?",
+      "a": "Yes. We supply hotels, colleges, schools and housing projects. The equipment is made in Vasai and installed by our team or a regional dealer."
+     },
+     {
+      "q": "Is laterite soil suitable for grouted installation?",
+      "a": "Yes, laterite holds concrete footings well when it is compacted. Loose fill around the posts should be avoided, since heavy rain washes it out."
+     },
+     {
+      "q": "What is the price of playground equipment in Mangalore?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-udupi.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Udupi"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Mangalore?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Mangalore can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Mangalore take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-shimoga.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Shimoga"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mysore.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Mysore"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-davanagere.html"
-        },
-        "c": [
-         "Playground equipment in Davanagere"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kozhikode.html"
-        },
-        "c": [
-         "Playground equipment in Kozhikode"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Mangalore",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
-        },
-        "c": [
-         "See all cities we serve in Karnataka & Andhra Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Shimoga",
+      "href": "/outdoor-playground-equipment-manufacturer-in-shimoga.html"
+     },
+     {
+      "label": "Playground equipment in Mysore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mysore.html"
+     },
+     {
+      "label": "Playground equipment in Davanagere",
+      "href": "/outdoor-playground-equipment-manufacturer-in-davanagere.html"
+     },
+     {
+      "label": "Playground equipment in Kozhikode",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kozhikode.html"
+     },
+     {
+      "label": "All cities in Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
      }
     ]
    }
@@ -290,15 +536,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Karnataka & Andhra Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Mangalore",
+    "Mangalore",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-mangalore.html"
    ]
   ],
@@ -323,6 +565,42 @@
    [
     "Is laterite soil suitable for grouted installation?",
     "Yes, laterite holds concrete footings well when it is compacted. Loose fill around the posts should be avoided, since heavy rain washes it out."
+   ],
+   [
+    "What is the price of playground equipment in Mangalore?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Mangalore?",
+    "Yes. Schools, builders, societies and municipal bodies in Mangalore can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Mangalore take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

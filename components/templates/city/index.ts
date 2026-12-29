@@ -5,6 +5,8 @@ import CityDownSection from "./CityDownSection";
 import CityDownSection2 from "./CityDownSection2";
 import CityExploreMoreCategories from "./CityExploreMoreCategories";
 import CityExploreMoreCategories2 from "./CityExploreMoreCategories2";
+import CityHeroForm from "./CityHeroForm";
+import { CityClients, CityFaq, CityGallery, CityHighlights, CityIntro, CityMachines, CityNearby, CityRelatedProducts, CityReviews, CityStats, CitySteps, CityTeam, CityTopics, CityVideos } from "./CityLanding";
 import CityOurNetwork from "./CityOurNetwork";
 import CityOurPanIndiaNetwork from "./CityOurPanIndiaNetwork";
 import CityOutdoorGymEquipmentManufacturer from "./CityOutdoorGymEquipmentManufacturer";
@@ -45,6 +47,22 @@ export const sections = {
   CityWhyChooseUs,
   CityWhyChooseUs2,
   CityWhyChooseUs3,
+  // new city page design (first used on the Adoni page)
+  CityHeroForm,
+  CityClients,
+  CityFaq,
+  CityGallery,
+  CityHighlights,
+  CityIntro,
+  CityMachines,
+  CityNearby,
+  CityRelatedProducts,
+  CityReviews,
+  CityStats,
+  CitySteps,
+  CityTeam,
+  CityTopics,
+  CityVideos,
 };
 
 export type SectionName = keyof typeof sections;

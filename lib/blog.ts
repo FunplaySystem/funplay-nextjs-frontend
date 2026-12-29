@@ -5,6 +5,7 @@ import type { PageMeta } from "./page";
 import type { SchemaData } from "./schema";
 import { SITE } from "./site";
 import authorsJson from "@/content/blog-authors.json";
+import type { PersonLinks } from "@/components/ui/PersonSocial";
 import projectsGrid from "@/content/projects-grid.json";
 
 /**
@@ -34,7 +35,7 @@ export type Post = PostProps & { path: string; slug: string; minutes: number; he
 
 export type HubProps = { hub: string; kind: "audience" | "topic"; title: string; introText: string; shortText: string; image: string; links?: { label: string; href: string }[] };
 export type Hub = HubProps & { path: string };
-export type Author = { id: string; name: string; role: string; bio: string };
+export type Author = { id: string; name: string; role: string; bio: string; photo?: string; /** page about the author */ url?: string; /** own social profiles */ links?: PersonLinks };
 
 export const PER_PAGE = 12;
 export const BLOG_PATH = "/blog.html";
@@ -189,6 +190,9 @@ export function postSchema(page: PageMeta): SchemaData {
       dateModified: post.updated || post.date,
       author: author.name,
       authorRole: author.role,
+      authorUrl: author.url,
+      authorImage: author.photo,
+      authorLinks: Object.values(author.links ?? {}),
     },
     faq: post.faq.map((f) => [f.q, f.a]),
   };

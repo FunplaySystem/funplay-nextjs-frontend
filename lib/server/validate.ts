@@ -90,31 +90,8 @@ export function honeypotTripped(fd: FormData): boolean {
   return typeof v === "string" && v.trim() !== "";
 }
 
-const THANK_YOU = [
-  "/thank-you.html",
-  "/thankyou.html",
-  "/thank-you-lp.html",
-  "/thank-you-campaign.html",
-  "/thank-you-builders-enquiry.html",
-  "/thank-you-schools-enquiry.html",
-];
-
-/**
- * Some landing pages carry a hidden `redirect` input. Only the site's own thank-you pages are
- * honoured (no open redirects); anything else falls back to /thank-you.html.
- */
-export function safeRedirect(fd: FormData, fallback = "/thank-you.html"): string {
-  const v = clean(fd.get("redirect"), 300);
-  if (!v) return fallback;
-  try {
-    const u = new URL(v, "https://funplaysystems.com");
-    const host = u.hostname.replace(/^www\./, "");
-    if (host !== "funplaysystems.com") return fallback;
-    return THANK_YOU.includes(u.pathname) ? u.pathname : fallback;
-  } catch {
-    return fallback;
-  }
-}
+/** Where every form sends the visitor after a successful submission. */
+export const THANK_YOU_PAGE = "/thank-you.html";
 
 export function escapeHtml(s: string): string {
   return s.replace(/[&<>"'`=]/g, (c) => `&#${c.charCodeAt(0)};`);

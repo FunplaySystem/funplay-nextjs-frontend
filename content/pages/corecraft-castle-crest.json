@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/castle-crest.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Castle Playground Equipment | Castle Crest | FunPlay",
   "description": "Castle Crest castle-themed multi play stations by FunPlay: towers, slides and climbers for ages 3–12. Made in India. See models and get a quote.",
@@ -26,178 +26,195 @@
  },
  "sections": [
   {
-   "component": "CastleCrestCastleThemedPlayground",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Castle Crest"
+     }
+    ],
+    "h1Text": [
+     "Castle Crest ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Royal Playtime"
+       "Castle-Themed Playground Equipment"
       ]
      }
     ],
-    "h1Text": "Castle Crest Castle-Themed Playground Equipment"
+    "introText": "Turrets, spire canopies and slides turn a playground into a castle. The range runs from Crown Court 3, a single tower for a small corner, to Royal Rise, with a central tower, three turrets, and tube and spiral slides.",
+    "models": [
+     "/corecraft/castle-crest/crown-court-3.html",
+     "/corecraft/castle-crest/crown-court-7.html",
+     "/corecraft/castle-crest/fortress-fun.html",
+     "/corecraft/castle-crest/noble-nook.html",
+     "/corecraft/castle-crest/royal-rise.html"
+    ],
+    "countText": "5 castle play stations",
+    "photo": {
+     "src": "/images/castle-crest-royal-rise-pink.jpg",
+     "alt": "Royal Rise castle playground in crazy pink and sky blue with multiple towers and tube slides",
+     "ratio": 1.75,
+     "zoom": 144.21,
+     "x": 22.71,
+     "bg": "rgb(255 255 255)",
+     "caption": "Royal Rise",
+     "href": "/corecraft/castle-crest/royal-rise.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 5 castle play stations",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Crown Court castle play station in knight blue with spire canopy and slide",
-      "imgSrc": "/images/Crown-Court-product-catalogue.jpg",
-      "aHref": "/corecraft/castle-crest/crown-court-3.html",
-      "aText": " View Product ",
-      "spanText": "Crown Court 3",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "10.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
       "items": [
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #24333c 50%, #4b879a 50% )"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "Crown Court 7 castle play station with spiral slide, swing and climbing wall",
-      "imgSrc": "/images/Crown-Court-7-product-catalogue.jpg",
-      "aHref": "/corecraft/castle-crest/crown-court-7.html",
-      "aText": " View Product ",
-      "spanText": "Crown Court 7",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "22.7M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #ce601f 50%, #85c4d4 50% )"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "Fortress Fun castle playground with tube slide, twin towers and climbing wall",
-      "imgSrc": "/images/fortress-fun-product-catalogue.jpg",
-      "aHref": "/corecraft/castle-crest/fortress-fun.html",
-      "aText": " View Product ",
-      "spanText": "Fortress Fun",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "59.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #bb0e0e 50%, #79c4d9 50% )"
-        }
+        "text": "Crown Court 3 is the smallest piece in our Castle Crest series, a single castle tower in Knight Blue and Baby Blue with a pointed spire canopy and one straight slide.",
+        "imgSrc": "/images/Crown-Court-product-catalogue.jpg",
+        "imgAlt": "Crown Court castle play station in knight blue with spire canopy and slide",
+        "href": "/corecraft/castle-crest/crown-court-3.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #212c55 50%, #7bc4d9 50% )",
-         "marginLeft": "-10px"
-        }
+        "text": "Crown Court 7 takes the castle theme up a level for older children.",
+        "imgSrc": "/images/Crown-Court-7-product-catalogue.jpg",
+        "imgAlt": "Crown Court 7 castle play station with spiral slide, swing and climbing wall",
+        "href": "/corecraft/castle-crest/crown-court-7.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #c98c0f 50%, #3a6e69 50% )",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Noble Nook castle playground with twin towers, net bridge and swings",
-      "imgSrc": "/images/NobleNook-product-catalogue.jpg",
-      "aHref": "/corecraft/castle-crest/noble-nook.html",
-      "aText": " View Product ",
-      "spanText": "Noble Nook",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "78.3M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #212a59 50%, #d4cb00 50% )"
-        }
+        "text": "Fortress Fun is a twin-tower castle with a tube slide and a climbing wall.",
+        "imgSrc": "/images/fortress-fun-product-catalogue.jpg",
+        "imgAlt": "Fortress Fun castle playground with tube slide, twin towers and climbing wall",
+        "href": "/corecraft/castle-crest/fortress-fun.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #da6612 50%, #b4c1db 50% )",
-         "marginLeft": "-10px"
-        }
+        "text": "Noble Nook is a long castle layout with two towers joined by a rope bridge and a set of swings, so children cross from one turret to the other before sliding down.",
+        "imgSrc": "/images/NobleNook-product-catalogue.jpg",
+        "imgAlt": "Noble Nook castle playground with twin towers, net bridge and swings",
+        "href": "/corecraft/castle-crest/noble-nook.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #26374c 50%, #bba78c 50% )",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
-      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
-      "aHref": "/corecraft/castle-crest/royal-rise.html",
-      "aText": " View Product ",
-      "spanText": "Royal Rise",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "159.3M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #d7233a 50%, #80bad7 50% )"
-        }
+        "text": "Royal Rise is the largest station in our Castle Crest series.",
+        "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+        "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+        "href": "/corecraft/castle-crest/royal-rise.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/castle-crest/crown-court-3.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/crown-court-7.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/fortress-fun.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/noble-nook.html"
+     },
+     {
+      "href": "/corecraft/castle-crest/royal-rise.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
+     {
+      "h3Text": "Clown Capade",
+      "text": "Circus play stations with jester-hat canopies.",
+      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+      "href": "/corecraft/clown-capade.html"
+     },
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Robo Romp",
+      "text": "Robot play stations with tube slides and climbing walls.",
+      "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+      "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+      "href": "/corecraft/robo-romp.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/castle-crest.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Castle Crest equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -243,5 +260,10 @@
     "https://funplaysystems.com/corecraft/castle-crest/royal-rise.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

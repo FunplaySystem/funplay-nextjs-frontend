@@ -58,576 +58,326 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Clown Capade",
+      "href": "/corecraft/clown-capade.html"
+     },
+     {
+      "label": "Jumbo Jive"
+     }
+    ],
     "h1Text": [
      "Jumbo Jive ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Circus Multi Play Station"
       ]
      }
     ],
-    "pText": "CLOMPFS05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #d5010b 0% 33.33%,\n                    #60c2e9 33.33% 66.66%,\n                    #dac800 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Jumbo-Jive-1-product-image.jpg",
-        "/images/Jumbo-Jive-2-product-image.jpg",
-        "/images/Jumbo-Jive-3-product-image.jpg",
-        "/images/Jumbo-Jive-4-product-image.jpg"
-       ],
-       "alts": [
-        "Jumbo Jive large multi-colour circus playground with jester-hat towers, slides and climbing wall",
-        "Jumbo Jive multi-colour circus multi play station with tube slides, rope bridges and swings",
-        "Side view of Jumbo Jive circus playground with tunnel climber, yellow slide and swing set",
-        "Jumbo Jive multi-colour circus playground with multiple towers, tube slides and swings"
-       ]
-      }
-     ],
-     "name": "Jumbo Jive"
-    },
-    "items": [
+    "introText": "Jumbo Jive is the largest piece in our Clown Capade series.",
+    "name": "Jumbo Jive",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Jumbo Jive large multi-colour circus playground with jester-hat towers, slides and climbing wall\", \"Jumbo Jive multi-colour circus multi play station with tube slides, rope bridges and swings\", \"Side view of Jumbo Jive circus playground with tunnel climber, yellow slide and swing set\", \"Jumbo Jive multi-colour circus playground with multiple towers, tube slides and swings\"]",
-      "divDataImgs": "[\"/images/Jumbo-Jive-1-product-image.jpg\", \"/images/Jumbo-Jive-2-product-image.jpg\", \"/images/Jumbo-Jive-3-product-image.jpg\", \"/images/Jumbo-Jive-4-product-image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #d5010b 0% 33.33%, #60c2e9 33.33% 66.66%, #dac800 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #d5010b 0% 33.33%, #60c2e9 33.33% 66.66%, #dac800 66.66% 100% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/clown-capade.html"
-        },
-        "c": [
-         "Clown Capade"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Jumbo Jive"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Jumbo Jive is the largest piece in our Clown Capade series. This multi-colour circus playground has several jester-hat towers, tube slides and a yellow slide, along with a climbing wall, rope bridges, a tunnel climber and a swing set. It is built for children aged 3 to 12, so toddlers can stay on the lower parts while older children cross the bridges. Play includes climbing, sliding, hanging and swinging. The product area is 43'11\" x 32'4\" and the safe play area is 47'11\" x 38'4\". That puts it in the range of public parks, large townships and resorts. Capacity is listed as 15 children. Every galvanised pipe, roto-moulded part, composite laminate and play rope on Jumbo Jive has a 3-year warranty. We can work out a layout that leaves space for parents' seating around it."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/clown-capade/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hanging"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Swinging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Jumbo Jive playground layout",
-    "imgSrc": "/images/Jumbo-Jive.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1338.58 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "985.52 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Jumbo Jive is usually grouted, because its towers, bridges and swing frame need a fixed base across a large area. Materials are galvanised pipe, roto-moulded parts, composite laminates and play rope. Mark entry points to the play zone away from the swing set, and schedule regular checks of bridges, nets and chains.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/Jumbo-Jive-1-product-image.jpg",
+        "alt": "Jumbo Jive large multi-colour circus playground with jester-hat towers, slides and climbing wall",
+        "zoom": 144.55,
+        "x": 19.72,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/Jumbo-Jive-3-product-image.jpg",
+        "alt": "Side view of Jumbo Jive circus playground with tunnel climber, yellow slide and swing set",
+        "zoom": 109.1,
+        "x": 1.6,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
+        "src": "/images/Jumbo-Jive-4-product-image.jpg",
+        "alt": "Jumbo Jive multi-colour circus playground with multiple towers, tube slides and swings",
+        "zoom": 114.14,
+        "x": 7.84,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "43'11\" x 32'4\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "47'11\" x 38'4\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "47'11\" x 38'4\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "CLOMPFS05"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Jumbo Jive",
+    "leadText": [
+     "Capacity is listed as 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/clown-capade.html"
+      },
+      "c": [
+       "Clown Capade circus play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Towers, slides and bridges",
+      "pText": "This multi-colour circus playground has several jester-hat towers, tube slides and a yellow slide, along with a climbing wall, rope bridges, a tunnel climber and a swing set."
+     },
+     {
+      "h3Text": "Younger and older together",
+      "pText": "It is built for children aged 3 to 12, so toddlers can stay on the lower parts while older children cross the bridges."
+     },
+     {
+      "h3Text": "Four kinds of play",
+      "pText": "Play includes climbing, sliding, hanging and swinging."
+     },
+     {
+      "h3Text": "Where it fits",
+      "pText": "That puts it in the range of public parks, large townships and resorts."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Jumbo Jive",
+    "area": [
+     43.9167,
+     32.3333
+    ],
+    "safe": [
+     47.9167,
+     38.3333
+    ],
+    "areaLabel": "43'11\" x 32'4\"",
+    "safeLabel": "47'11\" x 38'4\"",
+    "leadText": "The product area is 43'11\" x 32'4\" and the safe play area is 47'11\" x 38'4\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "43'11\" x 32'4\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "47'11\" x 38'4\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1338.58 x 985.52 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, hanging, swinging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "CLOMPFS05"
+     },
+     {
+      "label": "Range",
+      "value": "Clown Capade"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Jumbo-Jive.jpg",
+     "imgAlt": "Top-view line drawing of Jumbo Jive playground layout"
+    },
+    "careText": "Jumbo Jive is usually grouted, because its towers, bridges and swing frame need a fixed base across a large area. Materials are galvanised pipe, roto-moulded parts, composite laminates and play rope. Mark entry points to the play zone away from the swing set, and schedule regular checks of bridges, nets and chains.",
+    "warrantyText": "Every galvanised pipe, roto-moulded part, composite laminate and play rope on Jumbo Jive has a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/clown-capade.html"
+      },
+      "c": [
+       "Clown Capade"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Tumble Twin",
+      "text": "Tumble Twin has two clown towers in Crazy Pink and Banana Yellow, joined by a rope bridge, with slides on each side and a climbing panel to get up.",
+      "imgSrc": "/images/TumbleTwin-product-catalogue.jpg",
+      "imgAlt": "Tumble Twin twin-tower clown playground in pink and yellow with rope bridge",
+      "href": "/corecraft/clown-capade/tumble-twin.html"
+     },
+     {
+      "name": "Chuckle Chums",
+      "text": "Chuckle Chums is a two-tower circus station for children aged 5 to 12, linked by a tube climber and a net bridge, with three slides coming off the towers.",
+      "imgSrc": "/images/chuckle-chums--product-catalogue.jpg",
+      "imgAlt": "Chuckle Chums circus play station with net tunnel bridge and slides",
+      "href": "/corecraft/clown-capade/chuckle-chums.html"
+     },
+     {
+      "name": "Jambore 3",
+      "text": "Jambore 3 is a compact circus play station from our Clown Capade series.",
+      "imgSrc": "/images/Jamboree-product-catalogue.jpg",
+      "imgAlt": "Jamboree clown-themed play station with jester-hat canopy and slide",
+      "href": "/corecraft/clown-capade/Jambore-3.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Jumbo Jive",
+    "leadText": [
+     "Give children more to do around Jumbo Jive with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/clown-capade/jumbo-jive.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Jumbo Jive",
+    "sku": "CLOMPFS05",
+    "leadText": "We can work out a layout that leaves space for parents' seating around it."
    }
   }
  ],
@@ -650,7 +400,7 @@
     "https://funplaysystems.com/corecraft/clown-capade.html"
    ],
    [
-    "Jumbo Jive Circus Multi Play Station",
+    "Jumbo Jive",
     "https://funplaysystems.com/corecraft/clown-capade/jumbo-jive.html"
    ]
   ],
@@ -701,5 +451,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

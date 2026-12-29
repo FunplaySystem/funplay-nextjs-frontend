@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Pimpri Chinchwad | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Pimpri Chinchwad. Made in our Vasai factory. Get a.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Pimpri Chinchwad",
  "data": {
@@ -29,303 +29,492 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Pimpri Chinchwad"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Pimpri Chinchwad",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For societies and factories in Pimpri Chinchwad",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Pimpri Chinchwad",
+    "source": "outdoor-gym-equipment-pimpri-chinchwad"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Pimpri Chinchwad"
+    "title": "Open gym sets for Pimpri Chinchwad sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
+     {
+      "title": "Housing society set",
+      "text": "A balance of cardio, strength and mobility for all adults.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       }
+      ]
+     },
+     {
+      "title": "Factory campus set",
+      "text": "Strong, simple stations for shift groups.",
+      "photo": {
+       "src": "/images/leg-press-product-catalogue.jpg",
+       "alt": "Leg Press outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Park set",
+      "text": "Easy machines for morning walkers and first-time users.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Pimpri Chinchwad",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Pimpri Chinchwad grew around its automobile and engineering plants in Bhosari, Pimpri and Chinchwad, and newer housing in Wakad, Ravet and Moshi has filled in around them. FunPlay Systems is an outdoor gym equipment supplier in Pimpri Chinchwad for large housing societies, factory campuses, schools and the gardens of the Pimpri Chinchwad Municipal Corporation. Our Vasai factory is about 130 km away, a short road trip across the ghats."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Our own team or a dealer installs the machines once they reach the site. The climate is easy for outdoor exercise for much of the year, with warm summers, a steady monsoon from June to September and cool, dry winters. Big societies here can have hundreds of flats and a long podium or garden. That scale suits one central frame for groups, with smaller machines spread along the walking track."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Group stations for a large society or plant",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "An engineering plant or a big society needs a gym that several people can use at once. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
-           },
-           "c": [
-            "8 Station Multi Gym"
-           ]
-          },
-          " puts eight exercises on one frame, so a group from the same shift can work through it together. Beside it, a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
-           },
-           "c": [
-            "Seating Twister Three Way"
-           ]
-          },
-          " gives three seated places for older residents or anyone easing back into exercise."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "On a podium, check with your structural engineer how the frame will be fixed, and leave a clear zone that does not cut across the fire tender path. One of our Maharashtra sites is shown on the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/raymond-thane.html"
-           },
-           "c": [
-            "Raymond, Thane project page"
-           ]
-          },
-          ". For children's equipment, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html"
-           },
-           "c": [
-            "playground equipment in Pimpri Chinchwad"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Pimpri Chinchwad",
+    "paragraphs": [
+     "Pimpri Chinchwad grew around its automobile and engineering plants in Bhosari, Pimpri and Chinchwad, and newer housing in Wakad, Ravet and Moshi has filled in around them. FunPlay Systems is an outdoor gym equipment supplier in Pimpri Chinchwad for large housing societies, factory campuses, schools and the gardens of the Pimpri Chinchwad Municipal Corporation. Our Vasai factory is about 130 km away, a short road trip across the ghats.",
+     "Our own team or a dealer installs the machines once they reach the site. The climate is easy for outdoor exercise for much of the year, with warm summers, a steady monsoon from June to September and cool, dry winters. Big societies here can have hundreds of flats and a long podium or garden. That scale suits one central frame for groups, with smaller machines spread along the walking track."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Pimpri Chinchwad",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 130 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Pimpri Chinchwad",
-       "href": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can a factory in Bhosari MIDC set up an outdoor gym for workers?",
-       "a": "Yes. Share the open area, a few photos and how many workers use the canteen per shift. We will suggest machines and send a layout drawing with a quote."
-      },
-      {
-       "q": "Can the gym go on a podium slab?",
-       "a": "Often, yes. The fixing method depends on the slab, so your structural engineer should approve it. We show each machine's footprint and clear space on the layout drawing."
-      },
-      {
-       "q": "When should we plan the installation?",
-       "a": "Before June or after the monsoon ends. Grouted footings need a few dry days to set, so we agree the installation date with you after you approve the layout."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Group stations for a large society or plant",
+      "paragraphs": [
+       [
+        "An engineering plant or a big society needs a gym that several people can use at once. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+         },
+         "c": [
+          "8 Station Multi Gym"
+         ]
+        },
+        " puts eight exercises on one frame, so a group from the same shift can work through it together. Beside it, a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+         },
+         "c": [
+          "Seating Twister Three Way"
+         ]
+        },
+        " gives three seated places for older residents or anyone easing back into exercise."
+       ],
+       [
+        "On a podium, check with your structural engineer how the frame will be fixed, and leave a clear zone that does not cut across the fire tender path. One of our Maharashtra sites is shown on the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond, Thane project page"
+         ]
+        },
+        ". For children's equipment, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html"
+         },
+         "c": [
+          "playground equipment in Pimpri Chinchwad"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for municipal gardens in Pimpri Chinchwad",
+      "paragraphs": [
+       [
+        "Gardens near the big housing clusters are crowded on weekends. Machines for two or three users make better use of the space than single ones. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+         },
+         "c": [
+          "Leg Press Double"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+         },
+         "c": [
+          "Tai Chi Double"
+         ]
+        },
+        " work well as a pair. Keep them near a lit path so that evening visitors feel comfortable."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools and engineering colleges",
+      "paragraphs": [
+       [
+        "Engineering students often live in hostels nearby and train after class. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+         },
+         "c": [
+          "Cross Fit"
+         ]
+        },
+        " frame or a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " gives them a place to do that outdoors. Mark a clear zone around the bars, and use rubber flooring where people jump down."
+       ]
+      ],
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Pimpri Chinchwad Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Chest Press Double",
+      "text": "Two people can train the chest and arms at the same time.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+     },
+     {
+      "title": "Seating Twister Three Way",
+      "text": "Three seats around one post for gentle waist movement.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+     },
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Pimpri Chinchwad",
-    "h2Text": "Outdoor gym equipment suppliers near Pimpri Chinchwad",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Pimpri Chinchwad",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-pune.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Pune"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Navi Mumbai"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kalyan Dombivli"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Thane"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Ahmednagar"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Pimpri Chinchwad? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Pimpri Chinchwad by road, about 130 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can a factory in Bhosari MIDC set up an outdoor gym for workers?",
+      "a": "Yes. Share the open area, a few photos and how many workers use the canteen per shift. We will suggest machines and send a layout drawing with a quote."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Pimpri Chinchwad?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "Can the gym go on a podium slab?",
+      "a": "Often, yes. The fixing method depends on the slab, so your structural engineer should approve it. We show each machine's footprint and clear space on the layout drawing."
+     },
+     {
+      "q": "When should we plan the installation?",
+      "a": "Before June or after the monsoon ends. Grouted footings need a few dry days to set, so we agree the installation date with you after you approve the layout."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Pimpri Chinchwad?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 130 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Pimpri Chinchwad take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Pimpri Chinchwad"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Pimpri Chinchwad",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Pune",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pune.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Navi Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Thane",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Ahmednagar",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Pimpri Chinchwad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html"
      }
     ]
    }
@@ -338,15 +527,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Pimpri Chinchwad",
+    "Pimpri Chinchwad",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
    ]
   ],
@@ -365,12 +550,40 @@
     "Yes. Share the open area, a few photos and how many workers use the canteen per shift. We will suggest machines and send a layout drawing with a quote."
    ],
    [
+    "What is the price of outdoor gym equipment in Pimpri Chinchwad?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+   ],
+   [
     "Can the gym go on a podium slab?",
     "Often, yes. The fixing method depends on the slab, so your structural engineer should approve it. We show each machine's footprint and clear space on the layout drawing."
    ],
    [
     "When should we plan the installation?",
     "Before June or after the monsoon ends. Grouted footings need a few dry days to set, so we agree the installation date with you after you approve the layout."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Pimpri Chinchwad?",
+    "Yes. We send the order from our Vasai factory by road (about 130 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Pimpri Chinchwad take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

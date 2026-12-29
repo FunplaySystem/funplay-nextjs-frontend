@@ -54,542 +54,299 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Unt Savari"
-    ],
-    "pText": "FOO07",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Mango Yellow",
-       "swatch": "\n                  background: conic-gradient(\n                    #c58227 0% 33.33%,\n                    #c58227 33.33% 66.66%,\n                    #c58227 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Unt-Savari-1.jpg",
-        "/images/Unt-Savari-2.jpg"
-       ],
-       "alts": [
-        "Unt Savari camel-shaped spring rider in mango yellow",
-        "Side view of Unt Savari yellow camel spring rider"
-       ]
-      }
-     ],
-     "name": "Unt Savari"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Unt Savari camel-shaped spring rider in mango yellow\", \"Side view of Unt Savari yellow camel spring rider\"]",
-      "divDataImgs": "[\"/images/Unt-Savari-1.jpg\", \"/images/Unt-Savari-2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #c58227 0% 33.33%, #c58227 33.33% 66.66%, #c58227 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Mango Yellow"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "label": "Unt Savari"
+     }
+    ],
+    "h1Text": "Unt Savari",
+    "introText": "Unt Savari is a camel spring rider in Mango Yellow that brings a desert ride into the play park.",
+    "name": "Unt Savari",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Mango Yellow",
+      "swatch": "conic-gradient( #c58227 0% 33.33%, #c58227 33.33% 66.66%, #c58227 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Unt-Savari-1.jpg",
+        "alt": "Unt Savari camel-shaped spring rider in mango yellow",
+        "zoom": 196.25,
+        "x": 44.55,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Unt-Savari-2.jpg",
+        "alt": "Side view of Unt Savari yellow camel spring rider",
+        "zoom": 196.25,
+        "x": 48.53,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 8 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "7'9\" x 5'6\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOO07"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Unt Savari",
+    "leadText": [
+     "It is designed for ages 3 to 8. Like Kukura, it comes from our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play collection"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "A hump that pops up",
+      "pText": "The hump at the back pops up as the camel rocks, which makes the ride feel closer to sitting on a real camel."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "In a row",
+      "pText": "Two or three can sit in a row beside a toddler area."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
-     },
+      "h3Text": "Skills it builds",
+      "pText": "Riding it builds imagination and creativity in the youngest children."
+     }
+    ],
+    "activities": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/organic-play.html"
-        },
-        "c": [
-         "Organic Play"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Unt Savari"
-      ]
+      "text": "Riding",
+      "icon": "/images/riding.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Unt Savari",
+    "area": [
+     3.75,
+     1.5
+    ],
+    "safe": [
+     7.75,
+     5.5
+    ],
+    "areaLabel": "3'9\" x 1'6\"",
+    "safeLabel": "7'9\" x 5'6\"",
+    "leadText": "The rider is small, with a product area of 3'9\" x 1'6\" and a safe play area of 7'9\" x 5'6\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 8 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "3'9\" x 1'6\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "7'9\" x 5'6\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "114.3 x 45.72 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Riding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imagination, creativity"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Mango Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO07"
+     },
+     {
+      "label": "Range",
+      "value": "Organic Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Unt-Savari-top.jpg",
+     "imgAlt": "Top-view line drawing of Unt Savari spring rider"
+    },
+    "careText": "Unt Savari sits on a steel spring that is installed self-standing or grouted. Leave the full 7'9\" x 5'6\" zone clear, and do not place two riders so close that their safe zones overlap. The spring and moving hump should be checked at every service, since springs and moving parts carry a 1-year warranty.",
+    "warrantyText": "The roto-moulded body has our 3-year warranty, and the spring has a 1-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Unt Savari is a camel spring rider in Mango Yellow that brings a desert ride into the play park. The hump at the back pops up as the camel rocks, which makes the ride feel closer to sitting on a real camel. It is designed for ages 3 to 8. The rider is small, with a product area of 3'9\" x 1'6\" and a safe play area of 7'9\" x 5'6\". Two or three can sit in a row beside a toddler area. Riding it builds imagination and creativity in the youngest children. Like Kukura, it comes from our Organic Play collection. The roto-moulded body has our 3-year warranty, and the spring has a 1-year warranty. Ask us for a drawing with riders placed on your site."
+      "name": "Cipu Sittu",
+      "text": "Cipu Sittu is a merry-go-round with a sea theme.",
+      "imgSrc": "/images/Cippu-Sittu-product-catalogue.jpg",
+      "imgAlt": "Cipu Sittu sky blue shark-fin merry-go-round",
+      "href": "/funplay-originals/organic-play/cipu-sittu.html"
+     },
+     {
+      "name": "Ghogalo",
+      "text": "Ghogalo is a snail with a quirky face and a wooden rolling barrel for a shell.",
+      "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+      "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+      "href": "/funplay-originals/organic-play/ghogalo.html"
+     },
+     {
+      "name": "Hittu",
+      "text": "Hittu, also called the Pink Hen, is a bird-faced play tower with its wings spread as two Sea Green slides.",
+      "imgSrc": "/images/Hittu-product-catalogue.jpg",
+      "imgAlt": "Hittu bird-faced play tower with twin green slides",
+      "href": "/funplay-originals/organic-play/hittu.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/organic-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Unt Savari",
+    "leadText": [
+     "Give children more to do around Unt Savari with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-8 years"
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Interaction"
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Creativity"
+      "name": "Straight Open Slide",
+      "text": "The 3 ft Straight Open Slide is the simplest slide in our range: a straight red and yellow chute with a steel ladder at the back and an open top.",
+      "imgSrc": "/images/Slides-1-3foot.jpg",
+      "imgAlt": "Straight Open Slide red and yellow straight open slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Unt Savari spring rider",
-    "imgSrc": "/images/Unt-Savari-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "114.3 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "45.72 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/organic-play/unt-savari.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Unt Savari sits on a steel spring that is installed self-standing or grouted. Leave the full 7'9\" x 5'6\" zone clear, and do not place two riders so close that their safe zones overlap. The spring and moving hump should be checked at every service, since springs and moving parts carry a 1-year warranty.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 8 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Icon",
-      "imgSrc": "/images/riding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Riding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imagination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Creativity"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3'9\" x 1'6\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "7'9\" x 5'6\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Unt Savari",
+    "sku": "FOO07",
+    "leadText": "Ask us for a drawing with riders placed on your site."
    }
   }
  ],
@@ -669,5 +426,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

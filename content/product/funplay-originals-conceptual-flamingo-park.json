@@ -56,138 +56,243 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Conceptual",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "label": "Flamingo Park"
+     }
+    ],
     "h1Text": [
      "Flamingo Park ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Concept Play Structure"
       ]
      }
     ],
-    "pText": "FOC008",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #d40726 0% 33.33%,\n                    #416d71 33.33% 66.66%,\n                    #ba6d18 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Flamingo-Render-1.jpg",
-        "/images/Flamingo-Render-2.jpg",
-        "/images/Flamingo-Render-3.jpg"
-       ],
-       "alts": [
-        "Flamingo Park flamingo-themed play area with red curved frames, swings and net climber",
-        "Side view of Flamingo Park with red flamingo-shaped frames, hammock swing and seating",
-        "Top view of Flamingo Park flamingo play area on a circular blue surface"
-       ]
-      }
-     ],
-     "name": "Flamingo Park"
-    },
-    "items": [
+    "introText": "Flamingo Park uses tall red curved frames shaped like flamingo necks to hold swings, a hammock swing and a net climber.",
+    "name": "Flamingo Park",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Flamingo Park flamingo-themed play area with red curved frames, swings and net climber\", \"Side view of Flamingo Park with red flamingo-shaped frames, hammock swing and seating\", \"Top view of Flamingo Park flamingo play area on a circular blue surface\"]",
-      "divDataImgs": "[\"/images/Flamingo-Render-1.jpg\", \"/images/Flamingo-Render-2.jpg\", \"/images/Flamingo-Render-3.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #d40726 0% 33.33%, #416d71 33.33% 66.66%, #ba6d18 66.66% 100% )"
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #d40726 0% 33.33%, #416d71 33.33% 66.66%, #ba6d18 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Flamingo-Render-1.jpg",
+        "alt": "Flamingo Park flamingo-themed play area with red curved frames, swings and net climber",
+        "zoom": 144.55,
+        "x": 22.43,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Flamingo-Render-2.jpg",
+        "alt": "Side view of Flamingo Park with red flamingo-shaped frames, hammock swing and seating",
+        "zoom": 101.7,
+        "x": 0.27,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Flamingo-Render-3.jpg",
+        "alt": "Top view of Flamingo Park flamingo play area on a circular blue surface",
+        "zoom": 144.55,
+        "x": 21.97,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FOC008"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play at Flamingo Park",
+    "leadText": [
+     "As a Funplay Originals concept, its age group, size and safe play area are confirmed in the layout drawing. At the heart of Flamingo Park lies a family swing and a cozy seating section, encouraging people of all ages to gather, interact, and create lasting memories in a communal atmosphere of relaxation and joy. Our Park isn’t just about play. It’s about bringing generations together, fostering meaningful connections, and promoting active lifestyles. Come, join the flock at Flamingo Park, where every moment is a celebration of togetherness and vitality! See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
+      "c": [
+       "Funplay Originals conceptual play areas"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "For the whole family",
+      "pText": "The page presents it as a place for children, parents and grandparents together, with balancing exercises, loop and net climbers, and seating close by."
+     },
+     {
+      "h3Text": "Side by side",
+      "pText": "A child can swing while a grandparent sits a few steps away, and older children can try the climbers."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "That mix fits a public garden or a large society lawn where families spend their evenings."
+     },
+     {
+      "h3Text": "Circular surface",
+      "pText": "The renders show it laid out on a circular blue surface."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOC008"
+     },
+     {
+      "label": "Range",
+      "value": "Conceptual"
+     }
+    ],
+    "careText": "Detailed specifications are shared with the concept drawing. Our team specifies the frames, swing fittings and nets when we prepare your layout, and we choose a self-standing or grouted installation for the ground. Swings and the hammock need clear space in front and behind. Check swing hangers, ropes and bolts regularly.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipe, roto-moulded parts, composite laminates and play rope where the final design uses them."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
+      },
+      "c": [
+       "our Conceptual collection"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Ground Hogs",
+      "text": "Ground Hogs is a set of play pods on raised platforms, designed by our team as public seating that children can also play in.",
+      "imgSrc": "/images/Ground-Hogs-product-catalogue.jpg",
+      "imgAlt": "Ground Hogs play pods on raised green platforms with child figures for scale",
+      "href": "/funplay-originals/conceptual/ground-hogs.html"
+     },
+     {
+      "name": "Junk Park",
+      "text": "Junk Park turns familiar junk food into play pieces, with a message about healthy eating built into the design.",
+      "imgSrc": "/images/Junk-Park-product-catalogue.jpg",
+      "imgAlt": "Junk Park ice-cream-themed play area with cone climber and cup slide",
+      "href": "/funplay-originals/conceptual/junk-park.html"
+     },
+     {
+      "name": "Lady Musance",
+      "text": "Lady Musance takes its name from music and dance.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual/lady-musance.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Flamingo Park",
+    "leadText": [
+     "Give children more to do around Flamingo Park with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/conceptual.html"
-        },
-        "c": [
-         "Conceptual"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Flamingo Park"
-      ]
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Flamingo Park uses tall red curved frames shaped like flamingo necks to hold swings, a hammock swing and a net climber. The page presents it as a place for children, parents and grandparents together, with balancing exercises, loop and net climbers, and seating close by. A child can swing while a grandparent sits a few steps away, and older children can try the climbers. That mix fits a public garden or a large society lawn where families spend their evenings. The renders show it laid out on a circular blue surface. As a Funplay Originals concept, its age group, size and safe play area are confirmed in the layout drawing. Our 3-year warranty covers galvanised pipe, roto-moulded parts, composite laminates and play rope where the final design uses them. Ask us to adapt it to your site."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Detailed specifications are shared with the concept drawing. Our team specifies the frames, swing fittings and nets when we prepare your layout, and we choose a self-standing or grouted installation for the ground. Swings and the hammock need clear space in front and behind. Check swing hangers, ropes and bolts regularly."
-     },
-     {
-      "pText": "At the heart of Flamingo Park lies a family swing and a cozy seating section, encouraging people of all ages to gather, interact, and create lasting memories in a communal atmosphere of relaxation and joy."
-     },
-     {
-      "pText": "Our Park isn’t just about play. It’s about bringing generations together, fostering meaningful connections, and promoting active lifestyles. Come, join the flock at Flamingo Park, where every moment is a celebration of togetherness and vitality!"
-     }
-    ]
+    "path": "/funplay-originals/conceptual/flamingo-park.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Flamingo Park",
+    "sku": "FOC008",
+    "leadText": "Ask us to adapt it to your site."
    }
   }
  ],
@@ -210,7 +315,7 @@
     "https://funplaysystems.com/funplay-originals/conceptual.html"
    ],
    [
-    "Flamingo Park Concept Play Structure",
+    "Flamingo Park",
     "https://funplaysystems.com/funplay-originals/conceptual/flamingo-park.html"
    ]
   ],
@@ -236,5 +341,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

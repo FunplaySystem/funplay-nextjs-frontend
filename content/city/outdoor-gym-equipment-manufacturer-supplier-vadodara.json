@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-vadodara.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Vadodara | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Vadodara. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Vadodara",
  "data": {
@@ -29,303 +29,495 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Vadodara"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Vadodara",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For societies, gardens and campuses in Vadodara",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Vadodara",
+    "source": "outdoor-gym-equipment-vadodara"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Vadodara"
+    "title": "Open gym sets for Vadodara sites",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
+     {
+      "title": "Public garden set",
+      "text": "Shared machines that keep the queue short.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Residents' set",
+      "text": "Daily exercise for mornings and evenings.",
+      "photo": {
+       "src": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+       "alt": "Seating Twister Cum Tai Chi outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Leg Press Cum Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       }
+      ]
+     },
+     {
+      "title": "Factory campus set",
+      "text": "Strong, simple stations for shift groups.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Vadodara",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Vadodara is a city of gardens, a large university and industrial estates, and it has long had an active morning walking culture. FunPlay Systems is an outdoor gym equipment supplier in Vadodara for housing societies, gardens run by the Vadodara Municipal Corporation, schools, colleges, corporate and industrial campuses. Our factory in Vasai, Maharashtra, is about 330 km away, so the machines reach central Gujarat by road over a short distance."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Summers in Vadodara are hot, the monsoon can be heavy, and the low-lying parts of the city near the Vishwamitri river have flooded in some years. We plan the base and location with that in mind. Our sales team suggests machines from your photos and measurements, and we send a layout drawing before manufacture. Installation is by our team or a dealer in western India."
-         ]
-        }
+    "title": "Outdoor gym equipment supplier in Vadodara",
+    "paragraphs": [
+     "Vadodara is a city of gardens, a large university and industrial estates, and it has long had an active morning walking culture. FunPlay Systems is an outdoor gym equipment supplier in Vadodara for housing societies, gardens run by the Vadodara Municipal Corporation, schools, colleges, corporate and industrial campuses. Our factory in Vasai, Maharashtra, is about 330 km away, so the machines reach central Gujarat by road over a short distance.",
+     [
+      "Summers in Vadodara are hot, the monsoon can be heavy, and the low-lying parts of the city near the Vishwamitri river have flooded in some years. We plan the base and location with that in mind. Our sales team suggests machines from your photos and measurements, and we send a layout drawing before manufacture. Installation is by our team or a dealer in western India.",
+      " Our play area projects in Gujarat include ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "/projects/praharsh-highland.html"
+       },
+       "c": [
+        "Praharsh Highland"
        ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Open gyms for societies and city gardens",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "In a large garden with a walking track, spread a few stations along the track rather than clustering them all in one corner. That way walkers stop for a set and carry on. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
-           },
-           "c": [
-            "Fun Rower"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
-           },
-           "c": [
-            "Leg Lift Post"
-           ]
-          },
-          " add back and leg work that walking does not give."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For societies on low ground, raise the gym pad and drain it before the monsoon. Galvanised frames and moulded parts handle heavy rain. Shade from trees makes the gym usable in summer. For the children's area, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
-           },
-           "c": [
-            "playground equipment in Vadodara"
-           ]
-          },
-          ", or browse ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-           },
-           "c": [
-            "outdoor gym equipment across India"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
-    ],
-    "cityFacts": {
-     "heading": "FunPlay in Vadodara",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
       },
-      {
-       "label": "Distance",
-       "value": "About 330 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Gujarat",
-       "value": "Praharsh Highland",
-       "href": "/projects/praharsh-highland.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Vadodara",
-       "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
+      "."
      ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Should outdoor gym stations be grouped or spread along a track?",
-       "a": "Both work. Spreading them along a walking track gets more casual use, while a cluster suits people who want a full workout in one place. We can plan either on the layout."
-      },
-      {
-       "q": "What if our society is in a flood-prone area?",
-       "a": "Raise the gym pad above the surrounding level, add a drain and grout the posts into concrete. Galvanised frames and moulded parts are not harmed by water."
-      },
-      {
-       "q": "Do you supply industrial and corporate campuses in Vadodara?",
-       "a": "Yes. We supply offices, factories and campuses across India. Share the space and expected users, and we will send a layout drawing and quote."
-      }
-     ],
-     "id": "city-faq"
+    ],
+    "photo": {
+     "src": "/images/cross-fit-product-catalogue.jpg",
+     "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Open gyms for societies and city gardens",
+      "paragraphs": [
+       [
+        "In a large garden with a walking track, spread a few stations along the track rather than clustering them all in one corner. That way walkers stop for a set and carry on. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+         },
+         "c": [
+          "Fun Rower"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+         },
+         "c": [
+          "Leg Lift Post"
+         ]
+        },
+        " add back and leg work that walking does not give."
+       ],
+       [
+        "For societies on low ground, raise the gym pad and drain it before the monsoon. Galvanised frames and moulded parts handle heavy rain. Shade from trees makes the gym usable in summer. For the children's area, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
+         },
+         "c": [
+          "playground equipment in Vadodara"
+         ]
+        },
+        ", or browse ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+         },
+         "c": [
+          "outdoor gym equipment across India"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for colleges and hostels",
+      "paragraphs": [
+       [
+        "University students like equipment they can use in a group after class. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+         },
+         "c": [
+          "6 Station Multi Gym"
+         ]
+        },
+        " gives six of them a place on one frame. Put it near the hostels or the sports ground, on a raised pad, and light the area so that it stays useful after sunset in summer."
+       ]
+      ],
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for industrial and corporate campuses",
+      "paragraphs": [
+       [
+        "Factories and offices around Vadodara can set aside a corner near the canteen for staff. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+         },
+         "c": [
+          "Ski Trainer"
+         ]
+        },
+        " gives a full-body session in a few minutes, and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+         },
+         "c": [
+          "Chest Press Cum Shoulder Press"
+         ]
+        },
+        " adds strength work. Trees or a shed on the west side make the evening shift far more comfortable."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Vadodara Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Chest Press Double",
+      "text": "Two people can train the chest and arms at the same time.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+     },
+     {
+      "title": "Leg Press Cum Pendulum",
+      "text": "Two exercises on one base, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg Press Cum Pendulum outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+     },
+     {
+      "title": "Chest Press Cum Shoulder Press",
+      "text": "Pressing exercises for the chest and shoulders on one frame.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Vadodara",
-    "h2Text": "Outdoor gym equipment suppliers near Vadodara",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Vadodara",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmedabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Ahmedabad"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-dhule.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Dhule"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Nashik"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-indore.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Indore"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kalyan Dombivli"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Vadodara? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Vadodara by road, about 330 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Should outdoor gym stations be grouped or spread along a track?",
+      "a": "Both work. Spreading them along a walking track gets more casual use, while a cluster suits people who want a full workout in one place. We can plan either on the layout."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Vadodara?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Vadodara and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "What if our society is in a flood-prone area?",
+      "a": "Raise the gym pad above the surrounding level, add a drain and grout the posts into concrete. Galvanised frames and moulded parts are not harmed by water."
+     },
+     {
+      "q": "Do you supply industrial and corporate campuses in Vadodara?",
+      "a": "Yes. We supply offices, factories and campuses across India. Share the space and expected users, and we will send a layout drawing and quote."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Vadodara?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 330 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Vadodara take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Vadodara"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Vadodara",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Ahmedabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmedabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Dhule",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-dhule.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Nashik",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Indore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-indore.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Vadodara",
+      "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
      }
     ]
    }
@@ -338,15 +530,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Vadodara",
+    "Vadodara",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-vadodara.html"
    ]
   ],
@@ -365,12 +553,40 @@
     "Both work. Spreading them along a walking track gets more casual use, while a cluster suits people who want a full workout in one place. We can plan either on the layout."
    ],
    [
+    "What is the price of outdoor gym equipment in Vadodara?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Vadodara and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "What if our society is in a flood-prone area?",
     "Raise the gym pad above the surrounding level, add a drain and grout the posts into concrete. Galvanised frames and moulded parts are not harmed by water."
    ],
    [
     "Do you supply industrial and corporate campuses in Vadodara?",
     "Yes. We supply offices, factories and campuses across India. Share the space and expected users, and we will send a layout drawing and quote."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Vadodara?",
+    "Yes. We send the order from our Vasai factory by road (about 330 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Vadodara take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

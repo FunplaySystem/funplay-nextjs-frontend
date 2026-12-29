@@ -52,290 +52,248 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Igloo Climber"
-    ],
-    "pText": "FPCL03",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #7c8ca0 0% 33.33%,\n                    #3b6d64 33.33% 66.66%,\n                    #e1e300 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/IGLOO-CLIMBER-Product-Image.jpg"
-       ],
-       "alts": [
-        "Igloo Climber dome-shaped rope net climber with hanging seats for kids"
-       ]
-      }
-     ],
-     "name": "Igloo Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Igloo Climber dome-shaped rope net climber with hanging seats for kids\"]",
-      "divDataImgs": "[\"/images/IGLOO-CLIMBER-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #7c8ca0 0% 33.33%, #3b6d64 33.33% 66.66%, #e1e300 66.66% 100% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Igloo Climber"
+     }
+    ],
+    "h1Text": "Igloo Climber",
+    "introText": "Igloo Climber is a round frame of curved grey steel arches with a rope net stretched across the top and down the sides.",
+    "name": "Igloo Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #7c8ca0 0% 33.33%, #3b6d64 33.33% 66.66%, #e1e300 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/IGLOO-CLIMBER-Product-Image.jpg",
+        "alt": "Igloo Climber dome-shaped rope net climber with hanging seats for kids",
+        "zoom": 196.25,
+        "x": 48.84,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "17'11\" x 17'11\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL03"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Igloo Climber",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
+      "c": [
+       ""
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Igloo Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Igloo Climber is a round frame of curved grey steel arches with a rope net stretched across the top and down the sides. Four seats hang on chains inside the frame, two in green and two in yellow, so children can climb the outer net and then rest or swing underneath. It packs climbing, crawling and gentle swinging into a product area of 12'11\" x 12'11\", with a safe play area of 17'11\" x 17'11\" around it. That makes it a good single piece for a school or society corner where a group needs to stay busy. Tell us the ages of your children and we will confirm it suits them. The colour is Multi Color, and there is a 3-year warranty on galvanised pipe, roto-moulded parts, composite laminates and play rope. Ask us to add it to your layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The arches are galvanised pipe and the net is play rope, both covered for 3 years. The hanging seats and chains move constantly, so check them often; under our standard terms, bearings and spare parts carry 1 year of cover. Install it self-standing or grouted, keep the 17'11\" x 17'11\" zone clear and lay rubber flooring under the seats.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "items": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "12'11\" x 12'11\""
+      "h3Text": "Seats inside",
+      "pText": "Four seats hang on chains inside the frame, two in green and two in yellow, so children can climb the outer net and then rest or swing underneath."
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "17'11\" x 17'11\""
+      "h3Text": "Keeps a group busy",
+      "pText": "That makes it a good single piece for a school or society corner where a group needs to stay busy."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Igloo Climber",
+    "area": [
+     12.9167,
+     12.9167
+    ],
+    "safe": [
+     17.9167,
+     17.9167
+    ],
+    "areaLabel": "12'11\" x 12'11\"",
+    "safeLabel": "17'11\" x 17'11\"",
+    "leadText": "It packs climbing, crawling and gentle swinging into a product area of 12'11\" x 12'11\", with a safe play area of 17'11\" x 17'11\" around it. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "12'11\" x 12'11\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "17'11\" x 17'11\""
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL03"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The arches are galvanised pipe and the net is play rope, both covered for 3 years. The hanging seats and chains move constantly, so check them often; under our standard terms, bearings and spare parts carry 1 year of cover. Install it self-standing or grouted, keep the 17'11\" x 17'11\" zone clear and lay rubber flooring under the seats.",
+    "warrantyText": "The colour is Multi Color, and there is a 3-year warranty on galvanised pipe, roto-moulded parts, composite laminates and play rope."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Jumping Jacks",
+      "text": "Jumping Jacks is a cluster of round bounce pads, each mounted on a coil spring above a square base plate.",
+      "imgSrc": "/images/jumping-jacks-product-catalogue.jpg",
+      "imgAlt": "Jumping Jacks set of spring bounce pads in assorted colours",
+      "href": "/corecraft/individual-equipment/climber/jumping-jacks.html"
+     },
+     {
+      "name": "Leo Climber",
+      "text": "Leo Climber is a long yellow caterpillar of steel hoops with a rope net stretched over its back, rising into tall humps and dipping low between them.",
+      "imgSrc": "/images/leo-climber-product-catalogue.jpg",
+      "imgAlt": "Leo Climber yellow caterpillar-shaped rope net climbing tunnel",
+      "href": "/corecraft/individual-equipment/climber/leo-climber.html"
+     },
+     {
+      "name": "Loop Climber",
+      "text": "The Loop Climber is an overhead monkey bar frame with a row of yellow rings hung along the top and a ladder at each end.",
+      "imgSrc": "/images/loop-climber2-product-catalogue.jpg",
+      "imgAlt": "Loop Climber overhead ladder in blue with yellow rings",
+      "href": "/corecraft/individual-equipment/climber/loop-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Igloo Climber",
+    "leadText": [
+     "Give children more to do around the Igloo Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/Igloo-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Igloo Climber",
+    "sku": "FPCL03",
+    "leadText": "Tell us the ages of your children and we will confirm it suits them. Ask us to add it to your layout drawing."
    }
   }
  ],
@@ -390,5 +348,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

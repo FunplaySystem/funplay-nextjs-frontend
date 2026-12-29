@@ -56,555 +56,318 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Play Lands",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "label": "Gloden Hour"
+     }
+    ],
     "h1Text": [
      "Gloden Hour ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Multi Play Station"
       ]
      }
     ],
-    "pText": "PLAMPFS04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #f05c00 50%,\n                    #e3d600 50%\n                  );\n                ",
-       "images": [
-        "/images/play-land-golden-hours-2.jpg",
-        "/images/play-land-golden-hours.jpg",
-        "/images/play-land-golden-hours-1.jpg"
-       ],
-       "alts": [
-        "Gloden Hour orange and yellow playground with tube slide, rock wall and canopy towers",
-        "Aerial view of Gloden Hour multi play station on an orange and yellow safety surface",
-        "Top view of Gloden Hour playground showing central tower and slides"
-       ]
-      }
-     ],
-     "name": "Gloden Hour"
-    },
-    "items": [
+    "introText": "Gloden Hour is a long, narrow play station in Play Orange and Play Yellow, measuring 39'4\" x 20'9\".",
+    "name": "Gloden Hour",
+    "ratio": 1.71,
+    "colours": [
      {
-      "divDataAlts": "[\"Gloden Hour orange and yellow playground with tube slide, rock wall and canopy towers\", \"Aerial view of Gloden Hour multi play station on an orange and yellow safety surface\", \"Top view of Gloden Hour playground showing central tower and slides\"]",
-      "divDataImgs": "[\"/images/play-land-golden-hours-2.jpg\", \"/images/play-land-golden-hours.jpg\", \"/images/play-land-golden-hours-1.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #f05c00 50%, #e3d600 50% )"
-      },
-      "divText": "",
-      "spanText": "Play Orange & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Play Orange & Play Yellow",
+      "swatch": "linear-gradient( to right, #f05c00 50%, #e3d600 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/play-lands.html"
-        },
-        "c": [
-         "Play Lands"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Gloden Hour"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Gloden Hour is a long, narrow play station in Play Orange and Play Yellow, measuring 39'4\" x 20'9\". That shape lets it run along a boundary wall or beside a podium garden where a square unit would not fit. Canopy towers shade the decks, a rock wall offers a way up and a tube slide brings children back down. Swinging is part of the activity list too. It is listed for ages 3+, with key users from 3 to 12 and a capacity of 15. Keep a safe play area of 45'4\" x 25'9\" around it. We cover galvanised pipe, roto-moulded parts, composite laminates and play rope under a 3-year warranty. Send us your plot dimensions for a layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/play-lands/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Swinging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Golden Hour playground layout",
-    "imgSrc": "/images/Golden-Hour.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1198.88 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "632.46 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Canopies, slides and panels are roto-moulded and fixed to galvanised steel posts that resist rust. We install it self-standing or grouted. Because the unit is long, check that the 45'4\" x 25'9\" safe zone does not overlap a path or a parking lane. Routine maintenance should cover the swing fittings, canopy bolts and rock wall holds.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/play-land-golden-hours-2.jpg",
+        "alt": "Gloden Hour orange and yellow playground with tube slide, rock wall and canopy towers",
+        "zoom": 147.93,
+        "x": 21.19,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/play-land-golden-hours.jpg",
+        "alt": "Aerial view of Gloden Hour multi play station on an orange and yellow safety surface",
+        "zoom": 147.93,
+        "x": 23.58,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
+        "src": "/images/play-land-golden-hours-1.jpg",
+        "alt": "Top view of Gloden Hour playground showing central tower and slides",
+        "zoom": 147.93,
+        "x": 22.81,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "39'4\" x 20'9\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "45'4\" x 25'9\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "45'4\" x 25'9\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "PLAMPFS04"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Gloden Hour",
+    "leadText": [
+     "It is listed for ages 3+, with key users from 3 to 12 and a capacity of 15. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands multi play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Long and narrow",
+      "pText": "That shape lets it run along a boundary wall or beside a podium garden where a square unit would not fit."
+     },
+     {
+      "h3Text": "Canopies, wall and slide",
+      "pText": "Canopy towers shade the decks, a rock wall offers a way up and a tube slide brings children back down."
+     },
+     {
+      "h3Text": "Swinging too",
+      "pText": "Swinging is part of the activity list too."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Gloden Hour",
+    "area": [
+     39.3333,
+     20.75
+    ],
+    "safe": [
+     45.3333,
+     25.75
+    ],
+    "areaLabel": "39'4\" x 20'9\"",
+    "safeLabel": "45'4\" x 25'9\"",
+    "leadText": "Keep a safe play area of 45'4\" x 25'9\" around it. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "39'4\" x 20'9\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "45'4\" x 25'9\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1198.88 x 632.46 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, swinging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Play Orange & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "PLAMPFS04"
+     },
+     {
+      "label": "Range",
+      "value": "Play Lands"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Golden-Hour.jpg",
+     "imgAlt": "Top-view line drawing of Golden Hour playground layout"
+    },
+    "careText": "Canopies, slides and panels are roto-moulded and fixed to galvanised steel posts that resist rust. We install it self-standing or grouted. Because the unit is long, check that the 45'4\" x 25'9\" safe zone does not overlap a path or a parking lane. Routine maintenance should cover the swing fittings, canopy bolts and rock wall holds.",
+    "warrantyText": "We cover galvanised pipe, roto-moulded parts, composite laminates and play rope under a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Joy Ridge",
+      "text": "On Joy Ridge, a row of linked platforms runs across 45'9\" x 34'6\", joined by bridges and a net tunnel.",
+      "imgSrc": "/images/JoyRidge-product-catalogue.jpg",
+      "imgAlt": "Joy Ridge playground in orange and lavender with tube slides and bridges",
+      "href": "/corecraft/play-lands/joy-ridge.html"
+     },
+     {
+      "name": "Play Pulse",
+      "text": "Play Pulse comes in a multi colour finish, which keeps it bright on a plain lawn or a grey podium.",
+      "imgSrc": "/images/PlayPulse-product-catalogue.jpg",
+      "imgAlt": "Play Pulse multi-colour playground with towers, tube slides and nets",
+      "href": "/corecraft/play-lands/play-pulse.html"
+     },
+     {
+      "name": "Thrill Trail",
+      "text": "Mushroom-shaped canopies top the towers of Thrill Trail, finished in Crazy Pink and Sand Beige.",
+      "imgSrc": "/images/Thrill-Trail-product-catalogue.jpg",
+      "imgAlt": "Thrill Trail pink and sand playground with mushroom canopies, slides and swings",
+      "href": "/corecraft/play-lands/thrill-trail.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Gloden Hour",
+    "leadText": [
+     "Give children more to do around Gloden Hour with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/play-lands/gloden-hour.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Gloden Hour",
+    "sku": "PLAMPFS04",
+    "leadText": "Send us your plot dimensions for a layout."
    }
   }
  ],
@@ -627,7 +390,7 @@
     "https://funplaysystems.com/corecraft/play-lands.html"
    ],
    [
-    "Gloden Hour Multi Play Station",
+    "Gloden Hour",
     "https://funplaysystems.com/corecraft/play-lands/gloden-hour.html"
    ]
   ],
@@ -677,5 +440,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

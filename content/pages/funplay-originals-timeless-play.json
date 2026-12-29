@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/timeless-play.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Timeless Play Structures | FunPlay Originals",
   "description": "Timeless Play by FunPlay Originals: puzzle, kite and classic-game play structures with a nostalgic twist.",
@@ -26,97 +26,185 @@
  },
  "sections": [
   {
-   "component": "TimelessPlayStructures",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Timeless Play Structures",
-    "h2Text": "Timeless Play"
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "items": [
+    "crumbs": [
      {
-      "imgAlt": "Patang kite-themed swing set with colourful canopy panels",
-      "imgSrc": "/images/Patang-product-catalogue.jpg",
-      "aHref": "/funplay-originals/timeless-play/patang.html",
-      "aText": " View Product ",
-      "spanText": "Patang",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "7.9M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-      }
+      "label": "Home",
+      "href": "/"
      },
      {
-      "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
-      "imgSrc": "/images/Chausar-product-catalogue.jpg",
-      "aHref": "/funplay-originals/timeless-play/chausar.html",
-      "aText": " View Product ",
-      "spanText": "Chausar",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "88.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #9d0003 0% 20%, #dbd900 20% 40%, #4ca5c1 40% 60%, #17584b 60% 80%, #46527b 80% 100% )"
-      }
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "imgAlt": "Paheli puzzle-themed play structure with purple tower and two slides",
-      "imgSrc": "/images/Paheli-product-catalogue.jpg",
-      "aHref": "/funplay-originals/timeless-play/paheli.html",
-      "aText": " View Product ",
-      "spanText": "Paheli",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "25.8M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #cc5306 0% 20%, #dbd900 20% 40%, #584ba9 40% 60%, #2e85b3 60% 80%, #2d7eac 80% 100% )"
-      }
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Timeless Play"
      }
     ],
-    "aText": " View Product ",
-    "spanText": "Fugadi",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "35.9M",
+    "h1Text": [
+     "Timeless Play ",
      {
-      "tag": "sup",
+      "tag": "span",
       "c": [
-       "2"
+       "Structures"
       ]
      }
     ],
-    "spanText4": "21 USERS",
-    "items2": [
-     {},
-     {}
+    "introText": "Games that parents remember, built at playground size: a kite swing set, the board game chausar, a jigsaw puzzle to climb, and fugadi, the spinning game played in Maharashtra and Goa.",
+    "models": [
+     "/funplay-originals/timeless-play/chausar.html",
+     "/funplay-originals/timeless-play/fugadi.html",
+     "/funplay-originals/timeless-play/paheli.html",
+     "/funplay-originals/timeless-play/patang.html"
+    ],
+    "countText": "4 play structures",
+    "photo": {
+     "src": "/images/Chausar-1.jpg",
+     "alt": "Chausar board-game-inspired play structure with central tower, slides and climbers",
+     "ratio": 1.75,
+     "zoom": 113.29,
+     "x": 6.71,
+     "bg": "rgb(255 255 255)",
+     "caption": "Chausar",
+     "href": "/funplay-originals/timeless-play/chausar.html"
+    }
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "All 4 play structures",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Chausar takes the old board game of chausar and lays it out as a playground.",
+        "imgSrc": "/images/Chausar-product-catalogue.jpg",
+        "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
+        "href": "/funplay-originals/timeless-play/chausar.html"
+       },
+       {
+        "text": "Fugadi is a revolving play pole named after fugdi, the spinning game played in Maharashtra and Goa.",
+        "imgSrc": "/images/Fugadi-product-image.jpg",
+        "imgAlt": "Fugadi revolving dance pole in play red and baby blue with handgrips",
+        "href": "/funplay-originals/timeless-play/fugadi.html"
+       },
+       {
+        "text": "Paheli is a puzzle-themed play structure where jigsaw pieces become the climbing route.",
+        "imgSrc": "/images/Paheli-product-catalogue.jpg",
+        "imgAlt": "Paheli puzzle-themed play structure with purple tower and two slides",
+        "href": "/funplay-originals/timeless-play/paheli.html"
+       },
+       {
+        "text": "Patang is a kite swing set. An arched frame joins four kite sections with a loop climber, and from the front the whole thing reads as one kite.",
+        "imgSrc": "/images/Patang-product-catalogue.jpg",
+        "imgAlt": "Patang kite-themed swing set with colourful canopy panels",
+        "href": "/funplay-originals/timeless-play/patang.html"
+       }
+      ]
+     }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/funplay-originals/timeless-play/chausar.html"
+     },
+     {
+      "href": "/funplay-originals/timeless-play/fugadi.html"
+     },
+     {
+      "href": "/funplay-originals/timeless-play/paheli.html"
+     },
+     {
+      "href": "/funplay-originals/timeless-play/patang.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Wall Play",
+      "text": "Peg board, figure climber and play house for small sites.",
+      "imgSrc": "/images/udanchu-product-catalogue.jpg",
+      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+      "href": "/funplay-originals/wall-play.html"
+     },
+     {
+      "h3Text": "Conceptual",
+      "text": "One-of-a-kind concepts for landmark projects.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "h3Text": "Nature Sparsh",
+      "text": "Barrel, arch and card-house play stations.",
+      "imgSrc": "/images/aviral-product-catalogue.jpg",
+      "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "h3Text": "Kagzi",
+      "text": "Paper boat, plane, bird and frog as play structures.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals/kagzi.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/timeless-play.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Timeless Play equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -158,5 +246,10 @@
     "https://funplaysystems.com/funplay-originals/timeless-play/patang.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

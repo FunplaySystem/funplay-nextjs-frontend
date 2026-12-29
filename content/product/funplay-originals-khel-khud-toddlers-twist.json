@@ -56,583 +56,326 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Khel Khud",
+      "href": "/funplay-originals/khel-khud.html"
+     },
+     {
+      "label": "Toddlers Twist"
+     }
+    ],
     "h1Text": [
      "Toddlers Twist ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Indian Games Play Equipment"
       ]
      }
     ],
-    "pText": "FOKK07",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #3c6159 50%,\n                    #dd1366 50%\n                  );\n                ",
-       "images": [
-        "/images/Todlers-Twist-2.jpg",
-        "/images/Todlers-Twist.jpg",
-        "/images/Todlers-Twist-3.jpg"
-       ],
-       "alts": [
-        "Toddlers Twist toddler play cube in pink and green with slide, swing and climbing bars",
-        "Close view of Toddlers Twist green slide and red climbing bars",
-        "Toddlers Twist toddler play cube with green slide and swing on a pink safety surface"
-       ]
-      }
-     ],
-     "name": "Toddlers Twist"
-    },
-    "items": [
+    "introText": "Toddlers Twist is a play cube for the youngest group in a playground, ages 3 to 8.",
+    "name": "Toddlers Twist",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Toddlers Twist toddler play cube in pink and green with slide, swing and climbing bars\", \"Close view of Toddlers Twist green slide and red climbing bars\", \"Toddlers Twist toddler play cube with green slide and swing on a pink safety surface\"]",
-      "divDataImgs": "[\"/images/Todlers-Twist-2.jpg\", \"/images/Todlers-Twist.jpg\", \"/images/Todlers-Twist-3.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #3c6159 50%, #dd1366 50% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
+      "name": "Multi Color",
+      "swatch": "linear-gradient( to right, #3c6159 50%, #dd1366 50% )",
+      "views": [
+       {
+        "src": "/images/Todlers-Twist-2.jpg",
+        "alt": "Toddlers Twist toddler play cube in pink and green with slide, swing and climbing bars",
+        "zoom": 137.28,
+        "x": 18.78,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Todlers-Twist.jpg",
+        "alt": "Close view of Toddlers Twist green slide and red climbing bars",
+        "zoom": 135.65,
+        "x": 17.83,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Todlers-Twist-3.jpg",
+        "alt": "Toddlers Twist toddler play cube with green slide and swing on a pink safety surface",
+        "zoom": 102.04,
+        "x": 1.13,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 8 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "22'3\" x 17'11\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOKK07"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Toddlers Twist",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/khel-khud.html"
+      },
+      "c": [
+       "Khel-Khud play equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Slide, swing and bars",
+      "pText": "Inside one pink and green frame there is a green slide, a swing and red climbing bars, so small children can try three kinds of play without leaving the cube."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Low and gentle",
+      "pText": "The scale is kept low and the challenges are gentle."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Climbing, sliding and swinging build balance and upper body strength in early years."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/khel-khud.html"
-        },
-        "c": [
-         "Khel Khud"
-        ]
-       }
-      ]
+      "h3Text": "Who buys it",
+      "pText": "Preschools, day-care centres and the toddler corner of a society park are the usual buyers."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       "Toddlers Twist"
-      ]
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Toddlers Twist",
+    "area": [
+     17.25,
+     12.9167
+    ],
+    "safe": [
+     22.25,
+     17.9167
+    ],
+    "areaLabel": "17'3\" x 12'11\"",
+    "safeLabel": "22'3\" x 17'11\"",
+    "leadText": "Its product area is 17'3\" x 12'11\", the safe play area is 22'3\" x 17'11\", and it takes up to 15 children. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 8 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "17'3\" x 12'11\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "22'3\" x 17'11\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "525.78 x 393.7 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Sliding, climbing, swinging"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Balance, upper body strength"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOKK07"
+     },
+     {
+      "label": "Range",
+      "value": "Khel Khud"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Toddlers-Twist-top.jpg",
+     "imgAlt": "Top-view line drawing of Toddlers Twist play cube with slide"
+    },
+    "careText": "Toddlers Twist uses galvanised pipe for the cube frame and roto-moulded parts for the slide and panels. It is installed self-standing or grouted. With toddlers on it, a soft surface across the whole 22'3\" x 17'11\" zone matters, as one installation shows on a pink safety surface. Check the swing fittings and bar grips often.",
+    "warrantyText": "It carries a 3-year warranty on its main materials.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/khel-khud.html"
+      },
+      "c": [
+       "Khel-Khud"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Toddlers Twist is a play cube for the youngest group in a playground, ages 3 to 8. Inside one pink and green frame there is a green slide, a swing and red climbing bars, so small children can try three kinds of play without leaving the cube. The scale is kept low and the challenges are gentle. Its product area is 17'3\" x 12'11\", the safe play area is 22'3\" x 17'11\", and it takes up to 15 children. Climbing, sliding and swinging build balance and upper body strength in early years. Preschools, day-care centres and the toddler corner of a society park are the usual buyers. It carries a 3-year warranty on its main materials. Ask us for a layout drawing."
+      "name": "Bellatrix",
+      "text": "Bellatrix is a star-shaped geometric climbing frame in our Khel-Khud collection.",
+      "imgSrc": "/images/Bellatrix-product-catalogue.jpg",
+      "imgAlt": "Bellatrix star-shaped geometric climber with red slide",
+      "href": "/funplay-originals/khel-khud/bellatrix.html"
+     },
+     {
+      "name": "Candilicious Play",
+      "text": "Candilicious Play is a candy-themed play station with yellow candy panels, a red bead panel, a climbing net and tube slides in red and blue.",
+      "imgSrc": "/images/candilicious-play-product-catalogue.jpg",
+      "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+      "href": "/funplay-originals/khel-khud/candilicious-play.html"
+     },
+     {
+      "name": "Goblin Gully",
+      "text": "Goblin Gully is built around one long crawl tube that links two slides, with a star-shaped net climber in the middle.",
+      "imgSrc": "/images/goblin-gully-product-catalogue.jpg",
+      "imgAlt": "Goblin Gully tunnel play structure with green and grey tubes and red slide",
+      "href": "/funplay-originals/khel-khud/goblin-gully.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/khel-khud/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Toddlers Twist",
+    "leadText": [
+     "Give children more to do around Toddlers Twist with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-8 years"
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Balance"
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Upper Body Strength"
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Toddlers Twist play cube with slide",
-    "imgSrc": "/images/Toddlers-Twist-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "525.78 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "393.7 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/khel-khud/toddlers-twist.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Toddlers Twist uses galvanised pipe for the cube frame and roto-moulded parts for the slide and panels. It is installed self-standing or grouted. With toddlers on it, a soft surface across the whole 22'3\" x 17'11\" zone matters, as one installation shows on a pink safety surface. Check the swing fittings and bar grips often.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 8 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balance"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Upper Body Strength"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "17'3\" x 12'11\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "22'3\" x 17'11\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Toddlers Twist",
+    "sku": "FOKK07",
+    "leadText": "Ask us for a layout drawing."
    }
   }
  ],
@@ -655,7 +398,7 @@
     "https://funplaysystems.com/funplay-originals/khel-khud.html"
    ],
    [
-    "Toddlers Twist Indian Games Play Equipment",
+    "Toddlers Twist",
     "https://funplaysystems.com/funplay-originals/khel-khud/toddlers-twist.html"
    ]
   ],
@@ -713,5 +456,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

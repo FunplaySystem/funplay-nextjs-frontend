@@ -3,8 +3,8 @@ import { guard, handleError, json, methodNotAllowed } from "@/lib/server/http";
 import { CV_MAX_BYTES, readCv } from "@/lib/server/files";
 import { leadEmail, replyTo } from "@/lib/server/leadEmail";
 import { sendLead } from "@/lib/server/mailgun";
-import { email, pageUrl, phone, safeRedirect, text } from "@/lib/server/validate";
-import { insertCareerForm, uploadToWixMedia } from "@/lib/server/wix";
+import { email, pageUrl, phone, THANK_YOU_PAGE, text } from "@/lib/server/validate";
+import { insertCareerForm, uploadToWixMedia, wixSafe } from "@/lib/server/wix";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -21,20 +21,21 @@ export async function POST(req: NextRequest) {
     const cv = await readCv(fd.get("career-cv-resume-file"));
     const url = pageUrl(fd);
 
+    // Wix problems are logged and never stop the email, which carries the CV as an attachment.
     // 1) CV -> Wix Media (API key)
-    const media = await uploadToWixMedia(cv);
+    const media = await wixSafe("career CV upload", () => uploadToWixMedia(cv));
 
     // 2) Application -> Wix CMS "CareerForm" (client ID)
-    await insertCareerForm({
+    const saved = wixSafe("career insert", () => insertCareerForm({
       name,
       email: mail,
       phone: tel,
       position: title,
-      resume: media.url,          // URL field / text field
-      resumeFileId: media.id,
+      resume: media?.url,          // URL field / text field
+      resumeFileId: media?.id,
       pageUrl: url,
       submittedAt: new Date(),
-    });
+    }));
 
     // 3) Notification email (keep or remove)
     const { html, text: plain } = leadEmail(
@@ -45,13 +46,15 @@ export async function POST(req: NextRequest) {
         ["Email", mail],
         ["Phone", tel],
         ["Page URL", url],
-        ["Resume", `${cv.filename} (${Math.max(1, Math.round(cv.data.byteLength / 1024))} KB) – ${media.url}`],
+        ["Resume", `${cv.filename} (${Math.max(1, Math.round(cv.data.byteLength / 1024))} KB)${media ? ` – ${media.url}` : ", attached"}`],
       ],
       url,
     );
-    await sendLead({ subject: `Job application: ${title} - ${name}`, html, text: plain, replyTo: replyTo(name, mail), attachments: [cv] });
+    const sent = sendLead({ subject: `Job application: ${title} - ${name}`, html, text: plain, replyTo: replyTo(name, mail), attachments: [cv] });
+    await Promise.allSettled([saved, sent]);
+    await sent;
 
-    return json({ ok: true, message: "Thank you. Your application has been sent.", redirect: safeRedirect(fd) });
+    return json({ ok: true, message: "Thank you. Your application has been sent.", redirect: THANK_YOU_PAGE });
   } catch (e) {
     return handleError(e, "career");
   }

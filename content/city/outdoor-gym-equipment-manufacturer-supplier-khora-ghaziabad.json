@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-khora-ghaziabad.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Khora, Ghaziabad | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Khora, Ghaziabad. Made in our Vasai factory. Get a.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Khora, Ghaziabad",
  "data": {
@@ -29,298 +29,478 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Khora, Ghaziabad"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Khora, Ghaziabad",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For RWA parks, schools and community grounds in Khora",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Khora, Ghaziabad",
+    "source": "outdoor-gym-equipment-khora-ghaziabad"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Khora, Ghaziabad"
+    "title": "Open gym sets for Khora sites",
+    "lead": "Three sets for three kinds of site. Each can be changed before you approve the layout.",
+    "groups": [
+     {
+      "title": "Compact set",
+      "text": "More exercises on fewer bases.",
+      "photo": {
+       "src": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+       "alt": "Leg Press Cum Standing Twister outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Tai Chi Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html"
+       },
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Seating Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       }
+      ]
+     },
+     {
+      "title": "Walking track set",
+      "text": "Stations to space along a path, a few steps apart.",
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Sports period set",
+      "text": "Machines a class can rotate through.",
+      "photo": {
+       "src": "/images/Step-Trainer-product-catalogue.jpg",
+       "alt": "Step Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Khora, Ghaziabad",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Khora, on the Ghaziabad side of the Noida border, is a dense colony of narrow lanes, and delivery is the first thing to plan for an outdoor gym here. A truck cannot always reach the park gate. FunPlay Systems supplies Fun Fitness outdoor gym equipment to RWA parks, schools and community grounds in Khora, made at our factory in Vasai, Maharashtra, about 1,120 km away."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Tell us how close a vehicle can get to your site and how wide the lane is at its narrowest point. We plan the delivery around that before dispatch. Our installation team or a dealer in north India then fixes each machine, grouted or self-standing, as per the approved layout. Send us photos of the lane and the park, and we will plan the layout and delivery together."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Single-post machines for a tight colony park",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Small single-post machines fit narrow spaces and are easier to bring down a lane. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/standing-twister-single.html"
-           },
-           "c": [
-            "Standing Twister Single"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
-           },
-           "c": [
-            "Shoulder Twirl"
-           ]
-          },
-          " each need only a small footprint. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
-           },
-           "c": [
-            "Leg Lift Post"
-           ]
-          },
-          " adds seated leg work for older residents."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Keep the clear space around each machine free of parked bikes and stalls. Delhi NCR summers are very hot and winters smoggy, so morning hours shift with the season. Plan lighting if people will use the gym after dark. For a children's area, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
-           },
-           "c": [
-            "playground equipment in Khora"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Khora, Ghaziabad",
+    "paragraphs": [
+     "Khora, on the Ghaziabad side of the Noida border, is a dense colony of narrow lanes, and delivery is the first thing to plan for an outdoor gym here. A truck cannot always reach the park gate. FunPlay Systems supplies Fun Fitness outdoor gym equipment to RWA parks, schools and community grounds in Khora, made at our factory in Vasai, Maharashtra, about 1,120 km away.",
+     "Tell us how close a vehicle can get to your site and how wide the lane is at its narrowest point. We plan the delivery around that before dispatch. Our installation team or a dealer in north India then fixes each machine, grouted or self-standing, as per the approved layout. Send us photos of the lane and the park, and we will plan the layout and delivery together."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Khora, Ghaziabad",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,120 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Khora, Ghaziabad",
-       "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can you deliver to a park in a narrow lane?",
-       "a": "Tell us how close a vehicle can get and how wide the lane is. We plan the delivery and the choice of machines around that before anything is dispatched from Vasai."
-      },
-      {
-       "q": "Which machines suit a very small park?",
-       "a": "Single-post machines such as the Standing Twister Single, Shoulder Twirl and Leg Lift Post. They need little space and cover the waist, shoulders and legs."
-      },
-      {
-       "q": "Do you supply outdoor gyms in Ghaziabad?",
-       "a": "Yes. We dispatch from our factory in Vasai by road and install through our own team or a dealer in north India."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/cross-fit-product-catalogue.jpg",
+     "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Single-post machines for a tight colony park",
+      "paragraphs": [
+       [
+        "Small single-post machines fit narrow spaces and are easier to bring down a lane. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/standing-twister-single.html"
+         },
+         "c": [
+          "Standing Twister Single"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+         },
+         "c": [
+          "Shoulder Twirl"
+         ]
+        },
+        " each need only a small footprint. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+         },
+         "c": [
+          "Leg Lift Post"
+         ]
+        },
+        " adds seated leg work for older residents."
+       ],
+       [
+        "Keep the clear space around each machine free of parked bikes and stalls. Delhi NCR summers are very hot and winters smoggy, so morning hours shift with the season. Plan lighting if people will use the gym after dark. For a children's area, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
+         },
+         "c": [
+          "playground equipment in Khora"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Standing-twister-Single-product-catalogue.jpg",
+       "alt": "Standing Twister Single outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for busy RWA parks",
+      "paragraphs": [
+       [
+        "A small park in a dense colony is used by everyone, so the gym should take one side only. Two or three stations in a line leave the centre free for children. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+         },
+         "c": [
+          "Twister Three Way"
+         ]
+        },
+        " is a good choice, because three people can use a single post in the space of one machine."
+       ]
+      ],
+      "photo": {
+       "src": "/images/twister-three-way-product-catalogue.jpg",
+       "alt": "Twister Three Way outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for schools and community grounds",
+      "paragraphs": [
+       [
+        "Community grounds host functions as well as sports. Fix the machines along the boundary so that a tent or a stage can still be set up. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "Parallel Bar"
+         ]
+        },
+        " and a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+         },
+         "c": [
+          "Chest Press Cum Shoulder Press"
+         ]
+        },
+        " give older students a useful workout without spreading across the ground."
+       ]
+      ],
+      "photo": {
+       "src": "/images/parallel-bar-product-catalogue.jpg",
+       "alt": "Parallel Bar outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Khora Ghaziabad Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "8 Station Multi Gym",
+      "text": "Eight exercise stations on one structure for large parks and campuses.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+     },
+     {
+      "title": "6 Station Multi Gym",
+      "text": "Six exercise stations around one compact frame, for groups.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     },
+     {
+      "title": "Fun Walker Double",
+      "text": "An air walker for two people, with a low-impact walking movement.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Khora, Ghaziabad",
-    "h2Text": "Outdoor gym equipment suppliers near Khora, Ghaziabad",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Khora, Ghaziabad",
+    "lead": [
+     "The factory, the layout and the installation are all handled for you. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Faridabad"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site ends with a safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-gurgaon.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Gurgaon"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-sonipat.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Sonipat"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Meerut"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-muzaffarnagar.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Muzaffarnagar"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Khora, Ghaziabad? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Khora, Ghaziabad by road, about 1,120 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can you deliver to a park in a narrow lane?",
+      "a": "Tell us how close a vehicle can get and how wide the lane is. We plan the delivery and the choice of machines around that before anything is dispatched from Vasai."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Khora, Ghaziabad?",
+      "a": "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+     },
+     {
+      "q": "Which machines suit a very small park?",
+      "a": "Single-post machines such as the Standing Twister Single, Shoulder Twirl and Leg Lift Post. They need little space and cover the waist, shoulders and legs."
+     },
+     {
+      "q": "Do you supply outdoor gyms in Ghaziabad?",
+      "a": "Yes. We dispatch from our factory in Vasai by road and install through our own team or a dealer in north India."
+     },
+     {
+      "q": "How long will an order for Khora, Ghaziabad take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Khora, Ghaziabad"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Khora, Ghaziabad",
+    "lead": "See the local page for another place we supply.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Faridabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Gurgaon",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-gurgaon.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Sonipat",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-sonipat.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Meerut",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Khora, Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
      }
     ]
    }
@@ -333,15 +513,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Khora, Ghaziabad",
+    "Khora, Ghaziabad",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-khora-ghaziabad.html"
    ]
   ],
@@ -360,12 +536,40 @@
     "Tell us how close a vehicle can get and how wide the lane is. We plan the delivery and the choice of machines around that before anything is dispatched from Vasai."
    ],
    [
+    "What is the price of outdoor gym equipment in Khora, Ghaziabad?",
+    "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+   ],
+   [
     "Which machines suit a very small park?",
     "Single-post machines such as the Standing Twister Single, Shoulder Twirl and Leg Lift Post. They need little space and cover the waist, shoulders and legs."
    ],
    [
     "Do you supply outdoor gyms in Ghaziabad?",
     "Yes. We dispatch from our factory in Vasai by road and install through our own team or a dealer in north India."
+   ],
+   [
+    "How long will an order for Khora, Ghaziabad take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Nashik | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Nashik. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Nashik",
  "data": {
@@ -29,303 +29,515 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Nashik"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Nashik",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For societies, factories and gardens in Nashik",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Nashik",
+    "source": "outdoor-gym-equipment-nashik"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Nashik"
+    "title": "Open gym sets for Nashik sites",
+    "lead": "Three sets for three kinds of site. Each can be changed before you approve the layout.",
+    "groups": [
+     {
+      "title": "Apartment garden set",
+      "text": "A small group of machines for residents of different ages.",
+      "photo": {
+       "src": "/images/Fun-Rider-product-catalogue.jpg",
+       "alt": "Fun Rider outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       }
+      ]
+     },
+     {
+      "title": "Plant and canteen set",
+      "text": "Short sessions for staff between shifts.",
+      "photo": {
+       "src": "/images/shoulder-press-double-product-catalogue.jpg",
+       "alt": "Shoulder Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Fun Cycle",
+        "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       }
+      ]
+     },
+     {
+      "title": "Public garden set",
+      "text": "Shared machines that keep the queue short.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Nashik",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Nashik is close to our Vasai factory, about 120 km by road, so machines reach the city after a short drive. FunPlay Systems is an outdoor gym equipment supplier in Nashik for the Nashik Municipal Corporation's gardens and for housing societies along Gangapur Road and College Road. We also supply schools, colleges and the industrial campuses in Satpur and Ambad."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Nashik's climate is kinder than most of Maharashtra. Summers are warm rather than harsh, the monsoon brings good rain from June to September, and winter mornings are cool and clear. People here walk and cycle a lot, and the Godavari ghats and city gardens see crowds at dawn. That makes an open gym near a walking track a sensible first project for a society or a ward park."
-         ]
-        }
+    "title": "Outdoor gym equipment supplier in Nashik",
+    "paragraphs": [
+     "Nashik is close to our Vasai factory, about 120 km away, so machines reach the city after a short drive. FunPlay Systems is an outdoor gym equipment supplier in Nashik for the Nashik Municipal Corporation's gardens and for housing societies along Gangapur Road and College Road. We also supply schools, colleges and the industrial campuses in Satpur and Ambad.",
+     [
+      "Nashik's climate is kinder than most of Maharashtra. Summers are warm rather than harsh, the monsoon brings good rain from June to September, and winter mornings are cool and clear. People here walk and cycle a lot, and the Godavari ghats and city gardens see crowds at dawn. That makes an open gym near a walking track a sensible first project for a society or a ward park.",
+      " Our play area projects in Maharashtra include ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "/projects/raymond-thane.html"
+       },
+       "c": [
+        "Raymond, Thane"
        ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Sets for societies and industrial campuses",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Housing societies usually want machines that couples and friends can use together. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
-           },
-           "c": [
-            "Fun Walker Double"
-           ]
-          },
-          " lets two people walk side by side. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
-           },
-           "c": [
-            "Leg Press Cum Parallel Bar"
-           ]
-          },
-          " gives younger members leg work and dips on one frame. For senior members, the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
-           },
-           "c": [
-            "Tai Chi"
-           ]
-          },
-          " wheel loosens the shoulders and arms at an easy pace."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Industrial campuses in Satpur and Ambad can use the same three near a canteen or the main gate, where shift workers pass twice a day. Since Nashik's rain is heavy for a few months, set each machine on a raised concrete footing with a slight slope. For children's equipment, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
-           },
-           "c": [
-            "playground equipment in Nashik"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
-    ],
-    "cityFacts": {
-     "heading": "FunPlay in Nashik",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
       },
-      {
-       "label": "Distance",
-       "value": "About 120 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Nashik",
-       "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
+      "."
      ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Does FunPlay install outdoor gyms in Nashik with its own team?",
-       "a": "Either our own installation team or a dealer in the region handles it, depending on the schedule. Nashik is close to our Vasai factory, which makes site visits easy to plan."
-      },
-      {
-       "q": "Can a company in Satpur or Ambad MIDC order a staff gym?",
-       "a": "Yes. Share the area you have, the number of workers per shift and some photos. We will suggest a set of machines and send a layout drawing with a quote."
-      },
-      {
-       "q": "Which season is best for installation in Nashik?",
-       "a": "Any dry period. Grouted footings need a few dry days to set, so most clients plan installation before June or after the monsoon ends in September."
-      }
-     ],
-     "id": "city-faq"
+    ],
+    "photo": {
+     "src": "/images/cross-fit-product-catalogue.jpg",
+     "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Sets for societies and industrial campuses",
+      "paragraphs": [
+       [
+        "Housing societies usually want machines that couples and friends can use together. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+         },
+         "c": [
+          "Fun Walker Double"
+         ]
+        },
+        " lets two people walk side by side. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
+         },
+         "c": [
+          "Leg Press Cum Parallel Bar"
+         ]
+        },
+        " gives younger members leg work and dips on one frame. For senior members, the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+         },
+         "c": [
+          "Tai Chi"
+         ]
+        },
+        " wheel loosens the shoulders and arms at an easy pace."
+       ],
+       [
+        "Industrial campuses in Satpur and Ambad can use the same three near a canteen or the main gate, where shift workers pass twice a day. Since Nashik's rain is heavy for a few months, set each machine on a raised concrete footing with a slight slope. For children's equipment, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+         },
+         "c": [
+          "playground equipment in Nashik"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for ward gardens in Nashik",
+      "paragraphs": [
+       [
+        "A ward garden with a walking track can hold four or five machines without losing its lawn. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+         },
+         "c": [
+          "Seating Twister Three Way"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+         },
+         "c": [
+          "Pendulum"
+         ]
+        },
+        " make a gentle beginning. Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/how-to-plan-an-outdoor-gym-in-a-park.html"
+         },
+         "c": [
+          "planning an outdoor gym in a park"
+         ]
+        },
+        " covers the surface, signs and spacing to discuss with the garden committee."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools and colleges",
+      "paragraphs": [
+       [
+        "Students who already cycle and run need upper body work more than cardio. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+         },
+         "c": [
+          "Chest Press Double"
+         ]
+        },
+        " and a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " beside the sports ground answer that. Installation before June gives the concrete time to set, and the gym is ready when the new term settles."
+       ]
+      ],
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Nashik Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "6 Station Multi Gym",
+      "text": "Six exercise stations around one compact frame, for groups.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     },
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     },
+     {
+      "title": "Fun Rower",
+      "text": "A seated rowing motion for the arms, back and legs.",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Nashik",
-    "h2Text": "Outdoor gym equipment suppliers near Nashik",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Nashik",
+    "lead": [
+     "The factory, the layout and the installation are all handled for you. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kalyan Dombivli"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site ends with a safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Thane"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Navi Mumbai"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Ahmednagar"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-dhule.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Dhule"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Nashik? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Nashik by road, about 120 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Does FunPlay install outdoor gyms in Nashik with its own team?",
+      "a": "Either our own installation team or a dealer in the region handles it, depending on the schedule. Nashik is close to our Vasai factory, which makes site visits easy to plan."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Nashik?",
+      "a": "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+     },
+     {
+      "q": "Can a company in Satpur or Ambad MIDC order a staff gym?",
+      "a": "Yes. Share the area you have, the number of workers per shift and some photos. We will suggest a set of machines and send a layout drawing with a quote."
+     },
+     {
+      "q": "Which season is best for installation in Nashik?",
+      "a": "Any dry period. Grouted footings need a few dry days to set, so most clients plan installation before June or after the monsoon ends in September."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Nashik?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 120 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Nashik take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Nashik"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Nashik",
+    "lead": "See the local page for another place we supply.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Thane",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Navi Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Ahmednagar",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Dhule",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-dhule.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
      }
     ]
    }
@@ -338,15 +550,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Nashik",
+    "Nashik",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
    ]
   ],
@@ -365,12 +573,40 @@
     "Either our own installation team or a dealer in the region handles it, depending on the schedule. Nashik is close to our Vasai factory, which makes site visits easy to plan."
    ],
    [
+    "What is the price of outdoor gym equipment in Nashik?",
+    "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+   ],
+   [
     "Can a company in Satpur or Ambad MIDC order a staff gym?",
     "Yes. Share the area you have, the number of workers per shift and some photos. We will suggest a set of machines and send a layout drawing with a quote."
    ],
    [
     "Which season is best for installation in Nashik?",
     "Any dry period. Grouted footings need a few dry days to set, so most clients plan installation before June or after the monsoon ends in September."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Nashik?",
+    "Yes. We send the order from our Vasai factory by road (about 120 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Nashik take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

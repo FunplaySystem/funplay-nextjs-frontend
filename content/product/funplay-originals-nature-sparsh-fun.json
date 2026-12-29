@@ -54,596 +54,298 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Nature Sparsh",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "label": "Fun"
+     }
+    ],
     "h1Text": [
      "Fun ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Nature Play Station"
       ]
      }
     ],
-    "pText": "FONS08",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Cherry Red",
-       "swatch": "\n                  background: conic-gradient(\n                    #f5ba00 0% 33.33%,\n                    #8bcd1e 33.33% 66.66%,\n                    #e11211 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/fun-product1.jpg",
-        "/images/fun-product2.jpg"
-       ],
-       "alts": [
-        "Fun wooden-post play frame with red slide, monkey bars and coloured climbers",
-        "Side view of Fun wooden play frame with overhead rings and red slide"
-       ]
-      }
-     ],
-     "name": "Fun"
-    },
-    "items": [
+    "introText": "Fun is a Nature Sparsh play frame built on wooden posts, with a red slide, monkey bars, overhead rings and coloured climbers.",
+    "name": "Fun",
+    "ratio": 1.386,
+    "colours": [
      {
-      "divDataAlts": "[\"Fun wooden-post play frame with red slide, monkey bars and coloured climbers\", \"Side view of Fun wooden play frame with overhead rings and red slide\"]",
-      "divDataImgs": "[\"/images/fun-product1.jpg\", \"/images/fun-product2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #f5ba00 0% 33.33%, #8bcd1e 33.33% 66.66%, #e11211 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Cherry Red"
+      "name": "Cherry Red",
+      "swatch": "conic-gradient( #f5ba00 0% 33.33%, #8bcd1e 33.33% 66.66%, #e11211 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/fun-product1.jpg",
+        "alt": "Fun wooden-post play frame with red slide, monkey bars and coloured climbers",
+        "zoom": 182.49,
+        "x": 50.09,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/fun-product2.jpg",
+        "alt": "Side view of Fun wooden play frame with overhead rings and red slide",
+        "zoom": 182.51,
+        "x": 43.82,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Product area",
+      "value": "16'6\" x 13'5\""
+     },
+     {
+      "label": "Product code",
+      "value": "FONS08"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Fun",
+    "leadText": [
+     "It is made for ages 5 to 12 and takes up to 15 children. It comes in Cherry Red. The product area is 16'6\" x 13'5\". Ask us to mark the safe zone for your site on a layout drawing. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh play stations"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Swing and slide",
+      "pText": "Children climb in, swing along the bars and rings and slide out, so the frame gives a full circuit in a small area."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Climbing, hanging, sliding and balancing build body strength, and the open layout leaves room for children to invent their own games."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/nature-sparsh.html"
-        },
-        "c": [
-         "Nature Sparsh"
-        ]
-       }
-      ]
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
      },
      {
-      "liText": [
-       "Fun"
-      ]
+      "text": "Balancing",
+      "icon": "/images/Balancing.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductDetails",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "16'6\" x 13'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "Confirmed with your layout drawing"
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "502.92 x 408.94 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, hanging, balancing"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Body strength, creativity"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Cherry Red"
+     },
+     {
+      "label": "Product code",
+      "value": "FONS08"
+     },
+     {
+      "label": "Range",
+      "value": "Nature Sparsh"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/FUN-top.jpg",
+     "imgAlt": "Top-view line drawing of Fun play frame with slide"
+    },
+    "careText": "Fun combines wooden-look posts with a galvanised pipe frame and a roto-moulded slide. It is set self-standing or grouted. Children hang from the monkey bars and rings, so lay impact flooring under the whole overhead section as well as at the slide exit. Check the ring fixings and bar grips regularly.",
+    "warrantyText": "We give a 3-year warranty on the galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Fun is a Nature Sparsh play frame built on wooden posts, with a red slide, monkey bars, overhead rings and coloured climbers. Children climb in, swing along the bars and rings and slide out, so the frame gives a full circuit in a small area. It is made for ages 5 to 12 and takes up to 15 children. The product area is 16'6\" x 13'5\". Climbing, hanging, sliding and balancing build body strength, and the open layout leaves room for children to invent their own games. It comes in Cherry Red. We give a 3-year warranty on the galvanised pipe, roto-moulded parts, composite laminates and play rope. Ask us to mark the safe zone for your site on a layout drawing."
+      "name": "Inframe",
+      "text": "Inframe is a tilted cube frame that invites children to picture themselves inside a picture frame and then find a way out.",
+      "imgSrc": "/images/Inframe-product-catalogue.webp",
+      "imgAlt": "Inframe tilted cube-frame play structure with lemon yellow tube slide",
+      "href": "/funplay-originals/nature-sparsh/inframe.html"
+     },
+     {
+      "name": "Phula",
+      "text": "Phula is a long play station that children travel along from one end to the other.",
+      "imgSrc": "/images/Phula-product-catalogue.webp",
+      "imgAlt": "Phula wooden-look play station with spiral slide and stepping arch climber",
+      "href": "/funplay-originals/nature-sparsh/phula.html"
+     },
+     {
+      "name": "Ulta Ghar",
+      "text": "Ulta Ghar is an upside-down house for children aged 3 to 8, built around a drop climber that surprises children the first time they find it.",
+      "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
+      "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
+      "href": "/funplay-originals/nature-sparsh/ulta-ghar.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/nature-sparsh/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Fun",
+    "leadText": [
+     "Give children more to do around Fun with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Body Strength"
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Creativity"
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Fun play frame with slide",
-    "imgSrc": "/images/FUN-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "502.92 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "408.94 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/nature-sparsh/fun.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Fun combines wooden-look posts with a galvanised pipe frame and a roto-moulded slide. It is set self-standing or grouted. Children hang from the monkey bars and rings, so lay impact flooring under the whole overhead section as well as at the slide exit. Check the ring fixings and bar grips regularly.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Balancing",
-      "imgSrc": "/images/Balancing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balancing"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Body Strength"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Creativity"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "16'6\" x 13'5\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "21'6\" x 18'18\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Fun",
+    "sku": "FONS08",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -666,7 +368,7 @@
     "https://funplaysystems.com/funplay-originals/nature-sparsh.html"
    ],
    [
-    "Fun Nature Play Station",
+    "Fun",
     "https://funplaysystems.com/funplay-originals/nature-sparsh/fun.html"
    ]
   ],
@@ -698,10 +400,6 @@
      "15"
     ],
     [
-     "Safe play area",
-     "21'6\" x 18'18\""
-    ],
-    [
      "Length",
      "502.92 cm"
     ],
@@ -723,5 +421,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

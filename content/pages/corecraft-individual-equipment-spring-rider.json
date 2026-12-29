@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/spring-rider.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Spring Riders for Playgrounds | FunPlay Systems",
   "description": "Animal spring riders by FunPlay: dino, duck, horse, bike, aeroplane and more for toddlers and pre-schools. Get a quote.",
@@ -26,173 +26,188 @@
  },
  "sections": [
   {
-   "component": "PlaygroundSpringRiders",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Bouncy enjoyment"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "Spring Riders"
      }
     ],
-    "h1Text": "Playground Spring Riders"
+    "h1Text": "Playground Spring Riders",
+    "introText": "Animals and vehicles that rock and bounce on a heavy spring. Small children climb on alone, so spring riders are an easy way to fill the toddler corner of a playground.",
+    "models": [
+     "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html",
+     "/corecraft/individual-equipment/spring-rider/alligator-rider.html",
+     "/corecraft/individual-equipment/spring-rider/bike-rider.html",
+     "/corecraft/individual-equipment/spring-rider/dino-rider.html",
+     "/corecraft/individual-equipment/spring-rider/duck-rider.html",
+     "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
+     "/corecraft/individual-equipment/spring-rider/horse-rider.html",
+     "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+    ],
+    "countText": "8 spring riders",
+    "photo": {
+     "src": "/images/Spring-Riders-4.jpg",
+     "alt": "Dino Rider green dinosaur-shaped spring rider for kids",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 44.14,
+     "bg": "rgb(255 255 255)",
+     "caption": "Dino Spring Rider",
+     "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 8 spring riders",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Green aeroplane-shaped spring rider",
+        "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
         "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Aeroplane Rider"
-          ]
-         }
-        ]
+        "imgAlt": "Green aeroplane-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
        },
        {
-        "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
-        "imgSrc": "/images/Image-coming-soon.jpg",
-        "aHref": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Dumbo Rider"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Yellow seahorse spring rider",
-        "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "See Horse Rider"
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Green dinosaur-shaped spring rider",
-        "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/spring-rider/dino-rider.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Dino Rider"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Blue alligator-shaped spring rider",
+        "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
         "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/spring-rider/alligator-rider.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Alligator Rider"
-          ]
-         }
-        ]
+        "imgAlt": "Blue alligator-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
        },
        {
-        "imgAlt": "Yellow duck-shaped spring rider",
+        "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+        "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+        "imgAlt": "Red bike-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+       },
+       {
+        "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+        "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+        "imgAlt": "Green dinosaur-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+       },
+       {
+        "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
         "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/spring-rider/duck-rider.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Duck Rider"
-          ]
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Orange horse-shaped spring rider",
-      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/spring-rider/horse-rider.html",
-      "aText": " View Product ",
-      "divText": [
+        "imgAlt": "Yellow duck-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Horse Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Red bike-shaped spring rider",
-      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/spring-rider/bike-rider.html",
-      "aText": " View Product ",
-      "divText": [
+        "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+        "imgSrc": "/images/Image-coming-soon.jpg",
+        "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+        "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Bike Rider"
-        ]
+        "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+        "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+        "imgAlt": "Orange horse-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+       },
+       {
+        "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+        "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+        "imgAlt": "Yellow seahorse spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
+     {
+      "h3Text": "Swings",
+      "text": "Two-seat, toddler, nest and mother-child swings.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "Merry-Go-Rounds",
+      "text": "Platforms with seats or rails, and single spinners.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/spring-rider.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a spring rider",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -254,5 +269,10 @@
     "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

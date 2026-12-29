@@ -44,7 +44,7 @@
         .then(function (r) { return r.json().catch(function () { return {}; }); })
         .then(function (d) {
           if (d && d.ok) {
-            window.location.href = d.redirect || "/thankyou.html";
+            window.location.href = d.redirect || "/thank-you.html";
             return;
           }
           message(form, (d && d.message) || "Something went wrong. Please call +91 902 830 2266.");

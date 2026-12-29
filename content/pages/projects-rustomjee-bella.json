@@ -1,0 +1,188 @@
+{
+ "path": "/projects/rustomjee-bella.html",
+ "type": "project",
+ "header": "light",
+ "seo": {
+  "title": "Rustomjee Bella, Mumbai: Housing Playground | FunPlay",
+  "description": "See the playground FunPlay Systems completed at Rustomjee Bella in Bhandup West, Mumbai: a slide and climbing tower on a bright rubber floor. Photos.",
+  "canonical": "https://funplaysystems.com/projects/rustomjee-bella.html",
+  "robots": null,
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "data": {
+  "cardImage": null,
+  "project": {
+   "title": "Rustomjee Bella",
+   "location": "MAHARASHTRA"
+  }
+ },
+ "sections": [
+  {
+   "component": "ProjectHero",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Rustomjee Bella"
+     }
+    ],
+    "h1Text": "Rustomjee Bella",
+    "introText": "This space at Rustomjee Bella was built for active play. A play tower with wood-look posts carries a pink spiral slide, a green slide and a green climbing wall. The colourful rubber floor around it has a hopscotch game.",
+    "photo": {
+     "src": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+     "alt": "Play tower with a green climbing wall and pink spiral slide at Rustomjee Bella, Mumbai",
+     "position": "50% 48%"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Bhandup West, Mumbai"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProjectPhotos",
+   "props": {
+    "h2Text": "Photos of Rustomjee Bella",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "rustomjee-bella",
+    "photos": [
+     {
+      "src": "/images/projects/rustomjee-bella/green-slide.jpg",
+      "alt": "Green and pink slide on the play tower between the buildings at Rustomjee Bella"
+     },
+     {
+      "src": "/images/projects/rustomjee-bella/hopscotch-floor.jpg",
+      "alt": "Hopscotch on the blue rubber floor in front of the slides at Rustomjee Bella"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Pinnacle",
+      "text": "Tepee towers with slides, nets and bridges.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series/pinnacle.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "Individual Equipment",
+      "text": "Single slides, swings, climbers, see saws, merry-go-rounds and spring riders to build your own playground.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Gami Ved",
+      "text": "Nerul, Navi Mumbai. A play station with slides and a climbing wall, plus a merry-go-round and see saw.",
+      "imgSrc": "/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg",
+      "imgAlt": "Orange and green play station with a merry-go-round in front at Gami Ved, Nerul",
+      "href": "/projects/gami-ved-nerul.html"
+     },
+     {
+      "h3Text": "Keya The Lake Terraces",
+      "text": "Electronic City, Bengaluru. A tree house, a tall spiral slide and overhead bars inside the garden.",
+      "imgSrc": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+      "imgAlt": "Tree house with a red slide on a blue play floor at Keya The Lake Terraces, Bengaluru",
+      "href": "/projects/keya-the-lake-terraces.html"
+     },
+     {
+      "h3Text": "Raymond",
+      "text": "Thane, Maharashtra. Planned with the project team from the site plan stage.",
+      "imgSrc": "/images/projects/raymond-thane/1.webp",
+      "imgAlt": "Rope climbers and slides beside the towers of the Raymond project, Thane",
+      "href": "/projects/raymond-thane.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/rustomjee-bella.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Rustomjee Bella",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
+   }
+  }
+ ],
+ "h1": "Rustomjee Bella",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Projects",
+    "https://funplaysystems.com/Projects.html"
+   ],
+   [
+    "Rustomjee Bella",
+    "https://funplaysystems.com/projects/rustomjee-bella.html"
+   ]
+  ],
+  "project": {
+   "name": "Rustomjee Bella",
+   "location": "Maharashtra"
+  }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
+}

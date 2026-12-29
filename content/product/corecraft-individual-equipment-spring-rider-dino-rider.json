@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Dino Rider"
+   "Dino Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,219 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Dino Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Dino Spring Rider"
+     }
     ],
-    "pText": "FPSR04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Forest Green",
-       "swatch": "background-color: #325d54",
-       "images": [
-        "/images/Spring-Riders-4.jpg"
-       ],
-       "alts": [
-        "Dino Rider green dinosaur-shaped spring rider for kids"
-       ]
-      }
-     ],
-     "name": "Dino Spring Rider"
-    },
-    "items": [
+    "h1Text": "Dino Spring Rider",
+    "introText": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+    "name": "Dino Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Dino Rider green dinosaur-shaped spring rider for kids\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-4.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#325d54"
+      "name": "Forest Green",
+      "swatch": "#325d54",
+      "views": [
+       {
+        "src": "/images/Spring-Riders-4.jpg",
+        "alt": "Dino Rider green dinosaur-shaped spring rider for kids",
+        "zoom": 196.25,
+        "x": 44.14,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR04"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Dino Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Forest Green"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Bounce and roar",
+      "pText": "Children climb on its back, hold on and bounce or rock, often roaring along as they go."
+     },
+     {
+      "h3Text": "A favourite theme",
+      "pText": "Dinosaurs are a favourite theme with young children, so the Dino Rider is popular in play schools and society toddler areas."
+     },
+     {
+      "h3Text": "Balance practice",
+      "pText": "Like our other spring riders, it gives small children a gentle way to practise balance close to the ground."
+     },
+     {
+      "h3Text": "Matching set",
+      "pText": "It pairs well with our Aeroplane Rider, which shares the same Forest Green colour, if you want a matching set."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Forest Green"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR04"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "The dinosaur body is roto-moulded and does not rust in wet weather. Its spring is fixed to the ground by grouting or a self-standing base. Leave room around the rider for its movement, use rubber flooring underneath, and inspect the spring and handholds regularly.",
+    "warrantyText": "The roto-moulded dinosaur comes with a 3-year warranty, and the spring with 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     },
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Dino Spring Rider",
+    "leadText": [
+     "Give children more to do around the Dino Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Bucket Spinner Merry-Go-Round",
+      "text": "The Bucket Spinner is a single light blue bucket seat mounted on a red tilted post.",
+      "imgSrc": "/images/bucket-spinner-product-catalogue.jpg",
+      "imgAlt": "Bucket spinner seat in light blue on a red post",
+      "href": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Dino Rider"
-      ]
+      "name": "Straight Open Slide",
+      "text": "The 3 ft Straight Open Slide is the simplest slide in our range: a straight red and yellow chute with a steel ladder at the back and an open top.",
+      "imgSrc": "/images/Slides-1-3foot.jpg",
+      "imgAlt": "Straight Open Slide red and yellow straight open slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider. Children climb on its back, hold on and bounce or rock, often roaring along as they go. Dinosaurs are a favourite theme with young children, so the Dino Rider is popular in play schools and society toddler areas. Like our other spring riders, it gives small children a gentle way to practise balance close to the ground. It pairs well with our Aeroplane Rider, which shares the same Forest Green colour, if you want a matching set. The roto-moulded dinosaur comes with a 3-year warranty, and the spring with 1 year. Ask us to add it to your layout."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The dinosaur body is roto-moulded and does not rust in wet weather. Its spring is fixed to the ground by grouting or a self-standing base. Leave room around the rider for its movement, use rubber flooring underneath, and inspect the spring and handholds regularly."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Dino Spring Rider",
+    "sku": "FPSR04",
+    "leadText": "Ask us to add it to your layout."
    }
   }
  ],
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/organic-play.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Organic Nature Play Structures | FunPlay Originals",
   "description": "Organic Play by FunPlay Originals: snail, bird, leaf and parrot play structures that bring nature into the playground.",
@@ -26,266 +26,235 @@
  },
  "sections": [
   {
-   "component": "OrganicPlayNaturePlay",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Organic Play Nature Play Structures",
-    "h2Text": "Organic Play"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play"
+     }
+    ],
+    "h1Text": [
+     "Organic Play ",
+     {
+      "tag": "span",
+      "c": [
+       "Nature Play Structures"
+      ]
+     }
+    ],
+    "introText": "A snail with a rolling barrel for a shell, a pink hen, a parrot, bull horns and the leaves of a monstera plant. Each structure starts with an animal or a plant and turns it into climbing, sliding and spinning.",
+    "models": [
+     "/funplay-originals/organic-play/cipu-sittu.html",
+     "/funplay-originals/organic-play/ghogalo.html",
+     "/funplay-originals/organic-play/hittu.html",
+     "/funplay-originals/organic-play/kukura.html",
+     "/funplay-originals/organic-play/monstera.html",
+     "/funplay-originals/organic-play/pachkili.html",
+     "/funplay-originals/organic-play/shinga.html",
+     "/funplay-originals/organic-play/toucan.html",
+     "/funplay-originals/organic-play/unt-savari.html"
+    ],
+    "countText": "9 nature play structures",
+    "photo": {
+     "src": "/images/Ghogalo-1.jpg",
+     "alt": "Ghogalo snail-shaped play structure with wooden rolling barrel and net climber",
+     "ratio": 1.75,
+     "zoom": 144.55,
+     "x": 15.95,
+     "bg": "rgb(162 220 208)",
+     "caption": "Ghogalo",
+     "href": "/funplay-originals/organic-play/ghogalo.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 9 nature play structures",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
-        "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/ghogalo.html",
-        "aText": " View Product ",
-        "spanText": "Ghogalo",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "19.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #007588 0% 33.33%, #007588 33.33% 66.66%, #007588 66.66% 100% )"
-          }
-         },
-         {
-          "divStyle": {
-           "background": "conic-gradient( #244e60 0% 33.33%, #244e60 33.33% 66.66%, #244e60 66.66% 100% )",
-           "marginLeft": "-10px"
-          }
-         }
-        ]
-       },
-       {
-        "imgAlt": "Toucan bird-shaped play structure with arched climber and blue slide",
-        "imgSrc": "/images/Toucan-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/toucan.html",
-        "aText": " View Product ",
-        "spanText": "Toucan",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "10.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #cdbf00 0% 16.66%, #6eb0cf 16.66% 33.33%, #b21228 33.33% 50%, #79a931 50% 66.66%, #323237 66.66% 83.33%, #7e5f36 83.33% 100% )"
-          }
-         }
-        ]
-       },
-       {
-        "imgAlt": "Pachkili parrot-faced play tower with crawl tunnel and net climber",
-        "imgSrc": "/images/Pachakili-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/pachkili.html",
-        "aText": " View Product ",
-        "spanText": "Pachkili",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "5.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #8abb2c 0% 33.33%, #3b6864 33.33% 66.66%, #1b2f3d 66.66% 100% )"
-          }
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Hittu bird-faced play tower with twin green slides",
-        "imgSrc": "/images/Hittu-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/hittu.html",
-        "aText": " View Product ",
-        "spanText": "Hittu",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "28.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #389622 0% 33.33%, #b26671 33.33% 66.66%, #c7c4c5 66.66% 100% )"
-          }
-         }
-        ]
-       },
-       {
-        "imgAlt": "Shinga bull-horn spiral climbers in cherry red on a grass base",
-        "imgSrc": "/images/Shinga-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/shinga.html",
-        "aText": " View Product ",
-        "spanText": "Shinga",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "10.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #b13f47 0% 33.33%, #b13f47 33.33% 66.66%, #b13f47 66.66% 100% )"
-          }
-         },
-         {
-          "divStyle": {
-           "background": "conic-gradient( #c6511a 0% 33.33%, #c6511a 33.33% 66.66%, #c6511a 66.66% 100% )",
-           "marginLeft": "-10px"
-          }
-         }
-        ]
-       },
-       {
-        "imgAlt": "Monstera leaf-themed twin-tower play station with yellow slides",
-        "imgSrc": "/images/Monstera-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/monstera.html",
-        "aText": " View Product ",
-        "spanText": "Monstera",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "45.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #bdc700 0% 33.33%, #1f3d3e 33.33% 66.66%, #253a4d 66.66% 100% )"
-          }
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Unt Savari camel-shaped spring rider in mango yellow",
-        "imgSrc": "/images/Unt-Savari-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/unt-savari.html",
-        "aText": " View Product ",
-        "spanText": "Unt savari",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "0.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #c58227 0% 33.33%, #c58227 33.33% 66.66%, #c58227 66.66% 100% )"
-          }
-         }
-        ]
-       },
-       {
-        "imgAlt": "Kukura rooster-shaped spring rider",
-        "imgSrc": "/images/Kukura-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/kukura.html",
-        "aText": " View Product ",
-        "spanText": "Kukura",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "4.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "conic-gradient( #181717 0% 25%, #3e9c00 25% 50%, #d4d200 50% 75%, #ca7600 75% 100% )"
-          }
-         }
-        ]
-       },
-       {
-        "imgAlt": "Cipu Sittu sky blue shark-fin merry-go-round",
+        "text": "Cipu Sittu is a merry-go-round with a sea theme.",
         "imgSrc": "/images/Cippu-Sittu-product-catalogue.jpg",
-        "aHref": "/funplay-originals/organic-play/cipu-sittu.html",
-        "aText": " View Product ",
-        "spanText": "Cipu Sittu",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "2.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "items": [
-         {
-          "divStyle": {
-           "background": "linear-gradient( to right, #5793bc 50%, #30385a 50% )"
-          }
-         }
-        ]
+        "imgAlt": "Cipu Sittu sky blue shark-fin merry-go-round",
+        "href": "/funplay-originals/organic-play/cipu-sittu.html"
+       },
+       {
+        "text": "Ghogalo is a snail with a quirky face and a wooden rolling barrel for a shell.",
+        "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+        "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+        "href": "/funplay-originals/organic-play/ghogalo.html"
+       },
+       {
+        "text": "Hittu, also called the Pink Hen, is a bird-faced play tower with its wings spread as two Sea Green slides.",
+        "imgSrc": "/images/Hittu-product-catalogue.jpg",
+        "imgAlt": "Hittu bird-faced play tower with twin green slides",
+        "href": "/funplay-originals/organic-play/hittu.html"
+       },
+       {
+        "text": "Kukura is a rooster-shaped spring rider from our Organic Play collection, painted in black, yellow and green.",
+        "imgSrc": "/images/Kukura-product-catalogue.jpg",
+        "imgAlt": "Kukura rooster-shaped spring rider",
+        "href": "/funplay-originals/organic-play/kukura.html"
+       },
+       {
+        "text": "Monstera is a twin-tower play station whose frames copy the curved, split leaves of the monstera plant.",
+        "imgSrc": "/images/Monstera-product-catalogue.jpg",
+        "imgAlt": "Monstera leaf-themed twin-tower play station with yellow slides",
+        "href": "/funplay-originals/organic-play/monstera.html"
+       },
+       {
+        "text": "Pachkili is a parrot-faced play tower in yellow and green that works as a small circuit.",
+        "imgSrc": "/images/Pachakili-product-catalogue.jpg",
+        "imgAlt": "Pachkili parrot-faced play tower with crawl tunnel and net climber",
+        "href": "/funplay-originals/organic-play/pachkili.html"
+       },
+       {
+        "text": "Shinga is a pair of spiral climbers shaped like a bull's horns, facing each other across a wavy balance path that forms the head.",
+        "imgSrc": "/images/Shinga-product-catalogue.jpg",
+        "imgAlt": "Shinga bull-horn spiral climbers in cherry red on a grass base",
+        "href": "/funplay-originals/organic-play/shinga.html"
+       },
+       {
+        "text": "Toucan is a bird-shaped play structure built for children who like to climb back up the slide.",
+        "imgSrc": "/images/Toucan-product-catalogue.jpg",
+        "imgAlt": "Toucan bird-shaped play structure with arched climber and blue slide",
+        "href": "/funplay-originals/organic-play/toucan.html"
+       },
+       {
+        "text": "Unt Savari is a camel spring rider in Mango Yellow that brings a desert ride into the play park.",
+        "imgSrc": "/images/Unt-Savari-product-catalogue.jpg",
+        "imgAlt": "Unt Savari camel-shaped spring rider in mango yellow",
+        "href": "/funplay-originals/organic-play/unt-savari.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/funplay-originals/organic-play/cipu-sittu.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/ghogalo.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/hittu.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/kukura.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/monstera.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/pachkili.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/shinga.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/toucan.html"
+     },
+     {
+      "href": "/funplay-originals/organic-play/unt-savari.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Timeless Play",
+      "text": "Kite, chausar, puzzle and fugadi at playground size.",
+      "imgSrc": "/images/Chausar-product-catalogue.jpg",
+      "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
+      "href": "/funplay-originals/timeless-play.html"
+     },
+     {
+      "h3Text": "Wall Play",
+      "text": "Peg board, figure climber and play house for small sites.",
+      "imgSrc": "/images/udanchu-product-catalogue.jpg",
+      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+      "href": "/funplay-originals/wall-play.html"
+     },
+     {
+      "h3Text": "Conceptual",
+      "text": "One-of-a-kind concepts for landmark projects.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "h3Text": "Nature Sparsh",
+      "text": "Barrel, arch and card-house play stations.",
+      "imgSrc": "/images/aviral-product-catalogue.jpg",
+      "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
+      "href": "/funplay-originals/nature-sparsh.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/organic-play.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Organic Play equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -347,5 +316,10 @@
     "https://funplaysystems.com/funplay-originals/organic-play/unt-savari.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

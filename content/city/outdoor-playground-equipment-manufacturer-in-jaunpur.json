@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-jaunpur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Jaunpur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Jaunpur. Made in our Vasai factory. Get a free quote.",
@@ -23,270 +23,499 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Jaunpur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Jaunpur"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Jaunpur",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Jaunpur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+     "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Jaunpur"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Jaunpur"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Jaunpur lies on the Gomti in eastern Uttar Pradesh, an old town known for its mosques, its stone bridge and its many schools and colleges. FunPlay Systems supplies playground equipment here from our factory in Vasai, about 1,230 km away. Orders travel by road, and our installation team or a dealer in North India sets them up on site. The town's very hot summers and cold winters are well within what our galvanised frames and roto-moulded parts are made for."
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "When you order matters almost as much as what you order. This part of the state has a scorching summer, a heavy monsoon and a cold, foggy winter. Foundation work goes best in the drier, milder months, and schools usually want the play area ready when classes reopen after the summer break. Working back from that date gives you a sensible time to approve the layout and place the order, with a margin for weather."
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Choosing the right time to install",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "October to March is usually the easiest window for outdoor civil work in Jaunpur, after the rains and before the worst heat. Concrete cures more evenly in mild weather, and the ground is firm enough for digging. If a school wants the play area ready after the summer vacation, approve the layout well before the break. Avoid planning foundations for the peak monsoon weeks, when pits fill with water. Leave enough time for drawing, approval, manufacture and dispatch."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "See our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/clown-capade/jambore-5.html"
-           },
-           "c": [
-            "Jambore 5"
-           ]
-          },
-          " station, or ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
-           },
-           "c": [
-            "playground equipment in Varanasi"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment made in our own factory for Jaunpur",
+    "paragraphs": [
+     "Jaunpur lies on the Gomti in eastern Uttar Pradesh, an old town known for its mosques, its stone bridge and its many schools and colleges. FunPlay Systems supplies playground equipment here from our factory in Vasai, about 1,230 km away. Orders travel by road, and our installation team or a dealer in North India sets them up on site. The town's very hot summers and cold winters are well within what our galvanised frames and roto-moulded parts are made for.",
+     "When you order matters almost as much as what you order. This part of the state has a scorching summer, a heavy monsoon and a cold, foggy winter. Foundation work goes best in the drier, milder months, and schools usually want the play area ready when classes reopen after the summer break. Working back from that date gives you a sensible time to approve the layout and place the order, with a margin for weather."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Jaunpur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,230 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Jaunpur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-jaunpur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "When is the best season to install playground equipment in Jaunpur?",
-       "a": "The drier, milder months after the monsoon are usually easiest for foundation work. Plan your order so installation falls in that window, and avoid the peak monsoon weeks."
-      },
-      {
-       "q": "Can you install during the summer vacation?",
-       "a": "Yes, if the order is approved in good time. Curing concrete needs care in hot weather, so we plan watering of the foundations with you before the crew arrives."
-      },
-      {
-       "q": "Do you supply schools in Jaunpur?",
-       "a": "Yes. Schools, colleges and colonies in Jaunpur can order from us. We deliver from Vasai by road and install through our own team or a dealer in North India."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+     "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Jaunpur Contact Immediately"
+    "topics": [
+     {
+      "title": "Choosing the right time to install",
+      "paragraphs": [
+       "October to March is usually the easiest window for outdoor civil work in Jaunpur, after the rains and before the worst heat. Concrete cures more evenly in mild weather, and the ground is firm enough for digging. If a school wants the play area ready after the summer vacation, approve the layout well before the break. Avoid planning foundations for the peak monsoon weeks, when pits fill with water. Leave enough time for drawing, approval, manufacture and dispatch.",
+       [
+        "See our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/clown-capade/jambore-5.html"
+         },
+         "c": [
+          "Jambore 5"
+         ]
+        },
+        " station, or ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
+         },
+         "c": [
+          "playground equipment in Varanasi"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "Swings, slides and climbers for Jaunpur",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "For a site in Jaunpur, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     },
+     {
+      "title": "Play equipment for Jaunpur schools",
+      "paragraphs": [
+       [
+        "Pre-primary and primary children should not share the same equipment. Small children do well with spring riders, toddler swings and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ". From about six years, they are ready for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", monkey bars and higher slides."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Jaunpur."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+       "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Children's park equipment for Jaunpur",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures and simple moving parts are the practical choice. For a new project, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "playground equipment for builders and developers"
+         ]
+        },
+        " is best fixed at the drawing stage, before roads and drains are laid. For municipal land, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " starts with who will use it and how it will be maintained."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html",
-    "aText": "Delhi & Uttar Pradesh",
-    "spanText": "Jaunpur",
-    "h2Text": "Playground equipment suppliers near Jaunpur",
+    "title": "Playground equipment delivery and installation in Jaunpur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,230 km away in a straight line, and goes to Jaunpur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "When is the best season to install playground equipment in Jaunpur?",
+      "a": "The drier, milder months after the monsoon are usually easiest for foundation work. Plan your order so installation falls in that window, and avoid the peak monsoon weeks."
+     },
+     {
+      "q": "Can you install during the summer vacation?",
+      "a": "Yes, if the order is approved in good time. Curing concrete needs care in hot weather, so we plan watering of the foundations with you before the crew arrives."
+     },
+     {
+      "q": "Do you supply schools in Jaunpur?",
+      "a": "Yes. Schools, colleges and colonies in Jaunpur can order from us. We deliver from Vasai by road and install through our own team or a dealer in North India."
+     },
+     {
+      "q": "What is the price of playground equipment in Jaunpur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Varanasi"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Jaunpur?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Jaunpur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Jaunpur take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mirzapur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Mirzapur"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mau.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Mau"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-allahabad.html"
-        },
-        "c": [
-         "Playground equipment in Allahabad"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
-        },
-        "c": [
-         "Playground equipment in Raebareli"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Jaunpur",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Jaunpur? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-jaunpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Jaunpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Varanasi",
+      "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-        },
-        "c": [
-         "See all cities we serve in Delhi & Uttar Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mirzapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mirzapur.html"
+     },
+     {
+      "label": "Playground equipment in Mau",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mau.html"
+     },
+     {
+      "label": "Playground equipment in Allahabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-allahabad.html"
+     },
+     {
+      "label": "Playground equipment in Raebareli",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
+     },
+     {
+      "label": "All cities in Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
      }
     ]
    }
@@ -299,15 +528,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Delhi & Uttar Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Jaunpur",
+    "Jaunpur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-jaunpur.html"
    ]
   ],
@@ -332,6 +557,42 @@
    [
     "Do you supply schools in Jaunpur?",
     "Yes. Schools, colleges and colonies in Jaunpur can order from us. We deliver from Vasai by road and install through our own team or a dealer in North India."
+   ],
+   [
+    "What is the price of playground equipment in Jaunpur?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Jaunpur?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Jaunpur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Jaunpur take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

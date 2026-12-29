@@ -42,119 +42,217 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Parallel Bar Double"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Parallel Bar Double"
+     }
     ],
-    "pText": "FFE026D",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Ocean Grey",
-       "swatch": "background: linear-gradient(to right, #adbcbb 50%, #adbcbb 50%);",
-       "images": [
-        "/images/Parallel-Bar-Double-product-image.jpg"
-       ],
-       "alts": [
-        ""
-       ]
-      }
-     ],
-     "name": "Parallel Bar Double"
-    },
-    "items": [
+    "h1Text": "Parallel Bar Double",
+    "introText": "The Parallel Bar Double is an Ocean Grey post with two sets of angled bars, one on each side, so two people can use it at once.",
+    "name": "Parallel Bar Double",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"\"]",
-      "divDataImgs": "[\"/images/Parallel-Bar-Double-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient(to right, #adbcbb 50%, #adbcbb 50%)"
+      "name": "Ocean Grey",
+      "swatch": "linear-gradient(to right, #adbcbb 50%, #adbcbb 50%)",
+      "views": [
+       {
+        "src": "/images/Parallel-Bar-Double-product-image.jpg",
+        "alt": "Parallel Bar Double outdoor gym equipment",
+        "zoom": 196.25,
+        "x": 44.65,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE026D"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Parallel Bar Double is used",
+    "leadText": [
+     "It belongs to our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Ocean Grey"
+      "c": [
+       "Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Dips",
+      "pText": "Stronger users do dips, lifting and lowering the body between the bars."
+     },
+     {
+      "h3Text": "Raises and stretches",
+      "pText": "Others use the bars for supported leg raises, push-ups at an angle or simply to hold while stretching."
+     },
+     {
+      "h3Text": "No moving parts",
+      "pText": "With no moving parts, it is one of the easiest machines to look after in a park, college or society gym."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Ocean Grey"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE026D"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "Dips put a user's full weight on the bars, so the central post is best grouted into a solid base. Lay rubber flooring under both sides where users step down. Maintenance is simple: check the bolts where the bars meet the post, and look for chipped coating that could let rust start.",
+    "warrantyText": "The product listing for this item has no subtitle, image description, dimensions or warranty line. We will confirm the Parallel Bar Double's warranty with your quote; our standard term for galvanised pipes is 3 years."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Parallel Bar",
+      "text": "The Parallel Bar is a single station in Ocean Grey: one post with a pair of angled bars that a user grips on either side of the body.",
+      "imgSrc": "/images/parallel-bar-product-catalogue.jpg",
+      "imgAlt": "Parallel bar outdoor gym station in grey",
+      "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+     },
+     {
+      "name": "Pendulum Double",
+      "text": "The Pendulum Double gives two people a swinging step each.",
+      "imgSrc": "/images/pendulum-double-product-catalogue.jpg",
+      "imgAlt": "Two-user pendulum swing exerciser with orange footplates",
+      "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+     },
+     {
+      "name": "Pendulum",
+      "text": "Our single Pendulum is a one-person swing step with an orange footplate.",
+      "imgSrc": "/images/pendulum-product-catalogue.jpg",
+      "imgAlt": "Single-user pendulum swing exerciser with orange footplate",
+      "href": "/corecraft/fun-fitness-equipment/pendulum.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Parallel Bar Double",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Curve Bench",
+      "text": "The Curve Bench has a curved seat of wooden slats on black steel legs.",
+      "imgSrc": "/images/curve-bench-product-catalogue.jpg",
+      "imgAlt": "Curve Bench curved wooden-slat outdoor bench",
+      "href": "/corecraft/garden-decor/curve-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Relaxed Bench",
+      "text": "Seen from the side, the Relaxed Bench has a black steel frame that bends back in one sweep, setting the backrest at a reclined angle.",
+      "imgSrc": "/images/relaxed-bench-product-catalogue.jpg",
+      "imgAlt": "Relaxed Bench wooden-slat outdoor bench with black steel frame",
+      "href": "/corecraft/garden-decor/relaxed-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Parallel Bar Double"
-      ]
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600 h3",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Parallel Bar Double is an Ocean Grey post with two sets of angled bars, one on each side, so two people can use it at once. Stronger users do dips, lifting and lowering the body between the bars. Others use the bars for supported leg raises, push-ups at an angle or simply to hold while stretching. With no moving parts, it is one of the easiest machines to look after in a park, college or society gym. It belongs to our Fun Fitness range. The product listing for this item has no subtitle, image description, dimensions or warranty line. We will confirm the Parallel Bar Double's warranty with your quote; our standard term for galvanised pipes is 3 years. Ask us to add it to your plan."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Dips put a user's full weight on the bars, so the central post is best grouted into a solid base. Lay rubber flooring under both sides where users step down. Maintenance is simple: check the bolts where the bars meet the post, and look for chipped coating that could let rust start."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Parallel Bar Double",
+    "sku": "FFE026D",
+    "leadText": "Ask us to add it to your plan."
    }
   }
  ],
@@ -196,5 +294,8 @@
    ],
    "specs": []
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

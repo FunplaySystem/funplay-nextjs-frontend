@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Deluxe Swing"
   ],
   "line": "corecraft",
@@ -52,119 +52,223 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Deluxe Swing"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Deluxe Swing"
+     }
     ],
-    "pText": "FPGD012",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/deluxe-swing-product-image.jpg"
-       ],
-       "alts": [
-        "Deluxe Swing garden swing seat for two with red canopy and steel frame"
-       ]
-      }
-     ],
-     "name": "Deluxe Swing"
-    },
-    "items": [
+    "h1Text": "Deluxe Swing",
+    "introText": "Families who sit out in the evening usually head for a covered swing first, and the Deluxe Swing is made for that. A wooden-slat seat for two hangs on chains from a black steel frame, with a red canopy overhead against sun and light rain.",
+    "name": "Deluxe Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Deluxe Swing garden swing seat for two with red canopy and steel frame\"]",
-      "divDataImgs": "[\"/images/deluxe-swing-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/deluxe-swing-product-image.jpg",
+        "alt": "Deluxe Swing garden swing seat for two with red canopy and steel frame",
+        "zoom": 196.25,
+        "x": 43.93,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD012"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Deluxe Swing",
+    "leadText": [
+     "The Deluxe Swing is part of our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor range"
+      ]
+     },
+     " and is listed in Sand Beige."
+    ],
+    "items": [
+     {
+      "h3Text": "Side rails",
+      "pText": "At each side the frame curves outward into low rails, which give a handhold when getting on or off."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "It suits society gardens, resort lawns, farmhouses and the parents' corner beside a play area."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD012"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "The seat hangs on chains, so the hanging points and chain links take the wear. Check them, along with the seat fixings, at every service visit. The frame is installed self-standing on a paved base or grouted into soil, depending on your ground. Leave a clear zone in front of and behind the seat so the swing never reaches a path or wall.",
+    "warrantyText": "We confirm its size and warranty terms with each quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
+     },
+     {
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
+     },
+     {
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Deluxe Swing",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Leg Press Cum Standing Twister",
+      "text": "On the Leg Press Cum Standing Twister, one user sits and pushes the footplates of the leg press while another stands on the twister and turns the hips from side to side.",
+      "imgSrc": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+      "imgAlt": "Leg press cum standing twister outdoor gym combo with orange seat and wheel",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Step Trainer",
+      "text": "The Step Trainer is a stair-climbing machine with two orange foot pedals.",
+      "imgSrc": "/images/Step-Trainer-product-catalogue.jpg",
+      "imgAlt": "Step trainer outdoor gym machine with orange pedals",
+      "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Deluxe Swing"
-      ]
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Families who sit out in the evening usually head for a covered swing first, and the Deluxe Swing is made for that. A wooden-slat seat for two hangs on chains from a black steel frame, with a red canopy overhead against sun and light rain. At each side the frame curves outward into low rails, which give a handhold when getting on or off. It suits society gardens, resort lawns, farmhouses and the parents' corner beside a play area. The Deluxe Swing is part of our CoreCraft garden decor range and is listed in Sand Beige. We confirm its size and warranty terms with each quote. Send us a photo of the spot and we will mark it on a layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The seat hangs on chains, so the hanging points and chain links take the wear. Check them, along with the seat fixings, at every service visit. The frame is installed self-standing on a paved base or grouted into soil, depending on your ground. Leave a clear zone in front of and behind the seat so the swing never reaches a path or wall."
-     }
-    ]
+    "path": "/corecraft/garden-decor/deluxe-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Deluxe Swing",
+    "sku": "FPGD012",
+    "leadText": "Send us a photo of the spot and we will mark it on a layout drawing."
    }
   }
  ],
@@ -183,8 +287,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Deluxe Swing",
@@ -211,5 +315,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

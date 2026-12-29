@@ -18,11 +18,13 @@
 }
 .fpb-band {
   --fpb-ink: #1d2128;
+  --fpb-sky: #e6f5fc;
 }
 .fpb-wrap {
-  max-width: 1200px;
+  box-sizing: border-box;
+  max-width: var(--pp-max);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 var(--pp-edge);
 }
 .fpb a {
   color: inherit;
@@ -38,30 +40,7 @@
 
 /* breadcrumb, pills, chips, buttons */
 .fpb-crumbs ol {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 0;
-  list-style: none;
   margin: 0 0 18px;
-  padding: 0;
-  font-size: 14px;
-  color: var(--fpb-muted);
-}
-.fpb-crumbs li:not(:last-child)::after {
-  content: "/";
-  margin: 0 8px;
-  opacity: 0.6;
-}
-.fpb-crumbs a {
-  color: var(--fpb-muted);
-  text-decoration: none;
-}
-.fpb-crumbs a:hover {
-  color: var(--fpb-teal);
-  text-decoration: underline;
-}
-.fpb-crumbs [aria-current] {
-  color: var(--fpb-ink);
 }
 .fpb-pill {
   display: inline-block;
@@ -127,7 +106,7 @@ a.fpb-pill:hover {
   color: #fff !important;
 }
 .fpb-btn-dark:hover {
-  background: var(--fpb-teal);
+  background: #0b7068;
 }
 .fpb-btn-light {
   background: #fff;
@@ -176,7 +155,7 @@ a.fpb-pill:hover {
 /* top band of the blog home and hubs */
 .fpb-head-band {
   background: var(--fpb-sky);
-  padding: 120px 0 44px;
+  padding: var(--crumb-top) 0 44px;
 }
 .fpb-head-band .fpb-title {
   margin-top: 6px;
@@ -410,7 +389,7 @@ a.fpb-pill:hover {
 
 /* post: title block */
 .fpb-post-head {
-  padding-top: 124px;
+  padding-top: var(--crumb-top);
 }
 .fpb-post-head .fpb-title {
   margin-top: 12px;
@@ -439,7 +418,14 @@ a.fpb-pill:hover {
   font-size: 15px;
   letter-spacing: 0.02em;
 }
-.fpb-meta-name {
+img.fpb-avatar {
+  object-fit: cover;
+}
+.fpb-meta .fpb-avatar {
+  width: 52px;
+  height: 52px;
+}
+.fpb .fpb-meta .fpb-meta-name {
   display: block;
   color: var(--fpb-ink);
   font-weight: 700;
@@ -778,23 +764,64 @@ a.fpb-pill:hover {
   font-size: 16.5px;
   line-height: 1.75;
 }
-.fpb-author {
+.fpb section.fpb-author {
   display: flex;
-  gap: 14px;
+  gap: 26px;
   align-items: flex-start;
-  margin-top: 44px;
-  padding: 20px 22px;
-  border-radius: 14px;
-  background: #f6f8fa;
+  margin-top: 48px;
+  padding: 28px;
+  border-radius: 18px;
+  background: #e6f4fb;
+  scroll-margin-top: 110px;
+}
+.fpb-author .fpb-avatar {
+  width: 132px;
+  height: 132px;
+  font-size: 40px;
 }
 .fpb-author p {
+  margin: 10px 0 0;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.fpb .fpb-author h2 {
+  font-weight: 700;
+  margin: 2px 0 0;
+  font-size: 24px;
+  line-height: 1.3;
+}
+.fpb-author p.fpb-author-label {
   margin: 0;
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 14px;
 }
-.fpb-author strong {
+.fpb-author p.fpb-author-role {
+  margin: 2px 0 0;
   color: var(--fpb-ink);
+  font-weight: 700;
 }
+.fpb-author div > a {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 0;
+  font-weight: 700;
+}
+@media (max-width: 575px) {
+  .fpb section.fpb-author {
+    flex-direction: column;
+    gap: 16px;
+    padding: 22px 20px;
+  }
+  .fpb-author .fpb-avatar {
+    width: 104px;
+    height: 104px;
+  }
+}
+
+.fpb .fpb-author .person-social { display: flex; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+.fpb .fpb-author .person-social li { margin: 0; padding: 0; }
+.fpb .fpb-author .person-social li::before { content: none; }
+.fpb .fpb-author .person-social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #b9d9e8; border-radius: 50%; background: #fff; color: #17181d; transition: background 0.2s, color 0.2s; }
+.fpb .fpb-author .person-social a:hover, .fpb .fpb-author .person-social a:focus-visible { background: #17181d; color: #fff; }
 
 /* sidebar */
 .fpb-side-sticky {
@@ -948,12 +975,6 @@ a.fpb-pill:hover {
   .fpb-title {
     font-size: 36px;
   }
-  .fpb-head-band {
-    padding-top: 110px;
-  }
-  .fpb-post-head {
-    padding-top: 110px;
-  }
   .fpb-layout {
     grid-template-columns: minmax(0, 1fr);
     padding-top: 28px;
@@ -1017,9 +1038,6 @@ a.fpb-pill:hover {
   .fpb {
     font-size: 16px;
   }
-  .fpb-wrap {
-    padding: 0 16px;
-  }
   .fpb-title {
     font-size: 29px;
     line-height: 1.2;
@@ -1028,10 +1046,7 @@ a.fpb-pill:hover {
     font-size: 17px;
   }
   .fpb-head-band {
-    padding: 96px 0 32px;
-  }
-  .fpb-post-head {
-    padding-top: 96px;
+    padding-bottom: 32px;
   }
   .fpb-meta-dates {
     margin-left: 0;

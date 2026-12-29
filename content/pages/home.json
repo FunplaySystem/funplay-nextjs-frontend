@@ -1,16 +1,16 @@
 {
  "path": "/",
  "type": "home",
- "header": "transparent",
+ "header": "light",
  "seo": {
-  "title": "Outdoor Playground Equipment Manufacturer in India | FunPlay",
-  "description": "FunPlay Systems designs and makes outdoor playground and outdoor gym equipment in Vasai, Maharashtra. 15,000+ installations since 2002. Get a free quote.",
+  "title": "FunPlay Systems | Playground Equipment Manufacturer in India",
+  "description": "FunPlay Systems designs, makes and installs playground and outdoor gym equipment across India. 15,000+ installations since 2002. Get a free quote.",
   "canonical": "https://funplaysystems.com/",
   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
   "og": {
    "og:type": "website",
-   "og:title": "Outdoor Playground Equipment Manufacturer in India | FunPlay",
-   "og:description": "FunPlay Systems designs and makes outdoor playground and outdoor gym equipment in Vasai, Maharashtra. 15,000+ installations since 2002. Get a free quote.",
+   "og:title": "FunPlay Systems | Playground Equipment Manufacturer in India",
+   "og:description": "FunPlay Systems designs, makes and installs playground and outdoor gym equipment across India. 15,000+ installations since 2002. Get a free quote.",
    "og:url": "https://funplaysystems.com/",
    "og:image": "https://funplaysystems.com/images/CoreCraft-cat1.jpg",
    "og:site_name": "FunPlay Systems",
@@ -18,578 +18,617 @@
   },
   "twitter": {
    "twitter:card": "summary_large_image",
-   "twitter:title": "Outdoor Playground Equipment Manufacturer in India | FunPlay",
-   "twitter:description": "FunPlay Systems designs and makes outdoor playground and outdoor gym equipment in Vasai, Maharashtra. 15,000+ installations since 2002. Get a free quote.",
+   "twitter:title": "FunPlay Systems | Playground Equipment Manufacturer in India",
+   "twitter:description": "FunPlay Systems designs, makes and installs playground and outdoor gym equipment across India. 15,000+ installations since 2002. Get a free quote.",
    "twitter:image": "https://funplaysystems.com/images/logo-black.png"
   }
  },
- "h1": "Outdoor Playground Equipment Manufacturer in India",
+ "h1": "Playground and Outdoor Gym Equipment Manufacturer in India",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
+ "schema": {
+  "faq": [
+   [
+    "What does FunPlay Systems make?",
+    "We make outdoor playground equipment and outdoor gym equipment: multi play stations, slides, swings, climbers, see saws, merry-go-rounds, spring riders, fitness machines and garden furniture."
+   ],
+   [
+    "Where is your factory?",
+    "Our 45,000 sq. ft. factory and head office are in Vasai East, near Mumbai, Maharashtra. We design, mould and fabricate the equipment there."
+   ],
+   [
+    "Who do you work with?",
+    "Schools, builders and architects, housing societies, hotels and resorts, companies, municipal corporations and other government bodies."
+   ],
+   [
+    "How do I choose between CoreCraft, Funplay Originals and NexLev?",
+    "CoreCraft is our widest range, with themed play stations and single pieces such as swings and slides. Funplay Originals are our own designs, inspired by nature, origami and Indian games. NexLev brings wooden-finish towers, castles and adventure courses. Send us your plot size and age group and we will suggest what fits."
+   ],
+   [
+    "Do you deliver and install outside Maharashtra?",
+    "Yes, we supply across India. Our own team or a regional dealer installs the equipment at your site."
+   ],
+   [
+    "How do I get a price?",
+    "Send us the plot size, the age group and a few photos of the site. We reply with a layout drawing and a quote. Every site is different, so there is no fixed price list."
+   ]
+  ],
+  "video": {
+   "id": "YE-w4EDtcGQ",
+   "name": "Playgyaan E01: The Journey of Play",
+   "description": "First episode of Playgyaan, FunPlay's design-driven podcast on how play shapes spaces, experiences and communities, with Managing Director Suraj Shetty.",
+   "thumbnail": "/images/playgyaan-the-journey-of-play.jpg",
+   "uploadDate": "2026-01-15T05:00:06-08:00",
+   "duration": "PT31M57S"
+  }
+ },
+ "css": [
+  "/css/city-landing.css",
+  "/css/home.css"
+ ],
  "sections": [
   {
-   "component": "OutdoorPlaygroundEquipmentManufacturer",
+   "component": "HomeHero",
    "props": {
-    "divText": [
+    "award": "Red Dot Design Award 2024 winner",
+    "title": "Playground and Outdoor Gym Equipment Manufacturer in India",
+    "tagline": "Play under the rainbow of imagination.",
+    "text": "Since 2002, FunPlay Systems has designed, made and installed playgrounds and outdoor gyms for schools, housing projects, resorts and public parks.",
+    "photo": {
+     "src": "/images/bannerimage2-final.webp",
+     "alt": "Three children leaning on the colourful railing of a FunPlay play station"
+    }
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "HomeAbout",
+   "props": {
+    "title": "We make safe, enjoyable play for children",
+    "paragraphs": [
+     "As an innovative designer, manufacturer and supplier of playground equipment, FunPlay is dedicated to creating safe, enjoyable play experiences for children.",
+     "Our story began in 2002, when our director Suraj Shetty, an engineer and gold medallist, set out to make rotational moulded products and designed the moulding machine himself. We started with five moulds and four playground products. Today more than 150 people work with us, and our playgrounds are installed across India.",
+     "Design, moulding and fabrication all happen at our 45,000 sq. ft. factory in Vasai, near Mumbai. So you deal directly with the people who make your playground, and we can change its theme, colours and size to suit your site."
+    ],
+    "points": [
+     "In-house research and design team",
+     "Our own roto-moulding plant",
+     "Tested and certified raw materials",
+     "Weather-proof and corrosion-resistant parts",
+     "Yearly maintenance contracts available"
+    ],
+    "photos": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "alt-font number text-base-color opacity-3 fs-190 fw-600 ls-minus-5px"
-      },
-      "c": [
-       "01"
-      ]
+      "src": "/images/team-expo-slide.jpg",
+      "alt": "FunPlay Systems team around a yellow slide at the company's exhibition stand"
+     },
+     {
+      "src": "/images/behind-the-scenes.JPG",
+      "alt": "FunPlay team members lifting a roof panel into place on a play station"
+     },
+     {
+      "src": "/images/team-expo-cube.jpg",
+      "alt": "FunPlay Systems team in front of a play cube at the company's exhibition stand"
      }
     ],
-    "h1Text": [
-     "Outdoor Playground Equipment",
+    "milestones": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "fw-600"
-      },
-      "c": [
-       {
-        "tag": "br"
-       },
-       "Manufacturer in India"
-      ]
-     }
-    ],
-    "text": "Get started now",
-    "divText2": [
+      "year": "2002",
+      "text": "Suraj Shetty starts work on his own moulding machine."
+     },
      {
-      "tag": "span",
-      "attrs": {
-       "className": "alt-font number text-base-color opacity-3 fs-190 fw-600 ls-minus-5px"
-      },
-      "c": [
-       "01"
-      ]
-     }
-    ],
-    "h2Text": [
-     "Play under the rainbow of ",
+      "year": "2005",
+      "text": "First order for a complete plastic playground slide."
+     },
      {
-      "tag": "span",
-      "attrs": {
-       "className": "fw-600"
-      },
-      "c": [
-       {
-        "tag": "br"
-       },
-       "imagination."
-      ]
-     }
-    ],
-    "text2": "Get started now",
-    "divText3": [
+      "year": "2016",
+      "text": "At work in our 45,000 sq. ft. factory, with in-house manufacturing."
+     },
      {
-      "tag": "span",
-      "attrs": {
-       "className": "alt-font number text-base-color opacity-3 fs-190 fw-600 ls-minus-5px"
-      },
-      "c": [
-       "01"
-      ]
+      "year": "2022",
+      "text": "We introduce engineered and natural wood playgrounds."
+     },
+     {
+      "year": "2024",
+      "text": "We launch our own artistic designs and win a Red Dot Design Award."
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "HomeRanges",
    "props": {
-    "pText": "As an innovative designer, manufacturer, and supplier of playground equipment, Funplay is dedicated to creating safe, enjoyable play experiences for children."
+    "title": "How would you like to start?",
+    "lead": "Choose one of our three ranges, or mix pieces from all of them.",
+    "cards": [
+     {
+      "title": "CoreCraft",
+      "text": "Strength redefined. Themed play stations, swings, slides, climbers and garden furniture.",
+      "photo": {
+       "src": "/images/CoreCraft-cat1.jpg",
+       "alt": "FunPlay CoreCraft product catalogue booklet open on a table"
+      },
+      "href": "/corecraft.html"
+     },
+     {
+      "title": "Funplay Originals",
+      "text": "Unique play experiences. Our own designs, inspired by nature, origami and Indian games.",
+      "photo": {
+       "src": "/images/Funplay-Originals-cat1.jpg",
+       "alt": "FunPlay Originals product catalogue booklet open on a teal background"
+      },
+      "href": "/funplay-originals.html"
+     },
+     {
+      "title": "NexLev Series",
+      "text": "Advanced play solutions. Wooden-finish towers, castles and adventure courses.",
+      "photo": {
+       "src": "/images/Nexlev-Series-cat1.jpg",
+       "alt": "FunPlay NexLev product catalogue booklets on a brown background"
+      },
+      "href": "/nexlev-series.html"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "HomeProducts",
+   "props": {
+    "title": "Equipment for every kind of play",
+    "lead": "Start with a single swing or plan a complete playground.",
+    "cards": [
+     {
+      "title": "Multi play stations",
+      "text": "Slides, climbers and decks in one structure",
+      "photo": {
+       "src": "/images/Robo-Romp-product-page.jpg",
+       "alt": "FunPlay multi play station and swings on a colourful playground surface"
+      },
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "title": "Swing sets",
+      "text": "Double, toddler, nest and arc swings",
+      "photo": {
+       "src": "/images/swing-product-page.jpg",
+       "alt": "Two children on a FunPlay arc swing set"
+      },
+      "href": "/outdoor-playground-swing-sets-manufacturers-in-india.html"
+     },
+     {
+      "title": "Slides",
+      "text": "Wave, spiral and tunnel slides",
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/6.jpg",
+       "alt": "Two children coming down a FunPlay double slide at school"
+      },
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+     },
+     {
+      "title": "Climbers",
+      "text": "Rope nets, rock walls and monkey bars",
+      "photo": {
+       "src": "/images/Climber-product-page.jpg",
+       "alt": "Children playing on a FunPlay rope net climber"
+      },
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "title": "See saws",
+      "text": "For two or more children at a time",
+      "photo": {
+       "src": "/images/See-Saw-product-page.jpg",
+       "alt": "Two children on a wooden-finish FunPlay see saw"
+      },
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "title": "Outdoor gym equipment",
+      "text": "Open-air fitness machines for adults",
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/7.jpg",
+       "alt": "FunPlay outdoor gym machines under palm trees at Dighe Garden, Thane"
+      },
+      "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "HomeNew",
+   "props": {
+    "title": "What's new",
+    "lead": "Our newest product designs, with the age group and the area each one covers.",
+    "items": [
+     {
+      "name": "Ulta Ghar",
+      "href": "/funplay-originals/nature-sparsh/ulta-ghar.html",
+      "photo": {
+       "src": "/images/Ulta-Ghar-product-catalogue.jpg",
+       "alt": "Ulta Ghar upside-down house play structure with green tube slide"
+      },
+      "age": "3+ years",
+      "area": "38.5",
+      "users": "21"
+     },
+     {
+      "name": "Aviral",
+      "href": "/funplay-originals/nature-sparsh/aviral.html",
+      "photo": {
+       "src": "/images/aviral-product-catalogue.jpg",
+       "alt": "Aviral banana yellow multi play station with tube slide and net bridge"
+      },
+      "age": "3+ years",
+      "area": "55.4",
+      "users": "21"
+     },
+     {
+      "name": "Phula",
+      "href": "/funplay-originals/nature-sparsh/phula.html",
+      "photo": {
+       "src": "/images/Phula-product-catalogue.webp",
+       "alt": "Phula wooden-look play station with spiral slide and stepping arch climber"
+      },
+      "age": "5+ years",
+      "area": "52.7",
+      "users": "21"
+     },
+     {
+      "name": "Archies",
+      "href": "/funplay-originals/nature-sparsh/archies.html",
+      "photo": {
+       "src": "/images/archies-product-catalogue.webp",
+       "alt": "Archies wooden arch tower with yellow tube slide and blue slide on grass"
+      },
+      "age": "5+ years",
+      "area": "17.1",
+      "users": "21"
+     },
+     {
+      "name": "Barrel Barrel",
+      "href": "/funplay-originals/nature-sparsh/barrel-barrel.html",
+      "photo": {
+       "src": "/images/barrel-barrel-product-catalogue.jpg",
+       "alt": "Barrel Barrel wooden play tower with blue wavy slide on grass"
+      },
+      "age": "5+ years",
+      "area": "6.8",
+      "users": "21"
+     },
+     {
+      "name": "Card Pyramid",
+      "href": "/funplay-originals/nature-sparsh/card-pyramid.html",
+      "photo": {
+       "src": "/images/card-pyramid-product-catalogue.webp",
+       "alt": "Card Pyramid triangular play tower in yellow and red"
+      },
+      "age": "5+ years",
+      "area": "4.6",
+      "users": "21"
+     },
+     {
+      "name": "Card Crook",
+      "href": "/funplay-originals/nature-sparsh/card-cook.html",
+      "photo": {
+       "src": "/images/card-crook-product-catalogue.jpg",
+       "alt": "Card Cook play station with red slide and net climber"
+      },
+      "age": "3+ years",
+      "area": "14.5",
+      "users": "21"
+     },
+     {
+      "name": "Inframe",
+      "href": "/funplay-originals/nature-sparsh/inframe.html",
+      "photo": {
+       "src": "/images/Inframe-product-catalogue.webp",
+       "alt": "Inframe tilted cube-frame play structure with lemon yellow tube slide"
+      },
+      "age": "5+ years",
+      "area": "22.3",
+      "users": "21"
+     }
+    ]
+   }
+  },
+  {
+   "component": "HomeAward",
+   "props": {
+    "title": "Winner of the Red Dot Design Award 2024",
+    "paragraphs": [
+     "Our design team won a Red Dot Design Award in 2024. The same in-house team works on your playground, from the theme and colours to the layout drawing.",
+     [
+      "Many of our products are original concepts and are protected by design registration. See ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "/blog/unleashing-imaginative-play-funplays-design-process-unveiled.html"
+       },
+       "c": [
+        "how our design process works"
+       ]
+      },
+      "."
+     ]
+    ],
+    "photo": {
+     "src": "/images/reddot-banner2.webp",
+     "alt": "Children playing with FunPlay's Red Dot award-winning outdoor design"
+    }
+   }
+  },
+  {
+   "component": "HomeIndustries",
+   "props": {
+    "title": "Who we build for",
+    "lead": "Every site has different users, rules and space. Choose yours to see what works.",
+    "cards": [
+     {
+      "title": "Developers and architects",
+      "text": "Play areas for housing projects",
+      "photo": {
+       "src": "/images/i4.webp",
+       "alt": "Engineer and architect reviewing plans on site, builders and architects sector"
+      },
+      "href": "/builders.html"
+     },
+     {
+      "title": "Schools and educators",
+      "text": "Zones for every age group",
+      "photo": {
+       "src": "/images/i2.webp",
+       "alt": "Red-brick school building, education sector"
+      },
+      "href": "/school.html"
+     },
+     {
+      "title": "Hotels, resorts and clubs",
+      "text": "A reason for families to stay",
+      "photo": {
+       "src": "/images/i1.webp",
+       "alt": "Hotel and resort towers at night, hospitality sector"
+      },
+      "href": "/blog/kids-play-area-for-resorts-and-hotels.html"
+     },
+     {
+      "title": "Government projects",
+      "text": "Public parks and gardens",
+      "photo": {
+       "src": "/images/i3.webp",
+       "alt": "Indian government building with dome, government sector"
+      },
+      "href": "/blog/planning-a-public-park-playground.html"
+     },
+     {
+      "title": "Corporates",
+      "text": "Townships and campuses",
+      "photo": {
+       "src": "/images/i5.webp",
+       "alt": "Glass corporate office towers, corporate sector"
+      },
+      "href": "/blog/playgrounds-for-townships-and-campuses.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "HomeProjects",
+   "props": {
+    "title": "Recent projects",
+    "lead": "Real playgrounds we have designed, made and installed.",
+    "projects": [
+     {
+      "name": "Raymond",
+      "place": "Thane, Maharashtra",
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "Rope climbers and slides beside the towers of the Raymond project, Thane"
+      },
+      "href": "/projects/raymond-thane.html"
+     },
+     {
+      "name": "Nicon Vista",
+      "place": "Mumbai, Maharashtra",
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "Multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      },
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "name": "St. Andrews High School",
+      "place": "Telangana",
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a wooden play tower at St. Andrews High School, Telangana"
+      },
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "name": "Dindigul Resorts",
+      "place": "Dindigul, Tamil Nadu",
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu"
+      },
+      "href": "/projects/dindigul-resorts-tamil-nadu.html"
+     },
+     {
+      "name": "SWR Railways",
+      "place": "Bengaluru, Karnataka",
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      },
+      "href": "/projects/swr-railways.html"
+     },
+     {
+      "name": "Praharsh Highland",
+      "place": "Gujarat",
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "Play towers with a striped tube slide at Praharsh Highland, Gujarat"
+      },
+      "href": "/projects/praharsh-highland.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "HomePodcast",
+   "props": {
+    "title": "Playgyaan, our podcast on play and design",
+    "lead": "In the first episode, our Managing Director Suraj Shetty talks about what play means, how FunPlay grew and where play is going next.",
+    "videoId": "YE-w4EDtcGQ",
+    "videoTitle": "Playgyaan E01: The Journey of Play with Suraj Shetty",
+    "photo": {
+     "src": "/images/playgyaan-the-journey-of-play.jpg",
+     "alt": "Playgyaan podcast episode 1, The Journey of Play, with Suraj Shetty"
+    },
+    "chapters": [
+     {
+      "time": "01:30",
+      "label": "What does play mean?"
+     },
+     {
+      "time": "05:40",
+      "label": "Evolution of FunPlay and the industry"
+     },
+     {
+      "time": "10:53",
+      "label": "The turning point"
+     },
+     {
+      "time": "15:00",
+      "label": "FunPlay's journey"
+     },
+     {
+      "time": "26:00",
+      "label": "Design, community and impact"
+     },
+     {
+      "time": "28:52",
+      "label": "Future of play"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "HomeGuides",
+   "props": {
+    "title": "Plan your playground",
+    "lead": "Short guides from our team to read before you buy.",
+    "cards": [
+     {
+      "title": "What does playground equipment cost?",
+      "text": "The things that decide the price of a playground in India.",
+      "photo": {
+       "src": "/images/LP1IMAGE6.jpg",
+       "alt": "Drawing of a FunPlay play station with orange slides, climbing net and palm trees"
+      },
+      "href": "/blog/playground-equipment-cost-in-india.html"
+     },
+     {
+      "title": "How to plan a society play area",
+      "text": "Space, age groups, flooring and equipment for housing societies.",
+      "photo": {
+       "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+       "alt": "FunPlay play area between apartment blocks at Turquoise Grandeure, Gujarat"
+      },
+      "href": "/blog/how-to-plan-a-society-play-area.html"
+     },
+     {
+      "title": "What every school playground should include",
+      "text": "Zones by age, safe surfaces, shade and seating.",
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+       "alt": "School courtyard with climbers and slides at St. Andrews High School, Telangana"
+      },
+      "href": "/blog/what-every-school-playground-should-include.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityFaq",
    "props": {
     "items": [
      {
-      "pClass": "heading-text-para text-dark-gray fw-600",
-      "pStyle": {
-       "fontSize": "2.375rem",
-       "lineHeight": "2.7rem"
-      },
-      "pText": "How would you like to start?"
+      "q": "What does FunPlay Systems make?",
+      "a": "We make outdoor playground equipment and outdoor gym equipment: multi play stations, slides, swings, climbers, see saws, merry-go-rounds, spring riders, fitness machines and garden furniture."
      },
      {
-      "pText": "Turn your playground dreams to reality"
+      "q": "Where is your factory?",
+      "a": "Our 45,000 sq. ft. factory and head office are in Vasai East, near Mumbai, Maharashtra. We design, mould and fabricate the equipment there."
+     },
+     {
+      "q": "Who do you work with?",
+      "a": "Schools, builders and architects, housing societies, hotels and resorts, companies, municipal corporations and other government bodies."
+     },
+     {
+      "q": "How do I choose between CoreCraft, Funplay Originals and NexLev?",
+      "a": "CoreCraft is our widest range, with themed play stations and single pieces such as swings and slides. Funplay Originals are our own designs, inspired by nature, origami and Indian games. NexLev brings wooden-finish towers, castles and adventure courses. Send us your plot size and age group and we will suggest what fits."
+     },
+     {
+      "q": "Do you deliver and install outside Maharashtra?",
+      "a": "Yes, we supply across India. Our own team or a regional dealer installs the equipment at your site."
+     },
+     {
+      "q": "How do I get a price?",
+      "a": "Send us the plot size, the age group and a few photos of the site. We reply with a layout drawing and a quote. Every site is different, so there is no fixed price list."
      }
     ],
-    "items2": [
-     {
-      "aHref": "/corecraft.html",
-      "imgAlt": "FunPlay CoreCraft product catalogue booklet open on a table",
-      "imgSrc": "/images/CoreCraft-cat1.jpg",
-      "spanText": "CoreCraft",
-      "pText": "Strength Redefined"
-     },
-     {
-      "aHref": "/funplay-originals.html",
-      "imgAlt": "FunPlay Originals product catalogue booklet open on a teal background",
-      "imgSrc": "/images/Funplay-Originals-cat1.jpg",
-      "spanText": "Funplay Originals",
-      "pText": "Unique Play Experiences"
-     },
-     {
-      "aHref": "/nexlev-series.html",
-      "imgAlt": "FunPlay NexLev product catalogue booklets on a brown background",
-      "imgSrc": "/images/Nexlev-Series-cat1.jpg",
-      "spanText": "Nexlev Series",
-      "pText": "Advanced Play Solutions"
-     }
-    ]
-   }
-  },
-  {
-   "component": "Section7",
-   "props": {
-    "items": [
-     {
-      "pClass": "heading-text-para fw-700 text-dark-gray",
-      "pStyle": {
-       "fontSize": "2.375rem",
-       "lineHeight": "2.7rem"
-      },
-      "pText": "What's new"
-     },
-     {
-      "pText": "Explore our newest product innovations"
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
-      "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
-      "aHref": "/funplay-originals/nature-sparsh/ulta-ghar.html",
-      "aText": " View Product ",
-      "spanText": "Ulta Ghar",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "38.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient(to right, #1f584c 50%, #67472e 50%)"
-      }
-     },
-     {
-      "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
-      "imgSrc": "/images/aviral-product-catalogue.jpg",
-      "aHref": "/funplay-originals/nature-sparsh/aviral.html",
-      "aText": " View Product ",
-      "spanText": "Aviral",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "55.4M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient(to right, #dab025 50%, #080808 50%)"
-      }
-     },
-     {
-      "imgAlt": "Phula wooden-look play station with spiral slide and stepping arch climber",
-      "imgSrc": "/images/Phula-product-catalogue.webp",
-      "aHref": "/funplay-originals/nature-sparsh/phula.html",
-      "aText": " View Product ",
-      "spanText": "Phula",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "52.7M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#cb8936 0% 33.33%, #ddc7ab 33.33% 66.66%, #2d1900 66.66% 100%)"
-      }
-     },
-     {
-      "imgAlt": "Archies wooden arch tower with yellow tube slide and blue slide on grass",
-      "imgSrc": "/images/archies-product-catalogue.webp",
-      "aHref": "/funplay-originals/nature-sparsh/archies.html",
-      "aText": " View Product ",
-      "spanText": "Archies",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "17.1M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#d8d239 0% 33.33%, #7aadc7 33.33% 66.66%, #543408 66.66% 100%)"
-      }
-     },
-     {
-      "imgAlt": "Barrel Barrel wooden play tower with blue wavy slide on grass",
-      "imgSrc": "/images/barrel-barrel-product-catalogue.jpg",
-      "aHref": "/funplay-originals/nature-sparsh/barrel-barrel.html",
-      "aText": " View Product ",
-      "spanText": "Barrel Barrel",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "6.8M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#000000 0% 33.33%, #7aadc7 33.33% 66.66%, #6b410d 66.66% 100%)"
-      }
-     },
-     {
-      "imgAlt": "Card Pyramid triangular play tower in yellow and red",
-      "imgSrc": "/images/card-pyramid-product-catalogue.webp",
-      "aHref": "/funplay-originals/nature-sparsh/card-pyramid.html",
-      "aText": " View Product ",
-      "spanText": "Card Pyramid",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "4.6M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient(to right, #ecd217 50%, #ce0c40 50%)"
-      }
-     },
-     {
-      "imgAlt": "Card Cook play station with red slide and net climber",
-      "imgSrc": "/images/card-crook-product-catalogue.jpg",
-      "aHref": "/funplay-originals/nature-sparsh/card-cook.html",
-      "aText": " View Product ",
-      "spanText": "Card Crook",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "14.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#97d534 0% 33.33%, #1f79ad 33.33% 66.66%, #df346b 66.66% 100%)"
-      }
-     },
-     {
-      "imgAlt": "Inframe tilted cube-frame play structure with lemon yellow tube slide",
-      "imgSrc": "/images/Inframe-product-catalogue.webp",
-      "aHref": "/funplay-originals/nature-sparsh/inframe.html",
-      "aText": " View Product ",
-      "spanText": "Inframe",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "22.3M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#97d534 0% 33.33%, #142048 33.33% 66.66%, #c09b6d 66.66% 100%)"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "component": "Section8",
-   "props": {
-    "items": [
-     {
-      "pClass": "heading-text-para text-dark-gray alt-font ls-minus-1px fw-700",
-      "pStyle": {
-       "fontSize": "2.375rem",
-       "lineHeight": "2.7rem"
-      },
-      "pText": "Recent Projects"
-     },
-     {
-      "pText": "Explore our latest innovations and successful collaborations, showcasing our commitment to excellence and creativity."
-     }
-    ]
-   }
-  },
-  {
-   "component": "Section9",
-   "props": {
-    "items": [
-     {
-      "liClass": "grid-item grid-item-double",
-      "figcaptionClass": "d-flex flex-column justify-content-end h-100 ps-7 pe-7 pt-6 pb-6",
-      "divText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "className": "categories-btn bg-white text-dark-gray text-uppercase alt-font fw-700 ms-0 mb-auto align-self-start",
-         "href": "#"
-        },
-        "c": [
-         "Design"
-        ]
-       }
-      ],
-      "aText": "30 August 2023",
-      "aClass": "text-white card-title fs-20 lh-30 fw-500 alt-font",
-      "aText2": "It takes a real designer to design for women."
-     },
-     {
-      "liClass": "grid-item",
-      "figcaptionClass": "d-flex flex-column justify-content-end h-100 ps-14 pe-14 pt-12 pb-12 sm-ps-7 sm-pe-7 sm-pt-6 sm-pb-6",
-      "divText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "className": "categories-btn bg-white text-dark-gray text-uppercase alt-font fw-700 ms-0 mb-auto align-self-start",
-         "href": "#"
-        },
-        "c": [
-         "Adventure"
-        ]
-       }
-      ],
-      "aText": "28 August 2023",
-      "aClass": "text-white card-title fs-20 lh-30 fw-500 w-85 sm-w-100 alt-font",
-      "aText2": "Experience breathtaking views and perspectives."
-     },
-     {
-      "liClass": "grid-item",
-      "figcaptionClass": "d-flex flex-column justify-content-end h-100 ps-14 pe-14 pt-12 pb-12 sm-ps-7 sm-pe-7 sm-pt-6 sm-pb-6",
-      "divText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "className": "categories-btn bg-white text-dark-gray text-uppercase alt-font fw-700 ms-0 mb-auto align-self-start",
-         "href": "#"
-        },
-        "c": [
-         "Luxurious"
-        ]
-       }
-      ],
-      "aText": "26 August 2023",
-      "aClass": "text-white card-title fs-20 lh-30 fw-500 w-85 sm-w-100 alt-font",
-      "aText2": "Get in over your head as often and as joyfully."
-     },
-     {
-      "liClass": "grid-item grid-item-double",
-      "figcaptionClass": "d-flex flex-column justify-content-end h-100 ps-7 pe-7 pt-6 pb-6",
-      "divText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "className": "categories-btn bg-white text-dark-gray text-uppercase alt-font fw-700 ms-0 mb-auto align-self-start",
-         "href": "#"
-        },
-        "c": [
-         "Adventure"
-        ]
-       }
-      ],
-      "aText": "24 August 2023",
-      "aClass": "text-white card-title fs-20 lh-30 fw-500 alt-font",
-      "aText2": "Build up healthy habits and strong peaceful life."
-     },
-     {
-      "liClass": "grid-item",
-      "figcaptionClass": "d-flex flex-column justify-content-end h-100 ps-14 pe-14 pt-12 pb-12 sm-ps-7 sm-pe-7 sm-pt-6 sm-pb-6",
-      "divText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "className": "categories-btn bg-white text-dark-gray text-uppercase alt-font fw-700 ms-0 mb-auto align-self-start",
-         "href": "#"
-        },
-        "c": [
-         "Design"
-        ]
-       }
-      ],
-      "aText": "22 August 2023",
-      "aClass": "text-white card-title fs-20 lh-30 fw-500 w-85 sm-w-100 alt-font",
-      "aText2": "Some people just try to celebrate the joys of life."
-     },
-     {
-      "liClass": "grid-item",
-      "figcaptionClass": "d-flex flex-column justify-content-end h-100 ps-14 pe-14 pt-12 pb-12 sm-ps-7 sm-pe-7 sm-pt-6 sm-pb-6",
-      "divText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "className": "categories-btn bg-white text-dark-gray text-uppercase alt-font fw-700 ms-0 mb-auto align-self-start",
-         "href": "#"
-        },
-        "c": [
-         "Luxurious"
-        ]
-       }
-      ],
-      "aText": "20 August 2023",
-      "aClass": "text-white card-title fs-20 lh-30 fw-500 w-85 sm-w-100 alt-font",
-      "aText2": "Teamwork is essential for small teams challenges."
-     }
-    ]
-   }
-  },
-  {
-   "component": "Section10",
-   "props": {
-    "items": [
-     {
-      "divClass": "col-lg-5 md-mb-20px",
-      "pClass": "text-dark-gray fw-600 mb-0 ls-minus-1px",
-      "pStyle": {
-       "fontSize": "2.813rem",
-       "lineHeight": "3.125rem"
-      },
-      "pText": "Industry"
-     },
-     {
-      "divClass": "col-lg-5 last-paragraph-no-margin md-mb-20px",
-      "pClass": "w-85 md-w-100 text-dark-gray",
-      "pText": "Leading innovators in playground and outdoor fitness equipment manufacturing."
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Engineer and architect reviewing plans on site, builders and architects sector",
-      "imgSrc": "/images/i4.webp",
-      "divClass": "opacity-extra-medium bg-gradient-dark-transparent",
-      "divClass2": "label bg-base-color fw-600 text-white text-uppercase border-radius-30px ps-10px pe-10px fs-12 ls-05px",
-      "divText": "01",
-      "iClass": "line-icon-Medal-2 text-white icon-extra-large",
-      "spanText": "DEVELOPERS & ARCHITECTS",
-      "spanText2": "Design Innovators",
-      "aText": "Explore ",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-0px w-100 h-100 bg-gradient-regal-blue-transparent opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-dark-transparent"
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hotel and resort towers at night, hospitality sector",
-      "imgSrc": "/images/i1.webp",
-      "divClass": "opacity-very-light bg-slate-blue",
-      "divClass2": "label bg-base-color fw-600 text-white text-uppercase border-radius-30px ps-20px pe-20px fs-12 ls-05px",
-      "divText": "02",
-      "iClass": "line-icon-Archery-2 text-white icon-extra-large",
-      "spanText": "HOTEL, RESORTS, CLUBS",
-      "spanText2": "Leisure Enhancers",
-      "aText": "Explore ",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-0px w-100 h-100 bg-gradient-regal-blue-transparent opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-dark-transparent"
-       }
-      ]
-     },
-     {
-      "imgAlt": "Red-brick school building, education sector",
-      "imgSrc": "/images/i2.webp",
-      "divClass": "opacity-very-light bg-slate-blue",
-      "divClass2": "label bg-base-color fw-600 text-white text-uppercase border-radius-30px ps-20px pe-20px fs-12 ls-05px",
-      "divText": "03",
-      "iClass": "line-icon-Financial text-white icon-extra-large",
-      "spanText": "EDUCATORS",
-      "spanText2": "Learning Facilitators",
-      "aText": "Explore ",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-0px w-100 h-100 bg-gradient-regal-blue-transparent opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-dark-transparent"
-       }
-      ]
-     },
-     {
-      "imgAlt": "Indian government building with dome, government sector",
-      "imgSrc": "/images/i3.webp",
-      "divClass": "opacity-very-light bg-slate-blue",
-      "divClass2": "label bg-base-color fw-600 text-white text-uppercase border-radius-30px ps-20px pe-20px fs-12 ls-05px",
-      "divText": "04",
-      "iClass": "line-icon-Money-Bag text-white icon-extra-large",
-      "spanText": "GOVERNMENT PROJECTS",
-      "spanText2": "Civic Enhancements",
-      "aText": "Explore ",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-0px w-100 h-100 bg-gradient-regal-blue-transparent opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-dark-transparent"
-       }
-      ]
-     },
-     {
-      "imgAlt": "Glass corporate office towers, corporate sector",
-      "imgSrc": "/images/i5.webp",
-      "divClass": "opacity-extra-medium bg-gradient-dark-transparent",
-      "divClass2": "label bg-base-color fw-600 text-white text-uppercase border-radius-30px ps-20px pe-20px fs-12 ls-05px",
-      "divText": "05",
-      "iClass": "line-icon-Medal-2 text-white icon-extra-large",
-      "spanText": "CORPORATES",
-      "spanText2": "Business Collaborators",
-      "aText": "Explore",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-0px w-100 h-100 bg-gradient-regal-blue-transparent opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-dark-transparent"
-       }
-      ]
-     }
-    ]
+    "heading": "Frequently asked questions",
+    "id": "faq"
    }
   }
- ],
- "schema": {}
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-uluberia.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Uluberia | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Uluberia. Made in our Vasai factory. Get a free quote.",
@@ -23,267 +23,484 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Uluberia",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Uluberia"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Uluberia",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Uluberia by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+     "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Uluberia"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Uluberia"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "For a school or factory colony in Uluberia, the question that matters a year after installation is whom to call when a swing chain wears or a bolt works loose. FunPlay Systems has a separate after-sales team for this, and dealers in eastern India. We make outdoor playground equipment at our factory in Vasai East, about 1,610 km away, and send it to Uluberia by road."
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Uluberia is an industrial town on the west bank of the Hooghly in Howrah district, with jute mills, newer factories and growing residential areas. The climate is hot and humid, with a heavy monsoon from June to September. Installation is done by our own team or a dealer in the east. Tell us the size of your play area and the age group of the children. Before you place the order, we send a layout drawing with the safe play area marked."
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Service and spare parts after installation",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Keep our after-sales number, ",
-          {
-           "tag": "strong",
-           "c": [
-            "+91 738 530 0921"
-           ]
-          },
-          ", and the email aftersales@funplaysystems.com with your warranty papers. When you report a problem, send a photo of the part, the name of the equipment and the date of installation. That lets us identify the part quickly."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Galvanised pipes, roto-moulded parts, composite laminates and play rope carry a 3-year warranty against manufacturing defects. Springs, bearings and spare parts carry 1 year. Both apply when the equipment is installed and maintained as per our instructions. In the humid months of the Hooghly belt, check bearings and chains more often. See also our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-howrah.html"
-           },
-           "c": [
-            "Howrah page"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Uluberia",
+    "paragraphs": [
+     "For a school or factory colony in Uluberia, the question that matters a year after installation is whom to call when a swing chain wears or a bolt works loose. FunPlay Systems has a separate after-sales team for this, and dealers in eastern India. We make outdoor playground equipment at our factory in Vasai East, about 1,610 km away, and send it to Uluberia by road.",
+     "Uluberia is an industrial town on the west bank of the Hooghly in Howrah district, with jute mills, newer factories and growing residential areas. The climate is hot and humid, with a heavy monsoon from June to September. Installation is done by our own team or a dealer in the east. Tell us the size of your play area and the age group of the children. Before you place the order, we send a layout drawing with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Uluberia",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,610 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Uluberia",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-uluberia.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Whom do we contact for repairs after installation?",
-       "a": "Our after-sales team on +91 738 530 0921 or aftersales@funplaysystems.com. Send a photo of the part, the equipment name and the installation date."
-      },
-      {
-       "q": "What does the warranty cover?",
-       "a": "Manufacturing defects, for 3 years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and 1 year on springs, bearings and spare parts, when installed and maintained as instructed."
-      },
-      {
-       "q": "Do you deliver to Uluberia?",
-       "a": "Yes. We send the equipment by road from Vasai East, about 1,610 km away, and install through our own team or a dealer in eastern India."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Uluberia Contact Immediately"
+    "topics": [
+     {
+      "title": "Service and spare parts after installation",
+      "paragraphs": [
+       [
+        "Keep our after-sales number, ",
+        {
+         "tag": "strong",
+         "c": [
+          "+91 738 530 0921"
+         ]
+        },
+        ", and the email aftersales@funplaysystems.com with your warranty papers. When you report a problem, send a photo of the part, the name of the equipment and the date of installation. That lets us identify the part quickly."
+       ],
+       [
+        "Galvanised pipes, roto-moulded parts, composite laminates and play rope carry a 3-year warranty against manufacturing defects. Springs, bearings and spare parts carry 1 year. Both apply when the equipment is installed and maintained as per our instructions. In the humid months of the Hooghly belt, check bearings and chains more often. See also our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-howrah.html"
+         },
+         "c": [
+          "Howrah page"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g20.webp",
+       "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+      }
+     },
+     {
+      "title": "Swings, slides and climbers for Uluberia",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "For a site in Uluberia, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+       "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play equipment for Uluberia schools",
+      "paragraphs": [
+       [
+        "Pre-primary and primary children should not share the same equipment. Small children do well with spring riders, toddler swings and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ". From about six years, they are ready for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", monkey bars and higher slides."
+       ],
+       [
+        "Send us the number of students and a photo of the ground, and we will draw the zones for your school in Uluberia. For an example, see the courtyard we equipped at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        ", or read more about our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+       "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play areas for parks, societies and layouts in Uluberia",
+      "paragraphs": [
+       [
+        "In a housing society, the play area is often close to parking, paths or a clubhouse. The layout drawing shows the clear ground each piece needs, so nothing swings into a walkway. Adults who come along can use ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-uluberia.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " placed a little away from the children."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-westbengal.html",
-    "aText": "West Bengal",
-    "spanText": "Uluberia",
-    "h2Text": "Playground equipment suppliers near Uluberia",
+    "title": "Playground equipment delivery and installation in Uluberia",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,610 km away in a straight line, and goes to Uluberia by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Whom do we contact for repairs after installation?",
+      "a": "Our after-sales team on +91 738 530 0921 or aftersales@funplaysystems.com. Send a photo of the part, the equipment name and the installation date."
+     },
+     {
+      "q": "What does the warranty cover?",
+      "a": "Manufacturing defects, for 3 years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and 1 year on springs, bearings and spare parts, when installed and maintained as instructed."
+     },
+     {
+      "q": "Do you deliver to Uluberia?",
+      "a": "Yes. We send the equipment by road from Vasai East, about 1,610 km away, and install through our own team or a dealer in eastern India."
+     },
+     {
+      "q": "How much does playground equipment cost in Uluberia?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-maheshtala.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Maheshtala"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Uluberia?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Uluberia, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Uluberia take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-howrah.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Howrah"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kolkata"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bally.html"
-        },
-        "c": [
-         "Playground equipment in Bally"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-baranagar.html"
-        },
-        "c": [
-         "Playground equipment in Baranagar"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Uluberia",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Uluberia? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-uluberia.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Uluberia"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Maheshtala",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maheshtala.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-        },
-        "c": [
-         "See all cities we serve in West Bengal"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Howrah",
+      "href": "/outdoor-playground-equipment-manufacturer-in-howrah.html"
+     },
+     {
+      "label": "Playground equipment in Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Playground equipment in Baranagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-baranagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Uluberia",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-uluberia.html"
+     },
+     {
+      "label": "All cities in West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
      }
     ]
    }
@@ -296,15 +513,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "West Bengal",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-westbengal.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Uluberia",
+    "Uluberia",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-uluberia.html"
    ]
   ],
@@ -329,6 +542,38 @@
    [
     "Do you deliver to Uluberia?",
     "Yes. We send the equipment by road from Vasai East, about 1,610 km away, and install through our own team or a dealer in eastern India."
+   ],
+   [
+    "How much does playground equipment cost in Uluberia?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Uluberia?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Uluberia, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Uluberia take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

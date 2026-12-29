@@ -54,615 +54,315 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Timeless Play",
+      "href": "/funplay-originals/timeless-play.html"
+     },
+     {
+      "label": "Paheli"
+     }
+    ],
     "h1Text": [
      "Paheli ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Play Structure"
       ]
      }
     ],
-    "pText": "FOTP03",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #cc5306 0% 20%,\n                    #dbd900 20% 40%,\n                    #584ba9 40% 60%,\n                    #2e85b3 60% 80%,\n                    #2d7eac 80% 100%\n                  );\n                ",
-       "images": [
-        "/images/Paheli-1.jpg",
-        "/images/Paheli-2.jpg"
-       ],
-       "alts": [
-        "Paheli puzzle-themed play structure with purple puzzle tower and two slides",
-        "Side view of Paheli with jigsaw-shaped climbers, yellow and orange slides"
-       ]
-      }
-     ],
-     "name": "Paheli"
-    },
-    "items": [
+    "introText": "Paheli is a puzzle-themed play structure where jigsaw pieces become the climbing route.",
+    "name": "Paheli",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Paheli puzzle-themed play structure with purple puzzle tower and two slides\", \"Side view of Paheli with jigsaw-shaped climbers, yellow and orange slides\"]",
-      "divDataImgs": "[\"/images/Paheli-1.jpg\", \"/images/Paheli-2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #cc5306 0% 20%, #dbd900 20% 40%, #584ba9 40% 60%, #2e85b3 60% 80%, #2d7eac 80% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #cc5306 0% 20%, #dbd900 20% 40%, #584ba9 40% 60%, #2e85b3 60% 80%, #2d7eac 80% 100% )",
+      "views": [
+       {
+        "src": "/images/Paheli-1.jpg",
+        "alt": "Paheli puzzle-themed play structure with purple puzzle tower and two slides",
+        "zoom": 139.8,
+        "x": 19.17,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Paheli-2.jpg",
+        "alt": "Side view of Paheli with jigsaw-shaped climbers, yellow and orange slides",
+        "zoom": 136.87,
+        "x": 17.44,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "27'7\" x 17'10\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOTP03"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Paheli",
+    "leadText": [
+     "It is meant for ages 5 to 12 and takes up to 15 children. Climbing, hanging and sliding also build upper body strength. It comes in a multi-colour finish. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/timeless-play.html"
+      },
+      "c": [
+       "Timeless Play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Puzzle tower and climbers",
+      "pText": "A purple puzzle tower stands at the centre, puzzle-shaped climbers lead up its sides, and a huge puzzle piece at the back gives another way to the top."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Two slides",
+      "pText": "Two slides, one yellow and one orange, bring children down."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Working out which piece to climb next builds problem solving and concentration."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/timeless-play.html"
-        },
-        "c": [
-         "Timeless Play"
-        ]
-       }
-      ]
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
      },
      {
-      "liText": [
-       "Paheli"
-      ]
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Paheli",
+    "area": [
+     21.5833,
+     12.8333
+    ],
+    "safe": [
+     27.5833,
+     17.8333
+    ],
+    "areaLabel": "21'7\" x 12'10\"",
+    "safeLabel": "27'7\" x 17'10\"",
+    "leadText": "The product area is 21'7\" x 12'10\" and the safe play area is 27'7\" x 17'10\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "21'7\" x 12'10\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "27'7\" x 17'10\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "657.86 x 391.16 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, hanging, sliding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Concentration, cognitive balance, upper body strength, problem solving"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOTP03"
+     },
+     {
+      "label": "Range",
+      "value": "Timeless Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Paheli-Top.jpg",
+     "imgAlt": "Top-view line drawing of Paheli puzzle play structure"
+    },
+    "careText": "Paheli's puzzle climbers are composite and roto-moulded parts on a galvanised pipe frame. It is fixed self-standing or grouted. Children hang from the puzzle edges, so keep impact flooring beneath every climber, not only at the slides. Inspect the puzzle panel fixings and the two slide joints regularly.",
+    "warrantyText": "The structure has a 3-year warranty on its main materials.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/timeless-play.html"
+      },
+      "c": [
+       "Timeless Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Paheli is a puzzle-themed play structure where jigsaw pieces become the climbing route. A purple puzzle tower stands at the centre, puzzle-shaped climbers lead up its sides, and a huge puzzle piece at the back gives another way to the top. Two slides, one yellow and one orange, bring children down. Working out which piece to climb next builds problem solving and concentration. It is meant for ages 5 to 12 and takes up to 15 children. The product area is 21'7\" x 12'10\" and the safe play area is 27'7\" x 17'10\". Climbing, hanging and sliding also build upper body strength. It comes in a multi-colour finish. The structure has a 3-year warranty on its main materials. Send us your site photos."
+      "name": "Patang",
+      "text": "Patang is a kite swing set. An arched frame joins four kite sections with a loop climber, and from the front the whole thing reads as one kite.",
+      "imgSrc": "/images/Patang-product-catalogue.jpg",
+      "imgAlt": "Patang kite-themed swing set with colourful canopy panels",
+      "href": "/funplay-originals/timeless-play/patang.html"
+     },
+     {
+      "name": "Chausar",
+      "text": "Chausar takes the old board game of chausar and lays it out as a playground.",
+      "imgSrc": "/images/Chausar-product-catalogue.jpg",
+      "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
+      "href": "/funplay-originals/timeless-play/chausar.html"
+     },
+     {
+      "name": "Fugadi",
+      "text": "Fugadi is a revolving play pole named after fugdi, the spinning game played in Maharashtra and Goa.",
+      "imgSrc": "/images/Fugadi-product-image.jpg",
+      "imgAlt": "Fugadi revolving dance pole in play red and baby blue with handgrips",
+      "href": "/funplay-originals/timeless-play/fugadi.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/timeless-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Paheli",
+    "leadText": [
+     "Give children more to do around Paheli with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Concentration"
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Cognitive Balance"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Upper Body Strength"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Problem Solving"
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Paheli puzzle play structure",
-    "imgSrc": "/images/Paheli-Top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "657.86 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "391.16 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/timeless-play/paheli.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Paheli's puzzle climbers are composite and roto-moulded parts on a galvanised pipe frame. It is fixed self-standing or grouted. Children hang from the puzzle edges, so keep impact flooring beneath every climber, not only at the slides. Inspect the puzzle panel fixings and the two slide joints regularly.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Concentration"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cognitive Balance"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Upper Body Strength"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Problem Solving"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "21'7\" x 12'10\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "27'7\" x 17'10\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Paheli",
+    "sku": "FOTP03",
+    "leadText": "Send us your site photos."
    }
   }
  ],
@@ -685,7 +385,7 @@
     "https://funplaysystems.com/funplay-originals/timeless-play.html"
    ],
    [
-    "Paheli Play Structure",
+    "Paheli",
     "https://funplaysystems.com/funplay-originals/timeless-play/paheli.html"
    ]
   ],
@@ -738,5 +438,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

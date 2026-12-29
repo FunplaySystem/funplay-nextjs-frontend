@@ -52,305 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Double Post Swing"
-    ],
-    "pText": "FPSW05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "background-color: #99bebf;",
-       "images": [
-        "/images/Double-Post-Swing-Product-Image.jpg"
-       ],
-       "alts": [
-        "Double Post Swing two-seat swing on straight teal double posts"
-       ]
-      }
-     ],
-     "name": "Double Post Swing"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Double Post Swing two-seat swing on straight teal double posts\"]",
-      "divDataImgs": "[\"/images/Double-Post-Swing-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#99bebf"
-      },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/swing.html"
-        },
-        "c": [
-         "Swing"
-        ]
-       }
-      ]
+      "label": "Swing",
+      "href": "/corecraft/individual-equipment/swing.html"
      },
      {
-      "liText": [
-       "Double Post Swing"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Straight teal posts at each end hold the two seats of the Double Post Swing. The upright design is simple and sturdy, and it lines up neatly against a boundary or alongside other equipment. It suits the 6 to 12 years Key User Group and seats two children. The product area is 9'4\" x 3'2\" and the safe play area 11'4\" x 13'3\". Schools often like a straight-post frame because it is easy to supervise from one side. It comes in Horizon Teal. Our warranty covers galvanised pipes for 3 years and bearings and spare parts for 1 year, against manufacturing defects. Share the size of your play area and we will draw it into a layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications4",
-   "props": {
-    "pText": "Both posts and the top bar are galvanised steel. We can fix the frame by grouting or on a self-standing base. Mark the swing path in front of and behind the seats on your site plan, keep it clear of benches and paths, and inspect the chains and bearings at each maintenance visit.",
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "label": "Double Post Swing"
      }
     ],
-    "items2": [
+    "h1Text": "Double Post Swing",
+    "introText": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+    "name": "Double Post Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
+      "name": "Horizon Teal",
+      "swatch": "#99bebf",
+      "views": [
        {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
+        "src": "/images/Double-Post-Swing-Product-Image.jpg",
+        "alt": "Double Post Swing two-seat swing on straight teal double posts",
+        "zoom": 196.25,
+        "x": 48.53,
+        "bg": "rgb(255 255 255)"
        }
-      ],
-      "pText": "Diameter 9'4\" x 3'2\""
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 11'4\" x 13'3\""
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'4\" x 13'3\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW05"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Double Post Swing",
+    "leadText": [
+     "It comes in Horizon Teal. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "playground swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Simple and sturdy",
+      "pText": "The upright design is simple and sturdy, and it lines up neatly against a boundary or alongside other equipment."
+     },
+     {
+      "h3Text": "For ages 6 to 12",
+      "pText": "It suits the 6 to 12 years Key User Group and seats two children."
+     },
+     {
+      "h3Text": "Easy to supervise",
+      "pText": "Schools often like a straight-post frame because it is easy to supervise from one side."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Double Post Swing",
+    "area": [
+     3.1667,
+     9.3333
+    ],
+    "safe": [
+     13.25,
+     11.3333
+    ],
+    "areaLabel": "9'4\" x 3'2\"",
+    "safeLabel": "11'4\" x 13'3\"",
+    "leadText": "The product area is 9'4\" x 3'2\" and the safe play area 11'4\" x 13'3\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "6 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'4\" x 3'2\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'4\" x 13'3\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW05"
+     },
+     {
+      "label": "Range",
+      "value": "Swing"
+     }
+    ],
+    "careText": "Both posts and the top bar are galvanised steel. We can fix the frame by grouting or on a self-standing base. Mark the swing path in front of and behind the seats on your site plan, keep it clear of benches and paths, and inspect the chains and bearings at each maintenance visit.",
+    "warrantyText": "Our warranty covers galvanised pipes for 3 years and bearings and spare parts for 1 year, against manufacturing defects."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "our swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     },
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Double Post Swing",
+    "leadText": [
+     "Give children more to do around the Double Post Swing with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+     },
+     {
+      "name": "S Slide",
+      "text": "The S Slide turns twice on the way down, first one way and then the other, in a red S-shaped chute fed by a steel ladder.",
+      "imgSrc": "/images/S-Slide-product-catalogue.jpg",
+      "imgAlt": "Red S-shaped slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/s-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing/double-post-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Double Post Swing",
+    "sku": "FPSW05",
+    "leadText": "Share the size of your play area and we will draw it into a layout."
    }
   }
  ],
@@ -405,7 +366,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 11'4\" x 13'3\""
+     "11'4\" x 13'3\""
     ],
     [
      "Colour options",
@@ -413,5 +374,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/Projects.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Installation Projects Across India | FunPlay",
   "description": "See playgrounds and outdoor gyms FunPlay Systems has installed for schools, housing societies, parks and corporates across India.",
@@ -24,47 +24,6 @@
  "data": {
   "cardImage": "/images/smileimg.png"
  },
- "sections": [
-  {
-   "component": "OurPlaygroundInstallationProjects",
-   "props": {
-    "h1Text": "Our Playground Installation Projects",
-    "h2Text": "Projects"
-   }
-  },
-  {
-   "component": "DownSection",
-   "props": {
-    "h3Text": "Explore Our Cutting-Edge Playground and Fitness Solutions Project",
-    "items": [
-     {
-      "divClass": "col interactive-banner-style-02 hover-box dark-hover md-mb-30px",
-      "divText": "Creativity",
-      "iClass": "features-icon line-icon-Archery-2 d-block icon-extra-large",
-      "aText": "Business planning",
-      "pText": "Lorem ipsum simply dummy text of amet consectetur.",
-      "spanText": "Explore project"
-     },
-     {
-      "divClass": "col interactive-banner-style-02 hover-box dark-hover md-mb-30px",
-      "divText": "Discover",
-      "iClass": "features-icon line-icon-Coins d-block icon-extra-large",
-      "aText": "Market research",
-      "pText": "Lorem ipsum simply dummy text of amet consectetur.",
-      "spanText": "Explore project"
-     },
-     {
-      "divClass": "col interactive-banner-style-02 hover-box dark-hover",
-      "divText": "Modern",
-      "iClass": "features-icon line-icon-Bar-Chart3 d-block icon-extra-large",
-      "aText": "Audience analysis",
-      "pText": "Lorem ipsum simply dummy text of amet consectetur.",
-      "spanText": "Explore project"
-     }
-    ]
-   }
-  }
- ],
  "schema": {
   "breadcrumb": [
    [
@@ -76,6 +35,331 @@
     "https://funplaysystems.com/Projects.html"
    ]
   ],
-  "pageType": "CollectionPage"
- }
+  "pageType": "CollectionPage",
+  "itemList": [
+   [
+    "Gami Ved",
+    "https://funplaysystems.com/projects/gami-ved-nerul.html"
+   ],
+   [
+    "Rustomjee Bella",
+    "https://funplaysystems.com/projects/rustomjee-bella.html"
+   ],
+   [
+    "Innovation Garden",
+    "https://funplaysystems.com/projects/innovation-garden-bengaluru.html"
+   ],
+   [
+    "Keya The Lake Terraces",
+    "https://funplaysystems.com/projects/keya-the-lake-terraces.html"
+   ],
+   [
+    "Raymond",
+    "https://funplaysystems.com/projects/raymond-thane.html"
+   ],
+   [
+    "Dindigul Resorts",
+    "https://funplaysystems.com/projects/dindigul-resorts-tamil-nadu.html"
+   ],
+   [
+    "Dighe Garden",
+    "https://funplaysystems.com/projects/dighe-garden.html"
+   ],
+   [
+    "Nakshatravan",
+    "https://funplaysystems.com/projects/nakshatravan.html"
+   ],
+   [
+    "Nicon Vista",
+    "https://funplaysystems.com/projects/nicon-vista.html"
+   ],
+   [
+    "Praharsh Highland",
+    "https://funplaysystems.com/projects/praharsh-highland.html"
+   ],
+   [
+    "Ratnakar Aravali",
+    "https://funplaysystems.com/projects/ratnakar-aravali.html"
+   ],
+   [
+    "Ratnakar Prestine",
+    "https://funplaysystems.com/projects/ratnakar-prestine.html"
+   ],
+   [
+    "Royal Mangalam",
+    "https://funplaysystems.com/projects/royal-mangalam.html"
+   ],
+   [
+    "St. Andrews High School",
+    "https://funplaysystems.com/projects/st-andrews-school.html"
+   ],
+   [
+    "SWR Railways",
+    "https://funplaysystems.com/projects/swr-railways.html"
+   ],
+   [
+    "Turquoise Grandeure",
+    "https://funplaysystems.com/projects/turquoise-grandeure.html"
+   ]
+  ]
+ },
+ "css": [
+  "/css/city-landing.css",
+  "/css/home.css",
+  "/css/inner.css"
+ ],
+ "sections": [
+  {
+   "component": "PageHero",
+   "props": {
+    "crumb": "Projects",
+    "title": "Our Playground Installation Projects",
+    "text": "Playgrounds and outdoor gyms we have designed, made and installed for housing projects, schools, resorts and public parks.",
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+     "alt": "Play station, tube slide and dome climber at the SWR Railways project, Bengaluru"
+    }
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "ProjectList",
+   "props": {
+    "title": "See our work",
+    "lead": "Choose a type of site, then open a project to see its photos and equipment.",
+    "types": [
+     "Housing",
+     "Parks and gardens",
+     "Schools, resorts and institutions"
+    ],
+    "projects": [
+     {
+      "name": "Gami Ved",
+      "place": "Nerul, Navi Mumbai",
+      "type": "Housing",
+      "text": "A play station with slides and a climbing wall, plus a merry-go-round and see saw.",
+      "photo": {
+       "src": "/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg",
+       "alt": "Orange and green play station with a merry-go-round in front at Gami Ved, Nerul"
+      },
+      "href": "/projects/gami-ved-nerul.html"
+     },
+     {
+      "name": "Rustomjee Bella",
+      "place": "Bhandup West, Mumbai",
+      "type": "Housing",
+      "text": "A slide and climbing tower on a bright rubber floor with a hopscotch game.",
+      "photo": {
+       "src": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+       "alt": "Play tower with a green climbing wall and pink spiral slide at Rustomjee Bella, Mumbai",
+       "position": "50% 48%"
+      },
+      "href": "/projects/rustomjee-bella.html"
+     },
+     {
+      "name": "Innovation Garden",
+      "place": "Bengaluru, Karnataka",
+      "type": "",
+      "text": "Our Witch's Enchantment design, with a crooked tree tower and a lantern cabin.",
+      "photo": {
+       "src": "/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg",
+       "alt": "Red tree tower with a lantern cabin and spiral slide at Innovation Garden, Bengaluru"
+      },
+      "href": "/projects/innovation-garden-bengaluru.html"
+     },
+     {
+      "name": "Keya The Lake Terraces",
+      "place": "Electronic City, Bengaluru",
+      "type": "Housing",
+      "text": "A tree house, a tall spiral slide and overhead bars inside the garden.",
+      "photo": {
+       "src": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+       "alt": "Tree house with a red slide on a blue play floor at Keya The Lake Terraces, Bengaluru",
+       "position": "50% 38%"
+      },
+      "href": "/projects/keya-the-lake-terraces.html"
+     },
+     {
+      "name": "Raymond",
+      "place": "Thane, Maharashtra",
+      "type": "Housing",
+      "text": "Planned with the project team from the site plan stage.",
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "Rope climbers and slides beside the towers of the Raymond project, Thane"
+      },
+      "href": "/projects/raymond-thane.html"
+     },
+     {
+      "name": "Dindigul Resorts",
+      "place": "Dindigul, Tamil Nadu",
+      "type": "Schools, resorts and institutions",
+      "text": "An outdoor play area that keeps young guests busy while families relax.",
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu"
+      },
+      "href": "/projects/dindigul-resorts-tamil-nadu.html"
+     },
+     {
+      "name": "Dighe Garden",
+      "place": "Thane, Maharashtra",
+      "type": "Parks and gardens",
+      "text": "A public garden with play equipment for children and gym machines for adults.",
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "Play station among palm trees at Dighe Garden, Thane"
+      },
+      "href": "/projects/dighe-garden.html"
+     },
+     {
+      "name": "Nakshatravan",
+      "place": "Thane, Maharashtra",
+      "type": "Parks and gardens",
+      "text": "A cosmos-themed playground with a star trail, net climbers and star swings.",
+      "photo": {
+       "src": "/images/projects/nakshatra-van-thane/1.jpg",
+       "alt": "Play equipment at Nakshatravan garden, Thane"
+      },
+      "href": "/projects/nakshatravan.html"
+     },
+     {
+      "name": "Nicon Vista",
+      "place": "Mumbai, Maharashtra",
+      "type": "Housing",
+      "text": "A modern play zone for the residents.",
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "Multi play station with tube slides at Nicon Vista, Mumbai"
+      },
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "name": "Praharsh Highland",
+      "place": "Gujarat",
+      "type": "Housing",
+      "text": "An outdoor play area that residents can use every day.",
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "Play towers with a striped tube slide at Praharsh Highland, Gujarat"
+      },
+      "href": "/projects/praharsh-highland.html"
+     },
+     {
+      "name": "Ratnakar Aravali",
+      "place": "Gujarat",
+      "type": "Housing",
+      "text": "A family play space for a residential project.",
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "Tepee play towers and a blue slide at Ratnakar Aravali, Gujarat"
+      },
+      "href": "/projects/ratnakar-aravali.html"
+     },
+     {
+      "name": "Ratnakar Prestine",
+      "place": "Gujarat",
+      "type": "Housing",
+      "text": "A play area that suits the style of the residences.",
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/feature-image.jpg",
+       "alt": "Play equipment between the towers of Ratnakar Prestine, Gujarat"
+      },
+      "href": "/projects/ratnakar-prestine.html"
+     },
+     {
+      "name": "Royal Mangalam",
+      "place": "Mumbai, Maharashtra",
+      "type": "Housing",
+      "text": "Play, fitness and leisure side by side in a shared space.",
+      "photo": {
+       "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+       "alt": "Indoor climbing cube with yellow bars at Royal Mangalam, Mumbai"
+      },
+      "href": "/projects/royal-mangalam.html"
+     },
+     {
+      "name": "St. Andrews High School",
+      "place": "Telangana",
+      "type": "Schools, resorts and institutions",
+      "text": "A school playground built for learning, climbing and active breaks.",
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a wooden play tower at St. Andrews High School, Telangana"
+      },
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "name": "SWR Railways",
+      "place": "Bengaluru, Karnataka",
+      "type": "Schools, resorts and institutions",
+      "text": "Safe, inclusive play equipment for a South Western Railway site.",
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      },
+      "href": "/projects/swr-railways.html"
+     },
+     {
+      "name": "Turquoise Grandeure",
+      "place": "Gujarat",
+      "type": "Housing",
+      "text": "An outdoor play and leisure space that brings families together.",
+      "photo": {
+       "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+       "alt": "Play station with palm-tree posts between buildings at Turquoise Grandeure, Gujarat"
+      },
+      "href": "/projects/turquoise-grandeure.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "More photos from our sites",
+    "photos": [
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "Play station with orange slides and a swing set in a park"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a school playground"
+     },
+     {
+      "src": "/images/g16.webp",
+      "alt": "Play structure with blue tube slides on a sand playground"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children on a rope climber next to a pink slide"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across balance posts"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "Play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "Compact play station with red, yellow and purple slides in a garden"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  }
+ ]
 }

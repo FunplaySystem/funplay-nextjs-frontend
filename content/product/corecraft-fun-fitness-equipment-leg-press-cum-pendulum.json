@@ -52,128 +52,225 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Leg Press Cum Pendulum"
+     }
+    ],
     "h1Text": [
      "Leg Press Cum Pendulum ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Outdoor Gym Equipment"
       ]
      }
     ],
-    "pText": "FFE011",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #ff6400 50%,\n                    #ff6400 50%\n                  );\n                ",
-       "images": [
-        "/images/Leg-Press-Cum-Pendulum-product-image.jpg"
-       ],
-       "alts": [
-        "Leg Press Cum Pendulum outdoor gym combo with leg press and pendulum swing step"
-       ]
-      }
-     ],
-     "name": "Leg Press Cum Pendulum"
-    },
-    "items": [
+    "introText": "The Leg Press Cum Pendulum joins two leg machines on one frame.",
+    "name": "Leg Press Cum Pendulum",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Leg Press Cum Pendulum outdoor gym combo with leg press and pendulum swing step\"]",
-      "divDataImgs": "[\"/images/Leg-Press-Cum-Pendulum-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff6400 50%, #ff6400 50% )"
+      "name": "Play Orange",
+      "swatch": "linear-gradient( to right, #ff6400 50%, #ff6400 50% )",
+      "views": [
+       {
+        "src": "/images/Leg-Press-Cum-Pendulum-product-image.jpg",
+        "alt": "Leg Press Cum Pendulum outdoor gym combo with leg press and pendulum swing step",
+        "zoom": 196.25,
+        "x": 45.47,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE011"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Leg Press Cum Pendulum is used",
+    "leadText": [
+     "It comes in Play Orange as part of our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Play Orange"
+      "c": [
+       "Fun Fitness range"
+      ]
+     },
+     " for parks and societies. Its footprint has not been listed yet."
+    ],
+    "items": [
+     {
+      "h3Text": "Leg press",
+      "pText": "The leg press is seated: the user pushes the footplates away and draws them back."
+     },
+     {
+      "h3Text": "Pendulum",
+      "pText": "The pendulum is standing: the user holds the handles and swings both legs together from side to side, which loosens the hips and waist."
+     },
+     {
+      "h3Text": "Who it suits",
+      "pText": "Together they give a lower-body routine that suits walkers, office staff and older residents."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Orange"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE011"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "Both stations move on bearings: the leg press arm and the pendulum step. Check and grease them at each service, and listen for knocking. The frame is installed self-standing or grouted. Leave room at the sides of the pendulum, because the step swings outward.",
+    "warrantyText": "Our standard warranty terms would cover the galvanised pipes on the Leg Press Cum Pendulum for 3 years and bearings for 1 year, and we will confirm this in writing."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Leg Press Cum Standing Twister",
+      "text": "On the Leg Press Cum Standing Twister, one user sits and pushes the footplates of the leg press while another stands on the twister and turns the hips from side to side.",
+      "imgSrc": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+      "imgAlt": "Leg press cum standing twister outdoor gym combo with orange seat and wheel",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+     },
+     {
+      "name": "Leg Press Double",
+      "text": "The Leg Press Double gives two people a seated leg press each, on one frame finished in lavender with orange seats.",
+      "imgSrc": "/images/leg-press-double-product-catalogue.jpg",
+      "imgAlt": "Two-user outdoor leg press with orange seats",
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+     },
+     {
+      "name": "Leg Press",
+      "text": "Our single Leg Press has one orange seat and two footplates on a swinging arm.",
+      "imgSrc": "/images/leg-press-product-catalogue.jpg",
+      "imgAlt": "Single-user outdoor leg press with orange seat",
+      "href": "/corecraft/fun-fitness-equipment/leg-press.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Leg Press Cum Pendulum",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Maestro Bench",
+      "text": "Round, looped armrests in black steel give the Maestro Bench a more traditional look than our straight-legged benches.",
+      "imgSrc": "/images/maestro-bench-product-catalogue.jpg",
+      "imgAlt": "Maestro Bench wooden park bench with curved black armrests",
+      "href": "/corecraft/garden-decor/maestro-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Bastion Bench",
+      "text": "The Bastion Bench is a park bench with wooden slats on a black steel frame.",
+      "imgSrc": "/images/bastion-bench-product-catalogue.jpg",
+      "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+      "href": "/corecraft/garden-decor/bastion-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Leg Press Cum Pendulum"
-      ]
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Leg Press Cum Pendulum joins two leg machines on one frame. The leg press is seated: the user pushes the footplates away and draws them back. The pendulum is standing: the user holds the handles and swings both legs together from side to side, which loosens the hips and waist. Together they give a lower-body routine that suits walkers, office staff and older residents. It comes in Play Orange as part of our Fun Fitness range for parks and societies. Its footprint has not been listed yet. Our standard warranty terms would cover the galvanised pipes on the Leg Press Cum Pendulum for 3 years and bearings for 1 year, and we will confirm this in writing. Ask us for a quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Both stations move on bearings: the leg press arm and the pendulum step. Check and grease them at each service, and listen for knocking. The frame is installed self-standing or grouted. Leave room at the sides of the pendulum, because the step swings outward."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Leg Press Cum Pendulum",
+    "sku": "FFE011",
+    "leadText": "Ask us for a quote."
    }
   }
  ],
@@ -196,7 +293,7 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
    ],
    [
-    "Leg Press Cum Pendulum Outdoor Gym Equipment",
+    "Leg Press Cum Pendulum",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
    ]
   ],
@@ -220,5 +317,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

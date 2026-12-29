@@ -64,155 +64,271 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Conceptual",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "label": "City Strange"
+     }
+    ],
     "h1Text": [
      "City Strange ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Concept Play Structure"
       ]
      }
     ],
-    "pText": "FOC003",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "background: conic-gradient(#4cb2d6 0% 33.33%, #b9152e 33.33% 66.66%, #354777 66.66% 100%);",
-       "images": [
-        "/images/City-Strange-V1.jpg",
-        "/images/City-Strange-V2.jpg",
-        "/images/City-Strange-V3.jpg",
-        "/images/City-Strange-V4.jpg",
-        "/images/City-Strange-V5.jpg",
-        "/images/City-Strange-V6.jpg",
-        "/images/City-Strange-V7.jpg"
-       ],
-       "alts": [
-        "Aerial view of City Strange city-themed playground with tube slides, net climber and tower",
-        "City Strange city-themed playground with dark blue tube slide, cage tower and climbing net",
-        "Side view of City Strange playground with spiral tube slide, cage tower and net climber",
-        "Front view of City Strange city-themed playground with house facade, nets and slides",
-        "City Strange city-themed play structure with net dome, tower and blue and red slides",
-        "Side view of City Strange playground with spiral tube slide and net climbers",
-        "Top view of City Strange city-themed playground layout"
-       ]
-      }
-     ],
-     "name": "City Strange"
-    },
-    "items": [
+    "introText": "City Strange is a multi-level concept structure from Funplay Originals, built on a city theme.",
+    "name": "City Strange",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Aerial view of City Strange city-themed playground with tube slides, net climber and tower\", \"City Strange city-themed playground with dark blue tube slide, cage tower and climbing net\", \"Side view of City Strange playground with spiral tube slide, cage tower and net climber\", \"Front view of City Strange city-themed playground with house facade, nets and slides\", \"City Strange city-themed play structure with net dome, tower and blue and red slides\", \"Side view of City Strange playground with spiral tube slide and net climbers\", \"Top view of City Strange city-themed playground layout\"]",
-      "divDataImgs": "[\"/images/City-Strange-V1.jpg\", \"/images/City-Strange-V2.jpg\", \"/images/City-Strange-V3.jpg\", \"/images/City-Strange-V4.jpg\", \"/images/City-Strange-V5.jpg\", \"/images/City-Strange-V6.jpg\", \"/images/City-Strange-V7.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient(#4cb2d6 0% 33.33%, #b9152e 33.33% 66.66%, #354777 66.66% 100%)"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
+      "name": "Multi Color",
+      "swatch": "conic-gradient(#4cb2d6 0% 33.33%, #b9152e 33.33% 66.66%, #354777 66.66% 100%)",
+      "views": [
+       {
+        "src": "/images/City-Strange-V1.jpg",
+        "alt": "Aerial view of City Strange city-themed playground with tube slides, net climber and tower",
+        "zoom": 139.16,
+        "x": 18.2,
+        "bg": "rgb(234 238 247)"
+       },
+       {
+        "src": "/images/City-Strange-V2.jpg",
+        "alt": "City Strange city-themed playground with dark blue tube slide, cage tower and climbing net",
+        "zoom": 141.31,
+        "x": 22.79,
+        "bg": "rgb(234 238 247)"
+       },
+       {
+        "src": "/images/City-Strange-V3.jpg",
+        "alt": "Side view of City Strange playground with spiral tube slide, cage tower and net climber",
+        "zoom": 144.55,
+        "x": 15.5,
+        "bg": "rgb(234 238 247)"
+       },
+       {
+        "src": "/images/City-Strange-V4.jpg",
+        "alt": "Front view of City Strange city-themed playground with house facade, nets and slides",
+        "zoom": 144.55,
+        "x": 22.88,
+        "bg": "rgb(234 238 247)"
+       },
+       {
+        "src": "/images/City-Strange-V5.jpg",
+        "alt": "City Strange city-themed play structure with net dome, tower and blue and red slides",
+        "zoom": 144.55,
+        "x": 25.44,
+        "bg": "rgb(234 238 247)"
+       },
+       {
+        "src": "/images/City-Strange-V6.jpg",
+        "alt": "Side view of City Strange playground with spiral tube slide and net climbers",
+        "zoom": 144.55,
+        "x": 29.65,
+        "bg": "rgb(234 238 247)"
+       },
+       {
+        "src": "/images/City-Strange-V7.jpg",
+        "alt": "Top view of City Strange city-themed playground layout",
+        "zoom": 144.55,
+        "x": 15.35,
+        "bg": "rgb(234 238 247)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FOC003"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
-    "items": [
+    "h2Text": "How children play at City Strange",
+    "leadText": [
+     "Detailed specifications are still to be listed, so we confirm the age group, capacity and safe play area in the layout drawing for your site. This whimsical play city invites children on thrilling journeys through its winding streets and towering structures, discovering new surprises at every turn. From climbing walls to slides, each element is thoughtfully crafted to offer endless opportunities for fun and adventure. See all ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/conceptual.html"
-        },
-        "c": [
-         "Conceptual"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "City Strange"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription2",
-   "props": {
-    "h2Text": [
-     "Description",
-     {
-      "tag": "span",
+      "tag": "a",
       "attrs": {
-       "className": "text-light-gray"
-      }
-     }
+       "href": "/funplay-originals/conceptual.html"
+      },
+      "c": [
+       "Funplay Originals conceptual play areas"
+      ]
+     },
+     "."
     ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "City Strange is a multi-level concept structure from Funplay Originals, built on a city theme. One side has a house facade, and around it stand a cage tower, a net dome and a climbing net. A dark blue spiral tube slide and open slides in blue and red bring children back to the ground. The idea is a small town that children explore at different heights, climbing the nets, moving through the cage tower and deciding which way to come down. It suits a township, a large housing society or a public park that wants a single feature structure. Detailed specifications are still to be listed, so we confirm the age group, capacity and safe play area in the layout drawing for your site. Once built, its galvanised pipe, roto-moulded parts, composite laminates and play rope fall under our 3-year warranty. Call our sales team to discuss it."
+      "h3Text": "Facade, tower and nets",
+      "pText": "One side has a house facade, and around it stand a cage tower, a net dome and a climbing net."
      },
      {
-      "pClass": "productdescription mt-15px",
-      "pText": "From the renders, City Strange combines steel towers, roto-moulded slides and rope nets. We finalise the frame and materials with you and choose a self-standing or grouted installation after seeing site photos. With several levels and nets, every exit and climbing face needs an impact-absorbing surface. Check rope nets and tube joints at regular intervals."
+      "h3Text": "Spiral and open slides",
+      "pText": "A dark blue spiral tube slide and open slides in blue and red bring children back to the ground."
      },
      {
-      "pText": "This whimsical play city invites children on thrilling journeys through its winding streets and towering structures, discovering new surprises at every turn. From climbing walls to slides, each element is thoughtfully crafted to offer endless opportunities for fun and adventure."
+      "h3Text": "A small town to explore",
+      "pText": "The idea is a small town that children explore at different heights, climbing the nets, moving through the cage tower and deciding which way to come down."
      },
      {
-      "pText": ""
+      "h3Text": "Where it suits",
+      "pText": "It suits a township, a large housing society or a public park that wants a single feature structure."
      }
     ],
-    "text": "Join us in City Strange, where every corner holds a new discovery and every adventure is sure to ignite the imagination. Let’s explore the wonders of the city together!"
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOC003"
+     },
+     {
+      "label": "Range",
+      "value": "Conceptual"
+     }
+    ],
+    "careText": "From the renders, City Strange combines steel towers, roto-moulded slides and rope nets. We finalise the frame and materials with you and choose a self-standing or grouted installation after seeing site photos. With several levels and nets, every exit and climbing face needs an impact-absorbing surface. Check rope nets and tube joints at regular intervals.",
+    "warrantyText": "Once built, its galvanised pipe, roto-moulded parts, composite laminates and play rope fall under our 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
+      },
+      "c": [
+       "our Conceptual collection"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Flamingo Park",
+      "text": "Flamingo Park uses tall red curved frames shaped like flamingo necks to hold swings, a hammock swing and a net climber.",
+      "imgSrc": "/images/Flamingo-Park-product-catalogue2.jpg",
+      "imgAlt": "Flamingo Park concept sketch with red curved climbers, net and seating on a blue base",
+      "href": "/funplay-originals/conceptual/flamingo-park.html"
+     },
+     {
+      "name": "Ground Hogs",
+      "text": "Ground Hogs is a set of play pods on raised platforms, designed by our team as public seating that children can also play in.",
+      "imgSrc": "/images/Ground-Hogs-product-catalogue.jpg",
+      "imgAlt": "Ground Hogs play pods on raised green platforms with child figures for scale",
+      "href": "/funplay-originals/conceptual/ground-hogs.html"
+     },
+     {
+      "name": "Junk Park",
+      "text": "Junk Park turns familiar junk food into play pieces, with a message about healthy eating built into the design.",
+      "imgSrc": "/images/Junk-Park-product-catalogue.jpg",
+      "imgAlt": "Junk Park ice-cream-themed play area with cone climber and cup slide",
+      "href": "/funplay-originals/conceptual/junk-park.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with City Strange",
+    "leadText": [
+     "Give children more to do around City Strange with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/conceptual/city-strange.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "City Strange",
+    "sku": "FOC003",
+    "leadText": "Call our sales team to discuss it."
    }
   }
  ],
@@ -235,7 +351,7 @@
     "https://funplaysystems.com/funplay-originals/conceptual.html"
    ],
    [
-    "City Strange Concept Play Structure",
+    "City Strange",
     "https://funplaysystems.com/funplay-originals/conceptual/city-strange.html"
    ]
   ],
@@ -264,5 +380,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

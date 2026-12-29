@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Climber",
-   "Loop climber"
+   "Loop Climber"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/climber.html",
@@ -52,290 +52,250 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Loop Climber"
-    ],
-    "pText": "FPCL20",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Yellow & Lavender",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #fce300 50%,\n                    #7c8ca0 50%\n                  );\n                ",
-       "images": [
-        "/images/Loop-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Loop Climber overhead monkey bar climber with yellow rings and side ladders"
-       ]
-      }
-     ],
-     "name": "Loop Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Loop Climber overhead monkey bar climber with yellow rings and side ladders\"]",
-      "divDataImgs": "[\"/images/Loop-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #fce300 50%, #7c8ca0 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Loop Climber"
+     }
+    ],
+    "h1Text": "Loop Climber",
+    "introText": "The Loop Climber is an overhead monkey bar frame with a row of yellow rings hung along the top and a ladder at each end.",
+    "name": "Loop Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Play Yellow & Lavender",
+      "swatch": "linear-gradient( to right, #fce300 50%, #7c8ca0 50% )",
+      "views": [
+       {
+        "src": "/images/Loop-Climber-Product-Image.jpg",
+        "alt": "Loop Climber overhead monkey bar climber with yellow rings and side ladders",
+        "zoom": 196.25,
+        "x": 49.35,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'10\" x 7'8\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL20"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Loop Climber",
+    "leadText": [
+     "It comes in Play Yellow and Lavender. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Play Yellow & Lavender"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Hand over hand",
+      "pText": "Children climb up one side, swing hand over hand along the rings and climb down the other."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Loop climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Loop Climber is an overhead monkey bar frame with a row of yellow rings hung along the top and a ladder at each end. Children climb up one side, swing hand over hand along the rings and climb down the other. Rings ask for more grip and timing than straight bars, so this piece suits children who have already mastered a basic set of monkey bars. The frame takes up 10'10\" x 4'8\" and needs a safe play area of 15'10\" x 7'8\", which fits a narrow strip beside a path or boundary wall. It comes in Play Yellow and Lavender. The galvanised pipe frame carries our 3-year warranty against manufacturing defects. Send us your site measurements and we will place it on a layout drawing for you."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The uprights and the ring frame are galvanised pipe, so the climber copes with rain and humidity without rusting through. We install it self-standing or grouted, depending on your ground. Children drop from the rings, so lay rubber flooring or another impact-absorbing surface across the whole 15'10\" x 7'8\" zone and check the ring fixings during routine maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "For practised climbers",
+      "pText": "Rings ask for more grip and timing than straight bars, so this piece suits children who have already mastered a basic set of monkey bars."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Loop Climber",
+    "area": [
+     10.8333,
+     4.6667
+    ],
+    "safe": [
+     15.8333,
+     7.6667
+    ],
+    "areaLabel": "10'10\" x 4'8\"",
+    "safeLabel": "15'10\" x 7'8\"",
+    "leadText": "The frame takes up 10'10\" x 4'8\" and needs a safe play area of 15'10\" x 7'8\", which fits a narrow strip beside a path or boundary wall. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10'10\" x 4'8\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15'10\" x 7'8\""
+      "label": "Product area",
+      "value": "10'10\" x 4'8\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'10\" x 7'8\""
+     },
+     {
+      "label": "Colour",
+      "value": "Play Yellow & Lavender"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL20"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The uprights and the ring frame are galvanised pipe, so the climber copes with rain and humidity without rusting through. We install it self-standing or grouted, depending on your ground. Children drop from the rings, so lay rubber flooring or another impact-absorbing surface across the whole 15'10\" x 7'8\" zone and check the ring fixings during routine maintenance.",
+    "warrantyText": "The galvanised pipe frame carries our 3-year warranty against manufacturing defects."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Monkey Climber",
+      "text": "Monkey bars are a familiar sight on school grounds, and the Monkey Climber is our straight version.",
+      "imgSrc": "/images/monkey-climber-product-catalogue.jpg",
+      "imgAlt": "Monkey Climber with yellow overhead rungs and side ladders",
+      "href": "/corecraft/individual-equipment/climber/monkey-climber.html"
+     },
+     {
+      "name": "Mushroom Climber",
+      "text": "The Mushroom Climber is an arched overhead ladder in Play Red and Play Yellow, with a small bird figure as a decorative touch.",
+      "imgSrc": "/images/mushroom-climber-product-catalogue.jpg",
+      "imgAlt": "Mushroom Climber arched overhead ladder in red and yellow",
+      "href": "/corecraft/individual-equipment/climber/mushroom-climber.html"
+     },
+     {
+      "name": "Net Rock Climber",
+      "text": "Two ways up, one compact frame. The Net Rock Climber is an A-frame with a green rock wall on one face and a rope net on the other.",
+      "imgSrc": "/images/net-rock-climber-product-catalogue.jpg",
+      "imgAlt": "Net Rock Climber A-frame with green climbing wall and rope net",
+      "href": "/corecraft/individual-equipment/climber/net-rock-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Loop Climber",
+    "leadText": [
+     "Give children more to do around the Loop Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/loop-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Loop Climber",
+    "sku": "FPCL20",
+    "leadText": "Send us your site measurements and we will place it on a layout drawing for you."
    }
   }
  ],
@@ -390,5 +350,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

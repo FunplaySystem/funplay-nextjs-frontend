@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-agra.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Agra | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Agra. Made in our Vasai factory. Get a free quote.",
@@ -25,8 +25,8 @@
    "twitter:creator": "@funplayindia"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Agra",
  "data": {
@@ -34,297 +34,482 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Agra"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Agra",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For parks, colonies, schools and hotels in Agra",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Agra",
+    "source": "outdoor-gym-equipment-agra"
    }
   },
   {
-   "component": "CityDownSection2",
-   "props": {
-    "h1Text": "Outdoor Gym Equipment Manufacturer & Supplier in Agra"
-   }
-  },
-  {
-   "component": "CityExploreMoreCategories",
-   "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CitySection2",
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDiv",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "items": [
+    "title": "Open gym sets for Agra sites",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
      {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Agra",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Agra swings between some of the hottest summers in north India and cold, foggy winter mornings. Any outdoor gym equipment supplier in Agra has to make machines that sit outside through both. FunPlay Systems builds its Fun Fitness range at our factory in Vasai, about 1,010 km away. We install it in Agra for municipal parks, colonies, schools, colleges and hotel staff areas."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "That temperature range affects how you plan the site. In May and June, metal and dark plastic left in direct sun get too hot to hold by mid-morning, so morning and evening walkers are your main users and shade matters. In December and January, fog leaves the equipment damp at dawn, and footplates need a grip pattern so feet do not slip. Our seats and footplates are textured roto-moulded plastic, and the frames are galvanised steel. Tell us where the sun falls on your site and we will position each machine on the layout drawing."
-         ]
-        }
-       ]
-      }
+      "title": "Walking track set",
+      "text": "Stations to space along a path, a few steps apart.",
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       }
+      ]
      },
      {
-      "richText": {
-       "heading": "A balanced set for an Agra colony park",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Most colony parks in Agra already have a walking track, so an open gym works best as a cluster beside it. A useful set pairs a cardio machine with strength and mobility stations. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
-           },
-           "c": [
-            "Fun Cycle"
-           ]
-          },
-          " suits older walkers who want a seated workout. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
-           },
-           "c": [
-            "Pull Up Station"
-           ]
-          },
-          " gives younger users a place for pull-ups and dips. A ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
-           },
-           "c": [
-            "Shoulder Twirl"
-           ]
-          },
-          " wheel helps with stiff shoulders in winter. Leave clear space around each machine so people do not crowd each other on busy mornings."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "See also our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
-           },
-           "c": [
-            "playground equipment in Agra"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
+      "title": "Senior citizens' set",
+      "text": "Low-impact machines with a seat or a firm handle.",
+      "photo": {
+       "src": "/images/Seating-Twister-Single-product-catalogue.jpg",
+       "alt": "Seating Twister Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       },
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Shoulder Twirl",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+       }
+      ]
+     },
+     {
+      "title": "School set",
+      "text": "Simple strength stations for older students, with a teacher nearby.",
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       }
+      ]
      }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Outdoor gym equipment supplier in Agra",
+    "paragraphs": [
+     "Agra swings between some of the hottest summers in north India and cold, foggy winter mornings. Any outdoor gym equipment supplier in Agra has to make machines that sit outside through both. FunPlay Systems builds its Fun Fitness range at our factory in Vasai, about 1,010 km away. We install it in Agra for municipal parks, colonies, schools, colleges and hotel staff areas.",
+     "That temperature range affects how you plan the site. In May and June, metal and dark plastic left in direct sun get too hot to hold by mid-morning, so morning and evening walkers are your main users and shade matters. In December and January, fog leaves the equipment damp at dawn, and footplates need a grip pattern so feet do not slip. Our seats and footplates are textured roto-moulded plastic, and the frames are galvanised steel. Tell us where the sun falls on your site and we will position each machine on the layout drawing."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Agra",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,010 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Agra",
-       "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Does outdoor gym equipment get too hot to use in Agra's summer?",
-       "a": "Machines in full sun do heat up by late morning. Place the gym under trees or a shade structure, and most people will use it in the early morning and evening anyway."
-      },
-      {
-       "q": "Can you install machines in an existing park without breaking the walking track?",
-       "a": "Yes. We mark the stations beside the track on a layout drawing. Each machine is grouted or self-standing on its own base, so the track itself is left alone."
-      },
-      {
-       "q": "What does the warranty cover?",
-       "a": "Three years on galvanised pipes and roto-moulded parts, and 1 year on springs, bearings and spare parts. It covers manufacturing defects when the machines are installed and maintained as per our instructions."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories2",
-   "props": {}
-  },
-  {
-   "component": "CityOurPanIndiaNetwork",
-   "props": {}
-  },
-  {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Agra",
-    "h2Text": "Outdoor gym equipment suppliers near Agra",
-    "items": [
+    "topics": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-gwalior.html"
+      "title": "A balanced set for an Agra colony park",
+      "paragraphs": [
+       [
+        "Most colony parks in Agra already have a walking track, so an open gym works best as a cluster beside it. A useful set pairs a cardio machine with strength and mobility stations. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+         },
+         "c": [
+          "Fun Cycle"
+         ]
         },
-        "c": [
-         "Outdoor gym equipment in Gwalior"
-        ]
-       }
+        " suits older walkers who want a seated workout. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " gives younger users a place for pull-ups and dips. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+         },
+         "c": [
+          "Shoulder Twirl"
+         ]
+        },
+        " wheel helps with stiff shoulders in winter. Leave clear space around each machine so people do not crowd each other on busy mornings."
+       ],
+       [
+        "See also our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
+         },
+         "c": [
+          "playground equipment in Agra"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor gym machines for hotels and staff areas",
+      "paragraphs": [
+       [
+        "Hotel staff work in shifts, so a small gym near the staff block is used in short sessions all day. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+         },
+         "c": [
+          "Step Trainer"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+         },
+         "c": [
+          "Chest Press"
+         ]
+        },
+        " are easy to understand without a trainer. Keep them out of the guest garden's main view, on paving that is simple to sweep."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Step-Trainer-product-catalogue.jpg",
+       "alt": "Step Trainer outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for schools and colleges in Agra",
+      "paragraphs": [
+       [
+        "A school gym works best close to the playing field, where one teacher can watch both. Older students can use a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+         },
+         "c": [
+          "leg press"
+         ]
+        },
+        " and pull-up bars in the cooler morning hours. In May and June, plan the sports period early, because metal handles heat up quickly in direct sun."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-product-catalogue.jpg",
+       "alt": "Leg Press outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Leg Press Double",
+      "text": "Two seated leg presses on one frame, for thighs, hips and calves.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+     },
+     {
+      "title": "Cross Fit",
+      "text": "Monkey bars, pull-up bars and exercise stations on one frame.",
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+     },
+     {
+      "title": "Chest Press Double",
+      "text": "Two people can train the chest and arms at the same time.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Outdoor gym delivery and installation in Agra",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Faridabad"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-gurgaon.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Gurgaon"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-khora-ghaziabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Khora, Ghaziabad"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Meerut"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Agra? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Agra by road, about 1,010 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Does outdoor gym equipment get too hot to use in Agra's summer?",
+      "a": "Machines in full sun do heat up by late morning. Place the gym under trees or a shade structure, and most people will use it in the early morning and evening anyway."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Agra?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Agra and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "Can you install machines in an existing park without breaking the walking track?",
+      "a": "Yes. We mark the stations beside the track on a layout drawing. Each machine is grouted or self-standing on its own base, so the track itself is left alone."
+     },
+     {
+      "q": "What does the warranty cover?",
+      "a": "Three years on galvanised pipes and roto-moulded parts, and 1 year on springs, bearings and spare parts. It covers manufacturing defects when the machines are installed and maintained as per our instructions."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Agra?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 1,010 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Agra take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Agra"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Agra",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Gwalior",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-gwalior.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Faridabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Gurgaon",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-gurgaon.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Khora, Ghaziabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-khora-ghaziabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Meerut",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Agra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
      }
     ]
    }
@@ -337,15 +522,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Agra",
+    "Agra",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-agra.html"
    ]
   ],
@@ -364,12 +545,40 @@
     "Machines in full sun do heat up by late morning. Place the gym under trees or a shade structure, and most people will use it in the early morning and evening anyway."
    ],
    [
+    "What is the price of outdoor gym equipment in Agra?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Agra and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "Can you install machines in an existing park without breaking the walking track?",
     "Yes. We mark the stations beside the track on a layout drawing. Each machine is grouted or self-standing on its own base, so the track itself is left alone."
    ],
    [
     "What does the warranty cover?",
     "Three years on galvanised pipes and roto-moulded parts, and 1 year on springs, bearings and spare parts. It covers manufacturing defects when the machines are installed and maintained as per our instructions."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Agra?",
+    "Yes. We send the order from our Vasai factory by road (about 1,010 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Agra take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "See Horse Rider"
+   "See Horse Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,219 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "See Horse Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "See Horse Spring Rider"
+     }
     ],
-    "pText": "FPSR03",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Lemon Yellow",
-       "swatch": "background-color: #d8dd21",
-       "images": [
-        "/images/Spring-Riders-1.jpg"
-       ],
-       "alts": [
-        "See Horse Rider yellow seahorse-shaped spring rider for kids"
-       ]
-      }
-     ],
-     "name": "See Horse Spring Rider"
-    },
-    "items": [
+    "h1Text": "See Horse Spring Rider",
+    "introText": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+    "name": "See Horse Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"See Horse Rider yellow seahorse-shaped spring rider for kids\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-1.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#d8dd21"
+      "name": "Lemon Yellow",
+      "swatch": "#d8dd21",
+      "views": [
+       {
+        "src": "/images/Spring-Riders-1.jpg",
+        "alt": "See Horse Rider yellow seahorse-shaped spring rider for kids",
+        "zoom": 196.25,
+        "x": 46.18,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR03"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the See Horse Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Lemon Yellow"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Hold on and rock",
+      "pText": "A child sits on the seahorse, holds on and rocks it on its spring."
+     },
+     {
+      "h3Text": "An unusual character",
+      "pText": "The curled tail and upright head make it one of the more unusual characters in our spring rider range."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "It suits play schools, nurseries, resorts and society gardens that want something less common than a horse or duck."
+     },
+     {
+      "h3Text": "Balance practice",
+      "pText": "Spring riders keep small children close to the ground while they practise balance."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Lemon Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR03"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "The seahorse body is roto-moulded and the spring is steel. Our installers fix it self-standing or grouted in. Leave clear space round the rider for its rocking movement, lay rubber flooring below, and check the spring and handholds as part of regular maintenance.",
+    "warrantyText": "The roto-moulded seahorse carries our 3-year warranty, and the spring is warranted for 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     },
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the See Horse Spring Rider",
+    "leadText": [
+     "Give children more to do around the See Horse Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Animal Merry-Go-Round",
+      "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
+      "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
+      "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Horse See Saw",
+      "text": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children.",
+      "imgSrc": "/images/horse-see-saw-product-catalogue.jpg",
+      "imgAlt": "Horse see saw with two blue horse-shaped seats",
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "See Horse Rider"
-      ]
+      "name": "Straight Open Slide",
+      "text": "The 3 ft Straight Open Slide is the simplest slide in our range: a straight red and yellow chute with a steel ladder at the back and an open top.",
+      "imgSrc": "/images/Slides-1-3foot.jpg",
+      "imgAlt": "Straight Open Slide red and yellow straight open slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area. A child sits on the seahorse, holds on and rocks it on its spring. The curled tail and upright head make it one of the more unusual characters in our spring rider range. It suits play schools, nurseries, resorts and society gardens that want something less common than a horse or duck. Spring riders keep small children close to the ground while they practise balance. The roto-moulded seahorse carries our 3-year warranty, and the spring is warranted for 1 year. Send us your site photos for a layout suggestion."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The seahorse body is roto-moulded and the spring is steel. Our installers fix it self-standing or grouted in. Leave clear space round the rider for its rocking movement, lay rubber flooring below, and check the spring and handholds as part of regular maintenance."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "See Horse Spring Rider",
+    "sku": "FPSR03",
+    "leadText": "Send us your site photos for a layout suggestion."
    }
   }
  ],
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

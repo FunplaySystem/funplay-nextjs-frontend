@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/slide-3foot-height.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "3 ft Playground Slides for Toddlers | FunPlay",
   "description": "3 ft playground slides for toddlers and pre-schools: straight, curve and wave slides in roto-moulded plastic. Get a quote.",
@@ -26,115 +26,160 @@
  },
  "sections": [
   {
-   "component": "FtPlaygroundSlides",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Toddler friendly"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "3 ft Slides"
      }
     ],
-    "h1Text": "3 ft Playground Slides"
+    "h1Text": "3 ft Playground Slides",
+    "introText": "Low slides for toddlers and pre-schools, each with a short steel ladder. Pick a straight, curved or shrimp-shaped chute, or the double wave slide so two children can go down side by side.",
+    "models": [
+     "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
+    ],
+    "countText": "4 low slides",
+    "photo": {
+     "src": "/images/Slides-3-3foot.jpg",
+     "alt": "Double Wave Slide red double-lane wave slide with steel ladder",
+     "ratio": 1.292,
+     "zoom": 195.78,
+     "x": 47.58,
+     "bg": "rgb(255 255 255)",
+     "caption": "Double Wave Slide",
+     "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 4 low slides",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Red shrimp slide with steel ladder",
-      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html",
-      "aText": " View Product ",
-      "divText": [
+      "items": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Shrimp Slide"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Red double wave slide with wide steel ladder",
-      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html",
-      "aText": " View Product ",
-      "divText": [
+        "text": "Our 3 ft Curve Slide is a low red and yellow slide that bends to one side as the child comes down, with a short steel ladder at the back.",
+        "imgSrc": "/images/curve-slide-product-catalogue.jpg",
+        "imgAlt": "Red and yellow curved slide, 3 ft, with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Double Wave Slide"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Red and yellow curved slide, 3 ft, with steel ladder",
-      "imgSrc": "/images/curve-slide-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html",
-      "aText": " View Product ",
-      "divText": [
+        "text": "Two lanes side by side make the 3 ft Double Wave Slide a favourite for small children who like to slide with a friend.",
+        "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+        "imgAlt": "Red double wave slide with wide steel ladder",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Curve Slide"
-        ]
-       }
-      ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Red and yellow straight slide with steel ladder",
-      "imgSrc": "/images/straight-slide-product-catalogue.jpg",
-      "aText": " View Product ",
-      "divText": [
+        "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+        "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+        "imgAlt": "Red shrimp slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Straight open Slide"
-        ]
-       }
-      ]
-     },
-     {
-      "divStyle": {
-       "display": "none"
-      },
-      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
-      "imgSrc": "/images/Image-coming-soon.jpg",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Straight Open Slide"
-        ]
+        "text": "The 3 ft Straight Open Slide is the simplest slide in our range: a straight red and yellow chute with a steel ladder at the back and an open top.",
+        "imgSrc": "/images/Slides-1-3foot.jpg",
+        "imgAlt": "Straight Open Slide red and yellow straight open slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
+     {
+      "h3Text": "5 ft Slides",
+      "text": "Open, spiral and tunnel slides for ages 3 to 8.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+     },
+     {
+      "h3Text": "7 ft Slides",
+      "text": "Tall open and tunnel slides for ages 5 to 12.",
+      "imgSrc": "/images/Spiral-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow spiral tunnel slide on a steel tower with ladder",
+      "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+     },
+     {
+      "h3Text": "Spring Riders",
+      "text": "Animals and vehicles on springs, for small children.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "h3Text": "Swings",
+      "text": "Two-seat, toddler, nest and mother-child swings.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/slide-3foot-height.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a 3 ft slide",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -172,7 +217,7 @@
     "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
    ],
    [
-    "Shrimpm Slide (3 ft)",
+    "Shrimp Slide (3 ft)",
     "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
    ],
    [
@@ -180,5 +225,10 @@
     "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

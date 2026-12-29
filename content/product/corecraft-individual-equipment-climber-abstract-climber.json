@@ -52,290 +52,250 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Abstract Climber"
-    ],
-    "pText": "FPCL01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #e27100 0% 20%,\n                    #dbd900 20% 40%,\n                    #0093d2 40% 60%,\n                    #227138 60% 80%,\n                    #b4f1f9 80% 100%\n                  );\n                ",
-       "images": [
-        "/images/Abstract-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Abstract Climber freestanding climbing wall with multi-colour abstract panels"
-       ]
-      }
-     ],
-     "name": "Abstract Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Abstract Climber freestanding climbing wall with multi-colour abstract panels\"]",
-      "divDataImgs": "[\"/images/Abstract-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Abstract Climber"
+     }
+    ],
+    "h1Text": "Abstract Climber",
+    "introText": "Six moulded panels in orange, green, red, navy, yellow and sky blue make up the Abstract Climber, set in two rows between grey steel posts.",
+    "name": "Abstract Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )",
+      "views": [
+       {
+        "src": "/images/Abstract-Climber-Product-Image.jpg",
+        "alt": "Abstract Climber freestanding climbing wall with multi-colour abstract panels",
+        "zoom": 196.25,
+        "x": 49.56,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'8\" x 14'4\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL01"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Abstract Climber",
+    "leadText": [
+     "Colour is listed as Multi Color. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Pick your own route",
+      "pText": "Each panel is cut through with irregular openings, so children pick their own route up, across and down, using the gaps as hand and foot holds."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Abstract Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Six moulded panels in orange, green, red, navy, yellow and sky blue make up the Abstract Climber, set in two rows between grey steel posts. Each panel is cut through with irregular openings, so children pick their own route up, across and down, using the gaps as hand and foot holds. Working out a route builds grip, balance and problem-solving, and the wall can be climbed from either face. The product area is 5'8\" x 9'4\", and its safe play area of 10'8\" x 14'4\" lets it sit beside a slide or swing in a school ground. Colour is listed as Multi Color. Galvanised pipe, roto-moulded parts and composite laminates on this climber carry a 3-year warranty. Send us your site photos and we will prepare a layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "Abstract Climber stands on galvanised steel posts that are grouted or installed self-standing, depending on your ground. Children climb on both faces, so keep the full 10'8\" x 14'4\" zone clear and lay rubber flooring at the base on both sides. Check the panel bolts and post fixings at each maintenance visit.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Grip, balance and thinking",
+      "pText": "Working out a route builds grip, balance and problem-solving, and the wall can be climbed from either face."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Abstract Climber",
+    "area": [
+     9.3333,
+     5.6667
+    ],
+    "safe": [
+     14.3333,
+     10.6667
+    ],
+    "areaLabel": "5'8\" x 9'4\"",
+    "safeLabel": "10'8\" x 14'4\"",
+    "leadText": "The product area is 5'8\" x 9'4\", and its safe play area of 10'8\" x 14'4\" lets it sit beside a slide or swing in a school ground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5'8\" x 9'4\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10'8\" x 14'4\""
+      "label": "Product area",
+      "value": "5'8\" x 9'4\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'8\" x 14'4\""
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL01"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "Abstract Climber stands on galvanised steel posts that are grouted or installed self-standing, depending on your ground. Children climb on both faces, so keep the full 10'8\" x 14'4\" zone clear and lay rubber flooring at the base on both sides. Check the panel bolts and post fixings at each maintenance visit.",
+    "warrantyText": "Galvanised pipe, roto-moulded parts and composite laminates on this climber carry a 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Balancing Beam",
+      "text": "Three low beams make up this set, each a rounded rail on short legs, in teal, yellow and red.",
+      "imgSrc": "/images/balancing-beam-product-catalogue.jpg",
+      "imgAlt": "Set of three low balancing beams in teal, yellow and red",
+      "href": "/corecraft/individual-equipment/climber/balancing-beam.html"
+     },
+     {
+      "name": "Balancing Bridge",
+      "text": "Balancing Bridge is a long, low crossing of round stepping pads in blue and orange, hung between steel end frames.",
+      "imgSrc": "/images/balancing-bridge-product-catalogue.jpg",
+      "imgAlt": "Balancing bridge with colourful stepping pads on a steel frame",
+      "href": "/corecraft/individual-equipment/climber/balancing-bridge.html"
+     },
+     {
+      "name": "Crawling Tunnel",
+      "text": "Crawling through a tube and popping out at the far end is one of the first games small children invent, and the Crawling Tunnel is built around it.",
+      "imgSrc": "/images/crawling-tunnel-product-catalogue.jpg",
+      "imgAlt": "Crawling tunnel play unit in orange and blue",
+      "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Abstract Climber",
+    "leadText": [
+     "Give children more to do around the Abstract Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/abstract-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Abstract Climber",
+    "sku": "FPCL01",
+    "leadText": "Send us your site photos and we will prepare a layout."
    }
   }
  ],
@@ -390,5 +350,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,17 +1,20 @@
 {
  "path": "/projects/nicon-vista.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Nicon Vista, Mumbai: Society Playground Project | FunPlay",
   "description": "Photos of the playground FunPlay Systems designed and installed for Nicon Vista, a residential project in Mumbai. Modern play units for a housing society.",
   "canonical": "https://funplaysystems.com/projects/nicon-vista.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/nicon-vista-mumbai/1.jpg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": "/images/Thrill-Trail-product-catalogue.jpg",
@@ -22,46 +25,125 @@
  },
  "sections": [
   {
-   "component": "NiconVista",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Nicon Vista",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "MUMBAI"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "A modern, child-friendly play zone for the residents of Nicon Vista in Mumbai."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Nicon Vista"
+     }
+    ],
+    "h1Text": "Nicon Vista",
+    "introText": "A modern, child-friendly play zone for the residents of Nicon Vista in Mumbai. The play station stands on a colourful soft surface between the buildings.",
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "Multi play station with tube slides at Nicon Vista, Mumbai"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Mumbai, Maharashtra"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
+     },
+     {
+      "label": "Products installed",
+      "value": "Thrill Trail"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Nicon Vista",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "nicon-vista",
+    "photos": [
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "Multi play station with tube slides at Nicon Vista, Mumbai"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/feature-image.webp",
+      "alt": "Nicon Vista building in Mumbai at dusk"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeModels",
    "props": {
-    "pText": "Products Installed",
-    "aText": " View Product ",
-    "spanText": "Thrill trail",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "143.1M",
+    "h2Text": "Products installed here",
+    "leadText": "Open a product for its size, colours and full specifications.",
+    "groups": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
+      "items": [
+       {
+        "text": "Mushroom-shaped canopies top the towers of Thrill Trail, finished in Crazy Pink and Sand Beige.",
+        "imgSrc": "/images/Thrill-Trail-product-catalogue.jpg",
+        "imgAlt": "Thrill Trail pink and sand playground with mushroom canopies, slides and swings",
+        "href": "/corecraft/play-lands/thrill-trail.html"
+       }
       ]
      }
     ],
-    "spanText4": "21 USERS"
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Praharsh Highland",
+      "text": "Gujarat. An outdoor play area that residents can use every day.",
+      "imgSrc": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "imgAlt": "Play towers with a striped tube slide at Praharsh Highland, Gujarat",
+      "href": "/projects/praharsh-highland.html"
+     },
+     {
+      "h3Text": "Ratnakar Aravali",
+      "text": "Gujarat. A family play space for a residential project.",
+      "imgSrc": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "imgAlt": "Tepee play towers and a blue slide at Ratnakar Aravali, Gujarat",
+      "href": "/projects/ratnakar-aravali.html"
+     },
+     {
+      "h3Text": "Ratnakar Prestine",
+      "text": "Gujarat. A play area that suits the style of the residences.",
+      "imgSrc": "/images/projects/ratnakar-prestine-gujrat/feature-image.jpg",
+      "imgAlt": "Play equipment between the towers of Ratnakar Prestine, Gujarat",
+      "href": "/projects/ratnakar-prestine.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/nicon-vista.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Nicon Vista",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -85,5 +167,6 @@
    "name": "Nicon Vista",
    "location": "MUMBAI"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

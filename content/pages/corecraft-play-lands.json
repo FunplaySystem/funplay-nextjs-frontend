@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/play-lands.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Large Multi Play Stations | Play Lands | FunPlay",
   "description": "Play Lands large multi play stations by FunPlay for parks, townships and schools: multiple towers, slides and climbers. Get a quote.",
@@ -26,245 +26,245 @@
  },
  "sections": [
   {
-   "component": "PlayLandsLargeMulti",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Play Lands"
+     }
+    ],
+    "h1Text": [
+     "Play Lands ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Imaginative fun"
+       "Large Multi Play Stations"
       ]
      }
     ],
-    "h1Text": "Play Lands Large Multi Play Stations"
+    "introText": "These are our big stations: linked platforms, bridges, net tunnels and several slides in one structure. They work as the main play piece of a park, township or school ground.",
+    "models": [
+     "/corecraft/play-lands/azure-space.html",
+     "/corecraft/play-lands/coral-cascade.html",
+     "/corecraft/play-lands/fun-field.html",
+     "/corecraft/play-lands/giants-galore.html",
+     "/corecraft/play-lands/gloden-hour.html",
+     "/corecraft/play-lands/joy-ridge.html",
+     "/corecraft/play-lands/play-pulse.html",
+     "/corecraft/play-lands/thrill-trail.html",
+     "/corecraft/play-lands/tiny-tot.html",
+     "/corecraft/play-lands/we-wonderland.html"
+    ],
+    "countText": "10 large play stations",
+    "photo": {
+     "src": "/images/play-lands-Giant-Galore.jpg",
+     "alt": "Aerial view of Giants Galore red and blue mega playground with multiple slides and towers",
+     "ratio": 1.75,
+     "zoom": 144.55,
+     "x": 21.75,
+     "bg": "rgb(255 255 255)",
+     "caption": "Giants Galore",
+     "href": "/corecraft/play-lands/giants-galore.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
+    "h2Text": "All 10 large play stations",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Azure Space is a space-themed multi play station from our CoreCraft Play Lands range, finished in Sky Blue and Knight Blue.",
+        "imgSrc": "/images/Azure-Scape-product-catalogue.jpg",
+        "imgAlt": "Azure Scape space-themed multi play station in sky blue and knight blue",
+        "href": "/corecraft/play-lands/azure-space.html"
+       },
+       {
+        "text": "Coral Cascade is built around a central tower, with climbing arms reaching out on each side.",
+        "imgSrc": "/images/Coral-Cascade-product-catalogue.jpg",
+        "imgAlt": "Coral Cascade multi play station in play orange with slides and climbing nets",
+        "href": "/corecraft/play-lands/coral-cascade.html"
+       },
+       {
+        "text": "Fun Field is the second largest structure in our Play Lands range, with a product area of 44'10\" x 42'9\".",
+        "imgSrc": "/images/Fun-Field-product-catalogue.jpg",
+        "imgAlt": "Fun Field large jungle-themed multi play station with towers and slides",
+        "href": "/corecraft/play-lands/fun-field.html"
+       },
+       {
+        "text": "Giants Galore is the largest unit in Play Lands, covering 54'5\" x 47'1\" before the safe zone is added.",
+        "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+        "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+        "href": "/corecraft/play-lands/giants-galore.html"
+       },
+       {
+        "text": "Gloden Hour is a long, narrow play station in Play Orange and Play Yellow, measuring 39'4\" x 20'9\".",
+        "imgSrc": "/images/golden-hour-product-catalogue.jpg",
+        "imgAlt": "Golden Hour orange and yellow play station with tube slide and rock wall",
+        "href": "/corecraft/play-lands/gloden-hour.html"
+       },
+       {
+        "text": "On Joy Ridge, a row of linked platforms runs across 45'9\" x 34'6\", joined by bridges and a net tunnel.",
+        "imgSrc": "/images/JoyRidge-product-catalogue.jpg",
+        "imgAlt": "Joy Ridge playground in orange and lavender with tube slides and bridges",
+        "href": "/corecraft/play-lands/joy-ridge.html"
+       },
+       {
+        "text": "Play Pulse comes in a multi colour finish, which keeps it bright on a plain lawn or a grey podium.",
+        "imgSrc": "/images/PlayPulse-product-catalogue.jpg",
+        "imgAlt": "Play Pulse multi-colour playground with towers, tube slides and nets",
+        "href": "/corecraft/play-lands/play-pulse.html"
+       },
+       {
+        "text": "Mushroom-shaped canopies top the towers of Thrill Trail, finished in Crazy Pink and Sand Beige.",
+        "imgSrc": "/images/Thrill-Trail-product-catalogue.jpg",
+        "imgAlt": "Thrill Trail pink and sand playground with mushroom canopies, slides and swings",
+        "href": "/corecraft/play-lands/thrill-trail.html"
+       },
+       {
+        "text": "Tiny Tot is the Play Lands unit for younger children, with key users from 3 to 9 years.",
+        "imgSrc": "/images/Tiny-Tot-product-catalogue.jpg",
+        "imgAlt": "Tiny Tot small play station with yellow tube slide and dark canopy",
+        "href": "/corecraft/play-lands/tiny-tot.html"
+       },
+       {
+        "text": "We Wonderland has a carousel-style canopy in Crazy Pink and Play Yellow, which gives it a fairground look.",
+        "imgSrc": "/images/play-lands-we-wonderland-1.jpg",
+        "imgAlt": "We Wonderland pink and yellow playground with carousel-style canopy, slides and swing",
+        "href": "/corecraft/play-lands/we-wonderland.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/play-lands/azure-space.html"
+     },
+     {
+      "href": "/corecraft/play-lands/coral-cascade.html"
+     },
+     {
+      "href": "/corecraft/play-lands/fun-field.html"
+     },
+     {
+      "href": "/corecraft/play-lands/giants-galore.html"
+     },
+     {
+      "href": "/corecraft/play-lands/gloden-hour.html"
+     },
+     {
+      "href": "/corecraft/play-lands/joy-ridge.html"
+     },
+     {
+      "href": "/corecraft/play-lands/play-pulse.html"
+     },
+     {
+      "href": "/corecraft/play-lands/thrill-trail.html"
+     },
+     {
+      "href": "/corecraft/play-lands/tiny-tot.html"
+     },
+     {
+      "href": "/corecraft/play-lands/we-wonderland.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
     "items": [
      {
-      "items": [
-       {
-        "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
-        "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/giants-galore.html",
-        "aText": " View Product ",
-        "spanText": "Giants Galore",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "238.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #c6343b 50%, #81bfd1 50% )"
-        }
-       },
-       {
-        "imgAlt": "Joy Ridge playground in orange and lavender with tube slides and bridges",
-        "imgSrc": "/images/JoyRidge-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/joy-ridge.html",
-        "aText": " View Product ",
-        "spanText": "Joy Ridge",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "147.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #dc6408 50%, #bdc9dd 50% )"
-        }
-       },
-       {
-        "imgAlt": "Fun Field large jungle-themed multi play station with towers and slides",
-        "imgSrc": "/images/Fun-Field-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/fun-field.html",
-        "aText": " View Product ",
-        "spanText": "Fun Field",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "178.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #c5cb00 50%, #3a755a 50% )"
-        }
-       }
-      ]
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
      },
      {
-      "items": [
-       {
-        "imgAlt": "Golden Hour orange and yellow play station with tube slide and rock wall",
-        "imgSrc": "/images/golden-hour-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/gloden-hour.html",
-        "aText": " View Product ",
-        "spanText": "Gloden Hour",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "75.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #f05c00 50%, #e3d600 50% )"
-        }
-       },
-       {
-        "imgAlt": "Play Pulse multi-colour playground with towers, tube slides and nets",
-        "imgSrc": "/images/PlayPulse-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/play-pulse.html",
-        "aText": " View Product ",
-        "spanText": "Play Pulse",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "141.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e27f0c 0% 33.33%, #334297 33.33% 66.66%, #e1e300 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Thrill Trail pink and sand playground with mushroom canopies, slides and swings",
-        "imgSrc": "/images/Thrill-Trail-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/thrill-trail.html",
-        "aText": " View Product ",
-        "spanText": "Thrill trail",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "143.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #e50026 50%, #dcc6a9 50% )"
-        }
-       }
-      ]
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
      },
      {
-      "items": [
-       {
-        "imgAlt": "Azure Scape space-themed multi play station in sky blue and knight blue",
-        "imgSrc": "/images/Azure-Scape-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/azure-space.html",
-        "aText": " View Product ",
-        "spanText": "Azure Space",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "90.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #66b0cf 50%, #202f5b 50% )"
-        }
-       },
-       {
-        "imgAlt": "Coral Cascade multi play station in play orange with slides and climbing nets",
-        "imgSrc": "/images/Coral-Cascade-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/coral-cascade.html",
-        "aText": " View Product ",
-        "spanText": "Coral Cascade",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "71.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #ee4800 50%, #254656 50% )"
-        }
-       },
-       {
-        "imgAlt": "Tiny Tot small play station with yellow tube slide and dark canopy",
-        "imgSrc": "/images/Tiny-Tot-product-catalogue.jpg",
-        "aHref": "/corecraft/play-lands/tiny-tot.html",
-        "aText": " View Product ",
-        "spanText": "Tiny Tot",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "73.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #1d3845 50%, #c4ae00 50% )"
-        }
-       }
-      ]
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
      }
     ],
-    "aText": " View Product ",
-    "spanText": "We Wonderland",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "41.6M",
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
-      ]
+      "h3Text": "Robo Romp",
+      "text": "Robot play stations with tube slides and climbing walls.",
+      "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+      "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+      "href": "/corecraft/robo-romp.html"
+     },
+     {
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "h3Text": "Garden Decor",
+      "text": "Benches, gazebos, pergolas, canopy swings and bins.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "h3Text": "Castle Crest",
+      "text": "Castle play stations with turrets and spire canopies.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest.html"
      }
-    ],
-    "spanText4": "21 USERS",
-    "items2": [
-     {},
-     {}
     ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/play-lands.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Play Lands equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -330,5 +330,10 @@
     "https://funplaysystems.com/corecraft/play-lands/we-wonderland.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

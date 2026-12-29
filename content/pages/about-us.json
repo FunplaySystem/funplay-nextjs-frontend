@@ -1,7 +1,7 @@
 {
  "path": "/about-us.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "About FunPlay Systems | Playground Makers Since 2002",
   "description": "FunPlay Systems has designed and built playground equipment in India since 2002: 150+ people, a 45,000 sq ft factory in Vasai and 15,000+ installations.",
@@ -26,429 +26,304 @@
  },
  "sections": [
   {
-   "component": "AboutFunplaySystemsPlayground",
+   "component": "ProjectHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "About us"
+     }
+    ],
     "h1Text": "About FunPlay Systems: Playground Equipment Makers Since 2002",
-    "h2Text": "About Us"
-   }
-  },
-  {
-   "component": "DownSection",
-   "props": {
-    "items": [
+    "introText": "We design, make and install outdoor play equipment for schools, housing societies, parks and resorts across India. Everything starts in our own factory in Vasai, Maharashtra.",
+    "photo": {
+     "src": "/images/team-expo-slide.jpg",
+     "alt": "FunPlay Systems team around a yellow slide at the company's exhibition stand"
+    },
+    "facts": [
      {
-      "pClass": "alt-font fw-500 text-dark-gray ls-minus-1px shadow-none",
-      "pDataAnimationDelay": "1500",
-      "pDataShadowAnimation": "true",
-      "pStyle": {
-       "fontSize": "2.375rem",
-       "lineHeight": "2.7rem"
-      },
-      "pText": [
-       "We take pride in our focus on ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-500 text-base-color"
-        },
-        "c": [
-         "safety, speed, and adding value"
-        ]
-       },
-       " to enrich kids lives. Our mission goes beyond structures to nurture life skills for a well-rounded future."
-      ]
+      "label": "Experience",
+      "value": "24+ years"
      },
      {
-      "pClass": "mb-5px alt-font text-dark-gray fw-400",
-      "pText": [
-       "- Suraj Shetty, Director"
-      ]
+      "label": "Our team",
+      "value": "150+ people"
+     },
+     {
+      "label": "Installed in India",
+      "value": "15,000+ play areas"
+     },
+     {
+      "label": "Our factory",
+      "value": "45,000 sq ft"
      }
     ],
-    "items2": [
+    "buttons": [
      {
-      "divClass": "col last-paragraph-no-margin sm-mb-40px",
-      "items": [
-       {
-        "pClass": "alt-font fw-900 text-dark-gray m-0",
-        "pStyle": {
-         "fontSize": "3.8rem",
-         "lineHeight": "3.8rem"
-        },
-        "pText": "22+"
-       },
-       {
-        "pText": "Years Of Experiences"
-       }
-      ]
+      "label": "See our projects",
+      "href": "/Projects.html"
      },
      {
-      "divClass": "col last-paragraph-no-margin sm-mb-40px",
-      "items": [
-       {
-        "pClass": "alt-font fw-900 text-dark-gray m-0",
-        "pStyle": {
-         "fontSize": "3.8rem",
-         "lineHeight": "3.8rem"
-        },
-        "pText": "150+"
-       },
-       {
-        "pText": "Employees"
-       }
-      ]
-     },
-     {
-      "divClass": "col last-paragraph-no-margin xs-mb-40px",
-      "items": [
-       {
-        "pClass": "alt-font fw-900 text-dark-gray m-0",
-        "pStyle": {
-         "fontSize": "3.8rem",
-         "lineHeight": "3.8rem"
-        },
-        "pText": "15,000+"
-       },
-       {
-        "pText": "Installations Nationwide"
-       }
-      ]
-     },
-     {
-      "divClass": "col last-paragraph-no-margin",
-      "items": [
-       {
-        "pClass": "alt-font fw-900 text-dark-gray m-0",
-        "pStyle": {
-         "fontSize": "3.8rem",
-         "lineHeight": "3.8rem"
-        },
-        "pText": "45,000"
-       },
-       {
-        "pText": "Sq. ft. Manufacturing Facility"
-       }
-      ]
+      "label": "Contact us",
+      "href": "/contact-us.html"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "DirectorQuote",
    "props": {
+    "photo": {
+     "src": "/images/sir-image.png",
+     "alt": "Suraj Shetty, Director of FunPlay Systems, at his office"
+    },
+    "quoteText": "We take pride in our focus on safety, speed, and adding value to enrich kids’ lives. Our mission goes beyond structures to nurture life skills for a well-rounded future.",
+    "nameText": "Suraj Shetty",
+    "roleText": "Director, FunPlay Systems"
+   }
+  },
+  {
+   "component": "Story",
+   "props": {
+    "h2Text": "Our story",
+    "leadText": "From 3 people and 5 moulds to a 45,000 sq ft factory.",
     "items": [
      {
-      "pClass": "alt-font text-dark-gray fw-600 ls-minus-1px shadow-none",
-      "pDataAnimationDelay": "1000",
-      "pDataShadowAnimation": "true",
-      "pStyle": {
-       "fontSize": "2.813rem",
-       "lineHeight": "3.125rem"
-      },
-      "pText": "Why Us?"
-     },
-     {
-      "pClass": "mb-5px alt-font text-dark-gray fw-400",
-      "pText": "Turn your playground dreams to reality"
-     }
-    ],
-    "items2": [
-     {
-      "spanText": [
-       "We Design ",
+      "yearText": "2002",
+      "h3Text": "A moulding machine, designed after work",
+      "paragraphs": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "Original Concepts"
-        ]
+        "text": "Suraj Shetty, a gold medalist in engineering, wanted to start a small business making rotational moulded products. While working his day job he designed his own moulding machine, which took a year."
+       },
+       {
+        "text": "Fun Mould Engineers was born in 2003 with 3 people, 5 workers and a 3,000 sq ft unit. It had 5 moulds and 4 playground products. Indian playgrounds were changing from metal to plastic, and the company supplied spare parts to playground makers across the country."
        }
-      ],
-      "pText": "We have dedicated R&D Team to work upon innovative concepts. Most of our products are also protected by design registration."
-     },
-     {
-      "spanText": [
-       "We Craft ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "Unique Play"
-        ]
-       },
-       " Experiences"
-      ],
-      "pText": "All our products are crafted with play as the central character, emphasizing the importance of creating enjoyable experiences."
-     },
-     {
-      "spanText": [
-       "We Develop ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "Inhouse"
-        ]
-       }
-      ],
-      "pText": "Inhouse Roto Molding Plant, Tested and Certified Raw Materials, Weather proof and Corrosion Resistant Materials, Customization Options Available"
-     },
-     {
-      "spanText": [
-       "We provide ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "After-Sales"
-        ]
-       },
-       " Service"
-      ],
-      "pText": "Post that we have an Annual Maintenance Contract (AMC) that includes servicing of moving parts, inspection of wooden parts, and refinishing if required."
-     },
-     {
-      "spanText": [
-       "We provide ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "Customizations"
-        ]
-       },
-       " "
-      ],
-      "pText": "Our collaborative approach ensures each space is fun, safe, and reflects your vision. Whereas our tailored approach ensures that your play space is not only fun and safe but also distinctively yours."
-     }
-    ],
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer & Supplier of Outdoor Play Equipment"
       ]
+     },
+     {
+      "yearText": "2005",
+      "h3Text": "The first full slide, and a new name",
+      "paragraphs": [
+       {
+        "text": "The first order to make a complete plastic playground slide came in 2005. With over 6 staff members and 50 workers, Fun Mould changed its name to Funplay Systems."
+       },
+       {
+        "text": "Until 2010 we kept adding new slides, railings and canopies, and moved from spare parts to full playground systems."
+       }
+      ],
+      "photo": {
+       "src": "/images/h1.jpg",
+       "alt": "Early FunPlay multi-play installation with slides and a bridge, black and white archive photo"
+      },
+      "captionText": "Our first installed multi-play product"
+     },
+     {
+      "yearText": "2013",
+      "h3Text": "Only roto plastic, no more fibre",
+      "paragraphs": [
+       {
+        "text": "We stopped using fibre and made all our playgrounds from LLDPE plastic. The engineering company became one that designs its own play equipment."
+       }
+      ],
+      "photo": {
+       "src": "/images/h3.jpg",
+       "alt": "FunPlay team group photo, black and white archive"
+      },
+      "captionText": "Our team in 2015-16"
+     },
+     {
+      "yearText": "2016",
+      "h3Text": "A 45,000 sq ft factory",
+      "paragraphs": [
+       {
+        "text": "We moved to our present factory and became Fun Play Systems Pvt. Ltd., with our own departments for HR, design and distribution."
+       },
+       {
+        "text": "With in-house manufacturing and imported machinery we could build what our designers drew. We have worked on new products every year since."
+       }
+      ]
+     },
+     {
+      "yearText": "2024",
+      "h3Text": "Wooden playgrounds and artistic designs",
+      "paragraphs": [
+       {
+        "text": "In 2022 we started making playgrounds from engineered and natural wood in India."
+       },
+       {
+        "text": "On 9 April 2024 we showed a range of artistic designs based on childhood memories, nature and traditional Indian games."
+       }
+      ],
+      "photo": {
+       "src": "/images/h5.jpg",
+       "alt": "Design drawing of the Lady Musance play sculptures"
+      },
+      "captionText": "Design drawing of Lady Musance"
      }
     ]
    }
   },
   {
-   "component": "Section6",
+   "component": "VideoStory",
    "props": {
-    "pText": "Our Vision",
-    "items": [
+    "h2Text": "Hear the story from Suraj Shetty",
+    "leadText": "In the first episode of our podcast Playgyaan, our Managing Director talks about what play means, how FunPlay grew and where play is going next.",
+    "videoId": "YE-w4EDtcGQ",
+    "videoTitle": "Playgyaan E01: The Journey of Play with Suraj Shetty",
+    "photo": {
+     "src": "/images/playgyaan-the-journey-of-play.jpg",
+     "alt": "Playgyaan podcast episode 1, The Journey of Play, with Suraj Shetty"
+    },
+    "chapters": [
      {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-block w-75 md-w-100 text-center fs-26 mx-auto"
-        },
-        "c": [
-         "To craft a joyful planet, by bringing power of play in people’s lives"
-        ]
-       }
-      ]
+      "time": "01:30",
+      "label": "What does play mean?"
      },
      {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-block w-75 md-w-100 text-center fs-26 mx-auto"
-        },
-        "c": [
-         "We take care of our people, they take care of our customers"
-        ]
-       }
-      ]
+      "time": "05:40",
+      "label": "Evolution of FunPlay and the industry"
      },
      {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-block w-75 md-w-100 text-center fs-26 mx-auto"
-        },
-        "c": [
-         "We are not done until our customer smiles"
-        ]
-       }
-      ]
+      "time": "10:53",
+      "label": "The turning point"
      },
      {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-block w-75 md-w-100 text-center fs-26 mx-auto"
-        },
-        "c": [
-         "If its not safe, its not us"
-        ]
-       }
-      ]
+      "time": "15:00",
+      "label": "FunPlay's journey"
      },
      {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-block w-75 md-w-100 text-center fs-26 mx-auto"
-        },
-        "c": [
-         "We Create, we Innovate and Deliver no matter what"
-        ]
-       }
-      ]
+      "time": "26:00",
+      "label": "Design, community and impact"
      },
      {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-block w-75 md-w-100 text-center fs-26 mx-auto"
-        },
-        "c": [
-         "Play shouldn’t cost the planet"
-        ]
-       }
-      ]
+      "time": "28:52",
+      "label": "Future of play"
      }
     ]
    }
   },
   {
-   "component": "ObjectFitContain",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "Why customers choose us",
+    "leadText": "We design, mould, build and maintain play equipment ourselves.",
+    "activities": [],
     "items": [
      {
-      "pClass": "alt-font text-dark-gray fw-600 ls-minus-1px shadow-none",
-      "pDataAnimationDelay": "1000",
-      "pDataShadowAnimation": "true",
-      "pStyle": {
-       "fontSize": "2.813rem",
-       "lineHeight": "3.125rem"
-      },
-      "pText": "Our Story"
+      "h3Text": "Original designs",
+      "pText": "Our own research and design team works on new ideas. Most of our products are protected by design registration."
      },
      {
-      "pClass": "mb-5px alt-font text-dark-gray fw-400",
-      "pText": "Turn your playground dreams to reality"
-     }
-    ],
-    "items2": [
-     {
-      "pClass": "card-title",
-      "pStyle": {
-       "fontSize": "2.375rem",
-       "lineHeight": "2.7rem"
-      },
-      "pText": "Establishment of company “Funmold Engineering\""
+      "h3Text": "Play comes first",
+      "pText": "Every product starts with how children will use it and what they will enjoy."
      },
      {
-      "pClass": "card-text",
-      "pText": "FunPlay Systems traces its roots back to 2002, when director Suraj Shetty, a gold medalist in engineering, envisioned starting a small business producing rotational moulded products. While working his day job, he began designing his own rotational moulding machine, a process that took a year of dedication. In 2003, Fun Mould Engineers was born. Mr. Shetty handled production using his passion for rotational moulding. The company started with just 5 moulds and 4 playground products. At the time, the playground industry in India was transitioning from metal to plastic parts. Mr. Shetty recognized plastic's potential to take over the industry. Leveraging his contacts, he provided spare parts to playground companies across India. As the sole manufacturer with an in-house rotational moulding machine, Fun Mould dominated the spare parts market. They started as just 3 people with 5 workers in a 3,000 sq. ft. facility."
-     }
-    ],
-    "items3": [
-     {
-      "imgSrc": "/images/Timeline1.svg",
-      "items": [
-       {
-        "pClass": "card-title",
-        "pStyle": {
-         "fontSize": "2.375rem",
-         "lineHeight": "2.7rem"
-        },
-        "pText": "Renamed to “Funplay Systems” and Started Playground Equipment"
-       },
-       {
-        "pClass": "card-text",
-        "pText": "By 2005, he received his first order to fully manufacture a plastic playground slide. Without a sales team, he single-handedly managed every aspect. The years 2005 to 2010 marked Fun Mould's entry into playground systems, investing in new designs and products. After establishing itself in playground spare parts, Fun Mould Engineers set its sights on manufacturing full playground systems. They aggressively expanded their offerings from 2005 to 2010 with new slides, railings, canopies and more. As the company grew, so did the team. In 2005, with over 6 staff members and 50 workers, Fun Mould changed its name to Funplay Systems. By then, plastic had become dominant in the industry."
-       }
-      ],
-      "imgAlt": "Early FunPlay wooden playground installation, black and white archive photo",
-      "imgSrc2": "/images/h1.jpg",
-      "pClass": "text-center fw-00 pt-5px",
-      "pText": "First Installed Multi-Play Product"
+      "h3Text": "Made in our own factory",
+      "pText": "We have our own roto moulding plant and use tested, certified raw materials that resist weather and corrosion."
      },
      {
-      "imgSrc": "/images/Timeline3.svg",
-      "items": [
-       {
-        "pClass": "card-title",
-        "pStyle": {
-         "fontSize": "2.375rem",
-         "lineHeight": "2.7rem"
-        },
-        "pText": "Entirely converted to Roto Plastic Playground Equipment"
-       },
-       {
-        "pClass": "card-text",
-        "pText": "Funplay transitioned from an engineering company into one that designs and innovates. They moved away from using fibre, focusing exclusively on LLDPE plastic playgrounds and their experience with engineering enabled them to become pioneers in the playground industry."
-       }
-      ],
-      "imgAlt": "FunPlay team group photo, black and white archive",
-      "imgSrc2": "/images/h3.jpg",
-      "pClass": "text-center fw-600 pt-5px",
-      "pText": "Team 2015-16"
+      "h3Text": "Made for your space",
+      "pText": "We plan each play area with you, so that it is safe, fun and fits your idea."
      },
      {
-      "imgSrc": "/images/Timeline4.svg",
-      "items": [
-       {
-        "pClass": "card-title",
-        "pStyle": {
-         "fontSize": "2.375rem",
-         "lineHeight": "2.7rem"
-        },
-        "pText": "Shifted to 45000 sq. ft Factory Setup turned to ”Fun Play Systems Pvt. Ltd.”"
-       },
-       {
-        "pClass": "card-text",
-        "pText": "By 2016, Funplay was a recognized leader in quality, design and innovation. They set up dedicated departments for HR, design and distribution in their 45,000 sq. ft. facility. With in-house manufacturing and imported machinery, Funplay could realise any design imaginings. Every year since 2016, Funplay has made it their mission to introduce breakthrough products and systems. Meticulous planning and research goes into brainstorming future innovations years in advance."
-       }
-      ],
-      "imgAlt": "FunPlay receiving an industry award on stage",
-      "imgSrc2": "/images/h4.jpg",
-      "pClass": "text-center fw-600 pt-5px",
-      "pText": "Awarded with “Entrepreneur Of The Year 2024” Title"
-     }
-    ],
-    "items4": [
-     {
-      "pClass": "card-title",
-      "pStyle": {
-       "fontSize": "2.375rem",
-       "lineHeight": "2.7rem"
-      },
-      "pText": "Revolutionalizing playgrounds with our original and innovative design solutions"
-     },
-     {
-      "pClass": "card-text",
-      "pText": "In 2022, Funplay pioneered engineered and natural wood playgrounds in India. Within 6 months, the market accepted these sustainable materials used in Europe. On April 9th, 2024, we unveiled a range of artistic designs that are truly one-of-a-kind that reflects childhood nostalgia, natural wonders and traditional game play."
+      "h3Text": "Care after installation",
+      "pText": "Our Annual Maintenance Contract (AMC) covers servicing of moving parts, inspection of wooden parts and refinishing if required."
      }
     ]
    }
   },
   {
-   "component": "Section7",
+   "component": "PhotoBand",
    "props": {
-    "divText": "Team"
+    "sky": true,
+    "h2Text": "Two honours in 2024",
+    "paragraphs": [
+     {
+      "text": "Our company was awarded the “Entrepreneur of the Year 2024” title."
+     },
+     {
+      "text": "In the same year our design team won a Red Dot Design Award."
+     }
+    ],
+    "photo": {
+     "src": "/images/h4.jpg",
+     "alt": "FunPlay receiving the Entrepreneur of the Year 2024 award on stage"
+    },
+    "link": {
+     "label": "See FunPlay Originals",
+     "href": "/funplay-originals.html"
+    }
+   }
+  },
+  {
+   "component": "Values",
+   "props": {
+    "h2Text": "What we believe in",
+    "leadText": "Our vision: to craft a joyful planet, by bringing the power of play into people’s lives.",
+    "items": [
+     {
+      "text": "We take care of our people, they take care of our customers",
+      "photo": {
+       "src": "/images/Funplay-Vision-Slide-2.png",
+       "alt": ""
+      }
+     },
+     {
+      "text": "We are not done until our customer smiles",
+      "photo": {
+       "src": "/images/Funplay-Vision-Slide-3.png",
+       "alt": ""
+      }
+     },
+     {
+      "text": "If it’s not safe, it’s not us",
+      "photo": {
+       "src": "/images/Funplay-Vision-Slide-4.png",
+       "alt": ""
+      }
+     },
+     {
+      "text": "We create, we innovate and deliver no matter what",
+      "photo": {
+       "src": "/images/Funplay-Vision-Slide-5.png",
+       "alt": ""
+      }
+     },
+     {
+      "text": "Play shouldn’t cost the planet",
+      "photo": {
+       "src": "/images/Funplay-Vision-Slide-6.png",
+       "alt": ""
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "PhotoBand",
+   "props": {
+    "sky": true,
+    "flip": true,
+    "h2Text": "The people behind the play areas",
+    "paragraphs": [
+     {
+      "text": "More than 150 people work at FunPlay, in design, manufacturing, sales and installation."
+     },
+     {
+      "text": "Would you like to join them? We are looking for design engineers and business development executives."
+     }
+    ],
+    "photo": {
+     "src": "/images/teambg1.jpg",
+     "alt": "FunPlay Systems team together at a company meeting"
+    },
+    "link": {
+     "label": "See open jobs",
+     "href": "/careers.html"
+    }
    }
   }
  ],
@@ -459,10 +334,24 @@
     "https://funplaysystems.com/"
    ],
    [
-    "About FunPlay Systems: Playground Equipment Makers Since 2002",
+    "About us",
     "https://funplaysystems.com/about-us.html"
    ]
   ],
-  "pageType": "AboutPage"
- }
+  "pageType": "AboutPage",
+  "video": {
+   "id": "YE-w4EDtcGQ",
+   "name": "Playgyaan E01: The Journey of Play",
+   "description": "First episode of Playgyaan, FunPlay's design-driven podcast on how play shapes spaces, experiences and communities, with Managing Director Suraj Shetty.",
+   "thumbnail": "/images/playgyaan-the-journey-of-play.jpg",
+   "uploadDate": "2026-01-15T05:00:06-08:00",
+   "duration": "PT31M57S"
+  }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css",
+  "/css/company.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

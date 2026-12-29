@@ -1,17 +1,20 @@
 {
  "path": "/projects/nakshatravan.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
-  "title": "Nakshatravan, Thane: Garden Playground Project | FunPlay",
-  "description": "See how FunPlay Systems added play equipment to Nakshatravan garden in Thane, with units chosen to sit well in a green, nature-themed setting. Project photos.",
+  "title": "Nakshatravan, Thane: Cosmos Playground Project | FunPlay",
+  "description": "See the cosmos-themed playground FunPlay Systems built at Nakshatravan garden in Thane: a star constellation trail, star swings and net climbers. Photos.",
   "canonical": "https://funplaysystems.com/projects/nakshatravan.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/nakshatra-van-thane/2.jpg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": null,
@@ -22,27 +25,165 @@
  },
  "sections": [
   {
-   "component": "Nakshatravan",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Nakshatravan",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "THANE"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "Play equipment set into a nature-themed garden in Thane, so the play area feels part of the green space."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Nakshatravan"
+     }
+    ],
+    "h1Text": "Nakshatravan",
+    "introText": "A cosmos-themed playground in a Thane garden, designed and built from scratch. It has an adventure trail inspired by star constellations, Star Jumping Jacks, Cosmos Mounts and Star Swings, all on open sand. Special thanks to Anyal Studio.",
+    "photo": {
+     "src": "/images/projects/nakshatra-van-thane/2.jpg",
+     "alt": "Children on a blue play tower with slides at Nakshatravan garden, Thane",
+     "position": "50% 35%"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Thane, Maharashtra"
+     },
+     {
+      "label": "Type of site",
+      "value": "Public garden"
+     },
+     {
+      "label": "Theme",
+      "value": "Nakshatra (cosmos)"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Nakshatravan",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "nakshatravan",
+    "photos": [
+     {
+      "src": "/images/projects/nakshatra-van-thane/star-trail.jpg",
+      "alt": "Children on the net and rope trail between blue posts at Nakshatravan, Thane"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/1.jpg",
+      "alt": "Two children climbing through hanging rings at Nakshatravan"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/hanging-steps.jpg",
+      "alt": "Child crossing the hanging steps at Nakshatravan"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/net-climber.jpg",
+      "alt": "Child climbing a curved rope net at Nakshatravan"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/spiral-post-climber.jpg",
+      "alt": "Child climbing a post with round blue steps at Nakshatravan"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/3.jpg",
+      "alt": "Stepping pads and overhead bars on sand at Nakshatravan"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/feature-image.jpg",
+      "alt": "Nakshatravan garden lit up at night"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html"
+     },
+     {
+      "h3Text": "Individual Equipment",
+      "text": "Single slides, swings, climbers, see saws, merry-go-rounds and spring riders to build your own playground.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Dighe Garden",
+      "text": "Thane, Maharashtra. A public garden with play equipment for children and gym machines for adults.",
+      "imgSrc": "/images/projects/dighe-garden-thane/5.jpg",
+      "imgAlt": "Play station among palm trees at Dighe Garden, Thane",
+      "href": "/projects/dighe-garden.html"
+     },
+     {
+      "h3Text": "Nicon Vista",
+      "text": "Mumbai, Maharashtra. A modern play zone for the residents.",
+      "imgSrc": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "imgAlt": "Multi play station with tube slides at Nicon Vista, Mumbai",
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "h3Text": "Praharsh Highland",
+      "text": "Gujarat. An outdoor play area that residents can use every day.",
+      "imgSrc": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "imgAlt": "Play towers with a striped tube slide at Praharsh Highland, Gujarat",
+      "href": "/projects/praharsh-highland.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/nakshatravan.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Nakshatravan",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -66,5 +207,6 @@
    "name": "Nakshatravan",
    "location": "THANE"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

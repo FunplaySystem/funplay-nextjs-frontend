@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Atypical Bin"
   ],
   "line": "corecraft",
@@ -52,119 +52,223 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Atypical Bin"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Atypical Bin"
+     }
     ],
-    "pText": "FPGD015",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/atypical-bin-product-image.jpg"
-       ],
-       "alts": [
-        "Atypical Bin wooden-slat outdoor dustbin on a black steel stand"
-       ]
-      }
-     ],
-     "name": "Atypical Bin"
-    },
-    "items": [
+    "h1Text": "Atypical Bin",
+    "introText": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+    "name": "Atypical Bin",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Atypical Bin wooden-slat outdoor dustbin on a black steel stand\"]",
-      "divDataImgs": "[\"/images/atypical-bin-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/atypical-bin-product-image.jpg",
+        "alt": "Atypical Bin wooden-slat outdoor dustbin on a black steel stand",
+        "zoom": 196.25,
+        "x": 48.74,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD015"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Atypical Bin",
+    "leadText": [
+     "It belongs to the ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "garden decor"
+      ]
+     },
+     " part of our CoreCraft range, and the listed colour is Sand Beige."
+    ],
+    "items": [
+     {
+      "h3Text": "Matches the garden",
+      "pText": "The slatted finish lets it sit next to our benches and gazebos without looking out of place, which matters in a landscaped society garden, a resort lawn or a corporate campus."
+     },
+     {
+      "h3Text": "Raised off the ground",
+      "pText": "Raising the bin on a stand keeps it off wet ground and makes it easier to empty."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD015"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "The Atypical Bin's steel stand can be bolted self-standing or grouted, so it cannot be tipped over or moved. Place bins near benches and entrances rather than inside the safe play area. Empty them regularly in the monsoon so rainwater does not collect inside.",
+    "warrantyText": "We share its size, capacity and warranty terms with your quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Bastion Bench",
+      "text": "The Bastion Bench is a park bench with wooden slats on a black steel frame.",
+      "imgSrc": "/images/bastion-bench-product-catalogue.jpg",
+      "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+      "href": "/corecraft/garden-decor/bastion-bench.html"
+     },
+     {
+      "name": "Comfy Gazebo",
+      "text": "The Comfy Gazebo is a wooden garden gazebo with an eight-sided base, a sloped roof, railings around the sides and coloured window panels under the roof edge.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor/comfy-gazebo.html"
+     },
+     {
+      "name": "Crevice Cube",
+      "text": "Crevice Cube is a set of cube-shaped seats, each sitting on a black steel base, with tops in blue, yellow, teal and red.",
+      "imgSrc": "/images/crevice-cube-1-product-catalogue.jpg",
+      "imgAlt": "Crevice Cube colourful cube seating blocks on steel bases",
+      "href": "/corecraft/garden-decor/crevice-cube.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Atypical Bin",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "ABB Trainer",
+      "text": "The ABB Trainer is an outdoor bench for abdominal exercises, with a curved orange backrest.",
+      "imgSrc": "/images/abb-trainer-product-catalogue.jpg",
+      "imgAlt": "ABB trainer outdoor ab bench with orange backrest",
+      "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Leg Press",
+      "text": "Our single Leg Press has one orange seat and two footplates on a swinging arm.",
+      "imgSrc": "/images/leg-press-product-catalogue.jpg",
+      "imgAlt": "Single-user outdoor leg press with orange seat",
+      "href": "/corecraft/fun-fitness-equipment/leg-press.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Atypical Bin"
-      ]
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand. The slatted finish lets it sit next to our benches and gazebos without looking out of place, which matters in a landscaped society garden, a resort lawn or a corporate campus. Raising the bin on a stand keeps it off wet ground and makes it easier to empty. It belongs to the garden decor part of our CoreCraft range, and the listed colour is Sand Beige. We share its size, capacity and warranty terms with your quote. If you are planning a full play or gym area, we can mark bin positions on the same layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The Atypical Bin's steel stand can be bolted self-standing or grouted, so it cannot be tipped over or moved. Place bins near benches and entrances rather than inside the safe play area. Empty them regularly in the monsoon so rainwater does not collect inside."
-     }
-    ]
+    "path": "/corecraft/garden-decor/atypical-bin.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Atypical Bin",
+    "sku": "FPGD015",
+    "leadText": "If you are planning a full play or gym area, we can mark bin positions on the same layout drawing."
    }
   }
  ],
@@ -183,8 +287,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Atypical Bin",
@@ -211,5 +315,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

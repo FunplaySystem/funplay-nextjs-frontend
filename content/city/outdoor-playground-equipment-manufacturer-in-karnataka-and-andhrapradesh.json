@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment in Karnataka & Andhra Pradesh | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Karnataka & Andhra Pradesh. Made in our Vasai factory. Get a free.",
@@ -22,758 +22,604 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Karnataka & Andhra Pradesh",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Karnataka & Andhra Pradesh",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Karnataka & Andhra Pradesh by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+     "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Karnataka & Andhra Pradesh"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Karnataka & Andhra Pradesh"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "FunPlay Systems supplies outdoor playground equipment to builders, schools, housing societies, resorts and municipal parks across Karnataka and Andhra Pradesh. The two states cover very different ground, from Bengaluru's apartment towers and the wet Karnataka coast to the dry interior and the long Andhra coastline on the Bay of Bengal."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "All our equipment is made at our factory in Vasai, near Mumbai, with in-house design, roto-moulding and fabrication. We send it south by road, and our installation team or a dealer in the region installs it, self-standing or grouted. In Bengaluru most enquiries come from gated communities and schools. Mysuru, Mangaluru, Hubballi and Belagavi have schools and city parks. In Andhra Pradesh, Visakhapatnam, Vijayawada, Guntur, Nellore and Tirupati have growing housing projects and schools. Send us the site size, the age group and photos, and we will draw a layout with the safe play area marked."
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Coast, plateau and dry interior",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Mangaluru and the Karnataka coast get very heavy monsoon rain and salt air, so galvanised posts and roto-moulded parts are the safe choice there, with a well-drained base. Bengaluru's weather is mild, but sites are often small, so compact multi play systems work best. Mysuru and Hubballi sit inland and are drier than the coast, with hot summers before the monsoon. North Karnataka and the Rayalaseema region of Andhra are hot and dry, and shade over slides matters more than drainage. Visakhapatnam and the Andhra coast face cyclones, so grouted foundations are worth the extra effort."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Where to start",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Bengaluru buyers can read our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
-           },
-           "c": [
-            "playground page for Bangalore"
-           ]
-          },
-          ", and coastal Andhra buyers our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-visakhapatnam.html"
-           },
-           "c": [
-            "playground page for Visakhapatnam"
-           ]
-          },
-          ". Schools looking for structures designed by our own team can browse ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/funplay-originals.html"
-           },
-           "c": [
-            "Funplay Originals"
-           ]
-          },
-          ". For a list of the regions we cover and how our dealers work, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/our-network.html"
-           },
-           "c": [
-            "our network"
-           ]
-          },
-          ". A school in Hubballi and a gated community in Vijayawada need different equipment, so we plan each site from its own photos and measurements. Whichever city you are in, the process is the same: photos and measurements first, then a layout and a quote."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Karnataka & Andhra Pradesh",
+    "paragraphs": [
+     "FunPlay Systems supplies outdoor playground equipment to builders, schools, housing societies, resorts and municipal parks across Karnataka and Andhra Pradesh. The two states cover very different ground, from Bengaluru's apartment towers and the wet Karnataka coast to the dry interior and the long Andhra coastline on the Bay of Bengal.",
+     "All our equipment is made at our factory in Vasai, near Mumbai, with in-house design, roto-moulding and fabrication. We send it south by road, and our installation team or a dealer in the region installs it, self-standing or grouted. In Bengaluru most enquiries come from gated communities and schools. Mysuru, Mangaluru, Hubballi and Belagavi have schools and city parks. In Andhra Pradesh, Visakhapatnam, Vijayawada, Guntur, Nellore and Tirupati have growing housing projects and schools. Send us the site size, the age group and photos, and we will draw a layout with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Karnataka & Andhra Pradesh",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Which equipment suits a small apartment play area in Bengaluru?",
-       "a": "A compact multi play system that combines slides, climbers and decks in one footprint, plus a swing or spring rider if space allows. Share the dimensions and we will show what fits on a layout drawing."
-      },
-      {
-       "q": "Is your equipment safe to install near the sea in Visakhapatnam or Mangaluru?",
-       "a": "Galvanised steel and roto-moulded plastic resist rust in salt air. Rinse the equipment from time to time and follow the maintenance steps we share at handover."
-      },
-      {
-       "q": "Do you install in smaller towns in Karnataka and Andhra Pradesh?",
-       "a": "Yes. We deliver by road from Vasai to towns across both states, and our team or a regional dealer installs the equipment."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Karnataka And Andhrapradesh Contact Immediately"
+    "topics": [
+     {
+      "title": "Coast, plateau and dry interior",
+      "paragraphs": [
+       "Mangaluru and the Karnataka coast get very heavy monsoon rain and salt air, so galvanised posts and roto-moulded parts are the safe choice there, with a well-drained base. Bengaluru's weather is mild, but sites are often small, so compact multi play systems work best. Mysuru and Hubballi sit inland and are drier than the coast, with hot summers before the monsoon. North Karnataka and the Rayalaseema region of Andhra are hot and dry, and shade over slides matters more than drainage. Visakhapatnam and the Andhra coast face cyclones, so grouted foundations are worth the extra effort."
+      ],
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house play structure with blue slide in a wooded park"
+      }
+     },
+     {
+      "title": "Where to start",
+      "paragraphs": [
+       [
+        "Bengaluru buyers can read our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+         },
+         "c": [
+          "playground page for Bangalore"
+         ]
+        },
+        ", and coastal Andhra buyers our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-visakhapatnam.html"
+         },
+         "c": [
+          "playground page for Visakhapatnam"
+         ]
+        },
+        ". Schools looking for structures designed by our own team can browse ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals.html"
+         },
+         "c": [
+          "Funplay Originals"
+         ]
+        },
+        ".",
+        ". A school in Hubballi and a gated community in Vijayawada need different equipment, so we plan each site from its own photos and measurements. Whichever city you are in, the process is the same: photos and measurements first, then a layout and a quote."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Karnataka & Andhra Pradesh",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Karnataka & Andhra Pradesh site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "School playground equipment for Karnataka & Andhra Pradesh",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "Each age group gets its own zone on the layout drawing, so small children are not in the path of older ones. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "School playground equipment"
+         ]
+        },
+        " also has to survive daily use, which is why the posts are galvanised steel. The slides and climbers at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " show how a school courtyard can hold several activities at once."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "spanText": "Karnataka & Andhra Pradesh",
-    "h2Text": "Cities we supply in Karnataka & Andhra Pradesh",
+    "title": "Playground equipment delivery and installation in Karnataka & Andhra Pradesh",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Karnataka & Andhra Pradesh by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Which equipment suits a small apartment play area in Bengaluru?",
+      "a": "A compact multi play system that combines slides, climbers and decks in one footprint, plus a swing or spring rider if space allows. Share the dimensions and we will show what fits on a layout drawing."
+     },
+     {
+      "q": "Is your equipment safe to install near the sea in Visakhapatnam or Mangaluru?",
+      "a": "Galvanised steel and roto-moulded plastic resist rust in salt air. Rinse the equipment from time to time and follow the maintenance steps we share at handover."
+     },
+     {
+      "q": "Do you install in smaller towns in Karnataka and Andhra Pradesh?",
+      "a": "Yes. We deliver by road from Vasai to towns across both states, and our team or a regional dealer installs the equipment."
+     },
+     {
+      "q": "How much does playground equipment cost in Karnataka & Andhra Pradesh?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bangalore"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Karnataka & Andhra Pradesh?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Karnataka & Andhra Pradesh can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Karnataka & Andhra Pradesh take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-belgaum.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Belgaum"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bellary.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bellary"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bidar.html"
-        },
-        "c": [
-         "Playground equipment in Bidar"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bijapur.html"
-        },
-        "c": [
-         "Playground equipment in Bijapur"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-davanagere.html"
-        },
-        "c": [
-         "Playground equipment in Davanagere"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Cities we supply in Karnataka & Andhra Pradesh",
+    "lead": "Open the page for your city to see local details.",
+    "links": [
+     {
+      "label": "Playground equipment in Bangalore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gulbarga.html"
-        },
-        "c": [
-         "Playground equipment in Gulbarga"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Belgaum",
+      "href": "/outdoor-playground-equipment-manufacturer-in-belgaum.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-hospet.html"
-        },
-        "c": [
-         "Playground equipment in Hospet"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bellary",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bellary.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mangalore.html"
-        },
-        "c": [
-         "Playground equipment in Mangalore"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bijapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bijapur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mysore.html"
-        },
-        "c": [
-         "Playground equipment in Mysore"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Davanagere",
+      "href": "/outdoor-playground-equipment-manufacturer-in-davanagere.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raichur.html"
-        },
-        "c": [
-         "Playground equipment in Raichur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Gulbarga",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gulbarga.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-shimoga.html"
-        },
-        "c": [
-         "Playground equipment in Shimoga"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Hospet",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hospet.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tumkur.html"
-        },
-        "c": [
-         "Playground equipment in Tumkur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mangalore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mangalore.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-udupi.html"
-        },
-        "c": [
-         "Playground equipment in Udupi"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mysore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mysore.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-adoni.html"
-        },
-        "c": [
-         "Playground equipment in Adoni"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Raichur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raichur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-amaravati.html"
-        },
-        "c": [
-         "Playground equipment in Amaravati"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Shimoga",
+      "href": "/outdoor-playground-equipment-manufacturer-in-shimoga.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-anantapur.html"
-        },
-        "c": [
-         "Playground equipment in Anantapur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Tumkur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tumkur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhimavaram.html"
-        },
-        "c": [
-         "Playground equipment in Bhimavaram"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Adoni",
+      "href": "/outdoor-playground-equipment-manufacturer-in-adoni.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-chittoor.html"
-        },
-        "c": [
-         "Playground equipment in Chittoor"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Amaravati",
+      "href": "/outdoor-playground-equipment-manufacturer-in-amaravati.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-dharmavaram.html"
-        },
-        "c": [
-         "Playground equipment in Dharmavaram"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Anantapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-anantapur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-eluru.html"
-        },
-        "c": [
-         "Playground equipment in Eluru"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bhimavaram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhimavaram.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gudivada.html"
-        },
-        "c": [
-         "Playground equipment in Gudivada"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Chittoor",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chittoor.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-guntakal.html"
-        },
-        "c": [
-         "Playground equipment in Guntakal"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Dharmavaram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-dharmavaram.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-guntur.html"
-        },
-        "c": [
-         "Playground equipment in Guntur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Eluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-eluru.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-hindupur.html"
-        },
-        "c": [
-         "Playground equipment in Hindupur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Gudivada",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gudivada.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kadapa.html"
-        },
-        "c": [
-         "Playground equipment in Kadapa"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Guntakal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-guntakal.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kakinada.html"
-        },
-        "c": [
-         "Playground equipment in Kakinada"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Guntur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-guntur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kavali.html"
-        },
-        "c": [
-         "Playground equipment in Kavali"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Hindupur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hindupur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kurnool.html"
-        },
-        "c": [
-         "Playground equipment in Kurnool"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kadapa",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kadapa.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-machilipatnam.html"
-        },
-        "c": [
-         "Playground equipment in Machilipatnam"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kakinada",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kakinada.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-madanapalle.html"
-        },
-        "c": [
-         "Playground equipment in Madanapalle"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kavali",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kavali.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nandyal.html"
-        },
-        "c": [
-         "Playground equipment in Nandyal"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kurnool",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kurnool.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-narasaraopet.html"
-        },
-        "c": [
-         "Playground equipment in Narasaraopet"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Machilipatnam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-machilipatnam.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nellore.html"
-        },
-        "c": [
-         "Playground equipment in Nellore"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Madanapalle",
+      "href": "/outdoor-playground-equipment-manufacturer-in-madanapalle.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ongole.html"
-        },
-        "c": [
-         "Playground equipment in Ongole"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Nandyal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nandyal.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-proddatur.html"
-        },
-        "c": [
-         "Playground equipment in Proddatur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Nellore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nellore.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rajahmundry.html"
-        },
-        "c": [
-         "Playground equipment in Rajahmundry"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Ongole",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ongole.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
-        },
-        "c": [
-         "Playground equipment in Srikakulam"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Proddatur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-proddatur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tadepalligudem.html"
-        },
-        "c": [
-         "Playground equipment in Tadepalligudem"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Rajahmundry",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajahmundry.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tadipatri.html"
-        },
-        "c": [
-         "Playground equipment in Tadipatri"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Srikakulam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-srikakulam.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tenali.html"
-        },
-        "c": [
-         "Playground equipment in Tenali"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Tadepalligudem",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tadepalligudem.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-tirupati.html"
-        },
-        "c": [
-         "Playground equipment in Tirupati"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Tadipatri",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tadipatri.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-vijayanagaram.html"
-        },
-        "c": [
-         "Playground equipment in Vijayanagaram"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Tenali",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tenali.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
-        },
-        "c": [
-         "Playground equipment in Vijayawada"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Tirupati",
+      "href": "/outdoor-playground-equipment-manufacturer-in-tirupati.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-visakhapatnam.html"
-        },
-        "c": [
-         "Playground equipment in Visakhapatnam"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Vijayawada",
+      "href": "/outdoor-playground-equipment-manufacturer-in-vijayawada.html"
+     },
+     {
+      "label": "Playground equipment in Visakhapatnam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-visakhapatnam.html"
      }
     ]
    }
@@ -786,11 +632,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Playground Equipment in Karnataka & Andhra Pradesh",
+    "Karnataka & Andhra Pradesh",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
    ]
   ],
@@ -814,6 +660,42 @@
    [
     "Do you install in smaller towns in Karnataka and Andhra Pradesh?",
     "Yes. We deliver by road from Vasai to towns across both states, and our team or a regional dealer installs the equipment."
+   ],
+   [
+    "How much does playground equipment cost in Karnataka & Andhra Pradesh?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Karnataka & Andhra Pradesh?",
+    "Yes. Schools, builders, societies and municipal bodies in Karnataka & Andhra Pradesh can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Karnataka & Andhra Pradesh take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -161,11 +161,6 @@ export default function Section5(p: Section5Props) {
               </div>
               <div className="col-12 text-center text-md-end mt-20px">
                 <input
-                  name="redirect"
-                  type="hidden"
-                  value="https://funplaysystems.com/thank-you.html"
-                />{" "}
-                <input
                   name="title"
                   type="hidden"
                   value="Business Development Executive (BDE)"

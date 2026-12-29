@@ -1,17 +1,20 @@
 {
  "path": "/projects/dighe-garden.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Dighe Garden, Thane: Public Playground Project | FunPlay",
   "description": "See the playground FunPlay Systems designed and installed at Dighe Garden, Thane: inclusive play equipment for a busy public garden. View photos of the project.",
   "canonical": "https://funplaysystems.com/projects/dighe-garden.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/dighe-garden-thane/5.jpg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": "/images/Fun-Field-product-catalogue.jpg",
@@ -22,46 +25,145 @@
  },
  "sections": [
   {
-   "component": "DigheGarden",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Dighe Garden",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "THANE"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "A public garden in Thane fitted with inclusive play equipment that gets children and parents outdoors."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Dighe Garden"
+     }
+    ],
+    "h1Text": "Dighe Garden",
+    "introText": "A public garden in Thane fitted with inclusive play equipment that gets children and parents outdoors. There are play stations and spring riders for children, and outdoor gym machines for adults.",
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "Play station among palm trees at Dighe Garden, Thane"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Thane, Maharashtra"
+     },
+     {
+      "label": "Type of site",
+      "value": "Public garden"
+     },
+     {
+      "label": "Products installed",
+      "value": "Fun Field"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Dighe Garden",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "dighe-garden",
+    "photos": [
+     {
+      "src": "/images/projects/dighe-garden-thane/1.jpg",
+      "alt": "Girl riding a red spring rider at Dighe Garden"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/2.jpg",
+      "alt": "Blue and orange play station with twin towers at Dighe Garden"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/3.jpg",
+      "alt": "Play station with tube slides and a yellow climbing wall at Dighe Garden"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/4.jpg",
+      "alt": "Small play tower with a yellow slide and climbing wall at Dighe Garden"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/6.jpg",
+      "alt": "Play station seen from the garden path at Dighe Garden"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/7.jpg",
+      "alt": "Outdoor gym machines at Dighe Garden"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/feature-image.jpg",
+      "alt": "Palm-lined path into Dighe Garden, Thane"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeModels",
    "props": {
-    "pText": "Products Installed",
-    "aText": " View Product ",
-    "spanText": "Fun Field",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "178.4M",
+    "h2Text": "Products installed here",
+    "leadText": "Open a product for its size, colours and full specifications.",
+    "groups": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
+      "items": [
+       {
+        "text": "Fun Field is the second largest structure in our Play Lands range, with a product area of 44'10\" x 42'9\".",
+        "imgSrc": "/images/Fun-Field-product-catalogue.jpg",
+        "imgAlt": "Fun Field large jungle-themed multi play station with towers and slides",
+        "href": "/corecraft/play-lands/fun-field.html"
+       }
       ]
      }
     ],
-    "spanText4": "21 USERS"
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Nakshatravan",
+      "text": "Thane, Maharashtra. Play equipment set into a nature-themed garden.",
+      "imgSrc": "/images/projects/nakshatra-van-thane/1.jpg",
+      "imgAlt": "Play equipment at Nakshatravan garden, Thane",
+      "href": "/projects/nakshatravan.html"
+     },
+     {
+      "h3Text": "Dindigul Resorts",
+      "text": "Dindigul, Tamil Nadu. An outdoor play area that keeps young guests busy while families relax.",
+      "imgSrc": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "imgAlt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu",
+      "href": "/projects/dindigul-resorts-tamil-nadu.html"
+     },
+     {
+      "h3Text": "Nicon Vista",
+      "text": "Mumbai, Maharashtra. A modern play zone for the residents.",
+      "imgSrc": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "imgAlt": "Multi play station with tube slides at Nicon Vista, Mumbai",
+      "href": "/projects/nicon-vista.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/dighe-garden.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Dighe Garden",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -85,5 +187,6 @@
    "name": "Dighe Garden",
    "location": "THANE"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

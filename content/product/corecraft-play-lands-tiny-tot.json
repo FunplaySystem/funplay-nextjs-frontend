@@ -56,536 +56,314 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Play Lands",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "label": "Tiny Tot"
+     }
+    ],
     "h1Text": [
      "Tiny Tot ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Multi Play Station"
       ]
      }
     ],
-    "pText": "PLAMPFS09",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Royal Turquoise & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #1d3845 50%,\n                    #c4ae00 50%\n                  );\n                ",
-       "images": [
-        "/images/play-lands-tiny-tot-2.jpg",
-        "/images/play-lands-tiny-tot.jpg",
-        "/images/play-lands-tiny-tot-1.jpg"
-       ],
-       "alts": [
-        "Tiny Tot small multi play station in royal turquoise and yellow with tube slide",
-        "Tiny Tot toddler play station with tube slide, open slide and steps on a dark safety surface",
-        "Top view of Tiny Tot playground with hexagonal roof and three slides"
-       ]
-      }
-     ],
-     "name": "Tiny Tot"
-    },
-    "items": [
+    "introText": "Tiny Tot is the Play Lands unit for younger children, with key users from 3 to 9 years.",
+    "name": "Tiny Tot",
+    "ratio": 1.516,
+    "colours": [
      {
-      "divDataAlts": "[\"Tiny Tot small multi play station in royal turquoise and yellow with tube slide\", \"Tiny Tot toddler play station with tube slide, open slide and steps on a dark safety surface\", \"Top view of Tiny Tot playground with hexagonal roof and three slides\"]",
-      "divDataImgs": "[\"/images/play-lands-tiny-tot-2.jpg\", \"/images/play-lands-tiny-tot.jpg\", \"/images/play-lands-tiny-tot-1.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #1d3845 50%, #c4ae00 50% )"
-      },
-      "divText": "",
-      "spanText": "Royal Turquoise & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Royal Turquoise & Play Yellow",
+      "swatch": "linear-gradient( to right, #1d3845 50%, #c4ae00 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/play-lands.html"
-        },
-        "c": [
-         "Play Lands"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Tiny Tot"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Tiny Tot is the Play Lands unit for younger children, with key users from 3 to 9 years. Children walk up steps instead of a steep climb, and the deck under a hexagonal roof leads to three slides, including a tube slide and an open slide. Activities are kept to climbing and sliding, which is what children of this age go back to again and again. It comes in Royal Turquoise and Play Yellow. The product area is 31'9\" x 24'11\" and the safe play area is 37'9\" x 30'11\". It suits pre-schools, day care centres and the toddler corner of a housing society. The listed capacity is 15. For 3 years, our warranty covers manufacturing defects in its galvanised pipe, roto-moulded parts, composite laminates and play rope. Tell us how many children use the space and we will plan around it."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/play-lands/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-9 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Tiny Tot play station",
-    "imgSrc": "/images/Tiny-Tot.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "967.74 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "759.46 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Galvanised posts hold the deck and hexagonal roof, and all three slides are roto-moulded, so they stay rust-free outdoors. Depending on the soil, we put it on a self-standing base or grout it in. Young children need soft ground wherever they step off, so surface the whole 37'9\" x 30'11\" area with rubber flooring. Check step treads and slide edges during regular maintenance.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/play-lands-tiny-tot-2.jpg",
+        "alt": "Tiny Tot small multi play station in royal turquoise and yellow with tube slide",
+        "zoom": 166.84,
+        "x": 31.68,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/play-lands-tiny-tot.jpg",
+        "alt": "Tiny Tot toddler play station with tube slide, open slide and steps on a dark safety surface",
+        "zoom": 166.86,
+        "x": 34.74,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 9 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
+        "src": "/images/play-lands-tiny-tot-1.jpg",
+        "alt": "Top view of Tiny Tot playground with hexagonal roof and three slides",
+        "zoom": 166.86,
+        "x": 33.69,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "31'9\" x 24'11\""
+      "label": "Recommended age",
+      "value": "3 to 9 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "37'9\" x 30'11\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "37'9\" x 30'11\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "PLAMPFS09"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Tiny Tot",
+    "leadText": [
+     "It comes in Royal Turquoise and Play Yellow. The listed capacity is 15. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands multi play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Steps and three slides",
+      "pText": "Children walk up steps instead of a steep climb, and the deck under a hexagonal roof leads to three slides, including a tube slide and an open slide."
+     },
+     {
+      "h3Text": "Climbing and sliding",
+      "pText": "Activities are kept to climbing and sliding, which is what children of this age go back to again and again."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "It suits pre-schools, day care centres and the toddler corner of a housing society."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Tiny Tot",
+    "area": [
+     31.75,
+     24.9167
+    ],
+    "safe": [
+     37.75,
+     30.9167
+    ],
+    "areaLabel": "31'9\" x 24'11\"",
+    "safeLabel": "37'9\" x 30'11\"",
+    "leadText": "The product area is 31'9\" x 24'11\" and the safe play area is 37'9\" x 30'11\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "31'9\" x 24'11\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "37'9\" x 30'11\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "967.74 x 759.46 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Royal Turquoise & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "PLAMPFS09"
+     },
+     {
+      "label": "Range",
+      "value": "Play Lands"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Tiny-Tot.jpg",
+     "imgAlt": "Top-view line drawing of Tiny Tot play station"
+    },
+    "careText": "Galvanised posts hold the deck and hexagonal roof, and all three slides are roto-moulded, so they stay rust-free outdoors. Depending on the soil, we put it on a self-standing base or grout it in. Young children need soft ground wherever they step off, so surface the whole 37'9\" x 30'11\" area with rubber flooring. Check step treads and slide edges during regular maintenance.",
+    "warrantyText": "For 3 years, our warranty covers manufacturing defects in its galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "We Wonderland",
+      "text": "We Wonderland has a carousel-style canopy in Crazy Pink and Play Yellow, which gives it a fairground look.",
+      "imgSrc": "/images/play-lands-we-wonderland-1.jpg",
+      "imgAlt": "We Wonderland pink and yellow playground with carousel-style canopy, slides and swing",
+      "href": "/corecraft/play-lands/we-wonderland.html"
+     },
+     {
+      "name": "Azure Space",
+      "text": "Azure Space is a space-themed multi play station from our CoreCraft Play Lands range, finished in Sky Blue and Knight Blue.",
+      "imgSrc": "/images/Azure-Scape-product-catalogue.jpg",
+      "imgAlt": "Azure Scape space-themed multi play station in sky blue and knight blue",
+      "href": "/corecraft/play-lands/azure-space.html"
+     },
+     {
+      "name": "Coral Cascade",
+      "text": "Coral Cascade is built around a central tower, with climbing arms reaching out on each side.",
+      "imgSrc": "/images/Coral-Cascade-product-catalogue.jpg",
+      "imgAlt": "Coral Cascade multi play station in play orange with slides and climbing nets",
+      "href": "/corecraft/play-lands/coral-cascade.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Tiny Tot",
+    "leadText": [
+     "Give children more to do around Tiny Tot with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/play-lands/tiny-tot.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Tiny Tot",
+    "sku": "PLAMPFS09",
+    "leadText": "Tell us how many children use the space and we will plan around it."
    }
   }
  ],
@@ -608,7 +386,7 @@
     "https://funplaysystems.com/corecraft/play-lands.html"
    ],
    [
-    "Tiny Tot Multi Play Station",
+    "Tiny Tot",
     "https://funplaysystems.com/corecraft/play-lands/tiny-tot.html"
    ]
   ],
@@ -658,5 +436,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

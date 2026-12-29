@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/kagzi.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Origami Play Structures | Kagzi | FunPlay Originals",
   "description": "Kagzi origami-inspired play structures: paper boat, bird, fish, frog and plane designs that climb, slide and swing.",
@@ -26,151 +26,205 @@
  },
  "sections": [
   {
-   "component": "KagziOrigamiInspiredPlayStructures",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Kagzi Origami-Inspired Play Structures",
-    "h2Text": "Kagzi"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Kagzi"
+     }
+    ],
+    "h1Text": [
+     "Kagzi ",
+     {
+      "tag": "span",
+      "c": [
+       "Origami-Inspired Play Structures"
+      ]
+     }
+    ],
+    "introText": "Folded paper toys, scaled up for the playground. Children climb a paper crane, slide from a paper plane, swing inside a paper fish and crawl through a paper mouse.",
+    "models": [
+     "/funplay-originals/kagzi/paper-bird.html",
+     "/funplay-originals/kagzi/paper-boat.html",
+     "/funplay-originals/kagzi/paper-fish.html",
+     "/funplay-originals/kagzi/paper-frog.html",
+     "/funplay-originals/kagzi/paper-mouse.html",
+     "/funplay-originals/kagzi/paper-plane.html"
+    ],
+    "countText": "6 origami play structures",
+    "photo": {
+     "src": "/images/Paper-Plane-1.jpg",
+     "alt": "Paper Plane origami plane-themed tower with long yellow slide and climbing net",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 44.75,
+     "bg": "rgb(255 255 255)",
+     "caption": "Paper Plane",
+     "href": "/funplay-originals/kagzi/paper-plane.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 6 origami play structures",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Paper Boat origami play station with slide and net tunnel",
-        "imgSrc": "/images/Paper-Boat-product-catalogue.jpg",
-        "aHref": "/funplay-originals/kagzi/paper-boat.html",
-        "aText": " View Product ",
-        "spanText": "Paper Boat",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "23.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #a2ceda 50%, #c92c4b 50% )"
-        }
-       },
-       {
-        "imgAlt": "Paper Bird origami crane climber with rope net in baby blue",
+        "text": "Paper Bird is an origami crane turned into a climbing structure, part of our Kagzi collection.",
         "imgSrc": "/images/Paper-Bird-product-catalogue.jpg",
-        "aHref": "/funplay-originals/kagzi/paper-bird.html",
-        "aText": " View Product ",
-        "spanText": "Paper Bird",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "10.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #499ccb 0% 33.33%, #235da0 33.33% 66.66%, #0c0c12 66.66% 100% )"
-        }
+        "imgAlt": "Paper Bird origami crane climber with rope net in baby blue",
+        "href": "/funplay-originals/kagzi/paper-bird.html"
        },
        {
-        "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
-        "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
-        "aHref": "/funplay-originals/kagzi/paper-plane.html",
-        "aText": " View Product ",
-        "spanText": "Paper plane",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "27.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e04a6b 0% 33.33%, #bbc500 33.33% 66.66%, #0a0a0d 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
+        "text": "Paper Boat scales up the folded paper boat every child has made into a play station for ages 5 to 12.",
+        "imgSrc": "/images/Paper-Boat-product-catalogue.jpg",
+        "imgAlt": "Paper Boat origami play station with slide and net tunnel",
+        "href": "/funplay-originals/kagzi/paper-boat.html"
+       },
        {
-        "imgAlt": "Paper Fish origami fish-themed swing set",
+        "text": "Paper Fish is a swing set dressed as an origami fish, with orange fish panels on a blue frame and a Mango Yellow seat.",
         "imgSrc": "/images/paper-fish-product-catalogue.jpg",
-        "aHref": "/funplay-originals/kagzi/paper-fish.html",
-        "aText": " View Product ",
-        "spanText": "Paper fish",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "8.8M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #b75d00 0% 33.33%, #87b3c4 33.33% 66.66%, #e3dd00 66.66% 100% )"
-        }
+        "imgAlt": "Paper Fish origami fish-themed swing set",
+        "href": "/funplay-originals/kagzi/paper-fish.html"
        },
        {
-        "imgAlt": "Paper Mouse origami crawl tunnel on a pink safety surface",
-        "imgSrc": "/images/Paper-Mouse-product-catalogue.jpg",
-        "aHref": "/funplay-originals/kagzi/paper-mouse.html",
-        "aText": " View Product ",
-        "spanText": "Paper Mouse",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "7.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e1b5cb 0% 33.33%, #e1b5ca 33.33% 66.66%, #79c3e1 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Paper Frog origami spring rider in dark green",
+        "text": "Paper Frog is a spring rider shaped like a folded paper frog, in a dark green Mineral shade with yellow handles.",
         "imgSrc": "/images/Paper-Frog-product-catalogue.jpg",
-        "aHref": "/funplay-originals/kagzi/paper-frog.html",
-        "aText": " View Product ",
-        "spanText": "Paper Frog",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "0.34M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #224f47 0% 33.33%, #ffc900 33.33% 66.66%, #030304 66.66% 100% )"
-        }
+        "imgAlt": "Paper Frog origami spring rider in dark green",
+        "href": "/funplay-originals/kagzi/paper-frog.html"
+       },
+       {
+        "text": "Paper Mouse is a crawl tunnel for younger children, shaped like an origami mouse in Pink Pearl and grey.",
+        "imgSrc": "/images/Paper-Mouse-product-catalogue.jpg",
+        "imgAlt": "Paper Mouse origami crawl tunnel on a pink safety surface",
+        "href": "/funplay-originals/kagzi/paper-mouse.html"
+       },
+       {
+        "text": "Paper Plane is a double-decker play tower styled as a folded paper plane.",
+        "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+        "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+        "href": "/funplay-originals/kagzi/paper-plane.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/funplay-originals/kagzi/paper-bird.html"
+     },
+     {
+      "href": "/funplay-originals/kagzi/paper-boat.html"
+     },
+     {
+      "href": "/funplay-originals/kagzi/paper-fish.html"
+     },
+     {
+      "href": "/funplay-originals/kagzi/paper-frog.html"
+     },
+     {
+      "href": "/funplay-originals/kagzi/paper-mouse.html"
+     },
+     {
+      "href": "/funplay-originals/kagzi/paper-plane.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Khel Khud",
+      "text": "Story-led towers, climbers and a new kind of see saw.",
+      "imgSrc": "/images/candilicious-play-product-catalogue.jpg",
+      "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+      "href": "/funplay-originals/khel-khud.html"
+     },
+     {
+      "h3Text": "Organic Play",
+      "text": "Snail, parrot, hen and leaf shapes to climb and slide.",
+      "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+      "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "h3Text": "Timeless Play",
+      "text": "Kite, chausar, puzzle and fugadi at playground size.",
+      "imgSrc": "/images/Chausar-product-catalogue.jpg",
+      "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
+      "href": "/funplay-originals/timeless-play.html"
+     },
+     {
+      "h3Text": "Wall Play",
+      "text": "Peg board, figure climber and play house for small sites.",
+      "imgSrc": "/images/udanchu-product-catalogue.jpg",
+      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+      "href": "/funplay-originals/wall-play.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/kagzi.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Kagzi equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -220,5 +274,10 @@
     "https://funplaysystems.com/funplay-originals/kagzi/paper-plane.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

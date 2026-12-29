@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/forestia.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Jungle Playground Equipment | Forestia | FunPlay",
   "description": "Forestia jungle-themed multi play stations by FunPlay: palm-tree towers, slides, nets and swings for ages 3–12. See models and get a quote.",
@@ -26,178 +26,195 @@
  },
  "sections": [
   {
-   "component": "ForestiaJungleThemedPlaygroundEquipment",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Forestia"
+     }
+    ],
+    "h1Text": [
+     "Forestia ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Nature inspired"
+       "Jungle-Themed Playground Equipment"
       ]
      }
     ],
-    "h1Text": "Forestia Jungle-Themed Playground Equipment"
+    "introText": "Flower canopies, tree-house towers and a jungle feel for parks and school grounds. Jungle Jive-l1 is the entry piece for children aged 3 to 9. King Kong Play Park is the biggest structure in the series.",
+    "models": [
+     "/corecraft/forestia/blossam-brook.html",
+     "/corecraft/forestia/gloracia.html",
+     "/corecraft/forestia/jungle-jive-l1.html",
+     "/corecraft/forestia/jungle-jive-l2.html",
+     "/corecraft/forestia/king-kong-play-park.html"
+    ],
+    "countText": "5 jungle play stations",
+    "photo": {
+     "src": "/images/King-Kong-Play-Park-1-product-image.jpg",
+     "alt": "King Kong Play Park large jungle-themed playground in forest green with towers, tube slides and bridges",
+     "ratio": 1.75,
+     "zoom": 102.04,
+     "x": 1.02,
+     "bg": "rgb(255 255 255)",
+     "caption": "King Kong Play Park",
+     "href": "/corecraft/forestia/king-kong-play-park.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 5 jungle play stations",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Jungle Jive Level 1 play station with flower canopy, slide and swings",
-      "imgSrc": "/images/JungleJive-Level1-product-catalogue.jpg",
-      "aHref": "/corecraft/forestia/jungle-jive-l1.html",
-      "aText": " View Product ",
-      "spanText": "Jungle Jive l1",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "18.3M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
       "items": [
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #f5d865 50%, #427e77 50% )"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "Jungle Jive Level 2 play station with flower canopy, slide, tunnel and net",
-      "imgSrc": "/images/JungleJive-Level2-product-catalogue.jpg",
-      "aHref": "/corecraft/forestia/jungle-jive-l2.html",
-      "aText": " View Product ",
-      "spanText": "Jungle Jive l2",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "65.0M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #c0c500 50%, #7aada5 50% )"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "Gloracia tree-house playground with palm towers, slides and climbing net",
-      "imgSrc": "/images/Gloracia-product-catalogue.jpg",
-      "aHref": "/corecraft/forestia/gloracia.html",
-      "aText": " View Product ",
-      "spanText": "Gloracia",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "44.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #f2a100 50%, #538b84 50% )"
-        }
+        "text": "Blossam Brook brings the outdoors into the play structure.",
+        "imgSrc": "/images/BlossomBrook-product-catalogue.jpg",
+        "imgAlt": "Blossom Brook nature-themed multi play station with palm trees and slides",
+        "href": "/corecraft/forestia/blossam-brook.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #ebd049 50%, #2c5b6f 50% )",
-         "marginLeft": "-10px"
-        }
+        "text": "Gloracia is a tree-house style play station in Play Yellow.",
+        "imgSrc": "/images/Gloracia-product-catalogue.jpg",
+        "imgAlt": "Gloracia tree-house playground with palm towers, slides and climbing net",
+        "href": "/corecraft/forestia/gloracia.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #ecef00 50%, #538b84 50% )",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Blossom Brook nature-themed multi play station with palm trees and slides",
-      "imgSrc": "/images/BlossomBrook-product-catalogue.jpg",
-      "aHref": "/corecraft/forestia/blossam-brook.html",
-      "aText": " View Product ",
-      "spanText": "Blossam Brook",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "81.6M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #2c528d 50%, #c5cddb 50% )"
-        }
+        "text": "Jungle Jive-l1 is the entry piece of our Forestia jungle series, built for children aged 3 to 9.",
+        "imgSrc": "/images/JungleJive-Level1-product-catalogue.jpg",
+        "imgAlt": "Jungle Jive Level 1 play station with flower canopy, slide and swings",
+        "href": "/corecraft/forestia/jungle-jive-l1.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #c9222f 50%, #95b2ae 50% )",
-         "marginLeft": "-10px"
-        }
+        "text": "Jungle Jive-l2 is a larger version of the flower-canopy design, made for children aged 5 to 12.",
+        "imgSrc": "/images/JungleJive-Level2-product-catalogue.jpg",
+        "imgAlt": "Jungle Jive Level 2 play station with flower canopy, slide, tunnel and net",
+        "href": "/corecraft/forestia/jungle-jive-l2.html"
        },
        {
-        "divStyle": {
-         "background": "linear-gradient( to right, #e28733 50%, #416573 50% )",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
-     },
-     {
-      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
-      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
-      "aHref": "/corecraft/forestia/king-kong-play-park.html",
-      "aText": " View Product ",
-      "spanText": "King Kong Play Park",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "197.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #417c72 50%, #bfae93 50% )"
-        }
+        "text": "King Kong Play Park is the biggest structure in our Forestia series.",
+        "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+        "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+        "href": "/corecraft/forestia/king-kong-play-park.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/forestia/blossam-brook.html"
+     },
+     {
+      "href": "/corecraft/forestia/gloracia.html"
+     },
+     {
+      "href": "/corecraft/forestia/jungle-jive-l1.html"
+     },
+     {
+      "href": "/corecraft/forestia/jungle-jive-l2.html"
+     },
+     {
+      "href": "/corecraft/forestia/king-kong-play-park.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Robo Romp",
+      "text": "Robot play stations with tube slides and climbing walls.",
+      "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+      "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+      "href": "/corecraft/robo-romp.html"
+     },
+     {
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "h3Text": "Garden Decor",
+      "text": "Benches, gazebos, pergolas, canopy swings and bins.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/forestia.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Forestia equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -243,5 +260,10 @@
     "https://funplaysystems.com/corecraft/forestia/king-kong-play-park.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

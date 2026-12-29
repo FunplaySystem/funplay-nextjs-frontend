@@ -80,592 +80,402 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "label": "Hittu"
+     }
+    ],
     "h1Text": [
      "Hittu ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Nature Play Structure"
       ]
      }
     ],
-    "pText": "FOO04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sea Green",
-       "swatch": "\n                  background: conic-gradient(\n                    #389622 0% 33.33%,\n                    #b26671 33.33% 66.66%,\n                    #c7c4c5 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Hittu-1.jpg",
-        "/images/Hittu-2.jpg",
-        "/images/Hittu-3.jpg",
-        "/images/Hittu-4.jpg",
-        "/images/Hittu-5.jpg",
-        "/images/Hittu-6.jpg",
-        "/images/Hittu-7.jpg",
-        "/images/Hittu-8.jpg",
-        "/images/Hittu-9.jpg",
-        "/images/Hittu-10.jpg",
-        "/images/Hittu-11.jpg",
-        "/images/Hittu-12.jpg",
-        "/images/Hittu-13.jpg",
-        "/images/Hittu-14.jpg",
-        "/images/Hittu-15.jpg"
-       ],
-       "alts": [
-        "Hittu bird-faced play tower with twin green slides and pink climbing frame",
-        "Front view of Hittu play tower with grey bird face and two green slides",
-        "Hittu bird-themed play station with two green slides on a pink background",
-        "Close view of Hittu bird face tower with rope net and green slides",
-        "Side view of Hittu play tower with net climber and green slides",
-        "Top-angle view of Hittu with two curved green slides",
-        "Hittu bird play tower with ladder frame and green slides",
-        "Front view of Hittu play tower with yellow beak deck and green slides",
-        "Close view of Hittu pink climbing frame, rope net and green slide",
-        "Hittu bird-faced play tower with twin green slides on a peach background",
-        "Side view of Hittu play tower with green climber and slides",
-        "Hittu play tower with bird face, yellow beak and two green slides",
-        "Hittu bird-faced tower with green slides on a pink safety surface",
-        "Side view of Hittu with green leaf climber, net frame and slide",
-        "Hittu sea green bird tower with twin slides on a pink surface"
-       ]
-      }
-     ],
-     "name": "Hittu"
-    },
-    "items": [
+    "introText": "Hittu, also called the Pink Hen, is a bird-faced play tower with its wings spread as two Sea Green slides.",
+    "name": "Hittu",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Hittu bird-faced play tower with twin green slides and pink climbing frame\", \"Front view of Hittu play tower with grey bird face and two green slides\", \"Hittu bird-themed play station with two green slides on a pink background\", \"Close view of Hittu bird face tower with rope net and green slides\", \"Side view of Hittu play tower with net climber and green slides\", \"Top-angle view of Hittu with two curved green slides\", \"Hittu bird play tower with ladder frame and green slides\", \"Front view of Hittu play tower with yellow beak deck and green slides\", \"Close view of Hittu pink climbing frame, rope net and green slide\", \"Hittu bird-faced play tower with twin green slides on a peach background\", \"Side view of Hittu play tower with green climber and slides\", \"Hittu play tower with bird face, yellow beak and two green slides\", \"Hittu bird-faced tower with green slides on a pink safety surface\", \"Side view of Hittu with green leaf climber, net frame and slide\", \"Hittu sea green bird tower with twin slides on a pink surface\"]",
-      "divDataImgs": "[\"/images/Hittu-1.jpg\", \"/images/Hittu-2.jpg\", \"/images/Hittu-3.jpg\", \"/images/Hittu-4.jpg\", \"/images/Hittu-5.jpg\", \"/images/Hittu-6.jpg\", \"/images/Hittu-7.jpg\", \"/images/Hittu-8.jpg\", \"/images/Hittu-9.jpg\", \"/images/Hittu-10.jpg\", \"/images/Hittu-11.jpg\", \"/images/Hittu-12.jpg\", \"/images/Hittu-13.jpg\", \"/images/Hittu-14.jpg\", \"/images/Hittu-15.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #389622 0% 33.33%, #b26671 33.33% 66.66%, #c7c4c5 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Sea Green"
+      "name": "Sea Green",
+      "swatch": "conic-gradient( #389622 0% 33.33%, #b26671 33.33% 66.66%, #c7c4c5 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Hittu-1.jpg",
+        "alt": "Hittu bird-faced play tower with twin green slides and pink climbing frame",
+        "zoom": 120.14,
+        "x": 10.13,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Hittu-2.jpg",
+        "alt": "Front view of Hittu play tower with grey bird face and two green slides",
+        "zoom": 144.55,
+        "x": 21.97,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-3.jpg",
+        "alt": "Hittu bird-themed play station with two green slides on a pink background",
+        "zoom": 144.55,
+        "x": 21.22,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-4.jpg",
+        "alt": "Close view of Hittu bird face tower with rope net and green slides",
+        "zoom": 144.55,
+        "x": 22.5,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-5.jpg",
+        "alt": "Side view of Hittu play tower with net climber and green slides",
+        "zoom": 144.55,
+        "x": 27.32,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-6.jpg",
+        "alt": "Top-angle view of Hittu with two curved green slides",
+        "zoom": 144.55,
+        "x": 21.75,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-7.jpg",
+        "alt": "Hittu bird play tower with ladder frame and green slides",
+        "zoom": 144.55,
+        "x": 21.9,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-8.jpg",
+        "alt": "Front view of Hittu play tower with yellow beak deck and green slides",
+        "zoom": 144.55,
+        "x": 22.35,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-9.jpg",
+        "alt": "Close view of Hittu pink climbing frame, rope net and green slide",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(224 202 214)"
+       },
+       {
+        "src": "/images/Hittu-10.jpg",
+        "alt": "Hittu bird-faced play tower with twin green slides on a peach background",
+        "zoom": 125.07,
+        "x": 13.9,
+        "bg": "rgb(251 211 201)"
+       },
+       {
+        "src": "/images/Hittu-11.jpg",
+        "alt": "Side view of Hittu play tower with green climber and slides",
+        "zoom": 120.14,
+        "x": 9.88,
+        "bg": "rgb(251 211 201)"
+       },
+       {
+        "src": "/images/Hittu-12.jpg",
+        "alt": "Hittu play tower with bird face, yellow beak and two green slides",
+        "zoom": 120.14,
+        "x": 10.26,
+        "bg": "rgb(251 211 201)"
+       },
+       {
+        "src": "/images/Hittu-13.jpg",
+        "alt": "Hittu bird-faced tower with green slides on a pink safety surface",
+        "zoom": 128.95,
+        "x": 15.08,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Hittu-14.jpg",
+        "alt": "Side view of Hittu with green leaf climber, net frame and slide",
+        "zoom": 119.51,
+        "x": 9.82,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Hittu-15.jpg",
+        "alt": "Hittu sea green bird tower with twin slides on a pink surface",
+        "zoom": 127.69,
+        "x": 12.78,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "25'9\" x 20'4\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOO04"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Hittu",
+    "leadText": [
+     "It is part of our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play range"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Rope net and wing slides",
+      "pText": "Children climb up a rope net and the pink climbing frame behind the grey bird face, then slide down either wing."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Two at once",
+      "pText": "Two slides mean two children can come down together, which helps at busy times in a school break."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Play here builds imagination and gross motor skills."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/organic-play.html"
-        },
-        "c": [
-         "Organic Play"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Hittu"
-      ]
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Hittu",
+    "area": [
+     20.25,
+     15.3333
+    ],
+    "safe": [
+     25.75,
+     20.3333
+    ],
+    "areaLabel": "20'3\" x 15'4\"",
+    "safeLabel": "25'9\" x 20'4\"",
+    "leadText": "It is designed for ages 5 to 12, takes up to 15 children, and covers 20'3\" x 15'4\", with a safe play area of 25'9\" x 20'4\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "20'3\" x 15'4\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "25'9\" x 20'4\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "617.22 x 467.36 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imagination, gross motor skills"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Sea Green"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO04"
+     },
+     {
+      "label": "Range",
+      "value": "Organic Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Hittu-top.jpg",
+     "imgAlt": "Top-view line drawing of Hittu play tower with two slides"
+    },
+    "careText": "Hittu is built on galvanised pipe with roto-moulded slides and a play rope net, set self-standing or grouted as the ground needs. The two slides exit on opposite sides, so the 25'9\" x 20'4\" zone needs clear ground and impact flooring at both ends. Check the net and the bird face panel fixings regularly.",
+    "warrantyText": "The 3-year warranty covers its pipe, moulded parts, laminates and rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Hittu, also called the Pink Hen, is a bird-faced play tower with its wings spread as two Sea Green slides. Children climb up a rope net and the pink climbing frame behind the grey bird face, then slide down either wing. Two slides mean two children can come down together, which helps at busy times in a school break. It is designed for ages 5 to 12, takes up to 15 children, and covers 20'3\" x 15'4\", with a safe play area of 25'9\" x 20'4\". Play here builds imagination and gross motor skills. It is part of our Organic Play range. The 3-year warranty covers its pipe, moulded parts, laminates and rope. Ask us how Hittu fits your play area."
+      "name": "Kukura",
+      "text": "Kukura is a rooster-shaped spring rider from our Organic Play collection, painted in black, yellow and green.",
+      "imgSrc": "/images/Kukura-product-catalogue.jpg",
+      "imgAlt": "Kukura rooster-shaped spring rider",
+      "href": "/funplay-originals/organic-play/kukura.html"
+     },
+     {
+      "name": "Monstera",
+      "text": "Monstera is a twin-tower play station whose frames copy the curved, split leaves of the monstera plant.",
+      "imgSrc": "/images/Monstera-product-catalogue.jpg",
+      "imgAlt": "Monstera leaf-themed twin-tower play station with yellow slides",
+      "href": "/funplay-originals/organic-play/monstera.html"
+     },
+     {
+      "name": "Pachkili",
+      "text": "Pachkili is a parrot-faced play tower in yellow and green that works as a small circuit.",
+      "imgSrc": "/images/Pachakili-product-catalogue.jpg",
+      "imgAlt": "Pachkili parrot-faced play tower with crawl tunnel and net climber",
+      "href": "/funplay-originals/organic-play/pachkili.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/organic-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Hittu",
+    "leadText": [
+     "Give children more to do around Hittu with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Imagination"
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Gross Motor Skills"
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Hittu play tower with two slides",
-    "imgSrc": "/images/Hittu-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "617.22 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "467.36 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/organic-play/hittu.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Hittu is built on galvanised pipe with roto-moulded slides and a play rope net, set self-standing or grouted as the ground needs. The two slides exit on opposite sides, so the 25'9\" x 20'4\" zone needs clear ground and impact flooring at both ends. Check the net and the bird face panel fixings regularly.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imagination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Gross Motor Skills"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "20'3\" x 15'4\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "25'9\" x 20'4\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Hittu",
+    "sku": "FOO04",
+    "leadText": "Ask us how Hittu fits your play area."
    }
   }
  ],
@@ -688,7 +498,7 @@
     "https://funplaysystems.com/funplay-originals/organic-play.html"
    ],
    [
-    "Hittu Nature Play Structure",
+    "Hittu",
     "https://funplaysystems.com/funplay-originals/organic-play/hittu.html"
    ]
   ],
@@ -749,5 +559,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

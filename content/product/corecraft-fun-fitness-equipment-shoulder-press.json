@@ -36,123 +36,218 @@
   "line": "corecraft",
   "series": "/corecraft/fun-fitness-equipment.html",
   "image": "/images/Shoulder-Press-product-image.jpg",
-  "cardImage": null
+  "cardImage": null,
+  "name": "Shoulder Press"
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname h4 text-dark-gray fw-600",
-    "h1Text": [
-     "Shoulder Press"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Shoulder Press"
+     }
     ],
-    "pText": "FFE006S",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange",
-       "swatch": "background: linear-gradient(to right, #ff6400 50%, #ff6400 50%);",
-       "images": [
-        "/images/Shoulder-Press-product-image.jpg"
-       ],
-       "alts": [
-        ""
-       ]
-      }
-     ],
-     "name": ""
-    },
-    "items": [
+    "h1Text": "Shoulder Press",
+    "introText": "The single Shoulder Press in our Fun Fitness range has one orange seat with a backrest on a grey post, and two handles that reach forward above the user's head.",
+    "name": "Shoulder Press",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"\"]",
-      "divDataImgs": "[\"/images/Shoulder-Press-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient(to right, #ff6400 50%, #ff6400 50%)"
+      "name": "Play Orange",
+      "swatch": "linear-gradient(to right, #ff6400 50%, #ff6400 50%)",
+      "views": [
+       {
+        "src": "/images/Shoulder-Press-product-image.jpg",
+        "alt": "Shoulder Press outdoor gym equipment",
+        "zoom": 196.25,
+        "x": 44.24,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE006S"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Shoulder Press is used",
+    "leadText": [
+     "The listed colour is Play Orange. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Play Orange"
+      "c": [
+       "Fun Fitness outdoor gym equipment"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "How to use it",
+      "pText": "The user sits, pushes the handles upward and lowers them under control, working the shoulders and arms with body weight as the load."
+     },
+     {
+      "h3Text": "Fits tight spaces",
+      "pText": "A single machine fits where space is tight, such as a terrace gym or a small society garden, and pairs well with a leg machine nearby."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Orange"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE006S"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "The pressing arm turns on a pivot near the top of the post, which is the main part to inspect and grease. A one-seat Shoulder Press can be fixed self-standing on a firm slab or grouted. Leave clear headroom above the handles and space in front of the seat.",
+    "warrantyText": "Ask us for its drawing and warranty terms with your quote. We will confirm the Shoulder Press warranty in your quote; standard terms are 3 years on galvanised pipes and 1 year on bearings."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Shoulder Twirl Double",
+      "text": "The Shoulder Twirl Double has two shoulder wheels on one post, so two people can exercise side by side.",
+      "imgSrc": "/images/shoulder-twirl-double-product-catalogue.jpg",
+      "imgAlt": "Two-user shoulder twirl wheel outdoor gym station",
+      "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+     },
+     {
+      "name": "Shoulder Twirl",
+      "text": "The Shoulder Twirl is a single shoulder wheel on a post, finished in Ocean Grey.",
+      "imgSrc": "/images/Shoulder-twirl-product-catalogue.jpg",
+      "imgAlt": "Shoulder twirl outdoor gym wheel in grey",
+      "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+     },
+     {
+      "name": "Ski Trainer",
+      "text": "The Ski Trainer copies the movement of cross-country skiing.",
+      "imgSrc": "/images/Ski-Trainer-product-catalogue.jpg",
+      "imgAlt": "Ski trainer outdoor cross-country exerciser with orange footplates",
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Shoulder Press",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Relaxed Bench",
+      "text": "Seen from the side, the Relaxed Bench has a black steel frame that bends back in one sweep, setting the backrest at a reclined angle.",
+      "imgSrc": "/images/relaxed-bench-product-catalogue.jpg",
+      "imgAlt": "Relaxed Bench wooden-slat outdoor bench with black steel frame",
+      "href": "/corecraft/garden-decor/relaxed-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Curve Bench",
+      "text": "The Curve Bench has a curved seat of wooden slats on black steel legs.",
+      "imgSrc": "/images/curve-bench-product-catalogue.jpg",
+      "imgAlt": "Curve Bench curved wooden-slat outdoor bench",
+      "href": "/corecraft/garden-decor/curve-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Pyramid Pergola",
+      "text": "The Pyramid Pergola stands on four tall wooden posts and carries a stepped pyramid roof finished in wood.",
+      "imgSrc": "/images/pyramid-pergola-1-product-catalogue.jpg",
+      "imgAlt": "Pyramid Pergola wooden garden pergola with pyramid roof",
+      "href": "/corecraft/garden-decor/pyramid-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Shoulder Press"
-      ]
+      "name": "Atypical Bin",
+      "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+      "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
+      "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+      "href": "/corecraft/garden-decor/atypical-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "descriptionheading text-dark-gray alt-font fw-600 h4",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The single Shoulder Press in our Fun Fitness range has one orange seat with a backrest on a grey post, and two handles that reach forward above the user's head. The user sits, pushes the handles upward and lowers them under control, working the shoulders and arms with body weight as the load. A single machine fits where space is tight, such as a terrace gym or a small society garden, and pairs well with a leg machine nearby. The listed colour is Play Orange. Ask us for its drawing and warranty terms with your quote. We will confirm the Shoulder Press warranty in your quote; standard terms are 3 years on galvanised pipes and 1 year on bearings."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The pressing arm turns on a pivot near the top of the post, which is the main part to inspect and grease. A one-seat Shoulder Press can be fixed self-standing on a firm slab or grouted. Leave clear headroom above the handles and space in front of the seat."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/shoulder-press.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Shoulder Press",
+    "sku": "FFE006S",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -195,5 +290,8 @@
    ],
    "specs": []
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

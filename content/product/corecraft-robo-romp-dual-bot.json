@@ -78,576 +78,337 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Robo Romp",
+      "href": "/corecraft/robo-romp.html"
+     },
+     {
+      "label": "Dual Bot"
+     }
+    ],
     "h1Text": [
      "Dual Bot ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Robot Multi Play Station"
       ]
      }
     ],
-    "pText": "ROBMPFS03",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red & Baby Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #c62d27 50%,\n                    #70aecb 50%\n                  );\n                ",
-       "images": [
-        "/images/Dual-Bot-red-product-image.jpg",
-        "/images/Dual-Bot-red-product-image.jpg"
-       ],
-       "alts": [
-        "Dual Bot robot-themed play station in play red and baby blue with two slides",
-        "Dual Bot robot-themed play station in play red and baby blue with two slides"
-       ]
-      },
-      {
-       "name": "Mango Yellow & Knight Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #e0bb43 50%,\n                    #182647 50%\n                  );\n                ",
-       "images": [
-        "/images/Dual-Bot-blue-product-image.jpg",
-        "/images/Dual-Bot-blue-prodouct-image.jpg"
-       ],
-       "alts": [
-        "Dual Bot robot-themed play station in mango yellow and knight blue with slides and net bridge",
-        "Top view of Dual Bot robot playground with slide, net bridge and climber"
-       ]
-      },
-      {
-       "name": "Play Orange & Sea Green",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d96a25 50%,\n                    #326459 50%\n                  );\n                ",
-       "images": [
-        "/images/Dual-Bot-orange-product-image.jpg",
-        "/images/Dual-Bot-orange-product-image.jpg"
-       ],
-       "alts": [
-        "Dual Bot robot-themed play station in play orange and sea green with two slides",
-        "Dual Bot robot-themed play station in play orange and sea green with two slides"
-       ]
-      }
-     ],
-     "name": "Dual Bot"
-    },
-    "items": [
+    "introText": "Dual Bot is a compact robot-themed play station from our Robo Romp series, with a robot-head canopy over the main deck and two slides coming off it.",
+    "name": "Dual Bot",
+    "ratio": 1.585,
+    "colours": [
      {
-      "divDataAlts": "[\"Dual Bot robot-themed play station in play red and baby blue with two slides\", \"Dual Bot robot-themed play station in play red and baby blue with two slides\"]",
-      "divDataImgs": "[\"/images/Dual-Bot-red-product-image.jpg\", \"/images/Dual-Bot-red-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #c62d27 50%, #70aecb 50% )"
-      },
-      "divText": "",
-      "spanText": "Play Red & Baby Blue"
-     },
-     {
-      "divDataAlts": "[\"Dual Bot robot-themed play station in mango yellow and knight blue with slides and net bridge\", \"Top view of Dual Bot robot playground with slide, net bridge and climber\"]",
-      "divDataImgs": "[\"/images/Dual-Bot-blue-product-image.jpg\", \"/images/Dual-Bot-blue-prodouct-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #e0bb43 50%, #182647 50% )"
-      },
-      "divText": "",
-      "spanText": "Mango Yellow & Knight Blue"
-     },
-     {
-      "divDataAlts": "[\"Dual Bot robot-themed play station in play orange and sea green with two slides\", \"Dual Bot robot-themed play station in play orange and sea green with two slides\"]",
-      "divDataImgs": "[\"/images/Dual-Bot-orange-product-image.jpg\", \"/images/Dual-Bot-orange-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d96a25 50%, #326459 50% )"
-      },
-      "divText": "",
-      "spanText": "Play Orange & Sea Green"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Play Red & Baby Blue",
+      "swatch": "linear-gradient( to right, #c62d27 50%, #70aecb 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
+        "src": "/images/Dual-Bot-red-product-image.jpg",
+        "alt": "Dual Bot robot-themed play station in play red and baby blue with two slides",
+        "zoom": 159.6,
+        "x": 24.4,
+        "bg": "rgb(255 255 255)"
        }
       ]
      },
      {
-      "liText": [
+      "name": "Mango Yellow & Knight Blue",
+      "swatch": "linear-gradient( to right, #e0bb43 50%, #182647 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/robo-romp.html"
-        },
-        "c": [
-         "Robo Romp"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Dual Bot"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Dual Bot is a compact robot-themed play station from our Robo Romp series, with a robot-head canopy over the main deck and two slides coming off it. It comes in three colour pairs: Play Red and Baby Blue, Mango Yellow and Knight Blue, or Play Orange and Sea Green. The age group is 5+ and key users are 5 to 12, so it suits primary schools and societies with school-going children. Children climb to the deck and slide down, and the listed capacity is 15. The product area is 23'7\" x 18'6\". Galvanised pipe, roto-moulded parts, composite laminates and play rope on Dual Bot are warranted for 3 years. Tell us which colour pair you prefer and we will send a quote with a layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/robo-romp/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Dual Bot playground layout",
-    "imgSrc": "/images/Dual-Bot.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "718.82 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "563.88 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Posts and railings are galvanised steel, and the canopy and slides are roto-moulded. Installation is self-standing or grouted, chosen after we see the ground. Keep a 29'7\" x 23'6\" safe play area with impact-absorbing flooring and give the slide exits extra room. Check railing joints and slide fixings during routine maintenance.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/Dual-Bot-blue-product-image.jpg",
+        "alt": "Dual Bot robot-themed play station in mango yellow and knight blue with slides and net bridge",
+        "zoom": 159.56,
+        "x": 35.68,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
+        "src": "/images/Dual-Bot-blue-prodouct-image.jpg",
+        "alt": "Top view of Dual Bot robot playground with slide, net bridge and climber",
+        "zoom": 159.6,
+        "x": 29.13,
+        "bg": "rgb(255 255 255)"
        }
       ]
      },
      {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
+      "name": "Play Orange & Sea Green",
+      "swatch": "linear-gradient( to right, #d96a25 50%, #326459 50% )",
+      "views": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
+        "src": "/images/Dual-Bot-orange-product-image.jpg",
+        "alt": "Dual Bot robot-themed play station in play orange and sea green with two slides",
+        "zoom": 159.6,
+        "x": 24.4,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "23'7\" x 18'6\""
+      "label": "Recommended age",
+      "value": "5 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "29'7\" x 23'6'"
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "29'7\" x 23'6\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
+      "label": "Product code",
+      "value": "ROBMPFS03"
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Colours",
+      "value": "3 choices"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Dual Bot",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/robo-romp.html"
+      },
+      "c": [
+       "Robo Romp robot play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Three colour pairs",
+      "pText": "It comes in three colour pairs: Play Red and Baby Blue, Mango Yellow and Knight Blue, or Play Orange and Sea Green."
+     },
+     {
+      "h3Text": "For ages 5 to 12",
+      "pText": "The age group is 5+ and key users are 5 to 12, so it suits primary schools and societies with school-going children."
+     },
+     {
+      "h3Text": "Climb and slide",
+      "pText": "Children climb to the deck and slide down, and the listed capacity is 15."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Dual Bot",
+    "area": [
+     23.5833,
+     18.5
+    ],
+    "safe": [
+     29.5833,
+     23.5
+    ],
+    "areaLabel": "23'7\" x 18'6\"",
+    "safeLabel": "29'7\" x 23'6\"",
+    "leadText": "The product area is 23'7\" x 18'6\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "23'7\" x 18'6\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "29'7\" x 23'6\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "718.82 x 563.88 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colours",
+      "value": "Play Red & Baby Blue; Mango Yellow & Knight Blue; Play Orange & Sea Green"
+     },
+     {
+      "label": "Product code",
+      "value": "ROBMPFS03"
+     },
+     {
+      "label": "Range",
+      "value": "Robo Romp"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Dual-Bot.jpg",
+     "imgAlt": "Top-view line drawing of Dual Bot playground layout"
+    },
+    "careText": "Posts and railings are galvanised steel, and the canopy and slides are roto-moulded. Installation is self-standing or grouted, chosen after we see the ground. Keep a 29'7\" x 23'6\" safe play area with impact-absorbing flooring and give the slide exits extra room. Check railing joints and slide fixings during routine maintenance.",
+    "warrantyText": "Galvanised pipe, roto-moulded parts, composite laminates and play rope on Dual Bot are warranted for 3 years.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/robo-romp.html"
+      },
+      "c": [
+       "Robo Romp"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Robo Kingdom",
+      "text": "Robo Kingdom is a large robot-themed play station with two robot-head towers and a third tower under a pointed canopy.",
+      "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+      "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+      "href": "/corecraft/robo-romp/robo-kingdom.html"
+     },
+     {
+      "name": "Solo Fight-5",
+      "text": "Solo Fight-5 is a single robot-themed tower with two tube slides and a climbing wall, made for sites with limited room.",
+      "imgSrc": "/images/Solo-Fight-5-product-catalogue.jpg",
+      "imgAlt": "Solo Fight 5 robot-themed tower with two tube slides and climbing wall",
+      "href": "/corecraft/robo-romp/solo-fight-5.html"
+     },
+     {
+      "name": "Solo Fight 7",
+      "text": "Solo Fight 7 is a robot-themed tower with a ladder up one side and two spiral tube slides winding down from the deck.",
+      "imgSrc": "/images/Solo-Fight-7-product-catalogue.jpg",
+      "imgAlt": "Solo Fight 7 robot-themed tower with two spiral tube slides and ladder",
+      "href": "/corecraft/robo-romp/solo-fight-7.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Dual Bot",
+    "leadText": [
+     "Give children more to do around Dual Bot with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/robo-romp/dual-bot.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Dual Bot",
+    "sku": "ROBMPFS03",
+    "leadText": "Tell us which colour pair you prefer and we will send a quote with a layout."
    }
   }
  ],
@@ -670,7 +431,7 @@
     "https://funplaysystems.com/corecraft/robo-romp.html"
    ],
    [
-    "Dual Bot Robot Multi Play Station",
+    "Dual Bot",
     "https://funplaysystems.com/corecraft/robo-romp/dual-bot.html"
    ]
   ],
@@ -709,7 +470,7 @@
     ],
     [
      "Safe play area",
-     "29'7\" x 23'6'"
+     "29'7\" x 23'6\""
     ],
     [
      "Length",
@@ -721,5 +482,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

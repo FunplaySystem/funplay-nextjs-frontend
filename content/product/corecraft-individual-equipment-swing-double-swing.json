@@ -52,305 +52,264 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Double Swing"
-    ],
-    "pText": "FPSW01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "background-color: #99bebf;",
-       "images": [
-        "/images/Swings (3).jpg"
-       ],
-       "alts": [
-        "Double Swing A-frame double swing set with yellow belt seats"
-       ]
-      }
-     ],
-     "name": "Double Swing"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Double Swing A-frame double swing set with yellow belt seats\"]",
-      "divDataImgs": "[\"/images/Swings (3).jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#99bebf"
-      },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/swing.html"
-        },
-        "c": [
-         "Swing"
-        ]
-       }
-      ]
+      "label": "Swing",
+      "href": "/corecraft/individual-equipment/swing.html"
      },
      {
-      "liText": [
-       "Double Swing"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame. Belt seats bend to the child's shape, which many older children prefer. It suits the 6 to 12 years Key User Group and carries two. The A-frame stance takes up 8'10\" x 7'6\", and the safe play area is 10'10\" x 13'3\". It is a straightforward choice for a school ground, municipal park or society garden that wants a dependable swing. The galvanised frame carries our 3-year warranty, with 1 year on bearings and spare parts. Ask us for a quote and we will show the swing zone on a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications4",
-   "props": {
-    "pText": "The A-frame legs are galvanised pipe, splayed for stability. It is installed self-standing or grouted, based on the ground at your site. Belt seats and chains wear with heavy use, so check them often and replace worn parts. Keep rubber flooring under the swing path.",
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "label": "Double Swing"
      }
     ],
-    "items2": [
+    "h1Text": "Double Swing",
+    "introText": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+    "name": "Double Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
+      "name": "Horizon Teal",
+      "swatch": "#99bebf",
+      "views": [
        {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
+        "src": "/images/Swings (3).jpg",
+        "alt": "Double Swing A-frame double swing set with yellow belt seats",
+        "zoom": 196.25,
+        "x": 47.2,
+        "bg": "rgb(255 255 255)"
        }
-      ],
-      "pText": "Diameter 8'10\" x 7'6\""
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 10'10\" x 13'3\""
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'10\" x 13'3\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW01"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Double Swing",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Belt seats",
+      "pText": "Belt seats bend to the child's shape, which many older children prefer."
+     },
+     {
+      "h3Text": "For ages 6 to 12",
+      "pText": "It suits the 6 to 12 years Key User Group and carries two."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "It is a straightforward choice for a school ground, municipal park or society garden that wants a dependable swing."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Double Swing",
+    "area": [
+     7.5,
+     8.8333
+    ],
+    "safe": [
+     13.25,
+     10.8333
+    ],
+    "areaLabel": "8'10\" x 7'6\"",
+    "safeLabel": "10'10\" x 13'3\"",
+    "leadText": "The A-frame stance takes up 8'10\" x 7'6\", and the safe play area is 10'10\" x 13'3\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "6 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "8'10\" x 7'6\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "10'10\" x 13'3\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW01"
+     },
+     {
+      "label": "Range",
+      "value": "Swing"
+     }
+    ],
+    "careText": "The A-frame legs are galvanised pipe, splayed for stability. It is installed self-standing or grouted, based on the ground at your site. Belt seats and chains wear with heavy use, so check them often and replace worn parts. Keep rubber flooring under the swing path.",
+    "warrantyText": "The galvanised frame carries our 3-year warranty, with 1 year on bearings and spare parts."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "our swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     },
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Double Swing",
+    "leadText": [
+     "Give children more to do around the Double Swing with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     },
+     {
+      "name": "Spiral Slide",
+      "text": "A spiral slide takes up less floor space than a straight one of the same height, because the chute wraps around itself.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing/double-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Double Swing",
+    "sku": "FPSW01",
+    "leadText": "Ask us for a quote and we will show the swing zone on a layout drawing."
    }
   }
  ],
@@ -405,7 +364,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 10'10\" x 13'3\""
+     "10'10\" x 13'3\""
     ],
     [
      "Colour options",
@@ -413,5 +372,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series/woody.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Wooden Playground Equipment | NexLev Woody | FunPlay",
   "description": "NexLev Woody wooden playground equipment: play houses, swings, see saws, benches and merry-go-rounds. Get a quote.",
@@ -26,285 +26,289 @@
  },
  "sections": [
   {
-   "component": "NexlevWoodyWoodenPlayground",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "NexLev Woody Wooden Playground Equipment",
-    "h2Text": "Woody"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Woody"
+     }
+    ],
+    "h1Text": [
+     "NexLev Woody ",
+     {
+      "tag": "span",
+      "c": [
+       "Wooden Playground Equipment"
+      ]
+     }
+    ],
+    "introText": "Wooden-look play houses, towers and frames, with a see saw, a nest swing, a merry-go-round and a park bench to match. You can furnish a whole playground in one style.",
+    "models": [
+     "/nexlev-series/woody/baobab.html",
+     "/nexlev-series/woody/beaber.html",
+     "/nexlev-series/woody/colga.html",
+     "/nexlev-series/woody/conifer.html",
+     "/nexlev-series/woody/el-dorado.html",
+     "/nexlev-series/woody/montana.html",
+     "/nexlev-series/woody/skuhoom.html",
+     "/nexlev-series/woody/sundarban.html",
+     "/nexlev-series/woody/teton.html",
+     "/nexlev-series/woody/toss.html",
+     "/nexlev-series/woody/wiggle.html",
+     "/nexlev-series/woody/woody-go-round.html"
+    ],
+    "countText": "12 wooden-look pieces",
+    "photo": {
+     "src": "/images/SKUHOOM-A.jpg",
+     "alt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+     "ratio": 1.702,
+     "zoom": 148.63,
+     "x": 24.47,
+     "bg": "rgb(244 244 244)",
+     "caption": "Skuhoom",
+     "href": "/nexlev-series/woody/skuhoom.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 12 wooden-look pieces",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Baobab wooden park bench with brown slats and black steel legs",
+        "text": "Baobab is a park bench from the Woody series, with a slatted seat and backrest in dark brown on angled black legs.",
+        "ageText": "3+ years",
         "imgSrc": "/images/BAOBAB-Img.jpg",
-        "aHref": "/nexlev-series/woody/baobab.html",
-        "aText": " View Product ",
-        "spanText": "Baobab",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "04 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #491a10 0% 33.33%, #491a10 33.33% 66.66%, #491a10 66.66% 100% )"
-        }
+        "imgAlt": "Baobab wooden park bench with brown slats and black steel legs",
+        "href": "/nexlev-series/woody/baobab.html"
        },
        {
-        "imgAlt": "Beaber wooden play houses with green and purple tube slides and rope bridge",
+        "text": "Beaber looks like two small wooden huts on stilts, joined high above the ground by a net crawl tunnel.",
+        "ageText": "3+ years",
         "imgSrc": "/images/BEABER-Img.jpg",
-        "aHref": "/nexlev-series/woody/beaber.html",
-        "aText": " View Product ",
-        "spanText": "Beaber",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "58.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "40 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #714882 0% 33.33%, #48d332 33.33% 66.66%, #6f3424 66.66% 100% )"
-        }
+        "imgAlt": "Beaber wooden play houses with green and purple tube slides and rope bridge",
+        "href": "/nexlev-series/woody/beaber.html"
        },
        {
-        "imgAlt": "Colga wooden tower playground with climbing panels, slides and swing set",
+        "text": "Colga puts a play tower, a balance beam and a swing set in one line.",
+        "ageText": "3+ years",
         "imgSrc": "/images/COLGA-Img.jpg",
-        "aHref": "/nexlev-series/woody/colga.html",
-        "aText": " View Product ",
-        "spanText": "Colga",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "65.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "35 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #a9f806 0% 33.33%, #37d9f2 33.33% 66.66%, #8b5938 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
+        "imgAlt": "Colga wooden tower playground with climbing panels, slides and swing set",
+        "href": "/nexlev-series/woody/colga.html"
+       },
        {
-        "imgAlt": "Conifer wooden play station with slides, climbing panel and rope bridge",
+        "text": "Conifer is a mid-sized wooden play station with activity panels at ground level and slides up top.",
+        "ageText": "3+ years",
         "imgSrc": "/images/CONIFER-Img.jpg",
-        "aHref": "/nexlev-series/woody/conifer.html",
-        "aText": " View Product ",
-        "spanText": "Conifer",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "31.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "25 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #0d69b2 0% 33.33%, #c22214 33.33% 66.66%, #431b11 66.66% 100% )"
-        }
+        "imgAlt": "Conifer wooden play station with slides, climbing panel and rope bridge",
+        "href": "/nexlev-series/woody/conifer.html"
        },
        {
-        "imgAlt": "El Dorado play frame with red slide, rope net and ring climbers",
+        "text": "El Dorado is an open play frame with angled brown posts and Cherry Red play parts.",
+        "ageText": "3+ years",
         "imgSrc": "/images/EL-DORADO-img.jpg",
-        "aHref": "/nexlev-series/woody/el-dorado.html",
-        "aText": " View Product ",
-        "spanText": "El Dorado",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "34.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "25 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #c3271a 0% 33.33%, #c3271a 33.33% 66.66%, #c3271a 66.66% 100% )"
-        }
+        "imgAlt": "El Dorado play frame with red slide, rope net and ring climbers",
+        "href": "/nexlev-series/woody/el-dorado.html"
        },
        {
-        "imgAlt": "Montana wooden play tower with tube slide, net climber, climbing wall and swing",
+        "text": "Montana is a multi-tower play structure in Baby Blue and Mango Yellow, from the Woody series of our NexLev range.",
+        "ageText": "3+ years",
         "imgSrc": "/images/MONTANA-Img.jpg",
-        "aHref": "/nexlev-series/woody/montana.html",
-        "aText": " View Product ",
-        "spanText": "Montana",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "59.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "45 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #2369a5 0% 33.33%, #ed9a00 33.33% 66.66%, #e4d498 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
+        "imgAlt": "Montana wooden play tower with tube slide, net climber, climbing wall and swing",
+        "href": "/nexlev-series/woody/montana.html"
+       },
        {
-        "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+        "text": "Skuhoom is a large brown play frame that combines a rock climbing wall, monkey bars, a rope net, a slide and a swing beam.",
+        "ageText": "3+ years",
         "imgSrc": "/images/SKUHOOM-Img.jpg",
-        "aHref": "/nexlev-series/woody/skuhoom.html",
-        "aText": " View Product ",
-        "spanText": "Skuhoom",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "101.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "45 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #452111 0% 33.33%, #452111 33.33% 66.66%, #452111 66.66% 100% )"
-        }
+        "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+        "href": "/nexlev-series/woody/skuhoom.html"
        },
        {
-        "imgAlt": "Sundarban wooden play house with green slide, climbing wall and nest swing",
+        "text": "Sundarban takes its name from the mangrove forest of the Bengal delta and gives children a small wooden play house with a single deck.",
+        "ageText": "3+ years",
         "imgSrc": "/images/SUNDARBAN-Img.jpg",
-        "aHref": "/nexlev-series/woody/sundarban.html",
-        "aText": " View Product ",
-        "spanText": "Sundarban",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "21.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "25 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #5a2215 0% 33.33%, #335c24 33.33% 66.66%, #e09721 66.66% 100% )"
-        }
+        "imgAlt": "Sundarban wooden play house with green slide, climbing wall and nest swing",
+        "href": "/nexlev-series/woody/sundarban.html"
        },
        {
-        "imgAlt": "Teton wooden play tower with green roof, double slide and monkey bars",
+        "text": "Teton is a single play tower with a Forest Green roof, in the Woody series of our NexLev range.",
+        "ageText": "3+ years",
         "imgSrc": "/images/TETON-Img.jpg",
-        "aHref": "/nexlev-series/woody/teton.html",
-        "aText": " View Product ",
-        "spanText": "Teton",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "49.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "25 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #38572b 0% 33.33%, #c6ff50 33.33% 66.66%, #441f16 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
+        "imgAlt": "Teton wooden play tower with green roof, double slide and monkey bars",
+        "href": "/nexlev-series/woody/teton.html"
+       },
        {
-        "imgAlt": "Toss wooden see saw with mango yellow seats and tyre stops",
+        "text": "Toss is a two-seat see saw with a brown beam, Mango Yellow seats and a tyre stop under each end.",
+        "ageText": "3+ years",
         "imgSrc": "/images/TOSS-Img.jpg",
-        "aHref": "/nexlev-series/woody/toss.html",
-        "aText": " View Product ",
-        "spanText": "Toss",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "02 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #f6a74b 0% 33.33%, #5a2f1e 33.33% 66.66%, #86878b 66.66% 100% )"
-        }
+        "imgAlt": "Toss wooden see saw with mango yellow seats and tyre stops",
+        "href": "/nexlev-series/woody/toss.html"
        },
        {
-        "imgAlt": "Woody Go Round wooden merry-go-round with red and yellow hand rails",
-        "imgSrc": "/images/WOODY-GO-ROUND-Img.jpg",
-        "aHref": "/nexlev-series/woody/woody-go-round.html",
-        "aText": " View Product ",
-        "spanText": "Woody Go Round",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "3.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "08 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #ffbf1f 0% 33.33%, #d61917 33.33% 66.66%, #481c11 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Wiggle wooden A-frame swing with two nest seats",
+        "text": "Wiggle is a swing with two round nest seats in place of flat ones.",
+        "ageText": "3+ years",
         "imgSrc": "/images/Wiggle-product-cat.jpg",
-        "aHref": "/nexlev-series/woody/wiggle.html",
-        "aText": " View Product ",
-        "spanText": "Wiggle",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "18.8M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "02 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #ff5f19 0% 33.33%, #5f3122 33.33% 66.66%, #292929 66.66% 100% )"
-        }
+        "imgAlt": "Wiggle wooden A-frame swing with two nest seats",
+        "href": "/nexlev-series/woody/wiggle.html"
+       },
+       {
+        "text": "Woody Go Round is a merry-go-round with a round wooden platform and hand rails in Mango Yellow and Cherry Red.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/WOODY-GO-ROUND-Img.jpg",
+        "imgAlt": "Woody Go Round wooden merry-go-round with red and yellow hand rails",
+        "href": "/nexlev-series/woody/woody-go-round.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/nexlev-series/woody/baobab.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/beaber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/colga.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/conifer.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/el-dorado.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/montana.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/skuhoom.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/sundarban.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/teton.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/toss.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/wiggle.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/woody-go-round.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from NexLev Series",
+    "items": [
+     {
+      "h3Text": "Abstract",
+      "text": "Sculptural towers with wavy poles and stacked cubes.",
+      "imgSrc": "/images/EROMOFY-img.jpg",
+      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+      "href": "/nexlev-series/abstract.html"
+     },
+     {
+      "h3Text": "Castle",
+      "text": "Wooden-look forts with towers and tube slides.",
+      "imgSrc": "/images/arthur-product-catalogue.jpg",
+      "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
+      "href": "/nexlev-series/castle.html"
+     },
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html"
+     },
+     {
+      "h3Text": "Pinnacle",
+      "text": "Tepee towers with slides, nets and bridges.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series/pinnacle.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series/woody.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev Woody equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -378,5 +382,10 @@
     "https://funplaysystems.com/nexlev-series/woody/woody-go-round.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

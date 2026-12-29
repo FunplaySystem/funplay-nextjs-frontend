@@ -52,305 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "In-Curve Post Swing"
-    ],
-    "pText": "FPSW04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "background-color: #99bebf;",
-       "images": [
-        "/images/CURVE-Post-SWING-Product-Image.jpg"
-       ],
-       "alts": [
-        "Curve Post Swing two-seat swing set with curved teal posts and yellow seats"
-       ]
-      }
-     ],
-     "name": "In-Curve Post Swing"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Curve Post Swing two-seat swing set with curved teal posts and yellow seats\"]",
-      "divDataImgs": "[\"/images/CURVE-Post-SWING-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#99bebf"
-      },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/swing.html"
-        },
-        "c": [
-         "Swing"
-        ]
-       }
-      ]
+      "label": "Swing",
+      "href": "/corecraft/individual-equipment/swing.html"
      },
      {
-      "liText": [
-       "In-Curve Post Swing"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats. That inward curve gives the frame a rounded outline, a softer look than straight posts. It suits the 6 to 12 years Key User Group and seats two. The frame is 9'1\" x 3'8\", and the safe play area is 11'2\" x 13'3\". Societies often choose this design when the play area is visible from the clubhouse or main lawn, because the shape looks neat from any angle. The colour is Horizon Teal. Our 3-year warranty covers galvanised pipes against manufacturing defects, and bearings and spares are covered for 1 year. Send us your site details for a quote."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications4",
-   "props": {
-    "pText": "Curved galvanised posts carry the top bar, and the seats hang on chains from bearings. Installation is self-standing or grouted, whichever your ground needs. Keep the swing path free of other equipment, lay an impact-absorbing surface under it, and check the chains and bearings at regular intervals.",
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "label": "In-Curve Post Swing"
      }
     ],
-    "items2": [
+    "h1Text": "In-Curve Post Swing",
+    "introText": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+    "name": "In-Curve Post Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
+      "name": "Horizon Teal",
+      "swatch": "#99bebf",
+      "views": [
        {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
+        "src": "/images/CURVE-Post-SWING-Product-Image.jpg",
+        "alt": "Curve Post Swing two-seat swing set with curved teal posts and yellow seats",
+        "zoom": 196.25,
+        "x": 48.84,
+        "bg": "rgb(255 255 255)"
        }
-      ],
-      "pText": "Diameter 9'1\" x 3'8\""
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 11'2\" x 13'3\""
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'2\" x 13'3\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW04"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the In-Curve Post Swing",
+    "leadText": [
+     "The colour is Horizon Teal. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "playground swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Rounded outline",
+      "pText": "That inward curve gives the frame a rounded outline, a softer look than straight posts."
+     },
+     {
+      "h3Text": "For ages 6 to 12",
+      "pText": "It suits the 6 to 12 years Key User Group and seats two."
+     },
+     {
+      "h3Text": "Neat from any angle",
+      "pText": "Societies often choose this design when the play area is visible from the clubhouse or main lawn, because the shape looks neat from any angle."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "In-Curve Post Swing",
+    "area": [
+     3.6667,
+     9.0833
+    ],
+    "safe": [
+     13.25,
+     11.1667
+    ],
+    "areaLabel": "9'1\" x 3'8\"",
+    "safeLabel": "11'2\" x 13'3\"",
+    "leadText": "The frame is 9'1\" x 3'8\", and the safe play area is 11'2\" x 13'3\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "6 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'1\" x 3'8\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'2\" x 13'3\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW04"
+     },
+     {
+      "label": "Range",
+      "value": "Swing"
+     }
+    ],
+    "careText": "Curved galvanised posts carry the top bar, and the seats hang on chains from bearings. Installation is self-standing or grouted, whichever your ground needs. Keep the swing path free of other equipment, lay an impact-absorbing surface under it, and check the chains and bearings at regular intervals.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipes against manufacturing defects, and bearings and spares are covered for 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "our swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     },
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the In-Curve Post Swing",
+    "leadText": [
+     "Give children more to do around the In-Curve Post Swing with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+     },
+     {
+      "name": "Straight Tunnel Slide",
+      "text": "Our 5 ft Straight Tunnel Slide runs a red and yellow enclosed tube straight down from a steel tower.",
+      "imgSrc": "/images/Straight-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow straight tunnel slide on a steel tower",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "In-Curve Post Swing",
+    "sku": "FPSW04",
+    "leadText": "Send us your site details for a quote."
    }
   }
  ],
@@ -405,7 +366,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 11'2\" x 13'3\""
+     "11'2\" x 13'3\""
     ],
     [
      "Colour options",
@@ -413,5 +374,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

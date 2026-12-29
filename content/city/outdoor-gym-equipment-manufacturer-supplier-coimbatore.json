@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-coimbatore.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Coimbatore | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Coimbatore. Made in our Vasai factory. Get a free.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Coimbatore",
  "data": {
@@ -29,303 +29,478 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Coimbatore"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Coimbatore",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For colleges, factories and homes in Coimbatore",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Coimbatore",
+    "source": "outdoor-gym-equipment-coimbatore"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Coimbatore"
+    "title": "Open gym sets for Coimbatore sites",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
+     {
+      "title": "University campus set",
+      "text": "Strength and cardio for a large group.",
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       }
+      ]
+     },
+     {
+      "title": "Factory campus set",
+      "text": "Strong, simple stations for shift groups.",
+      "photo": {
+       "src": "/images/leg-press-product-catalogue.jpg",
+       "alt": "Leg Press outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Residents' set",
+      "text": "Daily exercise for mornings and evenings.",
+      "photo": {
+       "src": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+       "alt": "Seating Twister Cum Tai Chi outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Leg Press Cum Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Coimbatore",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Coimbatore is the big industrial city of western Tamil Nadu, known for its textile mills, pump and motor makers and its many engineering colleges. FunPlay Systems supplies outdoor gym equipment in Coimbatore to colleges, schools, factory campuses, gated communities, municipal parks and hospitals. Our Fun Fitness machines are built at our factory in Vasai, about 1,030 km away, and sent by road."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "The city's climate is milder than most of Tamil Nadu. It sits close to the Western Ghats, and the breeze through the Palakkad Gap keeps many days pleasant. People here can use an open gym through most of the year and at most times of day, so a well-planned gym gets steady use. Gated communities on the city's edges often want a gym that matches their club house, while college and factory campuses want machines that a large group can share."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Larger open gyms for colleges and factories",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "For a campus with many users, a central multi-station frame saves space and keeps the gym organised. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
-           },
-           "c": [
-            "8 Station Multi Gym"
-           ]
-          },
-          " lets eight people train at once. Add the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
-           },
-           "c": [
-            "Step Trainer"
-           ]
-          },
-          " for cardio, and a tai chi or twister station for cool-down and stretching. Place the frame on a paved or rubber base so the busy area around it does not wear into bare soil. Elsewhere in Tamil Nadu, our work includes a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/dindigul-resorts-tamil-nadu.html"
-           },
-           "c": [
-            "resort playground in Dindigul"
-           ]
-          },
-          "."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For children's play areas, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-coimbatore.html"
-           },
-           "c": [
-            "playground equipment in Coimbatore"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Coimbatore",
+    "paragraphs": [
+     "Coimbatore is the big industrial city of western Tamil Nadu, known for its textile mills, pump and motor makers and its many engineering colleges. FunPlay Systems supplies outdoor gym equipment in Coimbatore to colleges, schools, factory campuses, gated communities, municipal parks and hospitals. Our Fun Fitness machines are built at our factory in Vasai, about 1,030 km away, and sent by road.",
+     "The city's climate is milder than most of Tamil Nadu. It sits close to the Western Ghats, and the breeze through the Palakkad Gap keeps many days pleasant. People here can use an open gym through most of the year and at most times of day, so a well-planned gym gets steady use. Gated communities on the city's edges often want a gym that matches their club house, while college and factory campuses want machines that a large group can share."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Coimbatore",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,030 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Tamil Nadu",
-       "value": "Resort playground, Dindigul",
-       "href": "/projects/dindigul-resorts-tamil-nadu.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Coimbatore",
-       "href": "/outdoor-playground-equipment-manufacturer-in-coimbatore.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "How much space does an 8 Station Multi Gym need?",
-       "a": "It needs the frame area plus clear space on all sides for users to step on and off. Send us the site plan and we will mark the exact zone on the layout drawing."
-      },
-      {
-       "q": "Can a gated community in Coimbatore choose colours for the machines?",
-       "a": "Yes. We have more than 15 roto-moulded colour shades and can suggest a scheme that suits your club house and garden."
-      },
-      {
-       "q": "Do you deliver and install in Coimbatore?",
-       "a": "Yes. We manufacture at Vasai, send the machines by road and install them with our own team or a dealer covering south India."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Larger open gyms for colleges and factories",
+      "paragraphs": [
+       [
+        "For a campus with many users, a central multi-station frame saves space and keeps the gym organised. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+         },
+         "c": [
+          "8 Station Multi Gym"
+         ]
+        },
+        " lets eight people train at once. Add the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+         },
+         "c": [
+          "Step Trainer"
+         ]
+        },
+        " for cardio, and a tai chi or twister station for cool-down and stretching. Place the frame on a paved or rubber base so the busy area around it does not wear into bare soil. Elsewhere in Tamil Nadu, our work includes a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dindigul-resorts-tamil-nadu.html"
+         },
+         "c": [
+          "resort playground in Dindigul"
+         ]
+        },
+        "."
+       ],
+       [
+        "For children's play areas, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-coimbatore.html"
+         },
+         "c": [
+          "playground equipment in Coimbatore"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for gated communities in Coimbatore",
+      "paragraphs": [
+       [
+        "A community gym should offer something to each age group without filling the lawn. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+         },
+         "c": [
+          "Fun Rower"
+         ]
+        },
+        " suits younger residents and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+         },
+         "c": [
+          "Seating Twister Cum Tai Chi"
+         ]
+        },
+        " suits their parents. Match the machine colours to the club house, and keep a path wide enough for a pram between stations."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Garden exercise equipment for hospitals",
+      "paragraphs": [
+       [
+        "Hospital grounds are used by staff, visitors and people getting back to walking. Choose low-impact machines with a firm handle, such as the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "Fun Walker Single"
+         ]
+        },
+        ", and fix them on level paving near a bench. The hospital should decide which patients may use them, because the machines are not medical equipment."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Coimbatore Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Fun Walker Double",
+      "text": "An air walker for two people, with a low-impact walking movement.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+     },
+     {
+      "title": "Leg Press Double",
+      "text": "Two seated leg presses on one frame, for thighs, hips and calves.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+     },
+     {
+      "title": "Cross Fit",
+      "text": "Monkey bars, pull-up bars and exercise stations on one frame.",
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Coimbatore",
-    "h2Text": "Outdoor gym equipment suppliers near Coimbatore",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Coimbatore",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kochi.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kochi"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-madurai.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Madurai"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-hosur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Hosur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-bangalore.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Bangalore"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-tirunelveli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Tirunelveli"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Coimbatore? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Coimbatore by road, about 1,030 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "How much space does an 8 Station Multi Gym need?",
+      "a": "It needs the frame area plus clear space on all sides for users to step on and off. Send us the site plan and we will mark the exact zone on the layout drawing."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Coimbatore?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Coimbatore and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "Can a gated community in Coimbatore choose colours for the machines?",
+      "a": "Yes. We have more than 15 roto-moulded colour shades and can suggest a scheme that suits your club house and garden."
+     },
+     {
+      "q": "Do you deliver and install in Coimbatore?",
+      "a": "Yes. We manufacture at Vasai, send the machines by road and install them with our own team or a dealer covering south India."
+     },
+     {
+      "q": "How long will an order for Coimbatore take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-coimbatore.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Coimbatore"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Coimbatore",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Kochi",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kochi.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Madurai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-madurai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Hosur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-hosur.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Bangalore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-bangalore.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Coimbatore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-coimbatore.html"
      }
     ]
    }
@@ -338,15 +513,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Coimbatore",
+    "Coimbatore",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-coimbatore.html"
    ]
   ],
@@ -365,12 +536,40 @@
     "It needs the frame area plus clear space on all sides for users to step on and off. Send us the site plan and we will mark the exact zone on the layout drawing."
    ],
    [
+    "What is the price of outdoor gym equipment in Coimbatore?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Coimbatore and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "Can a gated community in Coimbatore choose colours for the machines?",
     "Yes. We have more than 15 roto-moulded colour shades and can suggest a scheme that suits your club house and garden."
    ],
    [
     "Do you deliver and install in Coimbatore?",
     "Yes. We manufacture at Vasai, send the machines by road and install them with our own team or a dealer covering south India."
+   ],
+   [
+    "How long will an order for Coimbatore take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

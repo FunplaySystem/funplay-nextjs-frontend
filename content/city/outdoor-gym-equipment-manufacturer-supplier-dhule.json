@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-dhule.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Dhule | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Dhule. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Dhule",
  "data": {
@@ -29,303 +29,492 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Dhule"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Dhule",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For societies, schools and gardens in Dhule",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Dhule",
+    "source": "outdoor-gym-equipment-dhule"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Dhule"
+    "title": "Open gym sets for Dhule sites",
+    "lead": "Three sets for three kinds of site. Each can be changed before you approve the layout.",
+    "groups": [
+     {
+      "title": "Housing society set",
+      "text": "A balance of cardio, strength and mobility for all adults.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       }
+      ]
+     },
+     {
+      "title": "College and hostel set",
+      "text": "Group training for students after class.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Cross Fit",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+       },
+       {
+        "label": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       }
+      ]
+     },
+     {
+      "title": "Walking track set",
+      "text": "Stations to space along a path, a few steps apart.",
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Dhule",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "At about 260 km from our Vasai factory, Dhule is one of the closer towns we supply in north Maharashtra. FunPlay Systems makes Fun Fitness outdoor gym equipment for housing societies, schools, colleges and municipal gardens across Dhule and the wider Khandesh region. Being in the same state keeps the road trip short, and our installation team can reach your site without a long wait for a regional dealer. It also means after-sales visits are easier to arrange if a part needs attention."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Khandesh has hot, dry summers and a single rainy season, so the machines spend most of the year in strong sun. Our frames are galvanised pipe and the seats are roto-moulded plastic, both chosen to stand outdoors all year. Tell us how many people use your garden each morning and how much space you have. We will suggest a set of machines and send a layout drawing showing the clear area around each one."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "A practical first set for a Dhule society or college",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Pairs work well where people walk in groups. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
-           },
-           "c": [
-            "Leg Press Double"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
-           },
-           "c": [
-            "Chest Press Double"
-           ]
-          },
-          " let two people train side by side, and a Ski Trainer adds a full-body, low-impact movement. Grout the bases where the soil is black cotton, which swells and shrinks with the rain and can tilt a loose base."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Closer to Mumbai, our work includes an installation for ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/raymond-thane.html"
-           },
-           "c": [
-            "Raymond in Thane"
-           ]
-          },
-          ". If your society also needs a play area, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-dhule.html"
-           },
-           "c": [
-            "playground equipment in Dhule"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Dhule",
+    "paragraphs": [
+     "At about 260 km from our Vasai factory, Dhule is one of the closer towns we supply in north Maharashtra. FunPlay Systems makes Fun Fitness outdoor gym equipment for housing societies, schools, colleges and municipal gardens across Dhule and the wider Khandesh region. Being in the same state keeps the road trip short, and our installation team can reach your site without a long wait for a regional dealer. It also means after-sales visits are easier to arrange if a part needs attention.",
+     "Khandesh has hot, dry summers and a single rainy season, so the machines spend most of the year in strong sun. Our frames are galvanised pipe and the seats are roto-moulded plastic, both chosen to stand outdoors all year. Tell us how many people use your garden each morning and how much space you have. We will suggest a set of machines and send a layout drawing showing the clear area around each one."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Dhule",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 260 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Dhule",
-       "href": "/outdoor-playground-equipment-manufacturer-in-dhule.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "How is outdoor gym equipment installed on black cotton soil?",
-       "a": "We usually recommend grouting, with the base set in concrete below the soft top layer. Black cotton soil moves between the wet and dry seasons, and a grouted base keeps the machine level."
-      },
-      {
-       "q": "Who installs the equipment in Dhule?",
-       "a": "Our own installation team from Vasai or a local dealer. The machines travel by road from the factory, and the team fixes them as per the approved layout drawing."
-      },
-      {
-       "q": "Which machines suit a college campus?",
-       "a": "Students usually prefer strength machines such as chest press, leg press and pull up stations. Add a twister or walker for staff and visitors who want lighter exercise."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/cross-fit-product-catalogue.jpg",
+     "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "A practical first set for a Dhule society or college",
+      "paragraphs": [
+       [
+        "Pairs work well where people walk in groups. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+         },
+         "c": [
+          "Leg Press Double"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+         },
+         "c": [
+          "Chest Press Double"
+         ]
+        },
+        " let two people train side by side, and a Ski Trainer adds a full-body, low-impact movement. Grout the bases where the soil is black cotton, which swells and shrinks with the rain and can tilt a loose base."
+       ],
+       [
+        "Closer to Mumbai, our work includes an installation for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond in Thane"
+         ]
+        },
+        ". If your society also needs a play area, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-dhule.html"
+         },
+         "c": [
+          "playground equipment in Dhule"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for municipal gardens in Dhule",
+      "paragraphs": [
+       [
+        "In a Khandesh summer, a garden gym is used at dawn and after sunset. Good lighting is worth as much as an extra machine. Start with a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+         },
+         "c": [
+          "Fun Walker Double"
+         ]
+        },
+        " and a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+         },
+         "c": [
+          "Twister Three Way"
+         ]
+        },
+        " near the walking path, where people arriving together can use them at the same time."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools",
+      "paragraphs": [
+       [
+        "A school can place an open gym beside the assembly ground and use it for the sports period. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+         },
+         "c": [
+          "Step Trainer"
+         ]
+        },
+        " cover strength and stamina. Mark the clear space on the ground with paint, so students waiting their turn stay outside it."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Dhule Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Seating Twister Three Way",
+      "text": "Three seats around one post for gentle waist movement.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+     },
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     },
+     {
+      "title": "Fun Rower",
+      "text": "A seated rowing motion for the arms, back and legs.",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Dhule",
-    "h2Text": "Outdoor gym equipment suppliers near Dhule",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Dhule",
+    "lead": [
+     "The factory, the layout and the installation are all handled for you. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Nashik"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site ends with a safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Ahmednagar"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-vadodara.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Vadodara"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-indore.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Indore"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kalyan Dombivli"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Dhule? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Dhule by road, about 260 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "How is outdoor gym equipment installed on black cotton soil?",
+      "a": "We usually recommend grouting, with the base set in concrete below the soft top layer. Black cotton soil moves between the wet and dry seasons, and a grouted base keeps the machine level."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Dhule?",
+      "a": "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+     },
+     {
+      "q": "Who installs the equipment in Dhule?",
+      "a": "Our own installation team from Vasai or a local dealer. The machines travel by road from the factory, and the team fixes them as per the approved layout drawing."
+     },
+     {
+      "q": "Which machines suit a college campus?",
+      "a": "Students usually prefer strength machines such as chest press, leg press and pull up stations. Add a twister or walker for staff and visitors who want lighter exercise."
+     },
+     {
+      "q": "How long will an order for Dhule take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-dhule.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Dhule"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Dhule",
+    "lead": "See the local page for another place we supply.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Nashik",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Ahmednagar",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Vadodara",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-vadodara.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Indore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-indore.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Dhule",
+      "href": "/outdoor-playground-equipment-manufacturer-in-dhule.html"
      }
     ]
    }
@@ -338,15 +527,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Dhule",
+    "Dhule",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-dhule.html"
    ]
   ],
@@ -365,12 +550,40 @@
     "We usually recommend grouting, with the base set in concrete below the soft top layer. Black cotton soil moves between the wet and dry seasons, and a grouted base keeps the machine level."
    ],
    [
+    "What is the price of outdoor gym equipment in Dhule?",
+    "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+   ],
+   [
     "Who installs the equipment in Dhule?",
     "Our own installation team from Vasai or a local dealer. The machines travel by road from the factory, and the team fixes them as per the approved layout drawing."
    ],
    [
     "Which machines suit a college campus?",
     "Students usually prefer strength machines such as chest press, leg press and pull up stations. Add a twister or walker for staff and visitors who want lighter exercise."
+   ],
+   [
+    "How long will an order for Dhule take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

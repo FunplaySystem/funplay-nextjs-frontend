@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Aeroplane Rider"
+   "Aeroplane Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,219 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Aeroplane Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Aeroplane Spring Rider"
+     }
     ],
-    "pText": "FPSR01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Forest Green",
-       "swatch": "background-color: #498176",
-       "images": [
-        "/images/Spring-Riders-7.jpg"
-       ],
-       "alts": [
-        "Aeroplane Rider green aeroplane-shaped spring rider for kids"
-       ]
-      }
-     ],
-     "name": "Aeroplane Spring Rider"
-    },
-    "items": [
+    "h1Text": "Aeroplane Spring Rider",
+    "introText": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+    "name": "Aeroplane Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Aeroplane Rider green aeroplane-shaped spring rider for kids\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-7.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#498176"
+      "name": "Forest Green",
+      "swatch": "#498176",
+      "views": [
+       {
+        "src": "/images/Spring-Riders-7.jpg",
+        "alt": "Aeroplane Rider green aeroplane-shaped spring rider for kids",
+        "zoom": 196.25,
+        "x": 45.57,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR01"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Aeroplane Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Forest Green"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Sit in the cockpit",
+      "pText": "One child sits in the cockpit, holds the handles and rocks back and forth or side to side."
+     },
+     {
+      "h3Text": "Balance and pretend play",
+      "pText": "Spring riders help small children practise balance and coordination, and they enjoy pretending to fly."
+     },
+     {
+      "h3Text": "Fits small areas",
+      "pText": "It takes up little ground, so it slots into a nursery, play school or society toddler area beside larger pieces."
+     },
+     {
+      "h3Text": "Themes",
+      "pText": "The aeroplane shape also works well with a travel or sky theme."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Forest Green"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR01"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "The aeroplane body is roto-moulded, so it will not rust or rot in the rain, and it sits on a steel spring. We install spring riders self-standing or grouted to suit the ground. Leave space around the rider for its movement, use a soft surface underneath, and check the spring and its fixings regularly.",
+    "warrantyText": "Roto-moulded bodies are covered by our 3-year warranty, and springs are covered for 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     },
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Aeroplane Spring Rider",
+    "leadText": [
+     "Give children more to do around the Aeroplane Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Flower Spinner",
+      "text": "Shaped like a flower and finished in Royal Turquoise, the Flower Spinner is a single-seat spinner for children in the 3 to 6 years Key User Group.",
+      "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
+      "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
+      "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Aeroplane Rider"
-      ]
+      "name": "Curve Slide",
+      "text": "Our 3 ft Curve Slide is a low red and yellow slide that bends to one side as the child comes down, with a short steel ladder at the back.",
+      "imgSrc": "/images/curve-slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow curved slide, 3 ft, with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring. One child sits in the cockpit, holds the handles and rocks back and forth or side to side. Spring riders help small children practise balance and coordination, and they enjoy pretending to fly. It takes up little ground, so it slots into a nursery, play school or society toddler area beside larger pieces. The aeroplane shape also works well with a travel or sky theme. Roto-moulded bodies are covered by our 3-year warranty, and springs are covered for 1 year. Ask us how many spring riders your play area can take."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The aeroplane body is roto-moulded, so it will not rust or rot in the rain, and it sits on a steel spring. We install spring riders self-standing or grouted to suit the ground. Leave space around the rider for its movement, use a soft surface underneath, and check the spring and its fixings regularly."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Aeroplane Spring Rider",
+    "sku": "FPSR01",
+    "leadText": "Ask us how many spring riders your play area can take."
    }
   }
  ],
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

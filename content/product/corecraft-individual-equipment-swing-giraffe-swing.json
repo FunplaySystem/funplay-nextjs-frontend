@@ -52,305 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Giraffe Swing"
-    ],
-    "pText": "FPSW08",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "background-color: #99bebf;",
-       "images": [
-        "/images/GIRRAFE-SWING-Product-Image.jpg"
-       ],
-       "alts": [
-        "Giraffe Swing curved teal swing frame with orange round nest seat"
-       ]
-      }
-     ],
-     "name": "Giraffe Swing"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Giraffe Swing curved teal swing frame with orange round nest seat\"]",
-      "divDataImgs": "[\"/images/GIRRAFE-SWING-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#99bebf"
-      },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/swing.html"
-        },
-        "c": [
-         "Swing"
-        ]
-       }
-      ]
+      "label": "Swing",
+      "href": "/corecraft/individual-equipment/swing.html"
      },
      {
-      "liText": [
-       "Giraffe Swing"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing. The round nest seat lets a small child sit or lie in it, and it swings in a gentle arc. It is meant for the 3 to 6 years Key User Group and carries one child. The frame takes up 9'7\" x 9'8\" and needs a safe play area of 11'7\" x 15'7\". The giraffe shape makes it a strong theme piece for a nursery, play school or society toddler zone. The colour is Horizon Teal. The warranty runs 3 years on the galvanised frame and roto-moulded seat, and 1 year on bearings. Ask us to place it on your layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications4",
-   "props": {
-    "pText": "The giraffe frame is galvanised pipe and the nest seat hangs from a bearing at the top. Fixing is by grouting or a self-standing base. Nest seats can swing in more than one direction, so keep the whole 11'7\" x 15'7\" area clear and check ropes or chains, the seat and the bearing regularly.",
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 6 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "1"
+      "label": "Giraffe Swing"
      }
     ],
-    "items2": [
+    "h1Text": "Giraffe Swing",
+    "introText": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+    "name": "Giraffe Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
+      "name": "Horizon Teal",
+      "swatch": "#99bebf",
+      "views": [
        {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
+        "src": "/images/GIRRAFE-SWING-Product-Image.jpg",
+        "alt": "Giraffe Swing curved teal swing frame with orange round nest seat",
+        "zoom": 196.25,
+        "x": 49.96,
+        "bg": "rgb(255 255 255)"
        }
-      ],
-      "pText": "Diameter 9'7\" x 9'8\""
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 11'7\" x 15'7\""
+      "label": "Children at a time",
+      "value": "1"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'7\" x 15'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW08"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Giraffe Swing",
+    "leadText": [
+     "The colour is Horizon Teal. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "playground swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Nest seat",
+      "pText": "The round nest seat lets a small child sit or lie in it, and it swings in a gentle arc."
+     },
+     {
+      "h3Text": "For ages 3 to 6",
+      "pText": "It is meant for the 3 to 6 years Key User Group and carries one child."
+     },
+     {
+      "h3Text": "A theme piece",
+      "pText": "The giraffe shape makes it a strong theme piece for a nursery, play school or society toddler zone."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Giraffe Swing",
+    "area": [
+     9.6667,
+     9.5833
+    ],
+    "safe": [
+     15.5833,
+     11.5833
+    ],
+    "areaLabel": "9'7\" x 9'8\"",
+    "safeLabel": "11'7\" x 15'7\"",
+    "leadText": "The frame takes up 9'7\" x 9'8\" and needs a safe play area of 11'7\" x 15'7\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "1 child"
+     },
+     {
+      "label": "Product area",
+      "value": "9'7\" x 9'8\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'7\" x 15'7\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW08"
+     },
+     {
+      "label": "Range",
+      "value": "Swing"
+     }
+    ],
+    "careText": "The giraffe frame is galvanised pipe and the nest seat hangs from a bearing at the top. Fixing is by grouting or a self-standing base. Nest seats can swing in more than one direction, so keep the whole 11'7\" x 15'7\" area clear and check ropes or chains, the seat and the bearing regularly.",
+    "warrantyText": "The warranty runs 3 years on the galvanised frame and roto-moulded seat, and 1 year on bearings."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "our swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Giraffe Swing",
+    "leadText": [
+     "Give children more to do around the Giraffe Swing with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Animal Merry-Go-Round",
+      "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
+      "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
+      "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+     },
+     {
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     },
+     {
+      "name": "Curve Slide",
+      "text": "Our 3 ft Curve Slide is a low red and yellow slide that bends to one side as the child comes down, with a short steel ladder at the back.",
+      "imgSrc": "/images/curve-slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow curved slide, 3 ft, with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Giraffe Swing",
+    "sku": "FPSW08",
+    "leadText": "Ask us to place it on your layout drawing."
    }
   }
  ],
@@ -405,7 +366,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 11'7\" x 15'7\""
+     "11'7\" x 15'7\""
     ],
     [
      "Colour options",
@@ -413,5 +374,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -52,305 +52,266 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Double Arc Swing"
-    ],
-    "pText": "FPSW02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "background-color: #99bebf;",
-       "images": [
-        "/images/DOUBLE-ARC-SWING-Product-Image.jpg"
-       ],
-       "alts": [
-        "Double Arc Swing two-seat swing with arched teal frame and yellow seats"
-       ]
-      }
-     ],
-     "name": "Double Arc Swing"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Double Arc Swing two-seat swing with arched teal frame and yellow seats\"]",
-      "divDataImgs": "[\"/images/DOUBLE-ARC-SWING-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#99bebf"
-      },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/swing.html"
-        },
-        "c": [
-         "Swing"
-        ]
-       }
-      ]
+      "label": "Swing",
+      "href": "/corecraft/individual-equipment/swing.html"
      },
      {
-      "liText": [
-       "Double Arc Swing"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch. It is meant for the 6 to 12 years Key User Group and carries two children. The arch gives the swing a clean, modern look that suits a new society garden or a school entrance lawn. The frame measures 9'4\" x 3'7\" and needs a safe play area of 11'4\" x 13'2\", most of it in front of and behind the seats. The colour is Horizon Teal. Swinging builds rhythm and coordination, and two seats let friends swing side by side. Galvanised pipes carry a 3-year warranty and bearings a 1-year warranty. Send us your site photos for a layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications4",
-   "props": {
-    "pText": "The arched frame is galvanised pipe, so it resists rust through the monsoon. Our team fixes it self-standing or grouted. Keep the area in front of and behind the seats free of walkways and lay rubber flooring there. Check chains, seats and bearings regularly.",
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "label": "Double Arc Swing"
      }
     ],
-    "items2": [
+    "h1Text": "Double Arc Swing",
+    "introText": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+    "name": "Double Arc Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
+      "name": "Horizon Teal",
+      "swatch": "#99bebf",
+      "views": [
        {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
+        "src": "/images/DOUBLE-ARC-SWING-Product-Image.jpg",
+        "alt": "Double Arc Swing two-seat swing with arched teal frame and yellow seats",
+        "zoom": 196.25,
+        "x": 49.76,
+        "bg": "rgb(255 255 255)"
        }
-      ],
-      "pText": "Diameter 9'4\" x 3'7\""
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "Diameter 11'4\" x 13'2\""
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'4\" x 13'2\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW02"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Double Arc Swing",
+    "leadText": [
+     "The colour is Horizon Teal. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "playground swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "For ages 6 to 12",
+      "pText": "It is meant for the 6 to 12 years Key User Group and carries two children."
+     },
+     {
+      "h3Text": "Clean, modern look",
+      "pText": "The arch gives the swing a clean, modern look that suits a new society garden or a school entrance lawn."
+     },
+     {
+      "h3Text": "Rhythm and coordination",
+      "pText": "Swinging builds rhythm and coordination, and two seats let friends swing side by side."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Double Arc Swing",
+    "area": [
+     3.5833,
+     9.3333
+    ],
+    "safe": [
+     13.1667,
+     11.3333
+    ],
+    "areaLabel": "9'4\" x 3'7\"",
+    "safeLabel": "11'4\" x 13'2\"",
+    "leadText": "The frame measures 9'4\" x 3'7\" and needs a safe play area of 11'4\" x 13'2\", most of it in front of and behind the seats. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "6 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "6 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'4\" x 3'7\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "11'4\" x 13'2\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSW02"
+     },
+     {
+      "label": "Range",
+      "value": "Swing"
+     }
+    ],
+    "careText": "The arched frame is galvanised pipe, so it resists rust through the monsoon. Our team fixes it self-standing or grouted. Keep the area in front of and behind the seats free of walkways and lay rubber flooring there. Check chains, seats and bearings regularly.",
+    "warrantyText": "Galvanised pipes carry a 3-year warranty and bearings a 1-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/swing.html"
+      },
+      "c": [
+       "our swings"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Double Arc Swing",
+    "leadText": [
+     "Give children more to do around the Double Arc Swing with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     },
+     {
+      "name": "Double Wave Slide",
+      "text": "The 5 ft Double Wave Slide has two red lanes running side by side, each with a wave profile, and a wide steel ladder so two children can climb together.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue-5.jpg",
+      "imgAlt": "Red double-lane wave slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Double Arc Swing",
+    "sku": "FPSW02",
+    "leadText": "Send us your site photos for a layout."
    }
   }
  ],
@@ -405,7 +366,7 @@
     ],
     [
      "Safe play area",
-     "Diameter 11'4\" x 13'2\""
+     "11'4\" x 13'2\""
     ],
     [
      "Colour options",
@@ -413,5 +374,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

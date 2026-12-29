@@ -52,290 +52,252 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Crest Climber"
-    ],
-    "pText": "FPCL06",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #bb1e10 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/Crest-Loop-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Crest Climber red and yellow overhead ladder climber with side ladders"
-       ]
-      }
-     ],
-     "name": "Crest Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Crest Climber red and yellow overhead ladder climber with side ladders\"]",
-      "divDataImgs": "[\"/images/Crest-Loop-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Crest Climber"
+     }
+    ],
+    "h1Text": "Crest Climber",
+    "introText": "The Crest Climber is an overhead ladder with an upright ladder at each end, finished in Play Red and Play Yellow.",
+    "name": "Crest Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Play Red & Play Yellow",
+      "swatch": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/Crest-Loop-Climber-Product-Image.jpg",
+        "alt": "Crest Climber red and yellow overhead ladder climber with side ladders",
+        "zoom": 196.25,
+        "x": 51.09,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'10\" x 7'8\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL06"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Crest Climber",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Play Red & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
+      "c": [
+       ""
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Crest Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Crest Climber is an overhead ladder with an upright ladder at each end, finished in Play Red and Play Yellow. Children climb up one side, swing hand over hand along the rungs and climb down the other, or simply hang and drop. Moving along the bars builds grip, arm and shoulder strength, so it suits children who can already hold their own weight. Its 10'10\" x 4'8\" footprint is compact, and the safe play area is 15'10\" x 7'8\". Our Droopy Climber offers the same kind of play in Horizon Teal with a bird figure on top. On the Crest Climber, galvanised pipe, roto-moulded parts, composite laminates and play rope come with 3 years of warranty. Send us your site details for a quote."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "Both ladders and the overhead frame are galvanised pipe, grouted or installed self-standing as your ground allows. Children drop from the bars, so the surface underneath matters most. Lay rubber flooring under the full length, keep the 15'10\" x 7'8\" zone clear and check the rungs for loose joints at each service.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "items": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10'10\" x 4'8\""
+      "h3Text": "Hand over hand",
+      "pText": "Children climb up one side, swing hand over hand along the rungs and climb down the other, or simply hang and drop."
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15'10\" x 7'8\""
+      "h3Text": "Grip and arm strength",
+      "pText": "Moving along the bars builds grip, arm and shoulder strength, so it suits children who can already hold their own weight."
+     },
+     {
+      "h3Text": "Another version",
+      "pText": "Our Droopy Climber offers the same kind of play in Horizon Teal with a bird figure on top."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Crest Climber",
+    "area": [
+     10.8333,
+     4.6667
+    ],
+    "safe": [
+     15.8333,
+     7.6667
+    ],
+    "areaLabel": "10'10\" x 4'8\"",
+    "safeLabel": "15'10\" x 7'8\"",
+    "leadText": "Its 10'10\" x 4'8\" footprint is compact, and the safe play area is 15'10\" x 7'8\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "10'10\" x 4'8\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'10\" x 7'8\""
+     },
+     {
+      "label": "Colour",
+      "value": "Play Red & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL06"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "Both ladders and the overhead frame are galvanised pipe, grouted or installed self-standing as your ground allows. Children drop from the bars, so the surface underneath matters most. Lay rubber flooring under the full length, keep the 15'10\" x 7'8\" zone clear and check the rungs for loose joints at each service.",
+    "warrantyText": "On the Crest Climber, galvanised pipe, roto-moulded parts, composite laminates and play rope come with 3 years of warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Disc Challenger",
+      "text": "Five coloured discs hang on chains from a steel frame, just above the ground, and the Disc Challenger asks children to cross from one to the next without stepping down.",
+      "imgSrc": "/images/disc-challenger-product-catalogue.jpg",
+      "imgAlt": "Disc Challenger hanging disc stepping frame",
+      "href": "/corecraft/individual-equipment/climber/disc-challenger.html"
+     },
+     {
+      "name": "Droopy Climber",
+      "text": "A red bird perched on the top bar gives the Droopy Climber its character.",
+      "imgSrc": "/images/droopy-climber-product-catalogue.jpg",
+      "imgAlt": "Droopy Climber teal overhead ladder with bird figure",
+      "href": "/corecraft/individual-equipment/climber/droopy-climber.html"
+     },
+     {
+      "name": "Hopping Pod",
+      "text": "Hopping Pod is a line of five round pods on single posts, stepping up and down in height along the row, in green, mustard, navy, yellow and red.",
+      "imgSrc": "/images/hopping-pod-product-catalogue.jpg",
+      "imgAlt": "Hopping Pod set of colourful stepping pods on posts",
+      "href": "/corecraft/individual-equipment/climber/hopping-pod.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Crest Climber",
+    "leadText": [
+     "Give children more to do around the Crest Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/crest-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Crest Climber",
+    "sku": "FPCL06",
+    "leadText": "Send us your site details for a quote."
    }
   }
  ],
@@ -390,5 +352,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

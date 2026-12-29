@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Fun Fitness Equipment",
-   "Leg Press"
+   "Leg Press Double"
   ],
   "line": "corecraft",
   "series": "/corecraft/fun-fitness-equipment.html",
@@ -52,128 +52,225 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Leg Press Double"
+     }
+    ],
     "h1Text": [
      "Leg Press Double ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Outdoor Gym Equipment"
       ]
      }
     ],
-    "pText": "FFE008D",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Lavender",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #7c8ca0 50%,\n                    #7c8ca0 50%\n                  );\n                ",
-       "images": [
-        "/images/Leg-Press-Double-product-image.jpg"
-       ],
-       "alts": [
-        "Leg Press Double two-user outdoor leg press machine in lavender with orange seats"
-       ]
-      }
-     ],
-     "name": "Leg Press Double"
-    },
-    "items": [
+    "introText": "The Leg Press Double gives two people a seated leg press each, on one frame finished in lavender with orange seats.",
+    "name": "Leg Press Double",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Leg Press Double two-user outdoor leg press machine in lavender with orange seats\"]",
-      "divDataImgs": "[\"/images/Leg-Press-Double-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #7c8ca0 50%, #7c8ca0 50% )"
+      "name": "Lavender",
+      "swatch": "linear-gradient( to right, #7c8ca0 50%, #7c8ca0 50% )",
+      "views": [
+       {
+        "src": "/images/Leg-Press-Double-product-image.jpg",
+        "alt": "Leg Press Double two-user outdoor leg press machine in lavender with orange seats",
+        "zoom": 196.25,
+        "x": 44.75,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE008D"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Leg Press Double is used",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Lavender"
+      "c": [
+       "Fun Fitness outdoor gym equipment"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "How to use it",
+      "pText": "Users sit back, place their feet on the plates and push them away, working the thighs, hips and calves against their own weight."
+     },
+     {
+      "h3Text": "Lavender frame",
+      "pText": "The lavender frame stands apart from the orange and grey machines in our Fun Fitness range, which helps if you want the gym corner to match a society's colour scheme."
+     },
+     {
+      "h3Text": "Good for pairs",
+      "pText": "A double unit is useful on walking tracks where people arrive in pairs."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Lavender"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE008D"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "Each seat moves on a pivoting arm, so there are two sets of bearings to inspect and grease. On a double machine, uneven ground puts the frame under twist, so we grout it on soft soil and only use self-standing fixing on a firm, level base. Keep the space in front of both footplates clear.",
+    "warrantyText": "Sales can share the exact size and warranty cover on request. Our standard cover is 3 years on galvanised pipes and 1 year on bearings, and the Leg Press Double warranty will be confirmed in your quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Leg Press",
+      "text": "Our single Leg Press has one orange seat and two footplates on a swinging arm.",
+      "imgSrc": "/images/leg-press-product-catalogue.jpg",
+      "imgAlt": "Single-user outdoor leg press with orange seat",
+      "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+     },
+     {
+      "name": "Parallel Bar Double",
+      "text": "The Parallel Bar Double is an Ocean Grey post with two sets of angled bars, one on each side, so two people can use it at once.",
+      "imgSrc": "/images/Parallel-Bar-Double-product-image.jpg",
+      "imgAlt": "Parallel Bar Double",
+      "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+     },
+     {
+      "name": "Parallel Bar",
+      "text": "The Parallel Bar is a single station in Ocean Grey: one post with a pair of angled bars that a user grips on either side of the body.",
+      "imgSrc": "/images/parallel-bar-product-catalogue.jpg",
+      "imgAlt": "Parallel bar outdoor gym station in grey",
+      "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Leg Press Double",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Stand Out Bench",
+      "text": "The Stand Out Bench gets its name from an unusual frame.",
+      "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+      "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+      "href": "/corecraft/garden-decor/stand-out-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Repose Gazebo",
+      "text": "A square wooden deck, railings on all sides and a pyramid roof make up the Repose Gazebo.",
+      "imgSrc": "/images/repose-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Repose Gazebo wooden garden gazebo with pyramid roof",
+      "href": "/corecraft/garden-decor/repose-gazebo.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Leg Press"
-      ]
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Leg Press Double gives two people a seated leg press each, on one frame finished in lavender with orange seats. Users sit back, place their feet on the plates and push them away, working the thighs, hips and calves against their own weight. The lavender frame stands apart from the orange and grey machines in our Fun Fitness range, which helps if you want the gym corner to match a society's colour scheme. A double unit is useful on walking tracks where people arrive in pairs. Sales can share the exact size and warranty cover on request. Our standard cover is 3 years on galvanised pipes and 1 year on bearings, and the Leg Press Double warranty will be confirmed in your quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Each seat moves on a pivoting arm, so there are two sets of bearings to inspect and grease. On a double machine, uneven ground puts the frame under twist, so we grout it on soft soil and only use self-standing fixing on a firm, level base. Keep the space in front of both footplates clear."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Leg Press Double",
+    "sku": "FFE008D",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -196,7 +293,7 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
    ],
    [
-    "Leg Press Double Outdoor Gym Equipment",
+    "Leg Press Double",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-double.html"
    ]
   ],
@@ -220,5 +317,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

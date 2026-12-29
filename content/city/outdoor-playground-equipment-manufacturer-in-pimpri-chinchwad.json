@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment in Pimpri Chinchwad | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Pimpri Chinchwad. Made in our Vasai factory. Get a free quote.",
@@ -22,358 +22,454 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Pimpri Chinchwad",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Pimpri Chinchwad"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Pimpri Chinchwad",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Pimpri Chinchwad by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Pimpri Chinchwad"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Pimpri Chinchwad"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Pimpri Chinchwad grew around factories, and many of its residential areas started as housing for people working in the automobile and engineering units of Bhosari, Chinchwad and the nearby industrial belt. Today the city also has large new housing projects in Wakad, Ravet, Punawale and Moshi. FunPlay Systems supplies outdoor playground equipment to both, from our factory in Vasai East, about 130 km away."
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We understand buyers who think like engineers, because we fabricate our own frames and roto-mould our own parts. Since 2002 we have built play equipment for schools, builders, companies and public bodies across India. For a Pimpri Chinchwad site, we send the equipment by road and install it with our team or a local dealer."
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Company colonies and staff housing",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Many company townships in and around the city have a central garden that has seen years of use. When the equipment needs replacing, the facility team usually wants pieces that are simple to maintain and easy to buy spares for. Galvanised frames and roto-moulded parts need only cleaning and periodic bolt checks."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/individual-equipment/spring-rider.html"
-           },
-           "c": [
-            "spring riders"
-           ]
-          },
-          ", swings and see-saws suit these gardens, since they can be added one at a time as budget allows. We keep the full layout on one drawing so each new piece has its place and safe area planned."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "New projects in Wakad, Ravet and Moshi",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Builders in the western and northern parts of the city usually plan a play area beside the clubhouse or on the podium. A themed multi play station gives the brochure a strong picture and keeps children busy after possession. We use the self-standing method on podiums and grouting on open ground."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "If your project is nearer the Pune side of the boundary, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
-           },
-           "c": [
-            "Pune page"
-           ]
-          },
-          ". The planning process is the same in both cities."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Choosing the surface under the equipment",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "The surface matters as much as the equipment. Packed earth turns hard in the dry months and muddy during the June to September rains. Grass wears away under swings and slides within a season."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Rubber flooring cushions falls, drains quickly and stays in shape, and we can supply it with the play equipment. If you prefer sand in one part of the garden, keep it to a defined pit with an edging, and plan to top it up after the monsoon."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Parks and public gardens",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Gardens run by the Pimpri Chinchwad Municipal Corporation see families every evening and on weekends. They need equipment that stays firm under heavy use, so we grout posts into concrete there. Merry-go-rounds and multi-seat swings take several children at once."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For walkers and senior citizens in the same garden, our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
-           },
-           "c": [
-            "outdoor gym equipment in Pimpri Chinchwad"
-           ]
-          },
-          " page covers exercise stations that can sit beside a play area."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment made in our own factory for Pimpri Chinchwad",
+    "paragraphs": [
+     "Pimpri Chinchwad grew around factories, and many of its residential areas started as housing for people working in the automobile and engineering units of Bhosari, Chinchwad and the nearby industrial belt. Today the city also has large new housing projects in Wakad, Ravet, Punawale and Moshi. FunPlay Systems supplies outdoor playground equipment to both, from our factory in Vasai East, about 130 km away.",
+     "We understand buyers who think like engineers, because we fabricate our own frames and roto-mould our own parts. Since 2002 we have built play equipment for schools, builders, companies and public bodies across India. For a Pimpri Chinchwad site, we send the equipment by road and install it with our team or a local dealer."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Pimpri Chinchwad",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 130 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Pimpri Chinchwad",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can we buy playground equipment in stages for our township?",
-       "a": "Yes. We prepare one layout for the whole garden with the safe play area for every piece, and you can order part of it now and the rest later. Each new piece then fits without disturbing what is already installed."
-      },
-      {
-       "q": "Which surface should we use under the play equipment?",
-       "a": "Rubber flooring is the most practical choice for most sites in Pimpri Chinchwad. It cushions falls, drains quickly in the rains and does not turn hard in summer. We can supply and lay it with the equipment."
-      },
-      {
-       "q": "How far is your factory from Pimpri Chinchwad?",
-       "a": "Our factory is in Vasai East, Palghar district, about 130 km away. We make all the equipment there, send it by road and install it with our own team or a local dealer."
-      },
-      {
-       "q": "Are spare parts available after the warranty?",
-       "a": "Yes. Contact our after sales team on +91 738 530 0921 with photos of the part. Springs, bearings and spare parts carry a one-year warranty, and after that the team can arrange replacements for you."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html",
-    "aText": "Maharashtra",
-    "spanText": "Pimpri Chinchwad",
-    "h2Text": "Playground equipment suppliers near Pimpri Chinchwad",
+    "topics": [
+     {
+      "title": "Company colonies and staff housing",
+      "paragraphs": [
+       "Many company townships in and around the city have a central garden that has seen years of use. When the equipment needs replacing, the facility team usually wants pieces that are simple to maintain and easy to buy spares for. Galvanised frames and roto-moulded parts need only cleaning and periodic bolt checks.",
+       [
+        "Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", swings and see-saws suit these gardens, since they can be added one at a time as budget allows. We keep the full layout on one drawing so each new piece has its place and safe area planned."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     },
+     {
+      "title": "New projects in Wakad, Ravet and Moshi",
+      "paragraphs": [
+       "Builders in the western and northern parts of the city usually plan a play area beside the clubhouse or on the podium. A themed multi play station gives the brochure a strong picture and keeps children busy after possession. We use the self-standing method on podiums and grouting on open ground.",
+       [
+        "If your project is nearer the Pune side of the boundary, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+         },
+         "c": [
+          "Pune page"
+         ]
+        },
+        ". The planning process is the same in both cities."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Choosing the surface under the equipment",
+      "paragraphs": [
+       "The surface matters as much as the equipment. Packed earth turns hard in the dry months and muddy during the June to September rains. Grass wears away under swings and slides within a season.",
+       "Rubber flooring cushions falls, drains quickly and stays in shape, and we can supply it with the play equipment. If you prefer sand in one part of the garden, keep it to a defined pit with an edging, and plan to top it up after the monsoon."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+       "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Parks and public gardens",
+      "paragraphs": [
+       "Gardens run by the Pimpri Chinchwad Municipal Corporation see families every evening and on weekends. They need equipment that stays firm under heavy use, so we grout posts into concrete there. Merry-go-rounds and multi-seat swings take several children at once.",
+       [
+        "For walkers and senior citizens in the same garden, our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
+         },
+         "c": [
+          "outdoor gym equipment in Pimpri Chinchwad"
+         ]
+        },
+        " page covers exercise stations that can sit beside a play area."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+       "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Pimpri Chinchwad",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       [
+        "For a site in Pimpri Chinchwad, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them. For finished work in Maharashtra, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond, Thane"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Pimpri Chinchwad",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 130 km away in a straight line, and goes to Pimpri Chinchwad by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can we buy playground equipment in stages for our township?",
+      "a": "Yes. We prepare one layout for the whole garden with the safe play area for every piece, and you can order part of it now and the rest later. Each new piece then fits without disturbing what is already installed."
+     },
+     {
+      "q": "Which surface should we use under the play equipment?",
+      "a": "Rubber flooring is the most practical choice for most sites in Pimpri Chinchwad. It cushions falls, drains quickly in the rains and does not turn hard in summer. We can supply and lay it with the equipment."
+     },
+     {
+      "q": "How far is your factory from Pimpri Chinchwad?",
+      "a": "Our factory is in Vasai East, Palghar district, about 130 km away. We make all the equipment there, send it by road and install it with our own team or a local dealer."
+     },
+     {
+      "q": "Are spare parts available after the warranty?",
+      "a": "Yes. Contact our after sales team on +91 738 530 0921 with photos of the part. Springs, bearings and spare parts carry a one-year warranty, and after that the team can arrange replacements for you."
+     },
+     {
+      "q": "What is the price of playground equipment in Pimpri Chinchwad?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Pune"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Pimpri Chinchwad?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Pimpri Chinchwad, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Pimpri Chinchwad take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-panvel.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Panvel"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ambarnath.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Ambarnath"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
-        },
-        "c": [
-         "Playground equipment in Navi Mumbai"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ulhasnagar.html"
-        },
-        "c": [
-         "Playground equipment in Ulhasnagar"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Pimpri Chinchwad",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Pimpri Chinchwad? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Pimpri Chinchwad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-        },
-        "c": [
-         "See all cities we serve in Maharashtra"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Ambarnath",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ambarnath.html"
+     },
+     {
+      "label": "Playground equipment in Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Playground equipment in Ulhasnagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ulhasnagar.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Pimpri Chinchwad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
+     },
+     {
+      "label": "All cities in Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
      }
     ]
    }
@@ -386,15 +482,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Maharashtra",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Pimpri Chinchwad",
+    "Pimpri Chinchwad",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-pimpri-chinchwad.html"
    ]
   ],
@@ -423,6 +515,34 @@
    [
     "Are spare parts available after the warranty?",
     "Yes. Contact our after sales team on +91 738 530 0921 with photos of the part. Springs, bearings and spare parts carry a one-year warranty, and after that the team can arrange replacements for you."
+   ],
+   [
+    "What is the price of playground equipment in Pimpri Chinchwad?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Pimpri Chinchwad?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Pimpri Chinchwad, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Pimpri Chinchwad take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

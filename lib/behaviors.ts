@@ -52,31 +52,70 @@ function header(): Cleanup {
   };
   toggler?.addEventListener("click", onToggle);
 
-  // dropdowns: hover on desktop, tap the arrow on mobile
-  const drops = qsa<HTMLElement>(".navbar-nav .dropdown");
-  const enter = (e: Event) => isDesktop() && (e.currentTarget as HTMLElement).classList.add("open");
-  const leave = (e: Event) => isDesktop() && (e.currentTarget as HTMLElement).classList.remove("open");
-  drops.forEach((d) => {
-    d.addEventListener("mouseenter", enter);
-    d.addEventListener("mouseleave", leave);
-    const tog = qs<HTMLElement>(".dropdown-toggle", d);
-    const dm = qs<HTMLElement>(".dropdown-menu", d);
-    const flip = (ev: Event) => {
-      if (ev instanceof KeyboardEvent && ev.key !== "Enter" && ev.key !== " ") return;
-      ev.preventDefault();
-      const open = !dm?.classList.contains("show");
-      dm?.classList.toggle("show", open);
-      tog?.classList.toggle("show", open);
-      d.classList.toggle("open", open);
-      tog?.setAttribute("aria-expanded", String(open));
+  // dropdowns: hover, arrow button or keyboard on desktop; tap the name or the arrow on mobile
+  const drops = qsa<HTMLElement>(".navbar-nav .fp-drop", nav);
+  const setOpen = (d: HTMLElement, open: boolean) => {
+    d.classList.toggle("open", open);
+    qs(".fp-drop-toggle", d)?.setAttribute("aria-expanded", String(open));
+  };
+  const closeAll = (except?: HTMLElement) => drops.forEach((d) => d !== except && setOpen(d, false));
+  const offs = drops.map((d) => {
+    let hovered = false;
+    const onEnter = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse" || !isDesktop()) return;
+      hovered = true;
+      closeAll(d);
+      setOpen(d, true);
     };
-    tog?.addEventListener("click", flip);
-    tog?.addEventListener("keydown", flip);
+    const onLeave = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse" || !isDesktop()) return;
+      hovered = false;
+      setOpen(d, false);
+    };
+    const onClick = (e: MouseEvent) => {
+      const link = (e.target as Element).closest(".nav-link");
+      if (!link) return;
+      const arrow = link.classList.contains("fp-drop-toggle");
+      if (!arrow && isDesktop()) return; // the name is a normal link on desktop
+      e.preventDefault();
+      // a mouse click on the arrow must not close the panel that hovering has just opened
+      const open = (hovered && e.detail > 0) || !d.classList.contains("open");
+      closeAll(d);
+      setOpen(d, open);
+    };
+    const onFocusOut = (e: FocusEvent) => {
+      if (isDesktop() && !hovered && !d.contains(e.relatedTarget as Node | null)) setOpen(d, false);
+    };
+    d.addEventListener("pointerenter", onEnter);
+    d.addEventListener("pointerleave", onLeave);
+    d.addEventListener("click", onClick);
+    d.addEventListener("focusout", onFocusOut);
+    return () => {
+      d.removeEventListener("pointerenter", onEnter);
+      d.removeEventListener("pointerleave", onLeave);
+      d.removeEventListener("click", onClick);
+      d.removeEventListener("focusout", onFocusOut);
+    };
   });
+  const onEscape = (e: KeyboardEvent) => {
+    if (e.key !== "Escape") return;
+    const d = drops.find((x) => x.classList.contains("open"));
+    if (!d) return;
+    if (d.contains(document.activeElement)) qs<HTMLElement>(".fp-drop-toggle", d)?.focus();
+    setOpen(d, false);
+  };
+  const onOutside = (e: PointerEvent) => {
+    if (isDesktop() && !(e.target as Element).closest(".fp-drop")) closeAll();
+  };
+  document.addEventListener("keydown", onEscape);
+  document.addEventListener("pointerdown", onOutside);
   return () => {
     window.removeEventListener("scroll", onScroll);
     window.removeEventListener("resize", topSpace);
     toggler?.removeEventListener("click", onToggle);
+    document.removeEventListener("keydown", onEscape);
+    document.removeEventListener("pointerdown", onOutside);
+    offs.forEach((off) => off());
   };
 }
 
@@ -666,6 +705,29 @@ export async function recaptchaToken(action: string): Promise<string | null> {
   return new Promise((resolve) => g.ready(() => g.execute(key, { action }).then(resolve, () => resolve(null))));
 }
 
+/* ---------------------------------------------------------------- catalogue download on /thank-you.html */
+/** The catalogue forms leave the file's address here and go to the thank-you page, which downloads it once. */
+function catalogueDownload(): Cleanup {
+  if (window.location.pathname !== "/thank-you.html") return () => {};
+  const timer = window.setTimeout(() => {
+    let url: string | null = null;
+    try {
+      url = window.sessionStorage.getItem("fp_download");
+      window.sessionStorage.removeItem("fp_download");
+    } catch {
+      /* storage blocked */
+    }
+    if (!url) return;
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = url.split("/").pop() || "catalogue.pdf";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }, 700);
+  return () => window.clearTimeout(timer);
+}
+
 /* ---------------------------------------------------------------- simple grid filters (gallery / projects) */
 function filters(): Cleanup {
   const onClick = (e: Event) => {
@@ -950,6 +1012,53 @@ function liveChat(): Cleanup {
   return () => document.removeEventListener("click", onClick);
 }
 
+/** Styles for the inside of the Tawk.to message frame: one small bubble with its close button in the corner. */
+const CHAT_CSS = `
+#tawk-message-preview { margin: 0 !important; padding: 0 6px 6px !important; }
+#tawk-message-preview-content { position: relative; width: auto !important; max-width: min(270px, calc(100vw - 72px)); margin: 0 !important; }
+#tawk-message-preview-content .tawk-message { width: auto !important; margin: 0 0 0 auto !important; padding: 10px 40px 10px 14px !important; border-radius: 14px !important; box-shadow: 0 2px 5px rgba(0,0,0,.2) !important; font-size: 14px; line-height: 22px; }
+#tawk-message-preview-content .tawk-margin-xsmall-bottom:last-child { margin-bottom: 0 !important; }
+#tawk-message-preview-content > div:first-child { position: absolute; top: 9px; right: 8px; z-index: 2; opacity: 1 !important; pointer-events: auto !important; }
+#tawk-message-preview-content .tawk-message-preview-close { width: 24px !important; height: 24px !important; margin: 0 !important; box-shadow: none !important; }
+`;
+
+/** Tawk.to greeting ("Hi! How can we help?"): small, to the left of the chat icon instead of above it.
+    The frame itself is moved in styles/site.css; --chat-w and --chat-h keep its empty part from covering the page. */
+function chatMessage(): Cleanup {
+  let sizes: ResizeObserver | null = null;
+  const apply = () => {
+    const box = document.getElementById("message-preview");
+    const doc = box?.querySelector("iframe")?.contentDocument;
+    const content = doc?.getElementById("tawk-message-preview-content");
+    if (!box || !doc?.head || !content || doc.getElementById("fp-chat")) return;
+    const style = doc.createElement("style");
+    style.id = "fp-chat";
+    style.textContent = CHAT_CSS;
+    doc.head.append(style);
+    sizes?.disconnect();
+    sizes = new ResizeObserver(() => {
+      const r = content.getBoundingClientRect();
+      box.style.setProperty("--chat-w", `${Math.ceil(r.width) + 12}px`);
+      box.style.setProperty("--chat-h", `${Math.ceil(r.height) + 12}px`);
+    });
+    sizes.observe(content);
+  };
+  // Tawk.to adds its own <div> to the page once Google Tag Manager has loaded it
+  const inside = new MutationObserver(apply);
+  const outside = new MutationObserver((list) => {
+    for (const m of list) m.addedNodes.forEach((n) => {
+      if (n instanceof HTMLDivElement) inside.observe(n, { childList: true, subtree: true, attributes: true, attributeFilter: ["style"] });
+    });
+    apply();
+  });
+  outside.observe(document.body, { childList: true });
+  return () => {
+    outside.disconnect();
+    inside.disconnect();
+    sizes?.disconnect();
+  };
+}
+
 /** Blog posts: highlight the section being read in the contents list. */
 function blogToc(): Cleanup {
   const links = qsa<HTMLAnchorElement>(".fpb-toc a[href^='#']");
@@ -976,7 +1085,7 @@ function blogToc(): Cleanup {
 }
 
 export function initBehaviors(): Cleanup {
-  const cleanups: Cleanup[] = [header(), search(), popups(), collapse(), carousels(), reveal(), counters(), forms(), filters(), scrollTop(), loadMore(), masonry(), lightbox(), clientRotator(), liveChat(), digitsOnly(), magicCursor(), blogToc()];
+  const cleanups: Cleanup[] = [header(), search(), popups(), collapse(), carousels(), reveal(), counters(), forms(), catalogueDownload(), filters(), scrollTop(), loadMore(), masonry(), lightbox(), clientRotator(), liveChat(), chatMessage(), digitsOnly(), magicCursor(), blogToc()];
   let swiperCleanup: Cleanup | null = null;
   sliders().then((c) => (swiperCleanup = c)).catch(() => {});
   return () => {

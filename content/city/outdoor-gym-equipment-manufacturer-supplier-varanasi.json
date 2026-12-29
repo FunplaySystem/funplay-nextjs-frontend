@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-varanasi.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Varanasi | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Varanasi. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Varanasi",
  "data": {
@@ -29,298 +29,494 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Varanasi"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Varanasi",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For campuses, parks and ashrams in Varanasi",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Varanasi",
+    "source": "outdoor-gym-equipment-varanasi"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Varanasi"
+    "title": "Open gym sets for Varanasi sites",
+    "lead": "Three sets for three kinds of site. Each can be changed before you approve the layout.",
+    "groups": [
+     {
+      "title": "University campus set",
+      "text": "Strength and cardio for a large group.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       }
+      ]
+     },
+     {
+      "title": "Senior citizens' set",
+      "text": "Low-impact machines with a seat or a firm handle.",
+      "photo": {
+       "src": "/images/Seating-Twister-Single-product-catalogue.jpg",
+       "alt": "Seating Twister Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       },
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Shoulder Twirl",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+       }
+      ]
+     },
+     {
+      "title": "Park set",
+      "text": "Easy machines for morning walkers and first-time users.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Varanasi",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Mornings on the Varanasi ghats begin before sunrise, with walkers, bathers and yoga groups along the river. That early-morning habit makes the city a good place for open gyms, in parks, campuses and colony grounds. FunPlay Systems is an outdoor gym equipment supplier in Varanasi for the BHU campus area, other colleges, schools, municipal parks, ashrams and residential colonies. Our factory in Vasai, Maharashtra, is about 1,230 km away."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Varanasi has very hot summers, a humid monsoon and cold, foggy winters, often all in strong measure. Our galvanised frames and roto-moulded parts are made for that range. We send the machines by road, and our team or a dealer in north India installs them after you approve a layout drawing with every station and its clear space marked."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "An open gym for a campus or colony ground",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "On a university campus, students and staff use the gym at different times, so mix strength and gentle machines. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
-           },
-           "c": [
-            "Pull Up Station"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
-           },
-           "c": [
-            "Chest Press Double"
-           ]
-          },
-          " suit students, while the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/pendulum.html"
-           },
-           "c": [
-            "Pendulum"
-           ]
-          },
-          " is popular with older walkers."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Winter fog leaves the machines wet in the morning, so wipe the handles before use. In summer, trees on the west side of the gym give evening shade. A paved base keeps dust down in the dry months. For children's equipment, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
-           },
-           "c": [
-            "playground equipment in Varanasi"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Varanasi",
+    "paragraphs": [
+     "Mornings on the Varanasi ghats begin before sunrise, with walkers, bathers and yoga groups along the river. That early-morning habit makes the city a good place for open gyms, in parks, campuses and colony grounds. FunPlay Systems is an outdoor gym equipment supplier in Varanasi for the BHU campus area, other colleges, schools, municipal parks, ashrams and residential colonies. Our factory in Vasai, Maharashtra, is about 1,230 km away.",
+     "Varanasi has very hot summers, a humid monsoon and cold, foggy winters, often all in strong measure. Our galvanised frames and roto-moulded parts are made for that range. We send the machines by road, and our team or a dealer in north India installs them after you approve a layout drawing with every station and its clear space marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Varanasi",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,230 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Varanasi",
-       "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can ashrams and trusts in Varanasi set up an outdoor gym?",
-       "a": "Yes. A few gentle machines such as walkers, twisters and pendulums suit residents and visitors of all ages. We plan the layout around your existing paths and buildings."
-      },
-      {
-       "q": "Do the machines rust in winter fog?",
-       "a": "No. The frames are galvanised and many parts are roto-moulded, so moisture does not cause rust. Wipe the handles in the morning for comfortable use."
-      },
-      {
-       "q": "Do you deliver to eastern Uttar Pradesh?",
-       "a": "Yes. We deliver by road anywhere in India and install through our team or a dealer in the northern region."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/cross-fit-product-catalogue.jpg",
+     "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "An open gym for a campus or colony ground",
+      "paragraphs": [
+       [
+        "On a university campus, students and staff use the gym at different times, so mix strength and gentle machines. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+         },
+         "c": [
+          "Chest Press Double"
+         ]
+        },
+        " suit students, while the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+         },
+         "c": [
+          "Pendulum"
+         ]
+        },
+        " is popular with older walkers."
+       ],
+       [
+        "Winter fog leaves the machines wet in the morning, so wipe the handles before use. In summer, trees on the west side of the gym give evening shade. A paved base keeps dust down in the dry months. For children's equipment, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
+         },
+         "c": [
+          "playground equipment in Varanasi"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Garden exercise equipment for ashrams and colonies",
+      "paragraphs": [
+       [
+        "Ashram residents and older visitors prefer slow, steady movement. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+         },
+         "c": [
+          "Tai Chi"
+         ]
+        },
+        " wheel, the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "air walker"
+         ]
+        },
+        " and a seated twister suit them, and all three are quiet to use. Set the machines beside a garden path with benches. Our article on ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+         },
+         "c": [
+          "gym equipment for senior citizens"
+         ]
+        },
+        " covers handles, surface and shade."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Tai-chi-product-catalogue.jpg",
+       "alt": "Tai Chi outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for city parks in Varanasi",
+      "paragraphs": [
+       [
+        "A city park is shared by walkers, yoga groups and children. Give each its own area, and put the gym between the path and the open lawn. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+         },
+         "c": [
+          "Seating Twister Three Way"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+         },
+         "c": [
+          "Leg Press"
+         ]
+        },
+        " are a simple pair to begin with, and they do not take over the space."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Varanasi Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     },
+     {
+      "title": "Fun Rower",
+      "text": "A seated rowing motion for the arms, back and legs.",
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+     },
+     {
+      "title": "Leg Press Cum Pendulum",
+      "text": "Two exercises on one base, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg Press Cum Pendulum outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Varanasi",
-    "h2Text": "Outdoor gym equipment suppliers near Varanasi",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Varanasi",
+    "lead": [
+     "The factory, the layout and the installation are all handled for you. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-jaunpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Jaunpur"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site ends with a safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-jehanabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Jehanabad"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-patna.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Patna"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-hajipur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Hajipur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-bihar-sharif.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Bihar Sharif"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Varanasi? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Varanasi by road, about 1,230 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can ashrams and trusts in Varanasi set up an outdoor gym?",
+      "a": "Yes. A few gentle machines such as walkers, twisters and pendulums suit residents and visitors of all ages. We plan the layout around your existing paths and buildings."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Varanasi?",
+      "a": "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+     },
+     {
+      "q": "Do the machines rust in winter fog?",
+      "a": "No. The frames are galvanised and many parts are roto-moulded, so moisture does not cause rust. Wipe the handles in the morning for comfortable use."
+     },
+     {
+      "q": "Do you deliver to eastern Uttar Pradesh?",
+      "a": "Yes. We deliver by road anywhere in India and install through our team or a dealer in the northern region."
+     },
+     {
+      "q": "How long will an order for Varanasi take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Varanasi"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Varanasi",
+    "lead": "See the local page for another place we supply.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Jehanabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-jehanabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Patna",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-patna.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Bihar Sharif",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-bihar-sharif.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Varanasi",
+      "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
      }
     ]
    }
@@ -333,15 +529,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Varanasi",
+    "Varanasi",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-varanasi.html"
    ]
   ],
@@ -360,12 +552,40 @@
     "Yes. A few gentle machines such as walkers, twisters and pendulums suit residents and visitors of all ages. We plan the layout around your existing paths and buildings."
    ],
    [
+    "What is the price of outdoor gym equipment in Varanasi?",
+    "The cost depends on the number and type of machines, the base work, transport and installation. Tell us your budget with the site size, and we will suggest a set that fits it."
+   ],
+   [
     "Do the machines rust in winter fog?",
     "No. The frames are galvanised and many parts are roto-moulded, so moisture does not cause rust. Wipe the handles in the morning for comfortable use."
    ],
    [
     "Do you deliver to eastern Uttar Pradesh?",
     "Yes. We deliver by road anywhere in India and install through our team or a dealer in the northern region."
+   ],
+   [
+    "How long will an order for Varanasi take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

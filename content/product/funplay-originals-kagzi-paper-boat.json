@@ -56,634 +56,322 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "kagzi",
+      "href": "/funplay-originals/kagzi.html"
+     },
+     {
+      "label": "Paper Boat"
+     }
+    ],
     "h1Text": [
      "Paper Boat ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Origami Play Structure"
       ]
      }
     ],
-    "pText": "FOK01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Baby Blue & Cherry Red",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #a2ceda 50%,\n                    #c92c4b 50%\n                  );\n                ",
-       "images": [
-        "/images/paper-boat-198.jpg",
-        "/images/paper-boat-199.jpg",
-        "/images/paper-boat-200.jpg"
-       ],
-       "alts": [
-        "Paper Boat origami boat play station in baby blue and cherry with slide and net tunnel",
-        "Side view of Paper Boat with blue slide, crawl tunnel and climbing net",
-        "Paper Boat origami boat-themed play structure with slide, net tunnel and climber"
-       ]
-      }
-     ],
-     "name": "Paper Boat"
-    },
-    "items": [
+    "introText": "Paper Boat scales up the folded paper boat every child has made into a play station for ages 5 to 12.",
+    "name": "Paper Boat",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Paper Boat origami boat play station in baby blue and cherry with slide and net tunnel\", \"Side view of Paper Boat with blue slide, crawl tunnel and climbing net\", \"Paper Boat origami boat-themed play structure with slide, net tunnel and climber\"]",
-      "divDataImgs": "[\"/images/paper-boat-198.jpg\", \"/images/paper-boat-199.jpg\", \"/images/paper-boat-200.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #a2ceda 50%, #c92c4b 50% )"
-      },
-      "divText": "",
-      "spanText": "Baby Blue & Cherry Red"
+      "name": "Baby Blue & Cherry Red",
+      "swatch": "linear-gradient( to right, #a2ceda 50%, #c92c4b 50% )",
+      "views": [
+       {
+        "src": "/images/paper-boat-198.jpg",
+        "alt": "Paper Boat origami boat play station in baby blue and cherry with slide and net tunnel",
+        "zoom": 144.55,
+        "x": 25.29,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/paper-boat-199.jpg",
+        "alt": "Side view of Paper Boat with blue slide, crawl tunnel and climbing net",
+        "zoom": 140.44,
+        "x": 21.32,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/paper-boat-200.jpg",
+        "alt": "Paper Boat origami boat-themed play structure with slide, net tunnel and climber",
+        "zoom": 144.55,
+        "x": 24.16,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "22'4\" x 19'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOK01"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Paper Boat",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/kagzi.html"
+      },
+      "c": [
+       "Kagzi origami-inspired play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Slide, tunnel and telescope",
+      "pText": "The hull, in Baby Blue and Cherry Red, carries a blue slide, a net crawl tunnel and a climbing net, and a telescope lets young pirates keep watch."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Play in a loop",
+      "pText": "Children climb aboard, crawl through the tunnel and slide back to the ground, so play keeps moving in a loop."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "The skills it builds include imagination, coordination, observation and pretend play."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/kagzi.html"
-        },
-        "c": [
-         "kagzi"
-        ]
-       }
-      ]
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       "Paper Boat"
-      ]
+      "text": "Crawling",
+      "icon": "/images/crawling.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Paper Boat",
+    "area": [
+     16.8333,
+     15.0833
+    ],
+    "safe": [
+     22.3333,
+     19.5833
+    ],
+    "areaLabel": "16'10\" x 15'1\"",
+    "safeLabel": "22'4\" x 19'7\"",
+    "leadText": "It takes up to 15 children within a safe play area of 22'4\" x 19'7\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "16'10\" x 15'1\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "22'4\" x 19'7\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "513.08 x 459.74 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Sliding, climbing, crawling"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imagination, coordination, exploration, pretend and play, observation"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Baby Blue & Cherry Red"
+     },
+     {
+      "label": "Product code",
+      "value": "FOK01"
+     },
+     {
+      "label": "Range",
+      "value": "kagzi"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Paper-Boat-top.jpg",
+     "imgAlt": "Top-view line drawing of Paper Boat play station"
+    },
+    "careText": "Paper Boat stands on galvanised pipe with roto-moulded and composite parts, and play rope for the tunnel and net. Its footprint is 16'10\" x 15'1\", so a school courtyard or society lawn usually has room for it. Installation is self-standing or grouted. Inspect the tunnel net and slide fixings regularly, and add impact flooring at the slide exit.",
+    "warrantyText": "We give a 3-year warranty on galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/kagzi.html"
+      },
+      "c": [
+       "Kagzi"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Paper Boat scales up the folded paper boat every child has made into a play station for ages 5 to 12. The hull, in Baby Blue and Cherry Red, carries a blue slide, a net crawl tunnel and a climbing net, and a telescope lets young pirates keep watch. Children climb aboard, crawl through the tunnel and slide back to the ground, so play keeps moving in a loop. It takes up to 15 children within a safe play area of 22'4\" x 19'7\". The skills it builds include imagination, coordination, observation and pretend play. We give a 3-year warranty on galvanised pipe, roto-moulded parts, composite laminates and play rope. Send us your site photos for a layout drawing."
+      "name": "Paper Fish",
+      "text": "Paper Fish is a swing set dressed as an origami fish, with orange fish panels on a blue frame and a Mango Yellow seat.",
+      "imgSrc": "/images/paper-fish-product-catalogue.jpg",
+      "imgAlt": "Paper Fish origami fish-themed swing set",
+      "href": "/funplay-originals/kagzi/paper-fish.html"
+     },
+     {
+      "name": "Paper Frog",
+      "text": "Paper Frog is a spring rider shaped like a folded paper frog, in a dark green Mineral shade with yellow handles.",
+      "imgSrc": "/images/Paper-Frog-product-catalogue.jpg",
+      "imgAlt": "Paper Frog origami spring rider in dark green",
+      "href": "/funplay-originals/kagzi/paper-frog.html"
+     },
+     {
+      "name": "Paper Mouse",
+      "text": "Paper Mouse is a crawl tunnel for younger children, shaped like an origami mouse in Pink Pearl and grey.",
+      "imgSrc": "/images/Paper-Mouse-product-catalogue.jpg",
+      "imgAlt": "Paper Mouse origami crawl tunnel on a pink safety surface",
+      "href": "/funplay-originals/kagzi/paper-mouse.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/kagzi/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Paper Boat",
+    "leadText": [
+     "Give children more to do around Paper Boat with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Imaginatiom"
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Coordination"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Exploration"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Pretend and Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Observation"
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Paper Boat play station",
-    "imgSrc": "/images/Paper-Boat-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "513.08 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "459.74 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/kagzi/paper-boat.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Paper Boat stands on galvanised pipe with roto-moulded and composite parts, and play rope for the tunnel and net. Its footprint is 16'10\" x 15'1\", so a school courtyard or society lawn usually has room for it. Installation is self-standing or grouted. Inspect the tunnel net and slide fixings regularly, and add impact flooring at the slide exit.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Crawling",
-      "imgSrc": "/images/crawling.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Crawling"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imaginatiom"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Coordination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Exploration"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Pretend and Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Observation"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "16'10\" x 15'1\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "22'4\" x 19'7\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Paper Boat",
+    "sku": "FOK01",
+    "leadText": "Send us your site photos for a layout drawing."
    }
   }
  ],
@@ -706,7 +394,7 @@
     "https://funplaysystems.com/funplay-originals/kagzi.html"
    ],
    [
-    "Paper Boat Origami Play Structure",
+    "Paper Boat",
     "https://funplaysystems.com/funplay-originals/kagzi/paper-boat.html"
    ]
   ],
@@ -760,5 +448,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

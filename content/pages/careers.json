@@ -1,7 +1,7 @@
 {
  "path": "/careers.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Careers at FunPlay Systems | Jobs in Vasai, Maharashtra",
   "description": "Join FunPlay Systems in Vasai, Maharashtra. Open roles in design engineering and business development at India's playground equipment maker.",
@@ -20,59 +20,133 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "357b5cf4d4"
- ],
  "h1": "Careers at FunPlay Systems",
  "data": {
   "cardImage": null
  },
  "sections": [
   {
-   "component": "CareersAtFunplaySystems",
+   "component": "ProjectHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Careers"
+     }
+    ],
     "h1Text": "Careers at FunPlay Systems",
-    "h2Text": "Careers"
+    "introText": "Design, sell or build the places where children play. We are growing and have two open positions.",
+    "photo": {
+     "src": "/images/what-landscape-image.JPG",
+     "alt": "FunPlay Systems team outdoors, waving and smiling"
+    },
+    "facts": [
+     {
+      "label": "Open positions",
+      "value": "2"
+     },
+     {
+      "label": "Our team",
+      "value": "150+ people"
+     },
+     {
+      "label": "Since",
+      "value": "2002"
+     }
+    ],
+    "buttons": [
+     {
+      "label": "See open jobs",
+      "href": "#roles"
+     },
+     {
+      "label": "About FunPlay",
+      "href": "/about-us.html"
+     }
+    ]
    }
   },
   {
-   "component": "DownSection",
+   "component": "Roles",
    "props": {
-    "h3Text": "Explore Our Open Roles",
+    "h2Text": "Open jobs",
+    "leadText": "Choose a job to read the details and send your CV.",
     "items": [
      {
-      "aHref": "/careers/design-engineer.html",
-      "spanText": [
-       "Design Engineer ",
+      "h3Text": "Design Engineer",
+      "text": "Turn ideas for play equipment into SolidWorks designs that our factory can build.",
+      "facts": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "(SolidWorks)"
-        ]
+        "label": "Main skill",
+        "value": "SolidWorks"
+       },
+       {
+        "label": "Type",
+        "value": "Full time"
+       },
+       {
+        "label": "Place",
+        "value": "Vasai, Maharashtra"
        }
       ],
-      "pText": "🚀 We’re Hiring NOW | Design Engineer (SolidWorks) | Funplay Systems Pvt. Ltd. If SolidWorks is your playground and you love turning ideas into real, buildable designs. We want to hear from you! 👇",
-      "divText": "APPLY NOW"
+      "href": "/careers/design-engineer.html"
      },
      {
-      "aHref": "/careers/business-development-executive.html",
-      "spanText": [
-       "Business Development Executive ",
+      "h3Text": "Business Development Executive",
+      "text": "Find new customers, visit their sites and look after them until the project is done.",
+      "facts": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "text-base-color"
-        },
-        "c": [
-         "(BDE)"
-        ]
+        "label": "Experience",
+        "value": "2 years or more in sales"
+       },
+       {
+        "label": "Type",
+        "value": "Full time"
+       },
+       {
+        "label": "Place",
+        "value": "5 cities in India"
        }
       ],
-      "pText": "🚀 We’re Hiring NOW | Business Development Executive (BDE) | Funplay Systems Pvt. Ltd. If you have a passion for sales, enjoy being on the field, and know how to turn opportunities into business. We want to hear from you! 👇",
-      "divText": "APPLY NOW"
+      "href": "/careers/business-development-executive.html"
+     }
+    ],
+    "noteText": [
+     "Do you have a question about a job? Write to ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "mailto:hr@funplaysystems.com"
+      },
+      "c": [
+       "hr@funplaysystems.com"
+      ]
+     },
+     "."
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "Why work with us",
+    "leadText": "You take responsibility early, and you see the result being used.",
+    "activities": [],
+    "items": [
+     {
+      "h3Text": "See your work in use",
+      "pText": "What you design or sell becomes a real play area with real children on it."
+     },
+     {
+      "h3Text": "Your own responsibility",
+      "pText": "You own your work from start to finish, and it makes a real difference."
+     },
+     {
+      "h3Text": "Room to grow",
+      "pText": "We are growing fast, so there is always something new to learn and take on."
      }
     ]
    }
@@ -85,10 +159,16 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Careers at FunPlay Systems",
+    "Careers",
     "https://funplaysystems.com/careers.html"
    ]
   ],
   "pageType": "CollectionPage"
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css",
+  "/css/company.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

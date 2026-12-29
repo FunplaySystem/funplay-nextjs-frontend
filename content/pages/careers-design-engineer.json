@@ -20,145 +20,94 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "528b943513"
- ],
  "h1": "Design Engineer",
  "data": {
   "cardImage": null
  },
  "sections": [
   {
-   "component": "DesignEngineer",
+   "component": "Job",
    "props": {
-    "h1Text": "Design Engineer"
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "text": "🚀 We’re Hiring NOW | Design Engineer (SolidWorks) | Funplay Systems Pvt. Ltd. ",
-    "items": [
-     {},
-     {}
-    ],
-    "text2": " If SolidWorks is your playground and you love turning ideas into real, buildable designs. We want to hear from you! 👇 ",
-    "items2": [
-     {},
-     {}
-    ],
-    "text3": " At Funplay Systems Pvt. Ltd., we’re growing fast and looking for a Design Engineer who can bring concepts to life with precision and practicality. ",
-    "items3": [
-     {},
-     {}
-    ],
-    "bText": [
-     "⚡ What we’re looking for:",
+    "crumbs": [
      {
-      "tag": "br"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Careers",
+      "href": "/careers.html"
+     },
+     {
+      "label": "Design Engineer"
      }
     ],
-    "items4": [
+    "h1Text": "Design Engineer",
+    "introText": "Is SolidWorks your playground? We are looking for a design engineer who turns ideas for play equipment into precise designs that our factory can build.",
+    "facts": [
      {
-      "liText": "Strong hands-on experience in SolidWorks"
+      "label": "Main skill",
+      "value": "SolidWorks"
      },
      {
-      "liText": "Ability to create production-ready 2D/3D designs"
+      "label": "Type",
+      "value": "Full time"
      },
      {
-      "liText": "Understanding of fabrication, materials & structures"
-     },
-     {
-      "liText": "A proactive, solution-driven mindset"
+      "label": "Place",
+      "value": "Vasai, Maharashtra"
      }
     ],
-    "bText2": [
-     "🔥 What you’ll do:",
+    "groups": [
      {
-      "tag": "br"
-     }
-    ],
-    "items5": [
-     {
-      "liText": "Design and develop play equipment & structures"
+      "h2Text": "What you will do",
+      "items": [
+       {
+        "text": "Design and develop play equipment and structures"
+       },
+       {
+        "text": "Make detailed drawings for manufacturing"
+       },
+       {
+        "text": "Work closely with other teams"
+       },
+       {
+        "text": "Solve real engineering problems"
+       }
+      ]
      },
      {
-      "liText": "Create detailed drawings for manufacturing"
+      "h2Text": "What we are looking for",
+      "items": [
+       {
+        "text": "Strong hands-on experience in SolidWorks"
+       },
+       {
+        "text": "You can make 2D and 3D designs that are ready for production"
+       },
+       {
+        "text": "You understand fabrication, materials and structures"
+       },
+       {
+        "text": "You act early and look for solutions"
+       }
+      ]
      },
      {
-      "liText": "Work closely with cross-functional teams"
-     },
-     {
-      "liText": "Solve real-world engineering challenges"
-     }
-    ],
-    "bText3": [
-     "💡 Why join us?",
-     {
-      "tag": "br"
-     }
-    ],
-    "items6": [
-     {
-      "liText": "Fast-paced, growth-driven environment"
-     },
-     {
-      "liText": "High ownership and real impact"
-     },
-     {
-      "liText": "Opportunity to see your designs come to life"
-     }
-    ],
-    "text4": " If you’re ready to build, innovate, and grow, this is your chance. ",
-    "items7": [
-     {},
-     {}
-    ],
-    "text5": " 📩 Send your resume to: ",
-    "bText4": [
-     {
-      "tag": "a",
-      "attrs": {
-       "href": "mailto:hr@funplaysystems.com"
-      },
-      "c": [
-       "hr@funplaysystems.com"
+      "h2Text": "What you get",
+      "items": [
+       {
+        "text": "A fast-growing company"
+       },
+       {
+        "text": "Your own responsibility and real impact"
+       },
+       {
+        "text": "The chance to see your designs come to life"
+       }
       ]
      }
     ],
-    "items8": [
-     {},
-     {}
-    ],
-    "text6": " #Hiring #DesignEngineer #SolidWorks #EngineeringJobs #HiringNow #Manufacturing #MechanicalDesign #CareerOpportunity",
-    "items9": [
-     {
-      "inputClass": "box-shadow-quadruple-large input-name form-control required",
-      "inputName": "name",
-      "inputPlaceholder": "Your name*",
-      "inputType": "text",
-      "inputAriaLabel": "Your name"
-     },
-     {
-      "inputClass": "box-shadow-quadruple-large form-control required",
-      "inputName": "email",
-      "inputPlaceholder": "Your email address*",
-      "inputType": "email",
-      "inputAriaLabel": "Your email address"
-     },
-     {
-      "inputClass": "box-shadow-quadruple-large form-control required",
-      "inputName": "phone",
-      "inputPlaceholder": "Your phone number*",
-      "inputType": "tel",
-      "inputAriaLabel": "Your phone number",
-      "inputPattern": "^[0-9]{10}$",
-      "inputRequired": true,
-      "inputTitle": "Please enter a valid 10 digit phone number only."
-     }
-    ],
-    "labelText": "Upload Resume/CV*",
-    "pText": "We are committed to protecting your privacy. We will never collect information about you without your explicit consent."
+    "title": "Design Engineer (SolidWorks)"
    }
   }
  ],
@@ -169,16 +118,26 @@
     "https://funplaysystems.com/"
    ],
    [
+    "Careers",
+    "https://funplaysystems.com/careers.html"
+   ],
+   [
     "Design Engineer",
     "https://funplaysystems.com/careers/design-engineer.html"
    ]
   ],
   "job": {
    "title": "Design Engineer",
-   "description": "Design Engineer 🚀 We’re Hiring NOW | Design Engineer (SolidWorks) | Funplay Systems Pvt. Ltd. If SolidWorks is your playground and you love turning ideas into real, buildable designs. We want to hear from you! 👇 At Funplay Systems Pvt. Ltd., we’re growing fast and looking for a Design Engineer who can bring concepts to life with precision and practicality. ⚡ What we’re looking for: Strong hands-on experience in SolidWorks Ability to create production-ready 2D/3D designs Understanding of fabrication, materials & structures A proactive, solution-driven mindset 🔥 What you’ll do: Design and develop play equipment & structures Create detailed drawings for manufacturing Work closely with cross-functional teams Solve real-world engineering challenges 💡 Why join us? Fast-paced, growth-driven environment High ownership and real impact Opportunity to see your designs come to life If you’re ready to build, innovate, and grow, this is your chance. 📩 Send your resume to: hr@funplaysystems.com #Hiring #DesignEngineer #SolidWorks #EngineeringJobs #HiringNow #Manufacturing #MechanicalDesign #CareerOpportunity",
+   "description": "Is SolidWorks your playground? We are looking for a design engineer who turns ideas for play equipment into precise designs that our factory can build. What you will do: Design and develop play equipment and structures; Make detailed drawings for manufacturing; Work closely with other teams; Solve real engineering problems. What we are looking for: Strong hands-on experience in SolidWorks; You can make 2D and 3D designs that are ready for production; You understand fabrication, materials and structures; You act early and look for solutions. What you get: A fast-growing company; Your own responsibility and real impact; The chance to see your designs come to life. Send your CV to hr@funplaysystems.com.",
    "datePosted": "2026-10-19",
    "employmentType": "FULL_TIME",
    "email": "hr@funplaysystems.com"
   }
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css",
+  "/css/company.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

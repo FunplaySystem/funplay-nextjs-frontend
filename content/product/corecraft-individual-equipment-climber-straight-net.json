@@ -52,299 +52,264 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Straight Net"
+     }
+    ],
     "h1Text": [
      "Straight Net ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Climber"
       ]
      }
     ],
-    "pText": "FPCL11",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "New Black & Horizon Teal",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #99bebf 50%,\n                    #313238 50%\n                  );\n                ",
-       "images": [
-        "/images/s-net-product-image.jpg"
-       ],
-       "alts": [
-        "Straight Net vertical rope net climbing frame in black and teal"
-       ]
-      }
-     ],
-     "name": "Straight Net"
-    },
-    "items": [
+    "introText": "The Straight Net is a vertical rope net held in an upright frame, finished in New Black and Horizon Teal.",
+    "name": "Straight Net",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Straight Net vertical rope net climbing frame in black and teal\"]",
-      "divDataImgs": "[\"/images/s-net-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #99bebf 50%, #313238 50% )"
-      },
-      "divText": "",
-      "spanText": "New Black & Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "New Black & Horizon Teal",
+      "swatch": "linear-gradient( to right, #99bebf 50%, #313238 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
+        "src": "/images/s-net-product-image.jpg",
+        "alt": "Straight Net vertical rope net climbing frame in black and teal",
+        "zoom": 196.25,
+        "x": 48.53,
+        "bg": "rgb(255 255 255)"
        }
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Straight Net"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Straight Net is a vertical rope net held in an upright frame, finished in New Black and Horizon Teal. Children climb the net face, swing a leg over the top and come down the other side. A rope net moves as they climb, so each step trains balance and grip together. It is a simple piece that works well for a school or society that wants to add climbing without giving up much ground. The safe play area is 10' x 5'2\". Many buyers place it beside a slide or swing set to give children a short climbing station between rides. Galvanised pipe and play rope come with our 3-year warranty. Ask us how it fits alongside your existing equipment."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The upright frame is galvanised pipe and the net is play rope, both covered for 3 years against manufacturing defects. We install it self-standing or grouted. Children can step off the top on either face, so keep an impact-absorbing surface on both sides and check the rope knots and frame clamps at every maintenance visit.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "facts": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5' x 2\""
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10' x 5'2\""
+      "label": "Safe play area",
+      "value": "10' x 5'2\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL11"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Straight Net",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Over the top",
+      "pText": "Children climb the net face, swing a leg over the top and come down the other side."
+     },
+     {
+      "h3Text": "Balance and grip",
+      "pText": "A rope net moves as they climb, so each step trains balance and grip together."
+     },
+     {
+      "h3Text": "Takes little ground",
+      "pText": "It is a simple piece that works well for a school or society that wants to add climbing without giving up much ground."
+     },
+     {
+      "h3Text": "Place it beside",
+      "pText": "Many buyers place it beside a slide or swing set to give children a short climbing station between rides."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Straight Net",
+    "area": [
+     5.0,
+     0.1667
+    ],
+    "safe": [
+     10.0,
+     5.1667
+    ],
+    "areaLabel": "5' x 2\"",
+    "safeLabel": "10' x 5'2\"",
+    "leadText": "The safe play area is 10' x 5'2\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "5' x 2\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 5'2\""
+     },
+     {
+      "label": "Colour",
+      "value": "New Black & Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL11"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The upright frame is galvanised pipe and the net is play rope, both covered for 3 years against manufacturing defects. We install it self-standing or grouted. Children can step off the top on either face, so keep an impact-absorbing surface on both sides and check the rope knots and frame clamps at every maintenance visit.",
+    "warrantyText": "Galvanised pipe and play rope come with our 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Tornado Climber",
+      "text": "The Tornado Climber is a long rope net course that children work through from start to finish.",
+      "imgSrc": "/images/tornado-twist-product-catalogue.jpg",
+      "imgAlt": "Tornado Twist long rope net climbing course with slide",
+      "href": "/corecraft/individual-equipment/climber/tornado-climber.html"
+     },
+     {
+      "name": "Trampoline",
+      "text": "Our Trampoline is a round bouncing mat set flush into the ground, with a wide dark teal surround.",
+      "imgSrc": "/images/trampoline-product-catalogue.jpg",
+      "imgAlt": "In-ground round trampoline",
+      "href": "/corecraft/individual-equipment/climber/trampoline.html"
+     },
+     {
+      "name": "Wall Rock Climber",
+      "text": "The Wall Rock Climber is a green freestanding climbing wall dotted with multi-colour holds.",
+      "imgSrc": "/images/wall-rock-climber-product-catalogue.jpg",
+      "imgAlt": "Wall Rock Climber green climbing wall with multi-colour holds",
+      "href": "/corecraft/individual-equipment/climber/wall-rock-climber.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Straight Net",
+    "leadText": [
+     "Give children more to do around the Straight Net with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/straight-net.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Straight Net",
+    "sku": "FPCL11",
+    "leadText": "Ask us how it fits alongside your existing equipment."
    }
   }
  ],
@@ -367,7 +332,7 @@
     "https://funplaysystems.com/corecraft/individual-equipment/climber.html"
    ],
    [
-    "Straight Net Climber",
+    "Straight Net",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/straight-net.html"
    ]
   ],
@@ -399,5 +364,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

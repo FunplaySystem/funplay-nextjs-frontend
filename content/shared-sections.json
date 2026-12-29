@@ -7,31 +7,9 @@
  "PlaygroundEquipmentSuppliersNear": {
   "aText": "Home",
   "text": " › ",
-  "aText2": "Our Network",
-  "text2": " › ",
   "spanText": "India",
   "h2Text": "Playground equipment suppliers near India",
   "pText": [
-   {
-    "tag": "a",
-    "attrs": {
-     "href": "/our-network.html"
-    },
-    "c": [
-     "See all cities we serve in Playground Equipment Supplier Across India"
-    ]
-   },
-   " · ",
-   {
-    "tag": "a",
-    "attrs": {
-     "href": "/our-network.html"
-    },
-    "c": [
-     "All states"
-    ]
-   },
-   " · ",
    {
     "tag": "a",
     "attrs": {
@@ -42,11 +20,6 @@
     ]
    }
   ]
- },
- "ThankYouContainer": {
-  "h1Text": "Thank You!",
-  "pText": "Your submission has been received. We appreciate your feedback and will get back to you shortly.",
-  "aText": "Back to Home"
  },
  "Section": {
   "items": [
@@ -335,5 +308,319 @@
  },
  "Section4": {
   "pText": "Products Installed"
+ },
+ "CityLanding": {
+  "hero": {
+   "badge": "ISO Certified Products, Made in India",
+   "tagline": "Multi Play Fun System",
+   "googleRating": 4.8
+  },
+  "stats": {
+   "items": [
+    {
+     "value": "24+",
+     "label": "Years Of Experience"
+    },
+    {
+     "value": "150+",
+     "label": "Employees"
+    },
+    {
+     "value": "15,000+",
+     "label": "Installations Nationwide"
+    },
+    {
+     "value": "45,000",
+     "label": "Sq. ft. Manufacturing Facility"
+    }
+   ]
+  },
+  "clients": {
+   "title": "Our Clients",
+   "logos": [
+    {
+     "src": "/images/clients-logo/abad.webp",
+     "alt": "Abad Builders logo"
+    },
+    {
+     "src": "/images/clients-logo/alfeen.webp",
+     "alt": "Alfeen Public School logo"
+    },
+    {
+     "src": "/images/clients-logo/baldato.png",
+     "alt": "Baldota logo"
+    },
+    {
+     "src": "/images/clients-logo/brigade.png",
+     "alt": "Brigade logo"
+    },
+    {
+     "src": "/images/clients-logo/casagrand.webp",
+     "alt": "Casagrand logo"
+    },
+    {
+     "src": "/images/clients-logo/dac.webp",
+     "alt": "DAC logo"
+    },
+    {
+     "src": "/images/clients-logo/diamond-valley.png",
+     "alt": "Town of Diamond Valley logo"
+    },
+    {
+     "src": "/images/clients-logo/felixa.webp",
+     "alt": "Felixa logo"
+    },
+    {
+     "src": "/images/clients-logo/godrej.webp",
+     "alt": "Godrej Industries Group logo"
+    },
+    {
+     "src": "/images/clients-logo/golden-arch.webp",
+     "alt": "Golden Arch Montessori School logo"
+    },
+    {
+     "src": "/images/clients-logo/jindal.webp",
+     "alt": "Jindal Textiles logo"
+    },
+    {
+     "src": "/images/clients-logo/nanma.webp",
+     "alt": "Nanma by Meeran logo"
+    },
+    {
+     "src": "/images/clients-logo/purva.webp",
+     "alt": "Purva logo"
+    },
+    {
+     "src": "/images/clients-logo/raghuvir.webp",
+     "alt": "Raghuvir Builders logo"
+    },
+    {
+     "src": "/images/clients-logo/ryan.webp",
+     "alt": "Ryan Group of Institutions logo"
+    },
+    {
+     "src": "/images/clients-logo/sangini.jpg",
+     "alt": "Sangini logo"
+    },
+    {
+     "src": "/images/clients-logo/schmitten.jpg",
+     "alt": "Schmitten Luxury Chocolates logo"
+    },
+    {
+     "src": "/images/clients-logo/velammal.webp",
+     "alt": "Velammal Vidyalaya logo"
+    },
+    {
+     "src": "/images/clients-logo/welmont.webp",
+     "alt": "Welmont Preschool and Daycare logo"
+    }
+   ]
+  },
+  "relatedProducts": {
+   "cards": [
+    {
+     "title": "Multi Play Stations",
+     "text": "Large play stations with towers, slides and climbers for parks, townships and schools.",
+     "photo": {
+      "src": "/images/Wall-Play-banner.jpg",
+      "alt": "FunPlay multi play station with towers and slides in an outdoor park"
+     },
+     "href": "/corecraft/play-lands.html"
+    },
+    {
+     "title": "Swing Sets",
+     "text": "Double, toddler, mother-child, nest and arc swings for schools, societies and parks.",
+     "photo": {
+      "src": "/images/swing-product-page.jpg",
+      "alt": "Two children on a FunPlay arc swing set"
+     },
+     "href": "/outdoor-playground-swing-sets-manufacturers-in-india.html"
+    },
+    {
+     "title": "Playground Climbers",
+     "text": "Rope nets, monkey bars, rock walls, domes and balance trails for active play.",
+     "photo": {
+      "src": "/images/Climber-product-page.jpg",
+      "alt": "Children playing on a FunPlay rope net climber"
+     },
+     "href": "/corecraft/individual-equipment/climber.html"
+    }
+   ]
+  },
+  "steps": {
+   "lead": [
+    "You deal with the manufacturer from the first drawing to the handover. The ",
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "/blog/playground-equipment-installation-process.html"
+     },
+     "c": [
+      "playground equipment installation process"
+     ]
+    },
+    " on site moves from marking and foundations to assembly and a final safety check."
+   ],
+   "lists": [
+    {
+     "title": "What to send for a quote",
+     "items": [
+      "Length and width of the plot",
+      "Photos of the ground from two or three sides",
+      "Age group and number of children",
+      "Type of surface: soil, concrete or paving",
+      "Pieces you already have in mind"
+     ]
+    },
+    {
+     "title": "What to keep ready on site",
+     "items": [
+      "Level ground, clear of stones and debris",
+      "Drainage, so rainwater does not collect",
+      "Access for the delivery vehicle",
+      "Water and power for the installation team",
+      "One contact person during installation"
+     ]
+    }
+   ]
+  },
+  "highlights": {
+   "title": "Why Trust FunPlay?",
+   "items": [
+    {
+     "icon": "award",
+     "text": "Red Dot Design Award"
+    },
+    {
+     "icon": "factory",
+     "text": "45,000 sq. ft. Facility"
+    },
+    {
+     "icon": "team",
+     "text": "150+ Skilled Employees"
+    },
+    {
+     "icon": "clock",
+     "text": "24+ Years of Expertise"
+    },
+    {
+     "icon": "custom",
+     "text": "Custom Designs For All"
+    },
+    {
+     "icon": "delivery",
+     "text": "Pan-India Delivery"
+    },
+    {
+     "icon": "iso",
+     "text": "ISO Certified Products"
+    },
+    {
+     "icon": "safety",
+     "text": "Safety Compliant"
+    }
+   ],
+   "details": [
+    {
+     "label": "GST No.",
+     "value": "27AACCF6452A2ZY"
+    },
+    {
+     "label": "Certification",
+     "value": "ISO 9001, CE Certified"
+    }
+   ]
+  },
+  "videos": {
+   "title": "Testimonials",
+   "videos": [
+    "FIT1lEjHgBQ",
+    "1fZUIN5OQ_c",
+    "_9Fq5UNubwA"
+   ]
+  },
+  "team": {
+   "title": "Meet the FunPlay team",
+   "lead": "More than 150 people design, make and install FunPlay equipment.",
+   "photos": [
+    {
+     "src": "/images/team-expo-slide.jpg",
+     "alt": "FunPlay Systems team around a yellow slide at the company's exhibition stand"
+    },
+    {
+     "src": "/images/team-expo-cube.jpg",
+     "alt": "FunPlay Systems team in front of a play cube at the company's exhibition stand"
+    },
+    {
+     "src": "/images/teambg1.jpg",
+     "alt": "FunPlay Systems team group photo with company banner, black and white"
+    }
+   ]
+  }
+ },
+ "ProductDetails": {
+  "installation": {
+   "pText": "Proper installation ensures the safety and longevity of our products. We offer two primary installation methods: self-standing and grouting.",
+   "methods": [
+    {
+     "h3Text": "Self-standing",
+     "imgSrc": "/images/installation-selfstanding.jpg",
+     "imgAlt": "Installation drawing: self-standing method with base plate and anchor bolts",
+     "pText": "The base plates of the equipment are fastened to the concrete surface with anchor bolts. This is generally done on podiums and terraces with Plain Cement Concrete (PCC) at least 180 mm thick."
+    },
+    {
+     "h3Text": "Grouting",
+     "imgSrc": "/images/installation-grouting.jpg",
+     "imgAlt": "Installation drawing: grouting method for playground equipment posts in concrete",
+     "pText": "This method is generally preferred at ground level. Holes of approximately 1.5' x 1.5' x 1.5' (450 mm x 450 mm x 450 mm) are dug, the base pipes are placed in them, and the holes are filled with concrete to ensure a solid base."
+    }
+   ],
+   "listTitle": {
+    "text": "Before installation starts"
+   },
+   "list": [
+    {
+     "text": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
+    },
+    {
+     "text": "Check that the site is correctly levelled, with proper drainage to avoid accumulation of water."
+    },
+    {
+     "text": "Make accurate foundation markings as per the drawings provided, and check that the depth of PCC is as per the given standard."
+    },
+    {
+     "text": "Ensure proper material handling equipment is available on site, with lifts if the installation is on terraces or podiums."
+    },
+    {
+     "text": "Read the installation drawings before work begins."
+    }
+   ]
+  },
+  "warranty": {
+   "rows": [
+    {
+     "label": "Galvanised pipe, roto-moulded parts, composite laminates and play rope",
+     "value": "3 years"
+    },
+    {
+     "label": "Springs, bearings and spare parts",
+     "value": "1 year"
+    }
+   ],
+   "terms": [
+    {
+     "h3Text": "Warranty coverage",
+     "pText": "This warranty applies to Funplay’s products for the time periods described for each product type above and with the limitations described in this warranty. The warranty period applies from the date of purchase by the first customer. This warranty covers only defects in materials, production errors and structural integrity failures caused by defects in design, materials or manufacturing. Funplay’s liability under this warranty is limited to repair or replacement of defective products, without charge, at Funplay’s discretion."
+    },
+    {
+     "h3Text": "Proper installation and maintenance",
+     "pText": "The warranty only applies if Funplay’s products have been installed according to the instructions provided by Funplay and maintained correctly according to the Funplay Maintenance Manual. All warranty claims shall be accompanied by full documentation for proper installation and maintenance."
+    },
+    {
+     "h3Text": "Warranty exclusions",
+     "pText": "This warranty does not cover any damage caused by accident, improper care, negligence, normal wear and tear, surface corrosion on metal parts, discolored surfaces and other cosmetic issues or failures due to misuse or vandalism. Natural changes in wood over time are considered cosmetic issues and are not covered."
+    }
+   ]
+  }
  }
 }

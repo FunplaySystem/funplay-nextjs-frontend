@@ -1,18 +1,18 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
-  "title": "Outdoor Gym Equipment Supplier in India | FunPlay Systems",
-  "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in India. Made in our Vasai factory. Get a free quote.",
+  "title": "Outdoor Gym Equipment Manufacturer & Supplier in India | FunPlay",
+  "description": "Outdoor gym equipment manufacturer and supplier in India. 41 open gym machines for parks, societies and campuses, made in our Vasai factory. Get a free quote.",
   "canonical": "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html",
   "robots": null,
   "og": {
    "og:type": "website",
-   "og:title": "Outdoor Gym Equipment Supplier in India | FunPlay Systems",
-   "og:description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in India. Made in our Vasai factory. Get a free quote.",
+   "og:title": "Outdoor Gym Equipment Manufacturer & Supplier in India | FunPlay",
+   "og:description": "Outdoor gym equipment manufacturer and supplier in India. 41 open gym machines for parks, societies and campuses, made in our Vasai factory. Get a free quote.",
    "og:url": "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html",
-   "og:image": "https://funplaysystems.com/images/Fun-Walker-Single-product-catalogue.jpg",
+   "og:image": "https://funplaysystems.com/images/projects/dighe-garden-thane/7.jpg",
    "og:site_name": "FunPlay Systems",
    "og:locale": "en_IN"
   },
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in India",
  "data": {
@@ -29,229 +29,875 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in India",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For parks, housing societies, schools, colleges and offices",
+     "Delivered and installed across India"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym",
+    "source": "outdoor-gym-equipment-india"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer2",
-   "props": {
-    "h1Text": "Outdoor Gym Equipment Manufacturer & Supplier in India",
-    "pText": "Discover top outdoor gym equipment manufacturers in India, specializing in high-quality fitness solutions for public parks and recreational areas. Here you can get park exercise equipment names and details about our offerings."
-   }
-  },
-  {
-   "component": "CitySection2",
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDiv",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "items": [
+    "title": "Outdoor gym equipment list",
+    "lead": "41 open gym machines in six groups, from single stations to multi gyms.",
+    "groups": [
      {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in India",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "FunPlay Systems designs and manufactures outdoor gym equipment at our factory in Vasai East, in the Palghar district of Maharashtra. We have made play and fitness equipment since 2002 for parks, housing societies, schools, colleges and corporate campuses, and our work covers more than 15,000 installations across India. Our outdoor gym range is called Fun Fitness and sits within our CoreCraft line."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Every machine is made in our 45,000 sq ft facility by a team of 150+ people, who fabricate the galvanised frames and inspect each piece before dispatch. We send equipment by road to any state and install it with our own team or one of our dealers in the north, south, east and west of India. Wherever your site is, the steps stay the same. You share the size and photos, we send a layout drawing, and we manufacture once you approve it."
-         ]
-        }
-       ]
-      }
+      "title": "Cardio machines",
+      "text": "Walking, stepping and rowing movements that warm up the whole body.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor air walker with orange pedals"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       },
+       {
+        "label": "Fun Cycle",
+        "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       }
+      ]
      },
      {
-      "richText": {
-       "heading": "Outdoor gyms for every Indian climate",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "An open gym in Kochi faces a very different year from one in Jaipur or Shimla. Coastal cities bring salt air and humidity, and the Northeast and the Western Ghats bring months of heavy rain. The northern plains swing from fierce summers to foggy winters, while the desert belt adds dust and strong sun. Galvanised frames handle all of these well, because the zinc coating protects the steel from rust."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "What changes from region to region is the base. Wet regions need a raised, well-drained platform, while dusty ones need moving parts wiped and checked more often. Our warranty is 3 years on galvanised pipes and 1 year on bearings and spare parts, for equipment installed and maintained as per our instructions."
-         ]
-        }
-       ]
-      }
+      "title": "Leg machines",
+      "text": "Seated and standing stations for thighs, calves and hips.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine with two seats"
+      },
+      "links": [
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "label": "Pendulum Double",
+        "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+       }
+      ]
      },
      {
-      "richText": {
-       "heading": "Choosing machines for your site",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Municipal corporations usually want sturdy stations along walking tracks and in public parks. Housing societies want a compact corner, and schools, colleges and industrial townships want strength stations for younger users. The full ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment.html"
-           },
-           "c": [
-            "Fun Fitness range"
-           ]
-          },
-          " covers each of these."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Where space is tight, an ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
-           },
-           "c": [
-            "8 Station Multi Gym"
-           ]
-          },
-          " or a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
-           },
-           "c": [
-            "6 Station Multi Gym"
-           ]
-          },
-          " groups several exercises around one structure. Combination machines such as the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
-           },
-           "c": [
-            "Leg Press Cum Pendulum"
-           ]
-          },
-          " put two exercises on one frame. For a long walking track, single stations spaced along the path spread the crowd better. Tell us who will use the gym and we will suggest the mix."
-         ]
-        }
-       ]
-      }
+      "title": "Chest, arms and shoulders",
+      "text": "Pressing, pulling and dipping stations for upper body strength.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest press cum shoulder press outdoor gym machine"
+      },
+      "links": [
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press.html"
+       },
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Waist, core and mobility",
+      "text": "Gentle turning movements, popular with older users, and a bench for the core.",
+      "photo": {
+       "src": "/images/twister-three-way-product-catalogue.jpg",
+       "alt": "Three-way standing twister for an outdoor gym"
+      },
+      "links": [
+       {
+        "label": "Standing Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/standing-twister-single.html"
+       },
+       {
+        "label": "Seating Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Shoulder Twirl",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+       },
+       {
+        "label": "Shoulder Twirl Double",
+        "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       }
+      ]
+     },
+     {
+      "title": "Combination machines",
+      "text": "Two or three exercises on one frame, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg press cum pendulum combination machine for open gyms"
+      },
+      "links": [
+       {
+        "label": "Leg Press Cum Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+       },
+       {
+        "label": "Leg Press Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "label": "Leg Press Cum Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
+       },
+       {
+        "label": "Leg Press Cum Fun Walker Cum Seating Twister",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
+       },
+       {
+        "label": "Tai Chi Cum Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html"
+       },
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "1 Seating Cum 2 Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html"
+       },
+       {
+        "label": "2 Seating Cum 1 Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html"
+       }
+      ]
+     },
+     {
+      "title": "Multi gyms",
+      "text": "Several stations on one structure, so a group can exercise together.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym with a hexagonal frame"
+      },
+      "links": [
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       },
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Cross Fit",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+       }
+      ]
      }
-    ],
-    "cityFacts": {
-     "heading": "FunPlay in India",
-     "facts": [
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Outdoor gym equipment made in our own factory",
+    "paragraphs": [
+     "FunPlay Systems designs, manufactures and supplies outdoor gym equipment for public parks, housing societies, schools, colleges, resorts and corporate campuses across India. We have been making play and fitness equipment since 2002, and every order is built at our 45,000 sq. ft. factory in Vasai, near Mumbai.",
+     [
+      "Our open air gym machines belong to the ",
       {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
+       "tag": "a",
+       "attrs": {
+        "href": "/corecraft/fun-fitness-equipment.html"
+       },
+       "c": [
+        "Fun Fitness range"
+       ]
       },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
+      ". They use the body weight of the person exercising, so they need no electricity and no loose weights. You buy directly from the manufacturer, with one team for the layout, production, delivery and installation."
      ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you supply outdoor gym equipment to every state in India?",
-       "a": "Yes. All equipment is made at our factory in Vasai, Maharashtra, and sent by road. Installation is done by our own team or a dealer, and we have dealers in all four regions of India."
-      },
-      {
-       "q": "What warranty comes with your outdoor gym equipment?",
-       "a": "Three years on galvanised pipes, roto-moulded parts and composite laminates, and one year on springs, bearings and spare parts. The warranty covers manufacturing defects when the equipment is installed and maintained as per our instructions."
-      },
-      {
-       "q": "Do outdoor gym machines need electricity or adjustment?",
-       "a": "No. Our Fun Fitness machines work on the user's own body weight, so there is nothing to plug in or set. That makes them easy to use for walkers, students and senior citizens alike."
-      },
-      {
-       "q": "How do I get a quote for an outdoor gym?",
-       "a": "Call our sales team on +91 902 830 2266 or email sales@funplaysystems.com with the size of the area, photos and the expected users. We will suggest machines and send a layout drawing with the quote."
-      }
-     ],
-     "id": "city-faq"
+    ],
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym made by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Park gym equipment for public parks and gardens",
+      "paragraphs": [
+       [
+        "Morning walkers are the main users of a public park gym, so the machines work best beside the walking track. Single stations spaced along the path spread the crowd, and a cluster near the entrance helps new users to join in. At ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dighe-garden.html"
+         },
+         "c": [
+          "Dighe Garden in Thane"
+         ]
+        },
+        ", the park exercise equipment stands in its own paved corner, close to the children's play area."
+       ],
+       [
+        "Public sites get heavy use from early morning to late evening. Galvanised frames, simple movements and few loose parts keep upkeep low. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/how-to-plan-an-outdoor-gym-in-a-park.html"
+         },
+         "c": [
+          "planning an outdoor gym in a park"
+         ]
+        },
+        " covers layout, surface and signs."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/7.jpg",
+       "alt": "Outdoor gym stations with yellow seats at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Open gym equipment for housing societies and townships",
+      "paragraphs": [
+       [
+        "A society usually has a small corner, a terrace or a strip of garden. Six to eight stations with a balance of cardio, strength and mobility serve most residents. Where space is tight, combination machines such as the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+         },
+         "c": [
+          "Leg Press Cum Pendulum"
+         ]
+        },
+        " put two exercises on one frame."
+       ],
+       [
+        "Builders can plan the open gym and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-play-equipment.html"
+         },
+         "c": [
+          "children's playground"
+         ]
+        },
+        " on the same drawing. Keep the two areas close enough for parents to watch, but separate, so that young children do not climb on the machines."
+       ]
+      ],
+      "photo": {
+       "src": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+       "alt": "Leg press cum standing twister for a housing society gym"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools, colleges and offices",
+      "paragraphs": [
+       [
+        "Students and younger staff want strength work. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "pull up station"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "parallel bars"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+         },
+         "c": [
+          "Cross Fit frame"
+         ]
+        },
+        " with monkey bars suit college campuses, sports clubs and corporate grounds."
+       ],
+       "Resorts, hospitals and industrial townships often mix these with walkers and cycles, so that people of different ages and fitness levels can use the same space."
+      ],
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame with monkey bars and exercise stations"
+      }
+     },
+     {
+      "title": "Garden exercise equipment for senior citizens",
+      "paragraphs": [
+       [
+        "Older residents are often the most regular users of an open gym. Low-impact machines such as the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "air walker"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+         },
+         "c": [
+          "seated twister"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+         },
+         "c": [
+          "tai chi wheels"
+         ]
+        },
+        " let them move at their own pace, with a handle to hold."
+       ],
+       [
+        "Level ground, shade and a bench between stations make a clear difference. The article on ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+         },
+         "c": [
+          "outdoor gym equipment for senior citizens"
+         ]
+        },
+        " lists the machines that suit them best."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+       "alt": "Seated twister and tai chi wheels on one outdoor gym frame"
+      }
+     },
+     {
+      "title": "Galvanised frames made to stay outdoors",
+      "paragraphs": [
+       "The frames are galvanised steel, because the zinc coating protects the pipe from rust in rain, humidity and coastal air. The seats and footplates come in bright Play Orange on most machines, and some models are finished in Ocean Grey.",
+       [
+        "Machines can be grouted into the ground or fixed as self-standing units on a firm slab. Moving parts such as bearings and pivots need regular checks. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-equipment-warranty-and-amc.html"
+         },
+         "c": [
+          "annual maintenance contract"
+         ]
+        },
+        " can cover this work after the free service period."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Step-Trainer-product-catalogue.jpg",
+       "alt": "Step Trainer outdoor gym machine with a galvanised steel frame"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside India Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "8 Station Multi Gym",
+      "text": "Eight exercise stations on one structure for large parks, clubhouses and campuses.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym in Ocean Grey"
+      },
+      "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+     },
+     {
+      "title": "6 Station Multi Gym",
+      "text": "A compact six-sided frame where six people can exercise at once, facing outward.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym in Play Orange"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     },
+     {
+      "title": "Fun Walker Double",
+      "text": "An air walker for two people, with a low-impact walking movement for all adults.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double air walker for parks"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers3",
+   "component": "CitySteps",
    "props": {
-    "aText": "Home",
-    "text": " › ",
-    "aText2": "Our Network",
-    "text2": " › ",
-    "spanText": "India",
-    "h2Text": "Outdoor gym equipment suppliers near India",
-    "pText": [
+    "title": "From your site to a finished open gym",
+    "lead": [
+     "You deal with the manufacturer from the first drawing to the handover. The ",
      {
       "tag": "a",
       "attrs": {
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+       "href": "/blog/playground-equipment-installation-process.html"
       },
       "c": [
-       "See all cities we serve in Outdoor gym equipment across India"
+       "installation process"
       ]
      },
-     " · ",
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
      {
-      "tag": "a",
-      "attrs": {
-       "href": "/our-network.html"
-      },
-      "c": [
-       "All states"
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
-     " · ",
      {
-      "tag": "a",
-      "attrs": {
-       "href": "/contact-us.html"
-      },
-      "c": [
-       "Get a quote"
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
+     }
+    ],
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "What are the names of outdoor gym equipment?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Common park gym equipment includes the air walker, step trainer, ski trainer, rower, cycle, leg press, chest press, shoulder press, twister, tai chi wheel, pull up station and parallel bars. The ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-list.html"
+          },
+          "c": [
+           "outdoor gym equipment list"
+          ]
+         },
+         " explains how each machine is used."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in India?",
+      "a": "The price depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and the expected users, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and housing societies: two cardio, two strength, two for mobility and one or two for the upper body. A small corner can start with four stations, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "How much space is needed for an outdoor gym?",
+      "a": "It depends on the machines, because each one needs clear space around it and walking room between stations. Share the length and width of the area with a few photos, and we will mark what fits on a layout drawing."
+     },
+     {
+      "q": "Do outdoor gym machines need electricity or weights?",
+      "a": "No. The machines work on the user's own body weight, so there is nothing to plug in or set. A beginner and a regular user can share the same machine at their own pace."
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "Can children use outdoor gym equipment?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Outdoor gym machines are made for adults and older teenagers. Young children need ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/outdoor-play-equipment.html"
+          },
+          "c": [
+           "playground equipment"
+          ]
+         },
+         " made for their age, in a separate area. Put a sign with the minimum age beside the machines."
+        ]
+       }
+      ]
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Where we supply outdoor gym equipment",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
+     {
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-arunachal-pradesh.html"
+     },
+     {
+      "label": "Assam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-assam.html"
+     },
+     {
+      "label": "Chhattisgarh",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-chhattisgarh.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-mizoram.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-odisha.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-chennai.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
+     },
+     {
+      "label": "Agra",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-agra.html"
+     },
+     {
+      "label": "Ahmednagar",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
+     },
+     {
+      "label": "Pimpri-Chinchwad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-bhopal.html"
+     },
+     {
+      "label": "Kalyan-Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pune.html"
+     },
+     {
+      "label": "Vijayawada",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-vijayawada.html"
+     },
+     {
+      "label": "Jabalpur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-jabalpur.html"
+     },
+     {
+      "label": "Raipur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-raipur.html"
+     },
+     {
+      "label": "Hosur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-hosur.html"
+     },
+     {
+      "label": "Patna",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-patna.html"
+     },
+     {
+      "label": "Srikakulam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-srikakulam.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kolkata.html"
+     },
+     {
+      "label": "Machilipatnam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-machilipatnam.html"
+     },
+     {
+      "label": "Bijapur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-bijapur.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-indore.html"
+     },
+     {
+      "label": "Varanasi",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-varanasi.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-hyderabad.html"
+     },
+     {
+      "label": "Faridabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-faridabad.html"
+     },
+     {
+      "label": "Bihar Sharif",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-bihar-sharif.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
+     },
+     {
+      "label": "Meerut",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-meerut.html"
+     },
+     {
+      "label": "Coimbatore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-coimbatore.html"
+     },
+     {
+      "label": "Agartala",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-agartala.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-ahmedabad.html"
+     },
+     {
+      "label": "Kanpur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kanpur.html"
+     },
+     {
+      "label": "Gwalior",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-gwalior.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-lucknow.html"
+     },
+     {
+      "label": "Sirsa",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-sirsa.html"
+     },
+     {
+      "label": "Adoni",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-adoni.html"
      }
     ]
    }
@@ -264,11 +910,7 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "Outdoor Gym Equipment Manufacturer & Supplier in India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ]
   ],
@@ -278,24 +920,210 @@
    "areaServed": {
     "country": "India"
    },
-   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in India. Made in our Vasai factory. Get a free quote."
+   "description": "Outdoor gym equipment manufacturer and supplier in India. 41 open gym machines for parks, societies and campuses, made in our Vasai factory. Get a free quote."
   },
+  "itemList": [
+   [
+    "Fun Walker Single",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-single.html"
+   ],
+   [
+    "Fun Walker Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-double.html"
+   ],
+   [
+    "Step Trainer",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/step-trainer.html"
+   ],
+   [
+    "Ski Trainer",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/ski-trainer.html"
+   ],
+   [
+    "Fun Cycle",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-cycle.html"
+   ],
+   [
+    "Fun Rower",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-rower.html"
+   ],
+   [
+    "Fun Rider",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-rider.html"
+   ],
+   [
+    "Leg Press",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press.html"
+   ],
+   [
+    "Leg Press Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-double.html"
+   ],
+   [
+    "Leg Extension",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-extension.html"
+   ],
+   [
+    "Leg Lift Post",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-lift-post.html"
+   ],
+   [
+    "Pendulum",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pendulum.html"
+   ],
+   [
+    "Pendulum Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pendulum-double.html"
+   ],
+   [
+    "Chest Press",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press.html"
+   ],
+   [
+    "Chest Press Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-double.html"
+   ],
+   [
+    "Shoulder Press",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-press.html"
+   ],
+   [
+    "Shoulder Press Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+   ],
+   [
+    "Chest Press Cum Shoulder Press",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+   ],
+   [
+    "Pull Up Station",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pull-up-station.html"
+   ],
+   [
+    "Parallel Bar",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/parallel-bar.html"
+   ],
+   [
+    "Parallel Bar Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+   ],
+   [
+    "Standing Twister Single",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/standing-twister-single.html"
+   ],
+   [
+    "Seating Twister Single",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-single.html"
+   ],
+   [
+    "Twister Three Way",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/twister-three-way.html"
+   ],
+   [
+    "Seating Twister Three Way",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+   ],
+   [
+    "Tai Chi",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi.html"
+   ],
+   [
+    "Tai Chi Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi-double.html"
+   ],
+   [
+    "Shoulder Twirl",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+   ],
+   [
+    "Shoulder Twirl Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+   ],
+   [
+    "ABB Trainer",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/abb-trainer.html"
+   ],
+   [
+    "Leg Press Cum Pendulum",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+   ],
+   [
+    "Leg Press Cum Standing Twister",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+   ],
+   [
+    "Leg Press Cum Parallel Bar",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
+   ],
+   [
+    "Leg Press Cum Fun Walker Cum Seating Twister",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
+   ],
+   [
+    "Tai Chi Cum Standing Twister",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html"
+   ],
+   [
+    "Seating Twister Cum Tai Chi",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+   ],
+   [
+    "1 Seating Cum 2 Standing Twister",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html"
+   ],
+   [
+    "2 Seating Cum 1 Standing Twister",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html"
+   ],
+   [
+    "6 Station Multi Gym",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+   ],
+   [
+    "8 Station Multi Gym",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+   ],
+   [
+    "Cross Fit",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/cross-fit.html"
+   ]
+  ],
   "faq": [
    [
-    "Do you supply outdoor gym equipment to every state in India?",
-    "Yes. All equipment is made at our factory in Vasai, Maharashtra, and sent by road. Installation is done by our own team or a dealer, and we have dealers in all four regions of India."
+    "What are the names of outdoor gym equipment?",
+    "Common park gym equipment includes the air walker, step trainer, ski trainer, rower, cycle, leg press, chest press, shoulder press, twister, tai chi wheel, pull up station and parallel bars. The outdoor gym equipment list explains how each machine is used."
    ],
    [
-    "What warranty comes with your outdoor gym equipment?",
-    "Three years on galvanised pipes, roto-moulded parts and composite laminates, and one year on springs, bearings and spare parts. The warranty covers manufacturing defects when the equipment is installed and maintained as per our instructions."
+    "What is the price of outdoor gym equipment in India?",
+    "The price depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and the expected users, and we will prepare a quote with a layout drawing."
    ],
    [
-    "Do outdoor gym machines need electricity or adjustment?",
-    "No. Our Fun Fitness machines work on the user's own body weight, so there is nothing to plug in or set. That makes them easy to use for walkers, students and senior citizens alike."
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and housing societies: two cardio, two strength, two for mobility and one or two for the upper body. A small corner can start with four stations, or with a multi gym that groups several exercises on one frame."
    ],
    [
-    "How do I get a quote for an outdoor gym?",
-    "Call our sales team on +91 902 830 2266 or email sales@funplaysystems.com with the size of the area, photos and the expected users. We will suggest machines and send a layout drawing with the quote."
+    "How much space is needed for an outdoor gym?",
+    "It depends on the machines, because each one needs clear space around it and walking room between stations. Share the length and width of the area with a few photos, and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Do outdoor gym machines need electricity or weights?",
+    "No. The machines work on the user's own body weight, so there is nothing to plug in or set. A beginner and a regular user can share the same machine at their own pace."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "Can children use outdoor gym equipment?",
+    "Outdoor gym machines are made for adults and older teenagers. Young children need playground equipment made for their age, in a separate area. Put a sign with the minimum age beside the machines."
    ]
   ]
  }

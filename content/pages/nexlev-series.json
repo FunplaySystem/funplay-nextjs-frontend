@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "NexLev Series Wooden Play Structures | FunPlay Systems",
   "description": "NexLev Series: premium wooden-finish play towers, castles, adventure courses and tepee structures for schools, resorts and townships.",
@@ -33,191 +33,423 @@
  },
  "sections": [
   {
-   "component": "NexlevSeriesWoodenPlay",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "NexLev Series Wooden Play Structures",
-    "h2Text": "Advanced Play Solutions",
-    "pText": "Discover our premium collection of innovative playground equipment designed for modern recreational spaces.",
-    "divText": [
+    "crumbs": [
      {
-      "tag": "a",
-      "attrs": {
-       "className": "text-white text-decoration-underline me-15px",
-       "href": "/corecraft.html"
-      },
-      "c": [
-       "CoreCraft Series"
-      ]
+      "label": "Home",
+      "href": "/"
      },
-     " ",
      {
-      "tag": "a",
-      "attrs": {
-       "className": "text-white text-decoration-underline me-15px",
-       "href": "/funplay-originals.html"
-      },
-      "c": [
-       "FunPlay Originals"
-      ]
+      "label": "Products",
+      "href": "/Products.html"
      },
-     " ",
      {
-      "tag": "a",
-      "attrs": {
-       "className": "text-white text-decoration-underline",
-       "href": "/about-us.html"
-      },
+      "label": "NexLev Series"
+     }
+    ],
+    "h1Text": [
+     "NexLev Series ",
+     {
+      "tag": "span",
       "c": [
-       "About Us"
+       "Wooden Play Structures"
       ]
+     }
+    ],
+    "introText": "Tall towers, long bridges, rope nets and wooden-look finishes. NexLev is made for parks, townships and resorts that want one strong centrepiece, and many models take 30 children or more at a time.",
+    "models": [
+     "/nexlev-series/abstract/dravmo.html",
+     "/nexlev-series/abstract/ernoto.html",
+     "/nexlev-series/abstract/eromofy.html",
+     "/nexlev-series/abstract/rengvo.html",
+     "/nexlev-series/castle/arthur.html",
+     "/nexlev-series/castle/gonthina.html",
+     "/nexlev-series/castle/palamu.html",
+     "/nexlev-series/castle/sunspear.html",
+     "/nexlev-series/escapade/aviator.html",
+     "/nexlev-series/escapade/combat.html",
+     "/nexlev-series/escapade/crossette.html",
+     "/nexlev-series/escapade/frisk.html",
+     "/nexlev-series/escapade/frolic.html",
+     "/nexlev-series/escapade/thunder-bolt.html",
+     "/nexlev-series/escapade/tidal.html",
+     "/nexlev-series/escapade/tri-trap.html",
+     "/nexlev-series/pinnacle/apex.html",
+     "/nexlev-series/pinnacle/bouldering.html",
+     "/nexlev-series/pinnacle/capstone.html",
+     "/nexlev-series/pinnacle/crestro.html",
+     "/nexlev-series/pinnacle/glory.html",
+     "/nexlev-series/pinnacle/groovy.html",
+     "/nexlev-series/pinnacle/peak.html",
+     "/nexlev-series/pinnacle/prime.html",
+     "/nexlev-series/pinnacle/sway.html",
+     "/nexlev-series/pinnacle/vertex.html",
+     "/nexlev-series/solitaire/chalet.html",
+     "/nexlev-series/solitaire/jager.html",
+     "/nexlev-series/woody/baobab.html",
+     "/nexlev-series/woody/beaber.html",
+     "/nexlev-series/woody/colga.html",
+     "/nexlev-series/woody/conifer.html",
+     "/nexlev-series/woody/el-dorado.html",
+     "/nexlev-series/woody/montana.html",
+     "/nexlev-series/woody/skuhoom.html",
+     "/nexlev-series/woody/sundarban.html",
+     "/nexlev-series/woody/teton.html",
+     "/nexlev-series/woody/toss.html",
+     "/nexlev-series/woody/wiggle.html",
+     "/nexlev-series/woody/woody-go-round.html"
+    ],
+    "countText": "40 models in 6 collections",
+    "photo": {
+     "src": "/images/GLORY-A.jpg",
+     "alt": "Glory twin tepee towers linked by a net bridge with red slides",
+     "ratio": 1.75,
+     "zoom": 121.26,
+     "x": 17.83,
+     "bg": "rgb(247 245 246)",
+     "caption": "Glory",
+     "href": "/nexlev-series/pinnacle/glory.html"
+    }
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "collections",
+    "h2Text": "NexLev collections",
+    "leadText": "From a small climbing frame to a fort with four towers.",
+    "items": [
+     {
+      "h3Text": "Abstract",
+      "text": "Sculptural towers with wavy poles and stacked cubes.",
+      "imgSrc": "/images/EROMOFY-img.jpg",
+      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+      "href": "/nexlev-series/abstract.html",
+      "models": [
+       "/nexlev-series/abstract/dravmo.html",
+       "/nexlev-series/abstract/ernoto.html",
+       "/nexlev-series/abstract/eromofy.html",
+       "/nexlev-series/abstract/rengvo.html"
+      ],
+      "countText": "4 models"
+     },
+     {
+      "h3Text": "Castle",
+      "text": "Wooden-look forts with towers and tube slides.",
+      "imgSrc": "/images/arthur-product-catalogue.jpg",
+      "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
+      "href": "/nexlev-series/castle.html",
+      "models": [
+       "/nexlev-series/castle/arthur.html",
+       "/nexlev-series/castle/gonthina.html",
+       "/nexlev-series/castle/palamu.html",
+       "/nexlev-series/castle/sunspear.html"
+      ],
+      "countText": "4 models"
+     },
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html",
+      "models": [
+       "/nexlev-series/escapade/aviator.html",
+       "/nexlev-series/escapade/combat.html",
+       "/nexlev-series/escapade/crossette.html",
+       "/nexlev-series/escapade/frisk.html",
+       "/nexlev-series/escapade/frolic.html",
+       "/nexlev-series/escapade/thunder-bolt.html",
+       "/nexlev-series/escapade/tidal.html",
+       "/nexlev-series/escapade/tri-trap.html"
+      ],
+      "countText": "8 models"
+     },
+     {
+      "h3Text": "Pinnacle",
+      "text": "Tepee towers with slides, nets and bridges.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series/pinnacle.html",
+      "models": [
+       "/nexlev-series/pinnacle/apex.html",
+       "/nexlev-series/pinnacle/bouldering.html",
+       "/nexlev-series/pinnacle/capstone.html",
+       "/nexlev-series/pinnacle/crestro.html",
+       "/nexlev-series/pinnacle/glory.html",
+       "/nexlev-series/pinnacle/groovy.html",
+       "/nexlev-series/pinnacle/peak.html",
+       "/nexlev-series/pinnacle/prime.html",
+       "/nexlev-series/pinnacle/sway.html",
+       "/nexlev-series/pinnacle/vertex.html"
+      ],
+      "countText": "10 models"
+     },
+     {
+      "h3Text": "Solitaire",
+      "text": "A box tower and a pair of barrel towers.",
+      "imgSrc": "/images/JAGER-Img.jpg",
+      "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
+      "href": "/nexlev-series/solitaire.html",
+      "models": [
+       "/nexlev-series/solitaire/chalet.html",
+       "/nexlev-series/solitaire/jager.html"
+      ],
+      "countText": "2 models"
+     },
+     {
+      "h3Text": "Woody",
+      "text": "Wooden-look play houses, towers, swings and a bench.",
+      "imgSrc": "/images/SKUHOOM-Img.jpg",
+      "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+      "href": "/nexlev-series/woody.html",
+      "models": [
+       "/nexlev-series/woody/baobab.html",
+       "/nexlev-series/woody/beaber.html",
+       "/nexlev-series/woody/colga.html",
+       "/nexlev-series/woody/conifer.html",
+       "/nexlev-series/woody/el-dorado.html",
+       "/nexlev-series/woody/montana.html",
+       "/nexlev-series/woody/skuhoom.html",
+       "/nexlev-series/woody/sundarban.html",
+       "/nexlev-series/woody/teton.html",
+       "/nexlev-series/woody/toss.html",
+       "/nexlev-series/woody/wiggle.html",
+       "/nexlev-series/woody/woody-go-round.html"
+      ],
+      "countText": "12 models"
      }
     ]
    }
   },
   {
-   "component": "DownSection",
+   "component": "RangeSpace",
    "props": {
-    "h3Text": "Explore Our Premium Nexlev Collections",
-    "pText": "Each collection in the Nexlev Series is designed to provide unique play experiences, combining innovation, safety, and fun to create memorable playground adventures.",
-    "divText": [
+    "h2Text": "Which models fit your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size and the models that fit move to the top.",
+    "models": [
      {
-      "tag": "a",
-      "attrs": {
-       "className": "btn btn-small btn-base-color me-10px",
-       "href": "/blog.html"
-      },
-      "c": [
-       "Read Our Blog"
-      ]
-     },
-     " ",
-     {
-      "tag": "a",
-      "attrs": {
-       "className": "btn btn-small btn-outline-dark-gray",
-       "href": "/contact-us.html"
-      },
-      "c": [
-       "Get Quote"
-      ]
-     }
-    ],
-    "items": [
-     {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px position-relative z-index-1",
-      "aHref": "/nexlev-series/pinnacle.html",
-      "aAriaLabel": "Pinnacle",
-      "imgAlt": "Groovy rotating tepee net climber, Pinnacle series",
-      "imgSrc": "/images/Pinnacle-thumb-image.jpg",
-      "divText": "Nexlev Series",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Pinnacle",
-      "pText": "Peak performance playground equipment for ultimate challenges",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "href": "/nexlev-series/abstract/dravmo.html",
+      "ageText": "3+ years"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px position-relative z-index-1",
-      "aHref": "/nexlev-series/woody.html",
-      "aAriaLabel": "Woody",
-      "imgAlt": "Baobab wooden bench, Woody series",
-      "imgSrc": "/images/WOODY-thumb-image.jpg",
-      "divText": "Nexlev Series",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28",
-      "spanText": "Woody",
-      "pText": "Natural wood playground equipment with eco-friendly design",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "href": "/nexlev-series/abstract/eromofy.html",
+      "ageText": "3+ years"
      },
      {
-      "divClass": "col interactive-banner-style-05 sm-mb-30px position-relative z-index-1",
-      "aHref": "/nexlev-series/castle.html",
-      "aAriaLabel": "Castle",
-      "imgAlt": "Castle-themed wooden fort playground with tube slides and flags",
-      "imgSrc": "/images/Castle-thumb-image.jpg",
-      "divText": "Nexlev Series",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28",
-      "spanText": "Castle",
-      "pText": "Majestic fort playground structures for royal adventures",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "href": "/nexlev-series/abstract/rengvo.html",
+      "ageText": "3+ years"
      },
      {
-      "divClass": "col interactive-banner-style-05 position-relative z-index-1",
-      "aHref": "/nexlev-series/escapade.html",
-      "aAriaLabel": "Escapade",
-      "imgAlt": "Aviator aeroplane-shaped net climber, Escapade series",
-      "imgSrc": "/images/Escapade-thumb-image.jpg",
-      "divText": "Nexlev Series",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28",
-      "spanText": "Escapade",
-      "pText": "Adventure playground equipment where excitement awaits",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "href": "/nexlev-series/castle/arthur.html",
+      "ageText": "3+ years"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mt-2 mb-2 position-relative z-index-1",
-      "aHref": "/nexlev-series/abstract.html",
-      "aAriaLabel": "Abstract",
-      "imgAlt": "Abstract series play structure with wavy coloured poles, bridge and slides",
-      "imgSrc": "/images/Abstract-image-thumb.jpg",
-      "divText": "Nexlev Series",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Abstract",
-      "pText": "Creative artistic playground designs for imaginative play",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "href": "/nexlev-series/castle/gonthina.html",
+      "ageText": "3+ years"
      },
      {
-      "divClass": "col interactive-banner-style-05 lg-mb-30px mt-2 mb-2 position-relative z-index-1",
-      "aHref": "/nexlev-series/solitaire.html",
-      "aAriaLabel": "Solitaire",
-      "imgAlt": "Jager twin barrel towers with net bridge and tube slides, Solitaire series",
-      "imgSrc": "/images/Solitaire-thumb-image.jpg",
-      "divText": "Nexlev Series",
-      "spanClass": "alt-font text-white fw-500 fs-26 sm-lh-26 xs-lh-28 sm-mb-5px",
-      "spanText": "Solitaire",
-      "pText": "Solo challenge playground equipment for independent play",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "href": "/nexlev-series/castle/palamu.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/castle/sunspear.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/aviator.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/combat.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/crossette.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/frisk.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/frolic.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/tidal.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/tri-trap.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/apex.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/bouldering.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/capstone.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/crestro.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/glory.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/groovy.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/peak.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/prime.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/sway.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/vertex.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/solitaire/chalet.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/solitaire/jager.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/baobab.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/beaber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/colga.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/conifer.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/el-dorado.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/montana.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/skuhoom.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/sundarban.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/teton.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/toss.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/wiggle.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/woody/woody-go-round.html",
+      "ageText": "3+ years"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "Our other ranges",
+    "items": [
+     {
+      "h3Text": "CoreCraft",
+      "text": "Our widest range: themed play stations, single pieces, outdoor gym machines and garden furniture.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft.html"
+     },
+     {
+      "h3Text": "FunPlay Originals",
+      "text": "Designs by our own team, from origami shapes to Indian games and nature.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "h3Text": "All products",
+      "text": "Every FunPlay range on one page.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Large FunPlay multi play station with several slides",
+      "href": "/Products.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -263,5 +495,10 @@
     "https://funplaysystems.com/nexlev-series/woody.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

@@ -1,0 +1,660 @@
+{
+ "path": "/soft-play-equipment.html",
+ "type": "page",
+ "header": "light",
+ "seo": {
+  "title": "Indoor and Soft Play Equipment for Play Areas | FunPlay",
+  "description": "Indoor play equipment for preschools, clubhouses and hotels: sensory wall panels and compact climbers. Planning soft or water play? Send us your plan.",
+  "canonical": "https://funplaysystems.com/soft-play-equipment.html",
+  "robots": "index, follow",
+  "og": {
+   "og:type": "website",
+   "og:title": "Indoor and Soft Play Equipment for Play Areas | FunPlay",
+   "og:description": "Indoor play equipment for preschools, clubhouses and hotels: sensory wall panels and compact climbers. Planning soft or water play? Send us your plan.",
+   "og:url": "https://funplaysystems.com/soft-play-equipment.html",
+   "og:image": "https://funplaysystems.com/images/projects/royal-mangalam-mumbai/2.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/city-landing.css"
+ ],
+ "h1": "Indoor & Soft Play Equipment in India",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Products",
+    "https://funplaysystems.com/Products.html"
+   ],
+   [
+    "Indoor and Soft Play",
+    "https://funplaysystems.com/soft-play-equipment.html"
+   ]
+  ],
+  "service": {
+   "name": "Indoor & Soft Play Equipment in India",
+   "serviceType": "Indoor and Soft Play supply",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Indoor play equipment for preschools, clubhouses and hotels: sensory wall panels and compact climbers. Planning soft or water play? Send us your plan."
+  },
+  "faq": [
+   [
+    "Which panels can also be used outdoors?",
+    "Tactica, Melora, Drizzle Disc and Moire Play are for indoors or outdoors. Texture Zoo and Flonote are for indoors."
+   ],
+   [
+    "How much space does a panel need?",
+    "The smallest, Melora and Drizzle Disc, need 2'6\" x 3' with the free space included. The widest, Tactica, needs 9'5\" x 3'."
+   ],
+   [
+    "Can a play station for outdoors stand inside?",
+    "Only if the ceiling is high enough and the floor can hold the fixing. Send us the measurements and we will tell you."
+   ],
+   [
+    "Do you supply soft play rooms and water play?",
+    "They are planned on request. Send us your plan, and we will tell you which parts we can supply before you decide anything."
+   ],
+   [
+    "What ages are the indoor pieces for?",
+    "The sensory products start at 3 years and go up to 8, 10 or 12 years. Each one shows its age group."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Indoor and Soft Play"
+     }
+    ],
+    "title": "Indoor & Soft Play Equipment in India",
+    "tagline": "For classrooms, clubhouses, lobbies and covered areas",
+    "points": [
+     "Sensory wall panels that save floor space",
+     "Compact pieces for ages 3 to 12",
+     "Layout made for your room"
+    ],
+    "photo": {
+     "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+     "alt": "Climbing cube with crawl holes in a covered play corner at Royal Mangalam, Mumbai"
+    },
+    "formTitle": "Plan Your Indoor Play Area",
+    "source": "indoor-page"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+      "alt": "Climbing cube with crawl holes at Royal Mangalam, Mumbai"
+     },
+     {
+      "src": "/images/projects/royal-mangalam-mumbai/1.jpg",
+      "alt": "Covered play corner beside curved steps at Royal Mangalam, Mumbai"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/8.jpg",
+      "alt": "Boy stepping across round pods"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Boy on a yellow horse spring rider"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Boy crawling over a rope net"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/4.jpg",
+      "alt": "Cone-shaped net climber on a round base at a school"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/1.jpg",
+      "alt": "Girl on a red spring rider"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on nest swings"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Play that works under a roof",
+    "paragraphs": [
+     "Rain, heat and small plots keep many children indoors. A wall, a lobby corner or a covered courtyard is often enough to give them something good to do.",
+     "We make sensory panels that hang on the wall and compact pieces that need only a few feet of floor. Our team checks the size and the fixing with you before you order."
+    ],
+    "photo": {
+     "src": "/images/projects/royal-mangalam-mumbai/1.jpg",
+     "alt": "Covered play corner beside curved steps at Royal Mangalam, Mumbai"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Small pieces for covered areas",
+    "lead": "We designed these for outdoors, but they are small enough for a covered courtyard or a large hall. Ask us how to fix them to your floor.",
+    "groups": [
+     {
+      "title": "Climbers and steps",
+      "text": "Climbing and balance in a small space.",
+      "photo": {
+       "src": "/images/Dahi-Handi-product-catalogue.jpg",
+       "alt": "Dahi Handi stacked figure climber in multi-colour"
+      },
+      "links": [
+       {
+        "label": "Dahi Handi Figure Climber",
+        "href": "/funplay-originals/wall-play/dahi-handi.html"
+       },
+       {
+        "label": "Groovy Rotating Net Climber",
+        "href": "/nexlev-series/pinnacle/groovy.html"
+       },
+       {
+        "label": "Hopping Pod Playground Climber",
+        "href": "/corecraft/individual-equipment/climber/hopping-pod.html"
+       }
+      ]
+     },
+     {
+      "title": "Spring riders",
+      "text": "One child, a few square feet.",
+      "photo": {
+       "src": "/images/Unt-Savari-product-catalogue.jpg",
+       "alt": "Unt Savari camel-shaped spring rider in mango yellow"
+      },
+      "links": [
+       {
+        "label": "Unt Savari",
+        "href": "/funplay-originals/organic-play/unt-savari.html"
+       },
+       {
+        "label": "Paper Frog",
+        "href": "/funplay-originals/kagzi/paper-frog.html"
+       },
+       {
+        "label": "All spring riders",
+        "href": "/corecraft/individual-equipment/spring-rider.html"
+       }
+      ]
+     },
+     {
+      "title": "Spinners",
+      "text": "Children turn and laugh together.",
+      "photo": {
+       "src": "/images/Cippu-Sittu-product-catalogue.jpg",
+       "alt": "Cipu Sittu sky blue shark-fin merry-go-round"
+      },
+      "links": [
+       {
+        "label": "Cipu Sittu Merry-Go-Round",
+        "href": "/funplay-originals/organic-play/cipu-sittu.html"
+       },
+       {
+        "label": "All merry-go-rounds",
+        "href": "/corecraft/individual-equipment/merry-go-round.html"
+       }
+      ]
+     }
+    ],
+    "square": true
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "Sensory panels for walls",
+      "paragraphs": [
+       "Children learn through touch, sound, sight and smell. A sensory panel gives them one clear thing to explore, and leaves the floor free for other activities.",
+       "They suit preschools, therapy and activity rooms, clubhouses, hotel lobbies and waiting areas. The panel pictures on this page are from our Anubhav booklet."
+      ],
+      "photo": {
+       "src": "/images/moire-play-sensory-play.jpg",
+       "alt": "Moire Play yellow wall panel with sliding pattern windows"
+      }
+     },
+     {
+      "title": "Soft play rooms and water play",
+      "paragraphs": [
+       "Padded soft play is planned around the room, and it is not in our standard catalogue. Send us the length, width and ceiling height, and the age of the children.",
+       "Splash areas for resorts, clubs and parks are also planned on request. Send us a site plan that shows the water supply, the drains and the depth of any pool nearby. We will tell you which parts we can supply before you decide anything."
+      ],
+      "photo": {
+       "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+       "alt": "Climbing cube in a covered play corner at Royal Mangalam, Mumbai"
+      }
+     },
+     {
+      "title": "A covered play corner in Mumbai",
+      "paragraphs": [
+       "At Royal Mangalam the play corner stands under the building, next to the open garden. A compact climbing cube with crawl holes and game panels lets children climb, hide and play in one small corner.",
+       [
+        "See the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/royal-mangalam.html"
+         },
+         "c": [
+          "Royal Mangalam project"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/royal-mangalam-mumbai/1.jpg",
+       "alt": "Covered play corner at Royal Mangalam, Mumbai"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Indoor Sensory Play",
+    "cards": [
+     {
+      "title": "Tactica",
+      "text": "Cartoon faces with hidden textures to feel. Ages 3 to 8, indoor or outdoor. Safe play area 9'5\" x 3'.",
+      "photo": {
+       "src": "/images/tactica-sensory-play.jpg",
+       "alt": "Tactica wall panel with a row of cartoon faces, a child reaching into one"
+      }
+     },
+     {
+      "title": "Texture Zoo",
+      "text": "Animals with raised 3D textures, from scales to wool. Ages 3 to 8, for indoors. Safe play area 6'6\" x 3'.",
+      "photo": {
+       "src": "/images/texture-zoo-sensory-play.jpg",
+       "alt": "Texture Zoo wall panel with textured crocodile, fish, hedgehog and sheep"
+      }
+     },
+     {
+      "title": "Melora",
+      "text": "A turning disc that joins an optical illusion with xylophone-like notes. Ages 3 to 10, indoor or outdoor. Safe play area 2'6\" x 3'.",
+      "photo": {
+       "src": "/images/melora-sensory-play.jpg",
+       "alt": "Melora black and white spiral disc on a wall, turned by a child"
+      }
+     },
+     {
+      "title": "Drizzle Disc",
+      "text": "A turning disc that makes a soft sound like rain. Ages 3 to 10, indoor or outdoor. Safe play area 2'6\" x 3'.",
+      "photo": {
+       "src": "/images/drizzle-disc-sensory-play.jpg",
+       "alt": "Drizzle Disc round blue disc on a wall, turned by a child"
+      }
+     },
+     {
+      "title": "Flonote",
+      "text": "A flower that gives off a gentle scent when children touch it. Ages 3 to 10, for indoors. Safe play area 4'11\" x 4'6\".",
+      "photo": {
+       "src": "/images/flonote-sensory-play.jpg",
+       "alt": "Flonote standing flowers with a child touching the petals"
+      }
+     },
+     {
+      "title": "Moire Play",
+      "text": "Patterns that seem to move when children slide and turn them. Ages 5 to 12, indoor or outdoor. Safe play area 6'7\" x 3'.",
+      "photo": {
+       "src": "/images/moire-play-sensory-play.jpg",
+       "alt": "Moire Play yellow wall panel with sliding pattern windows"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "From your room to a finished play area",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size of the room, the ceiling height and a few photos."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the room",
+       "Ceiling height, up to the lowest beam, fan or light",
+       "Photos from two or three sides",
+       "Age group and number of children",
+       "Position of doors, pillars and windows"
+      ]
+     },
+     {
+      "title": "What to check on site",
+      "items": [
+       "What lies under the floor finish, and whether we may drill",
+       "Whether the wall can carry a panel",
+       "Doors and lift, as large parts must pass through",
+       "A clear view for staff and parents",
+       "Room to clean behind and under the equipment"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Which panels can also be used outdoors?",
+      "a": "Tactica, Melora, Drizzle Disc and Moire Play are for indoors or outdoors. Texture Zoo and Flonote are for indoors."
+     },
+     {
+      "q": "How much space does a panel need?",
+      "a": "The smallest, Melora and Drizzle Disc, need 2'6\" x 3' with the free space included. The widest, Tactica, needs 9'5\" x 3'."
+     },
+     {
+      "q": "Can a play station for outdoors stand inside?",
+      "a": "Only if the ceiling is high enough and the floor can hold the fixing. Send us the measurements and we will tell you."
+     },
+     {
+      "q": "Do you supply soft play rooms and water play?",
+      "a": "They are planned on request. Send us your plan, and we will tell you which parts we can supply before you decide anything."
+     },
+     {
+      "q": "What ages are the indoor pieces for?",
+      "a": "The sensory products start at 3 years and go up to 8, 10 or 12 years. Each one shows its age group."
+     },
+     {
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Where we supply play equipment",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
+     {
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+     },
+     {
+      "label": "Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+     },
+     {
+      "label": "Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
+     },
+     {
+      "label": "Chandigarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
+     },
+     {
+      "label": "Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
+     },
+     {
+      "label": "Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+     },
+     {
+      "label": "Goa & Andaman and Nicobar Islands",
+      "href": "/outdoor-playground-equipment-manufacturer-in-goa-and-andaman-&-nicobar.html"
+     },
+     {
+      "label": "Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
+     },
+     {
+      "label": "Jharkhand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jharkhand.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
+     },
+     {
+      "label": "Kerala & Tamil Nadu",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kerala-and-tamilnadu.html"
+     },
+     {
+      "label": "Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
+     },
+     {
+      "label": "Manipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-manipur.html"
+     },
+     {
+      "label": "Meghalaya",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mizoram.html"
+     },
+     {
+      "label": "Nagaland",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagaland.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-playground-equipment-manufacturer-in-odisha.html"
+     },
+     {
+      "label": "Puducherry & Lakshadweep",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pondicherry-and-lakshadweep.html"
+     },
+     {
+      "label": "Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
+     },
+     {
+      "label": "Sikkim",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikkim.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
+     },
+     {
+      "label": "West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+     },
+     {
+      "label": "Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hyderabad.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-indore.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhopal.html"
+     },
+     {
+      "label": "Bengaluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chennai.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
+     }
+    ]
+   }
+  }
+ ]
+}

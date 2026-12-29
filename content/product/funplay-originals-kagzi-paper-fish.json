@@ -58,572 +58,322 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "kagzi",
+      "href": "/funplay-originals/kagzi.html"
+     },
+     {
+      "label": "Paper Fish"
+     }
+    ],
     "h1Text": [
      "Paper Fish ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Swing Set"
       ]
      }
     ],
-    "pText": "FOK04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Mango Yellow",
-       "swatch": "\n                  background: conic-gradient(\n                    #b75d00 0% 33.33%,\n                    #87b3c4 33.33% 66.66%,\n                    #e3dd00 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Paper-fish-1.jpg",
-        "/images/Paper-fish-2.jpg",
-        "/images/Paper-fish-3.jpg",
-        "/images/Paper-fish-4.jpg"
-       ],
-       "alts": [
-        "Paper Fish origami fish-themed swing set in mango yellow",
-        "Side view of Paper Fish fish-shaped swing frame with yellow seat",
-        "Paper Fish origami fish swing with orange fish panels and blue frame",
-        "Paper Fish fish-themed swing set on a blue river-pattern safety surface"
-       ]
-      }
-     ],
-     "name": "Paper Fish"
-    },
-    "items": [
+    "introText": "Paper Fish is a swing set dressed as an origami fish, with orange fish panels on a blue frame and a Mango Yellow seat.",
+    "name": "Paper Fish",
+    "ratio": 1.48,
+    "colours": [
      {
-      "divDataAlts": "[\"Paper Fish origami fish-themed swing set in mango yellow\", \"Side view of Paper Fish fish-shaped swing frame with yellow seat\", \"Paper Fish origami fish swing with orange fish panels and blue frame\", \"Paper Fish fish-themed swing set on a blue river-pattern safety surface\"]",
-      "divDataImgs": "[\"/images/Paper-fish-1.jpg\", \"/images/Paper-fish-2.jpg\", \"/images/Paper-fish-3.jpg\", \"/images/Paper-fish-4.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #b75d00 0% 33.33%, #87b3c4 33.33% 66.66%, #e3dd00 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Mango Yellow"
+      "name": "Mango Yellow",
+      "swatch": "conic-gradient( #b75d00 0% 33.33%, #87b3c4 33.33% 66.66%, #e3dd00 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Paper-fish-1.jpg",
+        "alt": "Paper Fish origami fish-themed swing set in mango yellow",
+        "zoom": 170.89,
+        "x": 33.22,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Paper-fish-2.jpg",
+        "alt": "Side view of Paper Fish fish-shaped swing frame with yellow seat",
+        "zoom": 170.92,
+        "x": 36.53,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Paper-fish-3.jpg",
+        "alt": "Paper Fish origami fish swing with orange fish panels and blue frame",
+        "zoom": 170.92,
+        "x": 36.53,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Paper-fish-4.jpg",
+        "alt": "Paper Fish fish-themed swing set on a blue river-pattern safety surface",
+        "zoom": 170.92,
+        "x": 35.46,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'9\" x 14'10\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOK04"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Paper Fish",
+    "leadText": [
+     "It is meant for ages 5 to 12. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/kagzi.html"
+      },
+      "c": [
+       "Kagzi origami-inspired play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "River-pattern surface",
+      "pText": "One installation photo shows it on a blue river-pattern safety surface, which completes the theme."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Swing together",
+      "pText": "The design follows a groove idea, so more than one child can swing together instead of waiting for a turn."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Coordination",
+      "pText": "Swinging this way works on hand-eye coordination and spatial awareness."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     }
+    ],
+    "skillsText": "Skills it builds: hand-eye coordination, cognitive balance, spatial awareness."
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Paper Fish",
+    "area": [
+     10.75,
+     8.8333
+    ],
+    "safe": [
+     15.75,
+     14.8333
+    ],
+    "areaLabel": "10'9\" x 8'10\"",
+    "safeLabel": "15'9\" x 14'10\"",
+    "leadText": "The product area is 10'9\" x 8'10\" and the safe play area is 15'9\" x 14'10\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/kagzi.html"
-        },
-        "c": [
-         "kagzi"
-        ]
-       }
-      ]
+      "label": "Minimum age",
+      "value": "5 years"
      },
      {
-      "liText": [
-       "Paper Fish"
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "10'9\" x 8'10\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'9\" x 14'10\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "327.66 x 269.24 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Swinging"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Hand-eye coordination, cognitive balance, spatial awareness"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Mango Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FOK04"
+     },
+     {
+      "label": "Range",
+      "value": "kagzi"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Paper-Fish-Swing-top.jpg",
+     "imgAlt": "Top-view line drawing of Paper Fish swing set"
+    },
+    "careText": "The fish frame is galvanised pipe with roto-moulded and composite panels. It is installed self-standing or grouted, and the full 15'9\" x 14'10\" zone must stay free of walkways because of the swing arc. Use rubber flooring under the seat. Bearings and spare parts carry a 1-year warranty, so check them at each service visit.",
+    "warrantyText": "Like the rest of the Kagzi range, its galvanised pipes, roto-moulded parts and composite laminates carry a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/kagzi.html"
+      },
+      "c": [
+       "Kagzi"
       ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Paper Frog",
+      "text": "Paper Frog is a spring rider shaped like a folded paper frog, in a dark green Mineral shade with yellow handles.",
+      "imgSrc": "/images/Paper-Frog-product-catalogue.jpg",
+      "imgAlt": "Paper Frog origami spring rider in dark green",
+      "href": "/funplay-originals/kagzi/paper-frog.html"
+     },
+     {
+      "name": "Paper Mouse",
+      "text": "Paper Mouse is a crawl tunnel for younger children, shaped like an origami mouse in Pink Pearl and grey.",
+      "imgSrc": "/images/Paper-Mouse-product-catalogue.jpg",
+      "imgAlt": "Paper Mouse origami crawl tunnel on a pink safety surface",
+      "href": "/funplay-originals/kagzi/paper-mouse.html"
+     },
+     {
+      "name": "Paper Plane",
+      "text": "Paper Plane is a double-decker play tower styled as a folded paper plane.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals/kagzi/paper-plane.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductCards",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "id": "cross",
+    "h2Text": "Goes well with Paper Fish",
+    "leadText": [
+     "Give children more to do around Paper Fish with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Paper Fish is a swing set dressed as an origami fish, with orange fish panels on a blue frame and a Mango Yellow seat. One installation photo shows it on a blue river-pattern safety surface, which completes the theme. The design follows a groove idea, so more than one child can swing together instead of waiting for a turn. It is meant for ages 5 to 12. The product area is 10'9\" x 8'10\" and the safe play area is 15'9\" x 14'10\". Swinging this way works on hand-eye coordination and spatial awareness. Like the rest of the Kagzi range, its galvanised pipes, roto-moulded parts and composite laminates carry a 3-year warranty. Call +91 902 830 2266 to discuss your site."
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Jumbo Four Seater Merry-Go-Round",
+      "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+      "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Multi See Saw",
+      "text": "Four children can ride the Deluxe Multi See Saw at once, two at each end, on Knight Blue seats.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductGuides",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/kagzi/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hand-eye Coordination"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Cognitive Balance"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Spatial Awareness"
-     }
-    ]
+    "path": "/funplay-originals/kagzi/paper-fish.html"
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductQuote",
    "props": {
-    "imgAlt": "Top-view line drawing of Paper Fish swing set",
-    "imgSrc": "/images/Paper-Fish-Swing-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "327.66 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "269.24 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications",
-   "props": {
-    "pText": "The fish frame is galvanised pipe with roto-moulded and composite panels. It is installed self-standing or grouted, and the full 15'9\" x 14'10\" zone must stay free of walkways because of the swing arc. Use rubber flooring under the seat. Bearings and spare parts carry a 1-year warranty, so check them at each service visit.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hand-eye Coordination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cognitive Balance"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Spatial Awareness"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10'9\" x 8'10\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15'9\" x 14'10\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Paper Fish",
+    "sku": "FOK04",
+    "leadText": "Call +91 902 830 2266 to discuss your site."
    }
   }
  ],
@@ -646,7 +396,7 @@
     "https://funplaysystems.com/funplay-originals/kagzi.html"
    ],
    [
-    "Paper Fish Swing Set",
+    "Paper Fish",
     "https://funplaysystems.com/funplay-originals/kagzi/paper-fish.html"
    ]
   ],
@@ -705,5 +455,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

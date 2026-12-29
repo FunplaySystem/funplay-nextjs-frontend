@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/garden-decor.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Garden Benches, Gazebos & Pergolas | FunPlay Systems",
   "description": "Outdoor benches, gazebos, pergolas, swing seats and dustbins for parks, societies and resorts. Made in India by FunPlay. Get a quote.",
@@ -26,302 +26,261 @@
  },
  "sections": [
   {
-   "component": "GardenDecorBenchesGazebos",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor"
+     }
+    ],
+    "h1Text": [
+     "Garden Decor: ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Elegant outdoors"
+       "Benches, Gazebos and Pergolas"
       ]
      }
     ],
-    "h1Text": "Garden Decor: Benches, Gazebos and Pergolas"
+    "introText": "Benches, gazebos, pergolas, canopy swings and dustbins for the space around your playground. Most pair wooden slats with black steel, so the pieces look right together along a path or lawn.",
+    "models": [
+     "/corecraft/garden-decor/bastion-bench.html",
+     "/corecraft/garden-decor/curve-bench.html",
+     "/corecraft/garden-decor/eco-bench.html",
+     "/corecraft/garden-decor/maestro-bench.html",
+     "/corecraft/garden-decor/relaxed-bench.html",
+     "/corecraft/garden-decor/stand-out-bench.html",
+     "/corecraft/garden-decor/crevice-cube.html",
+     "/corecraft/garden-decor/comfy-gazebo.html",
+     "/corecraft/garden-decor/repose-gazebo.html",
+     "/corecraft/garden-decor/dna-pergola.html",
+     "/corecraft/garden-decor/pyramid-pergola.html",
+     "/corecraft/garden-decor/deluxe-swing.html",
+     "/corecraft/garden-decor/luxury-swing.html",
+     "/corecraft/garden-decor/atypical-bin.html",
+     "/corecraft/garden-decor/grin-barrel-bin.html"
+    ],
+    "countText": "15 pieces of garden furniture",
+    "photo": {
+     "src": "/images/comfy-gazebo-1-product-image.jpg",
+     "alt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured window panels",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 58.65,
+     "bg": "rgb(255 255 255)",
+     "caption": "Comfy Gazebo",
+     "href": "/corecraft/garden-decor/comfy-gazebo.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 15 pieces of garden furniture",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
+      "id": "benches",
+      "h3Text": "Benches and seats",
       "items": [
        {
-        "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
-        "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/comfy-gazebo.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Comfy Gazebo"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Repose Gazebo wooden garden gazebo with pyramid roof",
-        "imgSrc": "/images/repose-gazebo-1-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/repose-gazebo.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Repose Gazebo"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
-        "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/dna-pergola.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "DNA Pergola"
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Pyramid Pergola wooden garden pergola with pyramid roof",
-        "imgSrc": "/images/pyramid-pergola-1-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/pyramid-pergola.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Pyramid Pergola"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
-        "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/stand-out-bench.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Stand Out Bench"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Relaxed Bench wooden-slat outdoor bench with black steel frame",
-        "imgSrc": "/images/relaxed-bench-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/relaxed-bench.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Relaxed Bench"
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+        "text": "The Bastion Bench is a park bench with wooden slats on a black steel frame.",
         "imgSrc": "/images/bastion-bench-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/bastion-bench.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Bastion Bench"
-          ]
-         }
-        ]
+        "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+        "href": "/corecraft/garden-decor/bastion-bench.html"
        },
        {
-        "imgAlt": "Curve Bench curved wooden-slat outdoor bench",
+        "text": "The Curve Bench has a curved seat of wooden slats on black steel legs.",
         "imgSrc": "/images/curve-bench-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/curve-bench.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Curve Bench"
-          ]
-         }
-        ]
+        "imgAlt": "Curve Bench curved wooden-slat outdoor bench",
+        "href": "/corecraft/garden-decor/curve-bench.html"
        },
        {
-        "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+        "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
         "imgSrc": "/images/eco-bench-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/eco-bench.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Eco Bench"
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
+        "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+        "href": "/corecraft/garden-decor/eco-bench.html"
+       },
        {
-        "imgAlt": "Maestro Bench wooden park bench with curved black armrests",
+        "text": "Round, looped armrests in black steel give the Maestro Bench a more traditional look than our straight-legged benches.",
         "imgSrc": "/images/maestro-bench-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/maestro-bench.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Maestro Bench"
-          ]
-         }
-        ]
+        "imgAlt": "Maestro Bench wooden park bench with curved black armrests",
+        "href": "/corecraft/garden-decor/maestro-bench.html"
        },
        {
-        "imgAlt": "Luxury Swing garden swing bench with red canopy",
-        "imgSrc": "/images/luxury-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/luxury-swing.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Luxury Swing"
-          ]
-         }
-        ]
+        "text": "Seen from the side, the Relaxed Bench has a black steel frame that bends back in one sweep, setting the backrest at a reclined angle.",
+        "imgSrc": "/images/relaxed-bench-product-catalogue.jpg",
+        "imgAlt": "Relaxed Bench wooden-slat outdoor bench with black steel frame",
+        "href": "/corecraft/garden-decor/relaxed-bench.html"
        },
        {
-        "imgAlt": "Deluxe Swing garden swing seat with red canopy",
-        "imgSrc": "/images/deluxe-swing-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/deluxe-swing.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Deluxe Swing"
-          ]
-         }
-        ]
+        "text": "The Stand Out Bench gets its name from an unusual frame.",
+        "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+        "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+        "href": "/corecraft/garden-decor/stand-out-bench.html"
+       },
+       {
+        "text": "Crevice Cube is a set of cube-shaped seats, each sitting on a black steel base, with tops in blue, yellow, teal and red.",
+        "imgSrc": "/images/crevice-cube-1-product-catalogue.jpg",
+        "imgAlt": "Crevice Cube colourful cube seating blocks on steel bases",
+        "href": "/corecraft/garden-decor/crevice-cube.html"
        }
       ]
      },
      {
+      "id": "shade",
+      "h3Text": "Gazebos and pergolas",
       "items": [
        {
-        "imgAlt": "Crevice Cube colourful cube seating blocks on steel bases",
-        "imgSrc": "/images/crevice-cube-1-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/crevice-cube.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Crevice Cube"
-          ]
-         }
-        ]
+        "text": "The Comfy Gazebo is a wooden garden gazebo with an eight-sided base, a sloped roof, railings around the sides and coloured window panels under the roof edge.",
+        "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+        "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+        "href": "/corecraft/garden-decor/comfy-gazebo.html"
        },
        {
-        "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
-        "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/grin-barrel-bin.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Grin barrel Bin"
-          ]
-         }
-        ]
+        "text": "A square wooden deck, railings on all sides and a pyramid roof make up the Repose Gazebo.",
+        "imgSrc": "/images/repose-gazebo-1-product-catalogue.jpg",
+        "imgAlt": "Repose Gazebo wooden garden gazebo with pyramid roof",
+        "href": "/corecraft/garden-decor/repose-gazebo.html"
        },
        {
-        "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+        "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+        "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+        "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+        "href": "/corecraft/garden-decor/dna-pergola.html"
+       },
+       {
+        "text": "The Pyramid Pergola stands on four tall wooden posts and carries a stepped pyramid roof finished in wood.",
+        "imgSrc": "/images/pyramid-pergola-1-product-catalogue.jpg",
+        "imgAlt": "Pyramid Pergola wooden garden pergola with pyramid roof",
+        "href": "/corecraft/garden-decor/pyramid-pergola.html"
+       }
+      ]
+     },
+     {
+      "id": "swings",
+      "h3Text": "Canopy swings",
+      "items": [
+       {
+        "text": "Families who sit out in the evening usually head for a covered swing first, and the Deluxe Swing is made for that.",
+        "imgSrc": "/images/deluxe-swing-product-catalogue.jpg",
+        "imgAlt": "Deluxe Swing garden swing seat with red canopy",
+        "href": "/corecraft/garden-decor/deluxe-swing.html"
+       },
+       {
+        "text": "The Luxury Swing is the simpler of our two canopy swings.",
+        "imgSrc": "/images/luxury-swing-product-catalogue.jpg",
+        "imgAlt": "Luxury Swing garden swing bench with red canopy",
+        "href": "/corecraft/garden-decor/luxury-swing.html"
+       }
+      ]
+     },
+     {
+      "id": "bins",
+      "h3Text": "Dustbins",
+      "items": [
+       {
+        "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
         "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
-        "aHref": "/corecraft/garden-decor/atypical-bin.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Atypical Bin"
-          ]
-         }
-        ]
+        "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+        "href": "/corecraft/garden-decor/atypical-bin.html"
+       },
+       {
+        "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+        "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+        "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+        "href": "/corecraft/garden-decor/grin-barrel-bin.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every piece",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
+     {
+      "h3Text": "Castle Crest",
+      "text": "Castle play stations with turrets and spire canopies.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "h3Text": "Clown Capade",
+      "text": "Circus play stations with jester-hat canopies.",
+      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+      "href": "/corecraft/clown-capade.html"
+     },
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/garden-decor.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "garden furniture",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -347,65 +306,70 @@
   "pageType": "CollectionPage",
   "itemList": [
    [
-    "Atypical Bin",
-    "https://funplaysystems.com/corecraft/garden-decor/atypical-bin.html"
-   ],
-   [
     "Bastion Bench",
     "https://funplaysystems.com/corecraft/garden-decor/bastion-bench.html"
-   ],
-   [
-    "Comfy Gazebo",
-    "https://funplaysystems.com/corecraft/garden-decor/comfy-gazebo.html"
-   ],
-   [
-    "Crevice Cube",
-    "https://funplaysystems.com/corecraft/garden-decor/crevice-cube.html"
    ],
    [
     "Curve Bench",
     "https://funplaysystems.com/corecraft/garden-decor/curve-bench.html"
    ],
    [
-    "Deluxe Swing",
-    "https://funplaysystems.com/corecraft/garden-decor/deluxe-swing.html"
-   ],
-   [
-    "DNA Pergola",
-    "https://funplaysystems.com/corecraft/garden-decor/dna-pergola.html"
-   ],
-   [
     "Eco Bench",
     "https://funplaysystems.com/corecraft/garden-decor/eco-bench.html"
-   ],
-   [
-    "Grin Barrel Bin",
-    "https://funplaysystems.com/corecraft/garden-decor/grin-barrel-bin.html"
-   ],
-   [
-    "Luxury Swing",
-    "https://funplaysystems.com/corecraft/garden-decor/luxury-swing.html"
    ],
    [
     "Maestro Bench",
     "https://funplaysystems.com/corecraft/garden-decor/maestro-bench.html"
    ],
    [
-    "Pyramid Pergola",
-    "https://funplaysystems.com/corecraft/garden-decor/pyramid-pergola.html"
-   ],
-   [
     "Relaxed Bench",
     "https://funplaysystems.com/corecraft/garden-decor/relaxed-bench.html"
+   ],
+   [
+    "Stand Out Bench",
+    "https://funplaysystems.com/corecraft/garden-decor/stand-out-bench.html"
+   ],
+   [
+    "Crevice Cube",
+    "https://funplaysystems.com/corecraft/garden-decor/crevice-cube.html"
+   ],
+   [
+    "Comfy Gazebo",
+    "https://funplaysystems.com/corecraft/garden-decor/comfy-gazebo.html"
    ],
    [
     "Repose Gazebo",
     "https://funplaysystems.com/corecraft/garden-decor/repose-gazebo.html"
    ],
    [
-    "Stand Out Bench",
-    "https://funplaysystems.com/corecraft/garden-decor/stand-out-bench.html"
+    "DNA Pergola",
+    "https://funplaysystems.com/corecraft/garden-decor/dna-pergola.html"
+   ],
+   [
+    "Pyramid Pergola",
+    "https://funplaysystems.com/corecraft/garden-decor/pyramid-pergola.html"
+   ],
+   [
+    "Deluxe Swing",
+    "https://funplaysystems.com/corecraft/garden-decor/deluxe-swing.html"
+   ],
+   [
+    "Luxury Swing",
+    "https://funplaysystems.com/corecraft/garden-decor/luxury-swing.html"
+   ],
+   [
+    "Atypical Bin",
+    "https://funplaysystems.com/corecraft/garden-decor/atypical-bin.html"
+   ],
+   [
+    "Grin Barrel Bin",
+    "https://funplaysystems.com/corecraft/garden-decor/grin-barrel-bin.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

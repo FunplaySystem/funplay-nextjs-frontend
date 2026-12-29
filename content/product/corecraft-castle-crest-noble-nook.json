@@ -78,595 +78,337 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Castle Crest",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "label": "Noble Nook"
+     }
+    ],
     "h1Text": [
      "Noble Nook ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Castle Multi Play Station"
       ]
      }
     ],
-    "pText": "CASMPFS04",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Lavender Dilly & Play Orange",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #da6612 50%,\n                    #b4c1db 50%\n                  );\n                ",
-       "images": [
-        "/images/castle-crest-noble-nook-orange.jpg",
-        "/images/castle-crest-noble-nook-orange.jpg"
-       ],
-       "alts": [
-        "Noble Nook castle playground in lavender and play orange with twin towers, rope bridge and swings",
-        "Noble Nook castle playground in lavender and play orange with twin towers, rope bridge and swings"
-       ]
-      },
-      {
-       "name": "Knight Blue & Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #26374c 50%,\n                    #bba78c 50%\n                  );\n                ",
-       "images": [
-        "/images/castle-crest-noble-nook-dark.jpg",
-        "/images/castle-crest-noble-nook.jpg"
-       ],
-       "alts": [
-        "Noble Nook castle playground in knight blue and sand beige with net bridge, slides and swing",
-        "Top view of Noble Nook castle multi play station showing two towers linked by a net bridge"
-       ]
-      },
-      {
-       "name": "Knight Blue & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #212a59 50%,\n                    #d4cb00 50%\n                  );\n                ",
-       "images": [
-        "/images/castle-crest-noble-nook-blue.jpg",
-        "/images/castle-crest-noble-nook-blue.jpg"
-       ],
-       "alts": [
-        "Noble Nook castle playground in knight blue and yellow with net bridge, tube slide and swing",
-        "Noble Nook castle playground in knight blue and yellow with net bridge, tube slide and swing"
-       ]
-      }
-     ],
-     "name": "Noble Nook"
-    },
-    "items": [
+    "introText": "Noble Nook is a long castle layout with two towers joined by a rope bridge and a set of swings, so children cross from one turret to the other before sliding down.",
+    "name": "Noble Nook",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Noble Nook castle playground in lavender and play orange with twin towers, rope bridge and swings\", \"Noble Nook castle playground in lavender and play orange with twin towers, rope bridge and swings\"]",
-      "divDataImgs": "[\"/images/castle-crest-noble-nook-orange.jpg\", \"/images/castle-crest-noble-nook-orange.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #da6612 50%, #b4c1db 50% )"
-      },
-      "divText": "",
-      "spanText": "Lavender Dilly & Play Orange"
-     },
-     {
-      "divDataAlts": "[\"Noble Nook castle playground in knight blue and sand beige with net bridge, slides and swing\", \"Top view of Noble Nook castle multi play station showing two towers linked by a net bridge\"]",
-      "divDataImgs": "[\"/images/castle-crest-noble-nook-dark.jpg\", \"/images/castle-crest-noble-nook.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #26374c 50%, #bba78c 50% )"
-      },
-      "divText": "",
-      "spanText": "Knight Blue & Sand Beige"
-     },
-     {
-      "divDataAlts": "[\"Noble Nook castle playground in knight blue and yellow with net bridge, tube slide and swing\", \"Noble Nook castle playground in knight blue and yellow with net bridge, tube slide and swing\"]",
-      "divDataImgs": "[\"/images/castle-crest-noble-nook-blue.jpg\", \"/images/castle-crest-noble-nook-blue.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #212a59 50%, #d4cb00 50% )"
-      },
-      "divText": "",
-      "spanText": "Knight Blue & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Lavender Dilly & Play Orange",
+      "swatch": "linear-gradient( to right, #da6612 50%, #b4c1db 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
+        "src": "/images/castle-crest-noble-nook-orange.jpg",
+        "alt": "Noble Nook castle playground in lavender and play orange with twin towers, rope bridge and swings",
+        "zoom": 100.0,
+        "x": 0.0,
+        "bg": "rgb(255 255 255)"
        }
       ]
      },
      {
-      "liText": [
+      "name": "Knight Blue & Sand Beige",
+      "swatch": "linear-gradient( to right, #26374c 50%, #bba78c 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/castle-crest.html"
-        },
-        "c": [
-         "Castle Crest"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Noble Nook"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Noble Nook is a long castle layout with two towers joined by a rope bridge and a set of swings, so children cross from one turret to the other before sliding down. The pictured version is Lavender Dilly with Play Orange, and it is also available in Knight Blue with Sand Beige or Knight Blue with Play Yellow. It suits children aged 3 to 12, and play includes climbing, sliding and swinging. At 40' x 21'1\", with a safe play area of 45' x 26'1\", it works best along the length of a park or a rectangular school ground. Capacity is listed as 15 children. Our 3-year warranty on Noble Nook covers the galvanised pipes, roto-moulded parts, composite laminates and play rope. Send us your plot dimensions and we will show how it sits on your site."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/castle-crest/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Swinging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Noble Nook castle playground",
-    "imgSrc": "/images/NobleNook.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1219.2 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "642.62 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "The rope bridge is the part that needs the most attention over time, so check the rope and its end fixings during each maintenance visit. Towers are galvanised pipe with roto-moulded components, set self-standing or grouted. Keep the full 45' x 26'1\" zone clear, and leave a wider gap in the swing area so children walking past are not in the swing path.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/castle-crest-noble-nook-dark.jpg",
+        "alt": "Noble Nook castle playground in knight blue and sand beige with net bridge, slides and swing",
+        "zoom": 100.0,
+        "x": 0.0,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
+        "src": "/images/castle-crest-noble-nook.jpg",
+        "alt": "Top view of Noble Nook castle multi play station showing two towers linked by a net bridge",
+        "zoom": 142.19,
+        "x": 23.39,
+        "bg": "rgb(255 255 255)"
        }
       ]
      },
      {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
+      "name": "Knight Blue & Play Yellow",
+      "swatch": "linear-gradient( to right, #212a59 50%, #d4cb00 50% )",
+      "views": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
+        "src": "/images/castle-crest-noble-nook-blue.jpg",
+        "alt": "Noble Nook castle playground in knight blue and yellow with net bridge, tube slide and swing",
+        "zoom": 100.0,
+        "x": 0.0,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "40' x 21'1\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "45' x 26'1\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "45' x 26'1\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
+      "label": "Product code",
+      "value": "CASMPFS04"
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Colours",
+      "value": "3 choices"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Noble Nook",
+    "leadText": [
+     "Capacity is listed as 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/castle-crest.html"
+      },
+      "c": [
+       "Castle Crest castle play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Climb, slide and swing",
+      "pText": "It suits children aged 3 to 12, and play includes climbing, sliding and swinging."
+     },
+     {
+      "h3Text": "Colour choices",
+      "pText": "The pictured version is Lavender Dilly with Play Orange, and it is also available in Knight Blue with Sand Beige or Knight Blue with Play Yellow."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Noble Nook",
+    "area": [
+     40.0,
+     21.0833
+    ],
+    "safe": [
+     45.0,
+     26.0833
+    ],
+    "areaLabel": "40' x 21'1\"",
+    "safeLabel": "45' x 26'1\"",
+    "leadText": "At 40' x 21'1\", with a safe play area of 45' x 26'1\", it works best along the length of a park or a rectangular school ground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "40' x 21'1\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "45' x 26'1\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1219.2 x 642.62 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, swinging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colours",
+      "value": "Lavender Dilly & Play Orange; Knight Blue & Sand Beige; Knight Blue & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "CASMPFS04"
+     },
+     {
+      "label": "Range",
+      "value": "Castle Crest"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/NobleNook.jpg",
+     "imgAlt": "Top-view line drawing of Noble Nook castle playground"
+    },
+    "careText": "The rope bridge is the part that needs the most attention over time, so check the rope and its end fixings during each maintenance visit. Towers are galvanised pipe with roto-moulded components, set self-standing or grouted. Keep the full 45' x 26'1\" zone clear, and leave a wider gap in the swing area so children walking past are not in the swing path.",
+    "warrantyText": "Our 3-year warranty on Noble Nook covers the galvanised pipes, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/castle-crest.html"
+      },
+      "c": [
+       "Castle Crest"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Royal Rise",
+      "text": "Royal Rise is the largest station in our Castle Crest series.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest/royal-rise.html"
+     },
+     {
+      "name": "Crown Court 3",
+      "text": "Crown Court 3 is the smallest piece in our Castle Crest series, a single castle tower in Knight Blue and Baby Blue with a pointed spire canopy and one straight slide.",
+      "imgSrc": "/images/Crown-Court-product-catalogue.jpg",
+      "imgAlt": "Crown Court castle play station in knight blue with spire canopy and slide",
+      "href": "/corecraft/castle-crest/crown-court-3.html"
+     },
+     {
+      "name": "Crown Court 7",
+      "text": "Crown Court 7 takes the castle theme up a level for older children.",
+      "imgSrc": "/images/Crown-Court-7-product-catalogue.jpg",
+      "imgAlt": "Crown Court 7 castle play station with spiral slide, swing and climbing wall",
+      "href": "/corecraft/castle-crest/crown-court-7.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Noble Nook",
+    "leadText": [
+     "Give children more to do around Noble Nook with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/castle-crest/noble-nook.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Noble Nook",
+    "sku": "CASMPFS04",
+    "leadText": "Send us your plot dimensions and we will show how it sits on your site."
    }
   }
  ],
@@ -689,7 +431,7 @@
     "https://funplaysystems.com/corecraft/castle-crest.html"
    ],
    [
-    "Noble Nook Castle Multi Play Station",
+    "Noble Nook",
     "https://funplaysystems.com/corecraft/castle-crest/noble-nook.html"
    ]
   ],
@@ -740,5 +482,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

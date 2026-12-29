@@ -1,17 +1,20 @@
 {
  "path": "/projects/dindigul-resorts-tamil-nadu.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Resort Playground Project in Dindigul, Tamil Nadu | FunPlay",
   "description": "Photos of the outdoor playground FunPlay Systems supplied and installed for a resort in Dindigul, Tamil Nadu. Play units chosen for guests of every age.",
-  "canonical": "https://funplaysystems.com/projects/dighe-garden.html",
+  "canonical": "https://funplaysystems.com/projects/dindigul-resorts-tamil-nadu.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/dindigul-resorts-tamil-nadu/4.webp"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": null,
@@ -22,27 +25,152 @@
  },
  "sections": [
   {
-   "component": "DindigulResorts",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Dindigul Resorts",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "TAMIL NADU"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "An outdoor play area for a resort in Dindigul, built to keep young guests busy while families relax."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Dindigul Resorts"
+     }
+    ],
+    "h1Text": "Dindigul Resorts",
+    "introText": "An outdoor play area for a resort in Dindigul, built to keep young guests busy while families relax. The site has a play station, a rope net course, a rock climbing wall and see saws on artificial grass.",
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+     "alt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Dindigul, Tamil Nadu"
+     },
+     {
+      "label": "Type of site",
+      "value": "Resort"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Dindigul Resorts",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "dindigul-resorts-tamil-nadu",
+    "photos": [
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope net course with a net tunnel at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/2.webp",
+      "alt": "Yellow frame with a climbing ladder on the Dindigul rope course"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/3.webp",
+      "alt": "Rope net course on artificial grass at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow rock climbing wall and overhead bars at the Dindigul resort"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "Play station, see saw and benches at the Dindigul resort"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "St. Andrews High School",
+      "text": "Telangana. A school playground built for learning, climbing and active breaks.",
+      "imgSrc": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "imgAlt": "Children on a wooden play tower at St. Andrews High School, Telangana",
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "h3Text": "SWR Railways",
+      "text": "Bengaluru, Karnataka. Safe, inclusive play equipment for a South Western Railway site.",
+      "imgSrc": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "imgAlt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru",
+      "href": "/projects/swr-railways.html"
+     },
+     {
+      "h3Text": "Nakshatravan",
+      "text": "Thane, Maharashtra. Play equipment set into a nature-themed garden.",
+      "imgSrc": "/images/projects/nakshatra-van-thane/1.jpg",
+      "imgAlt": "Play equipment at Nakshatravan garden, Thane",
+      "href": "/projects/nakshatravan.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/dindigul-resorts-tamil-nadu.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Dindigul Resorts",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -66,5 +194,6 @@
    "name": "Dindigul Resorts",
    "location": "TAMIL NADU"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

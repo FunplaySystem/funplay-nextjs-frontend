@@ -6,7 +6,7 @@ import { PlIcon, Sun, Wave, WhatsAppIcon } from "./icons";
 /*
   Paid-ads landing page for playground buyers: one component, two audiences (builders & housing
   societies, schools). All copy and data come from content/pages/<page>.json, so the content sheet
-  can edit it. Styles: /css/pages/play-lp.css. Behaviour (forms, catalogue code, tabs, video,
+  can edit it. Styles: /css/pages/play-lp.css. Behaviour (forms, tabs, video,
   lightbox): /js/play-lp.js. Nothing here runs in the browser.
 */
 
@@ -31,9 +31,9 @@ export type PlayLandingProps = {
   hero: { eyebrow: string; h1: string; sub: string; image: string; imageAlt: string; imagePosition: string; video?: string; bubbleImage: string; bubbleAlt: string; bubbleText: string };
   form: {
     title: string; sub: string; orgField: "companyname" | "institutionname"; orgLabel: string; orgPlaceholder: string;
-    roleLabel: string; roles: string[]; messagePlaceholder: string; button: string; note: string; source: string; redirect: string;
+    roleLabel: string; roles: string[]; messagePlaceholder: string; button: string; note: string; source: string;
   };
-  catalogue: { title: string; sub: string; customerTypes: string[]; customerTypeDefault?: string; customerTypeLabel: string; thankYou: string; button: string };
+  catalogue: { title: string; sub: string; customerTypes: string[]; customerTypeDefault?: string; customerTypeLabel: string; button: string };
   stats: Stat[];
   clients: { title: string; sub: string; logos: Logo[]; namesLead: string; names: string };
   moments: { eyebrow: string; title: string; sub: string; items: Moment[] };
@@ -150,7 +150,6 @@ function EnquiryForm({ p }: { p: PlayLandingProps }) {
             <p>{f.sub}</p>
           </div>
           <input type="hidden" name="source" value={f.source} />
-          <input type="hidden" name="redirect" value={f.redirect} />
           <div className="fp-hp" aria-hidden="true">
             <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-label="Leave this field empty" />
           </div>
@@ -205,7 +204,7 @@ function EnquiryForm({ p }: { p: PlayLandingProps }) {
 function CatalogueDialog({ p }: { p: PlayLandingProps }) {
   const c = p.catalogue;
   return (
-    <dialog id="pl-catalogue" className="pl-dialog" aria-labelledby="pl-cat-title" data-thank-you={c.thankYou} data-audience={p.audience}>
+    <dialog id="pl-catalogue" className="pl-dialog" aria-labelledby="pl-cat-title" data-audience={p.audience}>
       <div className="pl-dialog-card">
         <button type="button" className="pl-dialog-close" data-pl-close="" aria-label="Close">
           <PlIcon name="close" size={22} />
@@ -213,10 +212,9 @@ function CatalogueDialog({ p }: { p: PlayLandingProps }) {
         <div className="pl-dialog-head">
           <span className="pl-dialog-icon"><PlIcon name="download" size={26} color="#b8333c" /></span>
           <h2 id="pl-cat-title" className="pl-q">{c.title}</h2>
-          <p data-pl-cat-intro="">{c.sub}</p>
+          <p>{c.sub}</p>
         </div>
         <form data-pl-cat-request="" action="/api/download" method="post" noValidate>
-          <input type="hidden" name="step" value="request" />
           <div className="fp-hp" aria-hidden="true">
             <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-label="Leave this field empty" />
           </div>
@@ -224,7 +222,7 @@ function CatalogueDialog({ p }: { p: PlayLandingProps }) {
             <Field id="cat-name" label="Full name">
               <input id="cat-name" name="name" type="text" autoComplete="name" required minLength={2} maxLength={80} />
             </Field>
-            <Field id="cat-email" label="Email (we send the code here)">
+            <Field id="cat-email" label="Email">
               <input id="cat-email" name="email" type="email" autoComplete="email" required maxLength={120} />
             </Field>
             <Field id="cat-phone" label="Mobile number">
@@ -251,21 +249,8 @@ function CatalogueDialog({ p }: { p: PlayLandingProps }) {
           <input type="hidden" name="comment" value={`Catalogue request from the ${p.audience} landing page`} />
           <p className="pl-form-error" role="alert" aria-live="polite" data-pl-error=""></p>
           <button type="submit" className="pl-btn pl-btn-block">
-            <PlIcon name="mail" size={20} color="#ffffff" /> {c.button}
+            <PlIcon name="download" size={20} color="#ffffff" /> {c.button}
           </button>
-        </form>
-        <form data-pl-cat-verify="" action="/api/download" method="post" noValidate hidden>
-          <input type="hidden" name="step" value="verify" />
-          <p className="pl-code-sent" data-pl-code-msg=""></p>
-          <div className="pl-field">
-            <label htmlFor="cat-code">6-digit code</label>
-            <input id="cat-code" name="code" type="text" inputMode="numeric" autoComplete="one-time-code" maxLength={6} required data-pl-digits="" className="pl-code" />
-          </div>
-          <p className="pl-form-error" role="alert" aria-live="polite" data-pl-error=""></p>
-          <button type="submit" className="pl-btn pl-btn-block">
-            <PlIcon name="check" size={20} color="#ffffff" width={3} /> Verify &amp; download
-          </button>
-          <button type="button" className="pl-link-btn" data-pl-restart="">Use a different email or send a new code</button>
         </form>
       </div>
     </dialog>

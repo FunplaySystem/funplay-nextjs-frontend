@@ -12,7 +12,7 @@
    "og:title": "Duck Spring Rider | CoreCraft | FunPlay Systems",
    "og:description": "Duck Spring Rider (FPSR06) from the CoreCraft Spring Riders range. Made in India, 3-year warranty. Get a quote.",
    "og:url": "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/duck-rider.html",
-   "og:image": "https://funplaysystems.com/images/Spring-Riders-6.jpg",
+   "og:image": "https://funplaysystems.com/images/duck-spring-rider-product-catalogue.jpg",
    "og:site_name": "FunPlay Systems",
    "og:locale": "en_IN"
   },
@@ -30,10 +30,10 @@
     "name": "Play Yellow",
     "swatch": "background-color: #fce300",
     "images": [
-     "/images/Spring-Riders-6.jpg"
+     "/images/duck-spring-rider-product-catalogue.jpg"
     ],
     "alts": [
-     "Alligator Rider blue alligator-shaped spring rider for kids"
+     "Yellow duck-shaped spring rider for kids with side handles and footrest"
     ]
    }
   ],
@@ -43,128 +43,228 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Duck Rider"
+   "Duck Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
-  "image": "/images/Spring-Riders-6.jpg",
-  "cardImage": "/images/Spring-Riders-6.jpg"
+  "image": "/images/duck-spring-rider-product-catalogue.jpg",
+  "cardImage": "/images/duck-spring-rider-product-catalogue.jpg"
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Duck Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Duck Spring Rider"
+     }
     ],
-    "pText": "FPSR06",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Yellow",
-       "swatch": "background-color: #fce300",
-       "images": [
-        "/images/Spring-Riders-6.jpg"
-       ],
-       "alts": [
-        "Alligator Rider blue alligator-shaped spring rider for kids"
-       ]
-      }
-     ],
-     "name": "Duck Spring Rider"
-    },
-    "items": [
+    "h1Text": "Duck Spring Rider",
+    "introText": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+    "name": "Duck Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Alligator Rider blue alligator-shaped spring rider for kids\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-6.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#fce300"
+      "name": "Play Yellow",
+      "swatch": "#fce300",
+      "views": [
+       {
+        "src": "/images/duck-spring-rider-product-catalogue.jpg",
+        "alt": "Yellow duck-shaped spring rider for kids with side handles and footrest",
+        "zoom": 102.6,
+        "x": 1.3,
+        "bg": "rgb(255 252 230)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR06"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Duck Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Play Yellow"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Sit and rock",
+      "pText": "A small child sits on the duck's back and rocks or bounces it."
+     },
+     {
+      "h3Text": "A friendly first ride",
+      "pText": "Its rounded shape and cheerful colour make it a friendly first ride for toddlers in a play school, nursery or society garden."
+     },
+     {
+      "h3Text": "Themes",
+      "pText": "A duck also fits a pond or garden theme."
+     },
+     {
+      "h3Text": "Group a few together",
+      "pText": "Spring riders take up little space, so you can group the Duck Rider with two or three others in one corner."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR06"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "The duck body is roto-moulded and sits on a coiled steel spring with a footrest bar. Installation is self-standing or grouted. Place it on an impact-absorbing surface with space all round for its rocking, and check the spring, handles and base fixings during maintenance.",
+    "warrantyText": "Roto-moulded parts are covered for 3 years and springs for 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     },
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Duck Spring Rider",
+    "leadText": [
+     "Give children more to do around the Duck Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Cage Spinner",
+      "text": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around.",
+      "imgSrc": "/images/cage-spinner-product-catalogue.jpg",
+      "imgAlt": "Cage spinner with orange seat inside a steel basket",
+      "href": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Horse See Saw",
+      "text": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children.",
+      "imgSrc": "/images/horse-see-saw-product-catalogue.jpg",
+      "imgAlt": "Horse see saw with two blue horse-shaped seats",
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Duck Rider"
-      ]
+      "name": "Curve Slide",
+      "text": "Our 3 ft Curve Slide is a low red and yellow slide that bends to one side as the child comes down, with a short steel ladder at the back.",
+      "imgSrc": "/images/curve-slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow curved slide, 3 ft, with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below. A small child sits on the duck's back and rocks or bounces it. Its rounded shape and cheerful colour make it a friendly first ride for toddlers in a play school, nursery or society garden. A duck also fits a pond or garden theme. Spring riders take up little space, so you can group the Duck Rider with two or three others in one corner. Roto-moulded parts are covered for 3 years and springs for 1 year. Share your site photos and we will suggest a spot for it."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The duck body is roto-moulded and sits on a coiled steel spring with a footrest bar. Installation is self-standing or grouted. Place it on an impact-absorbing surface with space all round for its rocking, and check the spring, handles and base fixings during maintenance."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Duck Spring Rider",
+    "sku": "FPSR06",
+    "leadText": "Share your site photos and we will suggest a spot for it."
    }
   }
  ],
@@ -195,7 +295,7 @@
    "name": "Duck Spring Rider",
    "sku": "FPSR06",
    "images": [
-    "/images/Spring-Riders-6.jpg"
+    "/images/duck-spring-rider-product-catalogue.jpg"
    ],
    "description": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below. A small child sits on the duck's back and rocks or bounces it. Its rounded shape and cheerful colour make it a friendly first ride for toddlers in a play school, nursery or society garden. A duck also fits a pond or garden theme. Spring riders take up little space, so you can group the Duck Rider with two or three others in one corner. Roto-moulded parts are covered for 3 years and springs for 1 year. Share your site photos and we will suggest a spot for it.",
    "category": "Spring Rider",
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

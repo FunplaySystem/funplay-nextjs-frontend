@@ -56,555 +56,318 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Play Lands",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "label": "We Wonderland"
+     }
+    ],
     "h1Text": [
      "We Wonderland ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Multi Play Station"
       ]
      }
     ],
-    "pText": "PLAMPFS10",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Crazy Pink & Play Yellow",
-       "swatch": "background: linear-gradient(to right, #d32e4e 50%, #cfc61b 50%);",
-       "images": [
-        "/images/play-lands-we-wonderland-1.jpg",
-        "/images/play-lands-we-wonderland.jpg",
-        "/images/play-lands-we-wonderland-2.jpg"
-       ],
-       "alts": [
-        "We Wonderland pink and yellow playground with carousel-style canopy, slides and swing",
-        "Side view of We Wonderland multi play station with slides, bridge and climbing panel",
-        "Top view of We Wonderland playground on a pink circular safety surface"
-       ]
-      }
-     ],
-     "name": "We Wonderland"
-    },
-    "items": [
+    "introText": "We Wonderland has a carousel-style canopy in Crazy Pink and Play Yellow, which gives it a fairground look.",
+    "name": "We Wonderland",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"We Wonderland pink and yellow playground with carousel-style canopy, slides and swing\", \"Side view of We Wonderland multi play station with slides, bridge and climbing panel\", \"Top view of We Wonderland playground on a pink circular safety surface\"]",
-      "divDataImgs": "[\"/images/play-lands-we-wonderland-1.jpg\", \"/images/play-lands-we-wonderland.jpg\", \"/images/play-lands-we-wonderland-2.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient(to right, #d32e4e 50%, #cfc61b 50%)"
-      },
-      "divText": "",
-      "spanText": "Crazy Pink & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Crazy Pink & Play Yellow",
+      "swatch": "linear-gradient(to right, #d32e4e 50%, #cfc61b 50%)",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/play-lands.html"
-        },
-        "c": [
-         "Play Lands"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "We Wonderland"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "We Wonderland has a carousel-style canopy in Crazy Pink and Play Yellow, which gives it a fairground look. Under it are slides, a bridge, a climbing panel and a swing, all within 29'8\" x 15'1\", the smallest product area in our Play Lands range. That narrow footprint fits a society garden, a school courtyard or a restaurant play corner. Key users are 3 to 9 years and the age group starts at 3, so it is pitched at younger children. The safe play area is 35'8\" x 21'1\" and the listed capacity is 15. Warranty cover runs for 3 years on the galvanised pipe, roto-moulded parts, composite laminates and play rope. Share the size of your space and we will send a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/play-lands/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-9 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Swinging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of We Wonderland playground",
-    "imgSrc": "/images/WeeWonderland.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "904.24 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "459.74 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "The frame is galvanised steel and the canopy, slides and panels are roto-moulded. Fixing is by grouting or a self-standing base, decided at the layout stage. The photos show it on a circular safety surface, and we can supply rubber flooring for the 35'8\" x 21'1\" zone. Leave room in front of and behind the swing, and check canopy bolts at every service.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/play-lands-we-wonderland-1.jpg",
+        "alt": "We Wonderland pink and yellow playground with carousel-style canopy, slides and swing",
+        "zoom": 108.2,
+        "x": 2.92,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/play-lands-we-wonderland.jpg",
+        "alt": "Side view of We Wonderland multi play station with slides, bridge and climbing panel",
+        "zoom": 140.23,
+        "x": 20.26,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 9 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#E6F5FC",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
+        "src": "/images/play-lands-we-wonderland-2.jpg",
+        "alt": "Top view of We Wonderland playground on a pink circular safety surface",
+        "zoom": 144.55,
+        "x": 21.75,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "29'8\" x 15'1\""
+      "label": "Recommended age",
+      "value": "3 to 9 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "35'8\" x 21'1\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "35'8\" x 21'1\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "PLAMPFS10"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on We Wonderland",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands multi play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Slides, bridge and swing",
+      "pText": "Under it are slides, a bridge, a climbing panel and a swing, all within 29'8\" x 15'1\", the smallest product area in our Play Lands range."
+     },
+     {
+      "h3Text": "Narrow footprint",
+      "pText": "That narrow footprint fits a society garden, a school courtyard or a restaurant play corner."
+     },
+     {
+      "h3Text": "For ages 3 to 9",
+      "pText": "Key users are 3 to 9 years and the age group starts at 3, so it is pitched at younger children."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "We Wonderland",
+    "area": [
+     29.6667,
+     15.0833
+    ],
+    "safe": [
+     35.6667,
+     21.0833
+    ],
+    "areaLabel": "29'8\" x 15'1\"",
+    "safeLabel": "35'8\" x 21'1\"",
+    "leadText": "The safe play area is 35'8\" x 21'1\" and the listed capacity is 15. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "29'8\" x 15'1\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "35'8\" x 21'1\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "904.24 x 459.74 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, swinging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Crazy Pink & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "PLAMPFS10"
+     },
+     {
+      "label": "Range",
+      "value": "Play Lands"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/WeeWonderland.jpg",
+     "imgAlt": "Top-view line drawing of We Wonderland playground"
+    },
+    "careText": "The frame is galvanised steel and the canopy, slides and panels are roto-moulded. Fixing is by grouting or a self-standing base, decided at the layout stage. The photos show it on a circular safety surface, and we can supply rubber flooring for the 35'8\" x 21'1\" zone. Leave room in front of and behind the swing, and check canopy bolts at every service.",
+    "warrantyText": "Warranty cover runs for 3 years on the galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Azure Space",
+      "text": "Azure Space is a space-themed multi play station from our CoreCraft Play Lands range, finished in Sky Blue and Knight Blue.",
+      "imgSrc": "/images/Azure-Scape-product-catalogue.jpg",
+      "imgAlt": "Azure Scape space-themed multi play station in sky blue and knight blue",
+      "href": "/corecraft/play-lands/azure-space.html"
+     },
+     {
+      "name": "Coral Cascade",
+      "text": "Coral Cascade is built around a central tower, with climbing arms reaching out on each side.",
+      "imgSrc": "/images/Coral-Cascade-product-catalogue.jpg",
+      "imgAlt": "Coral Cascade multi play station in play orange with slides and climbing nets",
+      "href": "/corecraft/play-lands/coral-cascade.html"
+     },
+     {
+      "name": "Fun Field",
+      "text": "Fun Field is the second largest structure in our Play Lands range, with a product area of 44'10\" x 42'9\".",
+      "imgSrc": "/images/Fun-Field-product-catalogue.jpg",
+      "imgAlt": "Fun Field large jungle-themed multi play station with towers and slides",
+      "href": "/corecraft/play-lands/fun-field.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with We Wonderland",
+    "leadText": [
+     "Give children more to do around We Wonderland with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/play-lands/we-wonderland.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "We Wonderland",
+    "sku": "PLAMPFS10",
+    "leadText": "Share the size of your space and we will send a layout drawing."
    }
   }
  ],
@@ -627,7 +390,7 @@
     "https://funplaysystems.com/corecraft/play-lands.html"
    ],
    [
-    "We Wonderland Multi Play Station",
+    "We Wonderland",
     "https://funplaysystems.com/corecraft/play-lands/we-wonderland.html"
    ]
   ],
@@ -677,5 +440,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

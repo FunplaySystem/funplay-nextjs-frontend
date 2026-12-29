@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Merry Go Round",
-   "Roto Seating MGR"
+   "Roto Seating Merry-Go-Round"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/merry-go-round.html",
@@ -52,290 +52,262 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Roto Seating Merry-Go-Round"
-    ],
-    "pText": "FPMGR03",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #1f3463 0% 33.33%,\n                    #ead16d 33.33% 66.66%,\n                    #c2e7ef 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/roto-seating-MGR-product-image.jpg"
-       ],
-       "alts": [
-        "Roto Seating MGR rotating seating merry-go-round with yellow seat and steel canopy frame"
-       ]
-      }
-     ],
-     "name": "Roto Seating Merry-Go-Round"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Roto Seating MGR rotating seating merry-go-round with yellow seat and steel canopy frame\"]",
-      "divDataImgs": "[\"/images/roto-seating-MGR-product-image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #1f3463 0% 33.33%, #ead16d 33.33% 66.66%, #c2e7ef 66.66% 100% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Merry Go Round",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "label": "Roto Seating Merry-Go-Round"
+     }
+    ],
+    "h1Text": "Roto Seating Merry-Go-Round",
+    "introText": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+    "name": "Roto Seating Merry-Go-Round",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #1f3463 0% 33.33%, #ead16d 33.33% 66.66%, #c2e7ef 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/roto-seating-MGR-product-image.jpg",
+        "alt": "Roto Seating MGR rotating seating merry-go-round with yellow seat and steel canopy frame",
+        "zoom": 196.25,
+        "x": 48.84,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 10 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "3"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 10'"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR03"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Roto Seating Merry-Go-Round",
+    "leadText": [
+     "The finish is multi colour. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground merry-go-rounds"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Canopy frame",
+      "pText": "The canopy frame gives the ride a distinct shape and gives children something to hold above their heads."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/merry-go-round.html"
-        },
-        "c": [
-         "Merry Go Round"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Roto Seating MGR"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns. The canopy frame gives the ride a distinct shape and gives children something to hold above their heads. It seats three and is meant for the 5 to 10 years Key User Group. The product area is 4' x 4' and the safe play area is 10' x 10', so it fits a school or society play area without taking much ground. The finish is multi colour. Our 3-year warranty covers galvanised pipe and roto-moulded parts against manufacturing defects, and the bearing has a 1-year warranty. Ask us for a layout drawing showing where it fits."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The canopy frame is galvanised steel and the seat is roto-moulded plastic. Installation is self-standing or grouted. Keep the 10' x 10' area clear around the turning seat, and during maintenance check the canopy joints and the bearing so the ride turns smoothly.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 to 10 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3"
+      "h3Text": "For ages 5 to 10",
+      "pText": "It seats three and is meant for the 5 to 10 years Key User Group."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Roto Seating Merry-Go-Round",
+    "area": [
+     4.0,
+     4.0
+    ],
+    "safe": [
+     10.0,
+     10.0
+    ],
+    "areaLabel": "4' x 4'",
+    "safeLabel": "10' x 10'",
+    "leadText": "The product area is 4' x 4' and the safe play area is 10' x 10', so it fits a school or society play area without taking much ground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4' x 4'"
+      "label": "Recommended age",
+      "value": "5 to 10 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "10' x 10'"
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "3 children"
+     },
+     {
+      "label": "Product area",
+      "value": "4' x 4'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "10' x 10'"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPMGR03"
+     },
+     {
+      "label": "Range",
+      "value": "Merry Go Round"
+     }
+    ],
+    "careText": "The canopy frame is galvanised steel and the seat is roto-moulded plastic. Installation is self-standing or grouted. Keep the 10' x 10' area clear around the turning seat, and during maintenance check the canopy joints and the bearing so the ride turns smoothly.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipe and roto-moulded parts against manufacturing defects, and the bearing has a 1-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
+      },
+      "c": [
+       "our merry-go-rounds"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Animal Merry-Go-Round",
+      "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
+      "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
+      "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+     },
+     {
+      "name": "Bucket Spinner Merry-Go-Round",
+      "text": "The Bucket Spinner is a single light blue bucket seat mounted on a red tilted post.",
+      "imgSrc": "/images/bucket-spinner-product-catalogue.jpg",
+      "imgAlt": "Bucket spinner seat in light blue on a red post",
+      "href": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Roto Seating Merry-Go-Round",
+    "leadText": [
+     "Give children more to do around the Roto Seating Merry-Go-Round with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     },
+     {
+      "name": "Wave Slide",
+      "text": "The Wave Slide is a single red lane that rises and dips as it comes down from a 5 ft steel ladder.",
+      "imgSrc": "/images/Wave-Slide-product-catalogue.jpg",
+      "imgAlt": "Red wave slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Roto Seating Merry-Go-Round",
+    "sku": "FPMGR03",
+    "leadText": "Ask us for a layout drawing showing where it fits."
    }
   }
  ],
@@ -394,5 +366,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

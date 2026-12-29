@@ -56,544 +56,307 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Paper Frog"
-    ],
-    "pText": "FOK06",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Mineral",
-       "swatch": "\n                  background: conic-gradient(\n                    #224f47 0% 33.33%,\n                    #ffc900 33.33% 66.66%,\n                    #030304 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Paper-Frog-1.jpg",
-        "/images/Paper-Frog-2.jpg",
-        "/images/Paper-Frog-3.jpg"
-       ],
-       "alts": [
-        "Paper Frog origami frog-shaped spring rider in dark green with yellow handles",
-        "Side view of Paper Frog green frog spring rider on a black spring",
-        "Paper Frog dark green origami frog spring rider with yellow handles"
-       ]
-      }
-     ],
-     "name": "Paper Frog"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Paper Frog origami frog-shaped spring rider in dark green with yellow handles\", \"Side view of Paper Frog green frog spring rider on a black spring\", \"Paper Frog dark green origami frog spring rider with yellow handles\"]",
-      "divDataImgs": "[\"/images/Paper-Frog-1.jpg\", \"/images/Paper-Frog-2.jpg\", \"/images/Paper-Frog-3.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #224f47 0% 33.33%, #ffc900 33.33% 66.66%, #030304 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Mineral"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "kagzi",
+      "href": "/funplay-originals/kagzi.html"
+     },
+     {
+      "label": "Paper Frog"
+     }
+    ],
+    "h1Text": "Paper Frog",
+    "introText": "Paper Frog is a spring rider shaped like a folded paper frog, in a dark green Mineral shade with yellow handles.",
+    "name": "Paper Frog",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Mineral",
+      "swatch": "conic-gradient( #224f47 0% 33.33%, #ffc900 33.33% 66.66%, #030304 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Paper-Frog-1.jpg",
+        "alt": "Paper Frog origami frog-shaped spring rider in dark green with yellow handles",
+        "zoom": 196.25,
+        "x": 47.51,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Paper-Frog-2.jpg",
+        "alt": "Side view of Paper Frog green frog spring rider on a black spring",
+        "zoom": 196.25,
+        "x": 49.56,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Paper-Frog-3.jpg",
+        "alt": "Paper Frog dark green origami frog spring rider with yellow handles",
+        "zoom": 196.25,
+        "x": 49.04,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "6'6\" x 5'6\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOK06"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Paper Frog",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/kagzi.html"
+      },
+      "c": [
+       "Kagzi origami-inspired play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Rock it alone",
+      "pText": "A child can rock it alone by jumping gently on the rear legs or pressing down, so nobody has to push."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Join in from behind",
+      "pText": "A friend or parent can join in from the back."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Balance and imagination",
+      "pText": "Riding it builds balance and imaginative play."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Riding",
+      "icon": "/images/riding.svg"
+     }
+    ],
+    "skillsText": "Skills it builds: imaginative play, balancing."
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Paper Frog",
+    "area": [
+     2.5,
+     1.5
+    ],
+    "safe": [
+     6.5,
+     5.5
+    ],
+    "areaLabel": "2'6\" x 1'6\"",
+    "safeLabel": "6'6\" x 5'6\"",
+    "leadText": "It suits ages 3 to 12 and fits small corners easily, with a product area of 2'6\" x 1'6\" and a safe play area of 6'6\" x 5'6\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/kagzi.html"
-        },
-        "c": [
-         "kagzi"
-        ]
-       }
-      ]
+      "label": "Minimum age",
+      "value": "3 years"
      },
      {
-      "liText": [
-       "Paper Frog"
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "2'6\" x 1'6\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "6'6\" x 5'6\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "76.2 x 45.72 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Riding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imaginative play, balancing"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Mineral"
+     },
+     {
+      "label": "Product code",
+      "value": "FOK06"
+     },
+     {
+      "label": "Range",
+      "value": "kagzi"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/PAPER-FROG-top.jpg",
+     "imgAlt": "Top-view line drawing of Paper Frog spring rider"
+    },
+    "careText": "The frog body is roto-moulded and mounted on a steel spring, fixed self-standing or grouted to suit the ground. Leave the 6'6\" x 5'6\" zone clear on every side, since the rider tilts in all directions. Springs are a wear item with a 1-year warranty, so check the spring and handle fixings at regular intervals.",
+    "warrantyText": "The roto-moulded body carries our 3-year warranty, and the spring is covered for 1 year.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/kagzi.html"
+      },
+      "c": [
+       "Kagzi"
       ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Paper Mouse",
+      "text": "Paper Mouse is a crawl tunnel for younger children, shaped like an origami mouse in Pink Pearl and grey.",
+      "imgSrc": "/images/Paper-Mouse-product-catalogue.jpg",
+      "imgAlt": "Paper Mouse origami crawl tunnel on a pink safety surface",
+      "href": "/funplay-originals/kagzi/paper-mouse.html"
+     },
+     {
+      "name": "Paper Plane",
+      "text": "Paper Plane is a double-decker play tower styled as a folded paper plane.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals/kagzi/paper-plane.html"
+     },
+     {
+      "name": "Paper Bird",
+      "text": "Paper Bird is an origami crane turned into a climbing structure, part of our Kagzi collection.",
+      "imgSrc": "/images/Paper-Bird-product-catalogue.jpg",
+      "imgAlt": "Paper Bird origami crane climber with rope net in baby blue",
+      "href": "/funplay-originals/kagzi/paper-bird.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductCards",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "id": "cross",
+    "h2Text": "Goes well with Paper Frog",
+    "leadText": [
+     "Give children more to do around Paper Frog with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Paper Frog is a spring rider shaped like a folded paper frog, in a dark green Mineral shade with yellow handles. A child can rock it alone by jumping gently on the rear legs or pressing down, so nobody has to push. A friend or parent can join in from the back. It suits ages 3 to 12 and fits small corners easily, with a product area of 2'6\" x 1'6\" and a safe play area of 6'6\" x 5'6\". Riding it builds balance and imaginative play. The roto-moulded body carries our 3-year warranty, and the spring is covered for 1 year. Add it beside a larger Kagzi structure and we will mark both on one layout drawing."
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     },
+     {
+      "name": "Animal Merry-Go-Round",
+      "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
+      "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
+      "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+     },
+     {
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "name": "Shrimp Slide",
+      "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+      "imgAlt": "Red shrimp slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductGuides",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/kagzi/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Imaginative Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Balancing"
-     }
-    ]
+    "path": "/funplay-originals/kagzi/paper-frog.html"
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductQuote",
    "props": {
-    "imgAlt": "Top-view line drawing of Paper Frog spring rider",
-    "imgSrc": "/images/PAPER-FROG-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "76.2 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "45.72 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications",
-   "props": {
-    "pText": "The frog body is roto-moulded and mounted on a steel spring, fixed self-standing or grouted to suit the ground. Leave the 6'6\" x 5'6\" zone clear on every side, since the rider tilts in all directions. Springs are a wear item with a 1-year warranty, so check the spring and handle fixings at regular intervals.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Riding",
-      "imgSrc": "/images/riding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Riding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imaginative Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balancing"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2'6\" x 1'6\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "6'6\" x 5'6\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Paper Frog",
+    "sku": "FOK06",
+    "leadText": "Add it beside a larger Kagzi structure and we will mark both on one layout drawing."
    }
   }
  ],
@@ -674,5 +437,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

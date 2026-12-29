@@ -3,14 +3,14 @@
  "type": "product",
  "header": "light",
  "seo": {
-  "title": "Strtaight Tunnel Slide (7 ft) | CoreCraft | FunPlay Systems",
-  "description": "Strtaight Tunnel Slide (7 ft) (FPRS25) from the CoreCraft 7 ft Slides range. Made in India, 3-year warranty. Get a quote.",
+  "title": "Straight Tunnel Slide (7 ft) | CoreCraft | FunPlay Systems",
+  "description": "Straight Tunnel Slide (7 ft) (FPRS25) from the CoreCraft 7 ft Slides range. Made in India, 3-year warranty. Get a quote.",
   "canonical": "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html",
   "robots": null,
   "og": {
    "og:type": "product",
-   "og:title": "Strtaight Tunnel Slide (7 ft) | CoreCraft | FunPlay Systems",
-   "og:description": "Strtaight Tunnel Slide (7 ft) (FPRS25) from the CoreCraft 7 ft Slides range. Made in India, 3-year warranty. Get a quote.",
+   "og:title": "Straight Tunnel Slide (7 ft) | CoreCraft | FunPlay Systems",
+   "og:description": "Straight Tunnel Slide (7 ft) (FPRS25) from the CoreCraft 7 ft Slides range. Made in India, 3-year warranty. Get a quote.",
    "og:url": "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html",
    "og:image": "https://funplaysystems.com/images/Slides-3-5foot.jpg",
    "og:site_name": "FunPlay Systems",
@@ -21,9 +21,9 @@
   }
  },
  "popupTitle": "Request Your Custom Quote Today!",
- "h1": "Strtaight Tunnel Slide (7 ft)",
+ "h1": "Straight Tunnel Slide (7 ft)",
  "data": {
-  "name": "Strtaight Tunnel Slide",
+  "name": "Straight Tunnel Slide",
   "sku": "FPRS25",
   "colours": [
    {
@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Slide-7foot-height",
-   "Strtaight Tunnel Slide"
+   "Straight Tunnel Slide"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/slide-7foot-height.html",
@@ -52,128 +52,227 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Slide-7foot-height",
+      "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+     },
+     {
+      "label": "Straight Tunnel Slide"
+     }
+    ],
     "h1Text": [
-     "Strtaight Tunnel Slide ",
+     "Straight Tunnel Slide ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "(7 ft)"
       ]
      }
     ],
-    "pText": "FPRS25",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #e20e35 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/Slides-3-5foot.jpg"
-       ],
-       "alts": [
-        "Straight Tunnel Slide red and yellow straight tunnel slide on a steel tower"
-       ]
-      }
-     ],
-     "name": "Strtaight Tunnel Slide"
-    },
-    "items": [
+    "introText": "The 7 ft Straight Tunnel Slide sends children down a straight red and yellow tube from a steel tower.",
+    "name": "Straight Tunnel Slide",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Straight Tunnel Slide red and yellow straight tunnel slide on a steel tower\"]",
-      "divDataImgs": "[\"/images/Slides-3-5foot.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #e20e35 50%, #fce300 50% )"
+      "name": "Play Red & Play Yellow",
+      "swatch": "linear-gradient( to right, #e20e35 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/Slides-3-5foot.jpg",
+        "alt": "Straight Tunnel Slide red and yellow straight tunnel slide on a steel tower",
+        "zoom": 196.25,
+        "x": 48.94,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPRS25"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Straight Tunnel Slide",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/slide-7foot-height.html"
       },
-      "divText": "",
-      "spanText": "Play Red & Play Yellow"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Quick and direct",
+      "pText": "It is the tallest straight tunnel in our range, so the ride is quick and direct."
+     },
+     {
+      "h3Text": "Who it suits",
+      "pText": "The closed tube suits schools and parks with older children who want a tunnel slide but do not need the turns of a spiral."
+     },
+     {
+      "h3Text": "Easy to line up",
+      "pText": "A straight tunnel is also easier to line up along the edge of a play area."
+     },
+     {
+      "h3Text": "Watch both ends",
+      "pText": "From outside, supervisors see the tower and exit but not the child inside, so position it where an adult can watch both ends."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Red & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPRS25"
+     },
+     {
+      "label": "Range",
+      "value": "Slide-7foot-height"
+     }
+    ],
+    "careText": "The tower is galvanised steel, and the tunnel is built from weather-proof moulded sections. It goes in self-standing or grouted, depending on your site. Lay rubber flooring at the exit, keep the tube clear of leaves and water, and check the section joints and tower steps at every maintenance visit.",
+    "warrantyText": "Our warranty gives 3 years on the galvanised tower and moulded tunnel."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+      },
+      "c": [
+       "our 7 ft slides"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Zig Zag Slide",
+      "text": "Sharp turns from a 7 ft start make this Zig Zag Slide one of the liveliest rides in our individual equipment range.",
+      "imgSrc": "/images/Zig-Zag-Slide7-product-catalogue.jpg",
+      "imgAlt": "funplay",
+      "href": "/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html"
+     },
+     {
+      "name": "Curve Slide",
+      "text": "The 7 ft Curve Slide is the tallest version of our curved slide, in Play Red and Play Yellow with a steel ladder.",
+      "imgSrc": "/images/Curve-Slide7-product-catalogue.jpg",
+      "imgAlt": "funplay",
+      "href": "/corecraft/individual-equipment/slide-7foot-height/curve-slide.html"
+     },
+     {
+      "name": "Spiral Slide",
+      "text": "Wrapping a 7 ft drop into a tight red spiral, this slide gives older children a fast, turning ride on a small footprint.",
+      "imgSrc": "/images/Open-Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red open spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Straight Tunnel Slide",
+    "leadText": [
+     "Give children more to do around the Straight Tunnel Slide with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/slide-7foot-height.html"
-        },
-        "c": [
-         "Slide-7foot-height"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Strtaight Tunnel Slide"
-      ]
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The 7 ft Straight Tunnel Slide sends children down a straight red and yellow tube from a steel tower. It is the tallest straight tunnel in our range, so the ride is quick and direct. The closed tube suits schools and parks with older children who want a tunnel slide but do not need the turns of a spiral. A straight tunnel is also easier to line up along the edge of a play area. From outside, supervisors see the tower and exit but not the child inside, so position it where an adult can watch both ends. Our warranty gives 3 years on the galvanised tower and moulded tunnel. Send us your site plan for a quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The tower is galvanised steel, and the tunnel is built from weather-proof moulded sections. It goes in self-standing or grouted, depending on your site. Lay rubber flooring at the exit, keep the tube clear of leaves and water, and check the section joints and tower steps at every maintenance visit."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Straight Tunnel Slide",
+    "sku": "FPRS25",
+    "leadText": "Send us your site plan for a quote."
    }
   }
  ],
@@ -196,12 +295,12 @@
     "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height.html"
    ],
    [
-    "Strtaight Tunnel Slide (7 ft)",
+    "Straight Tunnel Slide",
     "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html"
    ]
   ],
   "product": {
-   "name": "Strtaight Tunnel Slide",
+   "name": "Straight Tunnel Slide",
    "sku": "FPRS25",
    "images": [
     "/images/Slides-3-5foot.jpg"
@@ -220,5 +319,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

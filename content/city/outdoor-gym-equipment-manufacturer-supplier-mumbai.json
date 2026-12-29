@@ -1,201 +1,545 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Mumbai | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Mumbai. Made in our Vasai factory. Get a free quote.",
   "canonical": "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-mumbai.html",
   "robots": null,
-  "og": {},
-  "twitter": {}
+  "og": {
+   "og:type": "website",
+   "og:title": "Outdoor Gym Equipment Supplier in Mumbai | FunPlay Systems",
+   "og:description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Mumbai. Made in our Vasai factory. Get a free quote.",
+   "og:url": "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-mumbai.html",
+   "og:image": "https://funplaysystems.com/images/Fun-Walker-Single-product-catalogue.jpg",
+   "og:site_name": "FunPlay Systems",
+   "og:locale": "en_IN"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image"
+  }
  },
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Mumbai",
  "data": {
   "cardImage": "/images/Fun-Walker-Single-product-catalogue.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Mumbai"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Mumbai",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For societies, offices, colleges and gardens in Mumbai",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Mumbai",
+    "source": "outdoor-gym-equipment-mumbai"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Mumbai",
+    "title": "Open gym sets for Mumbai sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "text-light-gray"
+      "title": "Society podium set",
+      "text": "Double machines that give two residents a place on one frame.",
+      "photo": {
+       "src": "/images/shoulder-press-double-product-catalogue.jpg",
+       "alt": "Shoulder Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Shoulder Press Double",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       }
+      ]
+     },
+     {
+      "title": "Garden and promenade set",
+      "text": "Gentle machines for morning walkers of every age.",
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single air walker for a ward park"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Fun Cycle",
+        "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+       }
+      ]
+     },
+     {
+      "title": "Office and college set",
+      "text": "Strength and cardio for short sessions.",
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame for school and college grounds"
+      },
+      "links": [
+       {
+        "label": "Cross Fit",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+       },
+       {
+        "label": "8 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "Ski Trainer",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Outdoor gym equipment supplier in Mumbai",
+    "paragraphs": [
+     "Mumbai is our home market. FunPlay Systems makes its outdoor gym equipment in Vasai East, about 33 km from the city in a straight line, so the machines have only a short road trip to your site. We supply cooperative housing societies, builders, schools, colleges, offices and public gardens.",
+     "Space shapes almost every Mumbai project. A society may have only a podium, a terrace or a narrow strip along the compound wall. Gardens and seafronts fill with walkers from early morning. We choose machines and a layout to suit the ground you have, and mark the clear space around each machine before you order."
+    ],
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym"
+    }
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "Fitting an open gym into a Mumbai society",
+      "paragraphs": [
+       [
+        "Double machines make the most of a small area. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+         },
+         "c": [
+          "Shoulder Press Double"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+         },
+         "c": [
+          "Tai Chi Double"
+         ]
+        },
+        " each let two residents exercise side by side. For younger members, a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " takes up little ground."
+       ],
+       [
+        "On a podium or terrace we use the self-standing method, so there are no deep holes in the slab. Ask your society’s engineer to confirm the load first. If children share the space, keep the gym apart from the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+         },
+         "c": [
+          "play area"
+         ]
+        },
+        ", because these machines are made for older users."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull up station for a college ground"
+      }
+     },
+     {
+      "title": "Machines near the sea",
+      "paragraphs": [
+       "Salt in the air and heavy rain from June to September are hard on bare steel. Our frames are galvanised, which resists rust. Near the shore, rinse the machines with fresh water every few weeks and check the bolts as part of regular care.",
+       "Water should not stand around the base plates, so the machines need a paved base with a slope. Galvanised pipes carry a 3-year warranty, and bearings carry 1 year."
+      ],
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor gym machine"
+      }
+     },
+     {
+      "title": "Open gyms for gardens, offices and colleges",
+      "paragraphs": [
+       [
+        "In a public garden, most users are walkers who stop for a few minutes. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "air walker"
+         ]
+        },
+        ", a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+         },
+         "c": [
+          "leg press"
+         ]
+        },
+        " and a seated twister are easy to use the first time. Place them beside the walking track, with a bench close by."
+       ],
+       [
+        "Offices and colleges can use a courtyard or a strip of lawn. One ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+         },
+         "c": [
+          "8 Station Multi Gym"
+         ]
+        },
+        " lets several people train on a single frame. For our work in the region, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dighe-garden.html"
+         },
+         "c": [
+          "Dighe Garden"
+         ]
+        },
+        ", where we have installed outdoor gym equipment, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/royal-mangalam.html"
+         },
+         "c": [
+          "Royal Mangalam"
+         ]
+        },
+        " in Mumbai."
+       ]
+      ],
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 station multi gym outdoor fitness frame with orange seats"
+      }
+     },
+     {
+      "title": "When to plan the installation",
+      "paragraphs": [
+       "Fixing machines in concrete needs dry days, so it is best to install before or after the monsoon. Production takes at least 3 to 4 weeks once you approve the layout and quote. For a gym that is ready before June, start by March or April.",
+       "Tell us about lift access, gate width and the hours when work is allowed in your building. It helps our team plan the delivery."
+      ],
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine"
       }
      }
     ]
    }
   },
   {
-   "component": "CitySection2",
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Cross Fit",
+      "text": "Monkey bars, pull-up bars and exercise stations on one frame.",
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+     },
+     {
+      "title": "Chest Press Double",
+      "text": "Two people can train the chest and arms at the same time.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+     },
+     {
+      "title": "Seating Twister Three Way",
+      "text": "Three seats around one post for gentle waist movement.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Outdoor gym delivery and installation in Mumbai",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
+      ]
+     },
+     {
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Mumbai by road, about 33 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
    "props": {}
   },
   {
-   "component": "CityDiv",
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
    "props": {
     "items": [
      {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Mumbai",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Mumbai is our home market. Our factory in Vasai is about 33 km from the city, so we can dispatch to a Mumbai site quickly and send our own installation team. FunPlay Systems is an outdoor gym equipment supplier in Mumbai for cooperative housing societies, builders, schools, colleges, corporate campuses and the Brihanmumbai Municipal Corporation's gardens and promenades."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Space shapes almost every Mumbai project. Societies often have only a podium, a terrace or a narrow strip along the compound wall. The city's promenades and gardens, from Marine Drive to Carter Road, see walkers from five in the morning. Salt air and a heavy monsoon from June to September are the other constants. Every frame we make is galvanised, and machines near the sea need a fresh-water rinse every few weeks."
-         ]
-        }
-       ]
-      }
+      "q": "Do you install outdoor gym equipment in Mumbai?",
+      "a": "Yes. Our factory in Vasai East is just north of the city. We send the machines by road and install them with our own team or a dealer, grouted into the ground or self-standing."
      },
      {
-      "richText": {
-       "heading": "Fitting an outdoor gym into a Mumbai society",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Double machines make the most of a small footprint. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
-           },
-           "c": [
-            "Shoulder Press Double"
-           ]
+      "q": "What is the price of outdoor gym equipment in Mumbai?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "Can outdoor gym equipment be fixed on a terrace or podium?",
+      "a": "Often, yes, by the self-standing method on a firm slab. Your structural engineer should confirm that the slab can take the load. We then mark each machine and its clear space on the drawing."
+     },
+     {
+      "q": "Will the machines rust near the sea?",
+      "a": "The frames are galvanised, which resists rust in salt air. Rinse machines near the shore with fresh water every few weeks and check the bolts during regular care."
+     },
+     {
+      "q": "Whom do I call for repairs after installation?",
+      "a": "Our after-sales team on +91 738 530 0921 or aftersales@funplaysystems.com. Galvanised pipes carry a 3-year warranty and bearings and spare parts 1 year, for manufacturing defects."
+     },
+     {
+      "q": "How long will an order for Mumbai take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
           },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
-           },
-           "c": [
-            "Tai Chi Double"
-           ]
-          },
-          " each let two residents train side by side on one footing. For younger members, a ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
-           },
-           "c": [
-            "Pull Up Station"
-           ]
-          },
-          " takes up very little ground. On a podium, these are usually fixed self-standing after the society's engineer approves the slab. Corporate campuses in Powai or the Bandra Kurla Complex can use the same machines in a landscaped courtyard."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For an example of our work in the region, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/raymond-thane.html"
-           },
-           "c": [
-            "project for Raymond in Thane"
-           ]
-          },
-          ". Schedule installation before or after the monsoon, since grouted footings need dry days to set."
-         ]
-        }
-       ]
-      }
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Mumbai",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 33 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Mumbai",
-       "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "How quickly can you install an outdoor gym in Mumbai?",
-       "a": "Our factory is close to the city, so dispatch is a short trip once the machines are made. Our sales team confirms the installation date after you approve the layout and quote."
-      },
-      {
-       "q": "Can outdoor gym equipment be fixed on a terrace or podium?",
-       "a": "Often, yes, by the self-standing method on a firm slab. Your structural engineer should confirm the slab can take the load. We then mark each machine and its clear space on the drawing."
-      },
-      {
-       "q": "Will the machines rust near the sea?",
-       "a": "The frames are galvanised, which resists corrosion in salt air. Rinse machines near the shore with fresh water every few weeks and check the bolts during routine maintenance."
-      }
-     ],
-     "id": "city-faq"
-    }
+    "heading": "Frequently asked questions",
+    "id": "faq"
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityNearby",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
-   }
-  },
-  {
-   "component": "CityOurNetwork",
-   "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Mumbai Contact Immediately"
+    "title": "Outdoor gym equipment near Mumbai",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Navi Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-navi-mumbai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Thane",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-thane.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Pune",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pune.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Nashik",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     }
+    ]
    }
   }
  ],
@@ -206,11 +550,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Gym Equipment",
+    "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Mumbai",
+    "Mumbai",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
    ]
   ],
@@ -225,16 +569,44 @@
   },
   "faq": [
    [
-    "How quickly can you install an outdoor gym in Mumbai?",
-    "Our factory is close to the city, so dispatch is a short trip once the machines are made. Our sales team confirms the installation date after you approve the layout and quote."
+    "Do you install outdoor gym equipment in Mumbai?",
+    "Yes. Our factory in Vasai East is just north of the city. We send the machines by road and install them with our own team or a dealer, grouted into the ground or self-standing."
+   ],
+   [
+    "What is the price of outdoor gym equipment in Mumbai?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
    ],
    [
     "Can outdoor gym equipment be fixed on a terrace or podium?",
-    "Often, yes, by the self-standing method on a firm slab. Your structural engineer should confirm the slab can take the load. We then mark each machine and its clear space on the drawing."
+    "Often, yes, by the self-standing method on a firm slab. Your structural engineer should confirm that the slab can take the load. We then mark each machine and its clear space on the drawing."
    ],
    [
     "Will the machines rust near the sea?",
-    "The frames are galvanised, which resists corrosion in salt air. Rinse machines near the shore with fresh water every few weeks and check the bolts during routine maintenance."
+    "The frames are galvanised, which resists rust in salt air. Rinse machines near the shore with fresh water every few weeks and check the bolts during regular care."
+   ],
+   [
+    "Whom do I call for repairs after installation?",
+    "Our after-sales team on +91 738 530 0921 or aftersales@funplaysystems.com. Galvanised pipes carry a 3-year warranty and bearings and spare parts 1 year, for manufacturing defects."
+   ],
+   [
+    "How long will an order for Mumbai take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series/abstract.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Abstract Play Structures | NexLev Series | FunPlay",
   "description": "NexLev Abstract play structures: sculptural poles, net bridges and slides for modern parks and townships. Get a quote.",
@@ -26,97 +26,193 @@
  },
  "sections": [
   {
-   "component": "NexlevAbstractPlayStructures",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "NexLev Abstract Play Structures",
-    "h2Text": "Abstract"
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "items": [
+    "crumbs": [
      {
-      "imgAlt": "Dravmo play structure with wavy coloured poles, climbing net and slides",
-      "imgSrc": "/images/DRAVMO-img.jpg",
-      "aHref": "/nexlev-series/abstract/dravmo.html",
-      "aText": " View Product ",
-      "spanText": "Dravmo",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "51.6M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "30 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #fee743 0% 16.66%, #0f0ece 16.66% 33.33%, #1cb2c0 33.33% 50%, #fb2c1a 50% 66.66%, #ffc219 66.66% 83.33%, #467f30 83.33% 100% )"
-      }
+      "label": "Home",
+      "href": "/"
      },
      {
-      "imgAlt": "Ernoto stacked cube play tower with pink tube slide and net crawl tunnel",
-      "imgSrc": "/images/ERNOTO-img.jpg",
-      "aHref": "/nexlev-series/abstract/ernoto.html",
-      "aText": " View Product",
-      "spanText": "Ernoto",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "51.1M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "35 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #fee743 0% 16.66%, #0f0ece 16.66% 33.33%, #1cb2c0 33.33% 50%, #fb2c1a 50% 66.66%, #ffc219 66.66% 83.33%, #467f30 83.33% 100% )"
-      }
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
-      "imgSrc": "/images/EROMOFY-img.jpg",
-      "aHref": "/nexlev-series/abstract/eromofy.html",
-      "aText": " View Product ",
-      "spanText": "Eromofy",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "51.1M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "40 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #4c973a 50%, #ddff60 50% )"
-      }
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Abstract"
      }
     ],
-    "aText": " View Product ",
-    "spanText": "Rengvo",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "57.0M",
+    "h1Text": [
+     "NexLev Abstract ",
      {
-      "tag": "sup",
+      "tag": "span",
       "c": [
-       "2"
+       "Play Structures"
       ]
      }
     ],
-    "spanText4": "40 USERS",
-    "items2": [
-     {},
-     {}
+    "introText": "Play towers that look like sculpture, with wavy poles, stacked cubes and palm-shaped posts in place of straight ones. A good match for a modern park or township.",
+    "models": [
+     "/nexlev-series/abstract/dravmo.html",
+     "/nexlev-series/abstract/ernoto.html",
+     "/nexlev-series/abstract/eromofy.html",
+     "/nexlev-series/abstract/rengvo.html"
+    ],
+    "countText": "4 play structures",
+    "photo": {
+     "src": "/images/EROMOFY-A.jpg",
+     "alt": "Eromofy palm-tree pole play structure with rope net bridge and green slide",
+     "ratio": 1.746,
+     "zoom": 144.88,
+     "x": 18.06,
+     "bg": "rgb(249 249 249)",
+     "caption": "Eromofy",
+     "href": "/nexlev-series/abstract/eromofy.html"
+    }
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "All 4 play structures",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Dravmo is a play structure from the Abstract series in our NexLev range, held up by wavy poles in several colours instead of straight posts.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/DRAVMO-img.jpg",
+        "imgAlt": "Dravmo play structure with wavy coloured poles, climbing net and slides",
+        "href": "/nexlev-series/abstract/dravmo.html"
+       },
+       {
+        "text": "Ernoto stacks open cubes into a tower, with a pink spiral tube slide on one side and a net crawl tunnel on the other.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/ERNOTO-img.jpg",
+        "imgAlt": "Ernoto stacked cube play tower with pink tube slide and net crawl tunnel",
+        "href": "/nexlev-series/abstract/ernoto.html"
+       },
+       {
+        "text": "Eromofy brings a beach feel to a play area, with green poles shaped like palm trees holding up its platforms.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/EROMOFY-img.jpg",
+        "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+        "href": "/nexlev-series/abstract/eromofy.html"
+       },
+       {
+        "text": "Rengvo is the Abstract play structure with built-in shade.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/RENGVO-A.jpg",
+        "imgAlt": "Rengvo play structure with sail shades, rope net bridge and orange spiral slides",
+        "href": "/nexlev-series/abstract/rengvo.html"
+       }
+      ]
+     }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/nexlev-series/abstract/dravmo.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/abstract/ernoto.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/abstract/eromofy.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/abstract/rengvo.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from NexLev Series",
+    "items": [
+     {
+      "h3Text": "Castle",
+      "text": "Wooden-look forts with towers and tube slides.",
+      "imgSrc": "/images/arthur-product-catalogue.jpg",
+      "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
+      "href": "/nexlev-series/castle.html"
+     },
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html"
+     },
+     {
+      "h3Text": "Pinnacle",
+      "text": "Tepee towers with slides, nets and bridges.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series/pinnacle.html"
+     },
+     {
+      "h3Text": "Solitaire",
+      "text": "A box tower and a pair of barrel towers.",
+      "imgSrc": "/images/JAGER-Img.jpg",
+      "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
+      "href": "/nexlev-series/solitaire.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series/abstract.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev Abstract equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -158,5 +254,10 @@
     "https://funplaysystems.com/nexlev-series/abstract/rengvo.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

@@ -52,299 +52,258 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Jumping Jacks"
+     }
+    ],
     "h1Text": [
      "Jumping Jacks ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Playground Climber"
       ]
      }
     ],
-    "pText": "FPCL19",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #e27100 0% 20%,\n                    #dbd900 20% 40%,\n                    #0093d2 40% 60%,\n                    #227138 60% 80%,\n                    #b4f1f9 80% 100%\n                  );\n                ",
-       "images": [
-        "/images/JAMPING-JACK-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Jumping Jacks set of spring-mounted bounce pads in assorted colours"
-       ]
-      }
-     ],
-     "name": "Jumping Jacks"
-    },
-    "items": [
+    "introText": "Jumping Jacks is a cluster of round bounce pads, each mounted on a coil spring above a square base plate.",
+    "name": "Jumping Jacks",
+    "ratio": 1.527,
+    "colours": [
      {
-      "divDataAlts": "[\"Jumping Jacks set of spring-mounted bounce pads in assorted colours\"]",
-      "divDataImgs": "[\"/images/JAMPING-JACK-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #e27100 0% 20%, #dbd900 20% 40%, #0093d2 40% 60%, #227138 60% 80%, #b4f1f9 80% 100% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
+        "src": "/images/JAMPING-JACK-Climber-Product-Image.jpg",
+        "alt": "Jumping Jacks set of spring-mounted bounce pads in assorted colours",
+        "zoom": 165.63,
+        "x": 32.13,
+        "bg": "rgb(255 255 255)"
        }
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Jumping Jacks"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Jumping Jacks is a cluster of round bounce pads, each mounted on a coil spring above a square base plate. The pads come in navy, orange, red and sky blue, and they give slightly under a child's weight, so children bounce, balance and jump from one pad to another. Spread across an open patch, the pads become stepping stones in a game of floor-is-lava or a chase between friends. The listed product area is 9'4\" x 4', with a safe play area of 14'4\" x 9'. Colour is listed as Multi Color. Galvanised pipe and roto-moulded parts have 3-year cover, and the springs carry 1 year under our standard warranty terms. Ask us to lay the pads out on your site drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "Each spring is bolted to a base plate that is grouted or fixed self-standing to a firm surface. Springs are the wearing part here, so check them for cracks, rust and pinch gaps at every service. Lay rubber flooring between the pads and keep the 14'4\" x 9' zone clear so jumping children do not land on hard edges.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "facts": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "9'4\" x 4'"
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "14'4\" x 9'"
+      "label": "Safe play area",
+      "value": "14'4\" x 9'"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL19"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Jumping Jacks",
+    "leadText": [
+     "Colour is listed as Multi Color. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Pads that give",
+      "pText": "The pads come in navy, orange, red and sky blue, and they give slightly under a child's weight, so children bounce, balance and jump from one pad to another."
+     },
+     {
+      "h3Text": "Stepping stones",
+      "pText": "Spread across an open patch, the pads become stepping stones in a game of floor-is-lava or a chase between friends."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Jumping Jacks",
+    "area": [
+     9.3333,
+     4.0
+    ],
+    "safe": [
+     14.3333,
+     9.0
+    ],
+    "areaLabel": "9'4\" x 4'",
+    "safeLabel": "14'4\" x 9'",
+    "leadText": "The listed product area is 9'4\" x 4', with a safe play area of 14'4\" x 9'. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'4\" x 4'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "14'4\" x 9'"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL19"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "Each spring is bolted to a base plate that is grouted or fixed self-standing to a firm surface. Springs are the wearing part here, so check them for cracks, rust and pinch gaps at every service. Lay rubber flooring between the pads and keep the 14'4\" x 9' zone clear so jumping children do not land on hard edges.",
+    "warrantyText": "Galvanised pipe and roto-moulded parts have 3-year cover, and the springs carry 1 year under our standard warranty terms."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Leo Climber",
+      "text": "Leo Climber is a long yellow caterpillar of steel hoops with a rope net stretched over its back, rising into tall humps and dipping low between them.",
+      "imgSrc": "/images/leo-climber-product-catalogue.jpg",
+      "imgAlt": "Leo Climber yellow caterpillar-shaped rope net climbing tunnel",
+      "href": "/corecraft/individual-equipment/climber/leo-climber.html"
+     },
+     {
+      "name": "Loop Climber",
+      "text": "The Loop Climber is an overhead monkey bar frame with a row of yellow rings hung along the top and a ladder at each end.",
+      "imgSrc": "/images/loop-climber2-product-catalogue.jpg",
+      "imgAlt": "Loop Climber overhead ladder in blue with yellow rings",
+      "href": "/corecraft/individual-equipment/climber/loop-climber.html"
+     },
+     {
+      "name": "Monkey Climber",
+      "text": "Monkey bars are a familiar sight on school grounds, and the Monkey Climber is our straight version.",
+      "imgSrc": "/images/monkey-climber-product-catalogue.jpg",
+      "imgAlt": "Monkey Climber with yellow overhead rungs and side ladders",
+      "href": "/corecraft/individual-equipment/climber/monkey-climber.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Jumping Jacks",
+    "leadText": [
+     "Give children more to do around the Jumping Jacks with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/jumping-jacks.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Jumping Jacks",
+    "sku": "FPCL19",
+    "leadText": "Ask us to lay the pads out on your site drawing."
    }
   }
  ],
@@ -367,7 +326,7 @@
     "https://funplaysystems.com/corecraft/individual-equipment/climber.html"
    ],
    [
-    "Jumping Jacks Playground Climber",
+    "Jumping Jacks",
     "https://funplaysystems.com/corecraft/individual-equipment/climber/jumping-jacks.html"
    ]
   ],
@@ -399,5 +358,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

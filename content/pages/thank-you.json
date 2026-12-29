@@ -3,20 +3,80 @@
  "type": "page",
  "header": "light",
  "seo": {
-  "title": "Thank You",
+  "title": "Thank You | FunPlay Systems",
   "description": "funplaysystems",
   "canonical": null,
-  "robots": null,
+  "robots": "noindex, nofollow",
   "og": {},
   "twitter": {}
  },
  "styles": [
-  "d43cbaf8ea"
+  "thank-you"
  ],
- "h1": "Thank You!",
+ "h1": "Thank you",
  "data": {
   "cardImage": null
  },
+ "sections": [
+  {
+   "component": "ThankYou",
+   "props": {
+    "title": "Thank you",
+    "subtitle": "for choosing FunPlay",
+    "message": "We have received your details. Our team will get back to you shortly.",
+    "buttonText": "Back to Home",
+    "installations": "15,000+",
+    "googleRating": 4.8,
+    "cardsTitle": "More for your play space",
+    "cards": [
+     {
+      "title": "Play Stations",
+      "text": "Themed multi play stations with slides, climbers and towers.",
+      "href": "/corecraft.html",
+      "imgSrc": "/images/Castle-Crest-thumb-image.jpg",
+      "colour": "lilac"
+     },
+     {
+      "title": "Swings",
+      "text": "Swing sets for parks, schools and housing societies.",
+      "href": "/corecraft/individual-equipment/swing.html",
+      "imgSrc": "/images/swings-image-thumb.jpg",
+      "colour": "mint"
+     },
+     {
+      "title": "Slides",
+      "text": "Straight, curved and spiral slides from 3 ft to 7 ft.",
+      "href": "/corecraft/individual-equipment.html",
+      "imgSrc": "/images/slide5-image-thumb.jpg",
+      "colour": "peach"
+     },
+     {
+      "title": "Climbers",
+      "text": "Rope and steel climbers that build strength and balance.",
+      "href": "/corecraft/individual-equipment/climber.html",
+      "imgSrc": "/images/climber-image-thumb.jpg",
+      "colour": "mint"
+     },
+     {
+      "title": "Outdoor Gym",
+      "text": "Open air gym equipment for parks and communities.",
+      "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html",
+      "imgSrc": "/images/fun-fitness-equipment-image-thumb.jpg",
+      "colour": "peach"
+     },
+     {
+      "title": "Garden Decor",
+      "text": "Outdoor seating and decor to finish the space.",
+      "href": "/corecraft/garden-decor.html",
+      "imgSrc": "/images/Garden-Decor-image-thumb.jpg",
+      "colour": "lilac"
+     }
+    ],
+    "callTitle": "Want to talk sooner?",
+    "callText": "Our sales team is available Monday to Saturday, 9:00 am to 6:30 pm."
+   }
+  }
+ ],
  "schema": {
   "breadcrumb": [
    [

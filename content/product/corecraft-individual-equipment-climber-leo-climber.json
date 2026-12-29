@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Climber",
-   "Leo climber"
+   "Leo Climber"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/climber.html",
@@ -52,290 +52,254 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Leo Climber"
-    ],
-    "pText": "FPCL20",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #fce300 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/leo-Climber-product-image-1.jpg"
-       ],
-       "alts": [
-        "Leo Climber yellow caterpillar-shaped rope net climbing tunnel"
-       ]
-      }
-     ],
-     "name": "Leo Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Leo Climber yellow caterpillar-shaped rope net climbing tunnel\"]",
-      "divDataImgs": "[\"/images/leo-Climber-product-image-1.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #fce300 50%, #fce300 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Leo Climber"
+     }
+    ],
+    "h1Text": "Leo Climber",
+    "introText": "Leo Climber is a long yellow caterpillar of steel hoops with a rope net stretched over its back, rising into tall humps and dipping low between them.",
+    "name": "Leo Climber",
+    "ratio": 1.613,
+    "colours": [
+     {
+      "name": "Play Yellow",
+      "swatch": "linear-gradient( to right, #fce300 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/leo-Climber-product-image-1.jpg",
+        "alt": "Leo Climber yellow caterpillar-shaped rope net climbing tunnel",
+        "zoom": 156.82,
+        "x": 26.7,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "59' x 23'10\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL20"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Leo Climber",
+    "leadText": [
+     "It is finished in Play Yellow. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Crawl and climb",
+      "pText": "Children crawl along the net, climb over each hump and come down at the far end, while a yellow ladder partway along gives another way on and off."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Strength and confidence",
+      "pText": "Climbing the net builds strength, coordination and confidence with height."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Leo climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Leo Climber is a long yellow caterpillar of steel hoops with a rope net stretched over its back, rising into tall humps and dipping low between them. Children crawl along the net, climb over each hump and come down at the far end, while a yellow ladder partway along gives another way on and off. Climbing the net builds strength, coordination and confidence with height. Its product area is 54' x 18'10\" and the safe play area is 59' x 23'10\". It needs a long, open strip of ground, such as the edge of a large park or a school field. It is finished in Play Yellow. Under our warranty, galvanised pipe, roto-moulded parts, composite laminates and play rope are covered for 3 years. Share your site plan so we can check the fit."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The net is play rope fixed to galvanised hoops, and each hoop leg is grouted or installed self-standing. A climber this long needs a level strip, so we check the ground along its full length first. Inspect the net knots and fixings at every service, and lay rubber flooring under the tall humps where children climb highest.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Needs a long strip",
+      "pText": "It needs a long, open strip of ground, such as the edge of a large park or a school field."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Leo Climber",
+    "area": [
+     54.0,
+     18.8333
+    ],
+    "safe": [
+     59.0,
+     23.8333
+    ],
+    "areaLabel": "54' x 18'10\"",
+    "safeLabel": "59' x 23'10\"",
+    "leadText": "Its product area is 54' x 18'10\" and the safe play area is 59' x 23'10\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "54' x 18'10\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "59' x 23'10\""
+      "label": "Product area",
+      "value": "54' x 18'10\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "59' x 23'10\""
+     },
+     {
+      "label": "Colour",
+      "value": "Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL20"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The net is play rope fixed to galvanised hoops, and each hoop leg is grouted or installed self-standing. A climber this long needs a level strip, so we check the ground along its full length first. Inspect the net knots and fixings at every service, and lay rubber flooring under the tall humps where children climb highest.",
+    "warrantyText": "Under our warranty, galvanised pipe, roto-moulded parts, composite laminates and play rope are covered for 3 years."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Loop Climber",
+      "text": "The Loop Climber is an overhead monkey bar frame with a row of yellow rings hung along the top and a ladder at each end.",
+      "imgSrc": "/images/loop-climber2-product-catalogue.jpg",
+      "imgAlt": "Loop Climber overhead ladder in blue with yellow rings",
+      "href": "/corecraft/individual-equipment/climber/loop-climber.html"
+     },
+     {
+      "name": "Monkey Climber",
+      "text": "Monkey bars are a familiar sight on school grounds, and the Monkey Climber is our straight version.",
+      "imgSrc": "/images/monkey-climber-product-catalogue.jpg",
+      "imgAlt": "Monkey Climber with yellow overhead rungs and side ladders",
+      "href": "/corecraft/individual-equipment/climber/monkey-climber.html"
+     },
+     {
+      "name": "Mushroom Climber",
+      "text": "The Mushroom Climber is an arched overhead ladder in Play Red and Play Yellow, with a small bird figure as a decorative touch.",
+      "imgSrc": "/images/mushroom-climber-product-catalogue.jpg",
+      "imgAlt": "Mushroom Climber arched overhead ladder in red and yellow",
+      "href": "/corecraft/individual-equipment/climber/mushroom-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Leo Climber",
+    "leadText": [
+     "Give children more to do around the Leo Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/leo-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Leo Climber",
+    "sku": "FPCL20",
+    "leadText": "Share your site plan so we can check the fit."
    }
   }
  ],
@@ -390,5 +354,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

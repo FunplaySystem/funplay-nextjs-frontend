@@ -52,7 +52,7 @@ export default function EnquiryForm({ idPrefix, source = "contact-popup" }: Prop
       <div className="col-md-5 text-center text-md-end sm-mt-20px">
         <input type="hidden" name="source" value={source} />
         <div className="fp-hp" aria-hidden="true"><input type="text" name="website" tabIndex={-1} autoComplete="off" aria-label="Leave this field empty" /></div>
-        <button className="btn btn-medium btn-dark-gray btn-box-shadow btn-round-edge submit" type="submit">send message</button>
+        <button className="fp-submit submit" type="submit">Send Message</button>
       </div>
       <div className="col-12">
         <div className="form-results mt-20px d-none" role="status" aria-live="polite"></div>

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-jaipur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Jaipur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Jaipur. Made in our Vasai factory. Get a free quote.",
@@ -23,270 +23,509 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Jaipur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection3",
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Jaipur"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Jaipur",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Jaipur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+    },
+    "formTitle": "Plan Your Playground in Jaipur"
+   }
+  },
+  {
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDownSection",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Jaipur"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Jaipur's summers are fierce, and from May into June dust storms can sweep in from the desert with little warning. Housing societies, schools, hotels and public gardens across the city still want outdoor play areas that children can use for most of the year. FunPlay Systems designs and builds playground equipment at our factory in Vasai, about 890 km away, and sends it to Rajasthan by road."
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Two things decide whether a play area in Jaipur gets used: shade in the hot months and firm fixing against strong winds. We plan both on the layout drawing. Shade can come from trees, a building, or a gazebo or pergola from our Garden Decor range. Each piece is fixed firmly, grouted into the ground on open sites or self-standing on a prepared base, so a storm cannot shift it."
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer & Supplier of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Shade and wind on an open Jaipur site",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Plan shade first for the slides and decks, since they take the sun most directly. A pergola over a seating area gives parents a cool place to wait near the play zone. Keep light shade sails away from the play area unless they are engineered for wind, because a dust storm can tear loose fittings. After a storm, sweep sand off slides and decks before children use them, since grit wears the plastic. Rubber flooring is far easier to clear than loose sand."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "See our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/garden-decor/pyramid-pergola.html"
-           },
-           "c": [
-            "Pyramid Pergola"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/garden-decor/comfy-gazebo.html"
-           },
-           "c": [
-            "Comfy Gazebo"
-           ]
-          },
-          ", or ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-ajmer.html"
-           },
-           "c": [
-            "playground equipment in Ajmer"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Jaipur",
+    "paragraphs": [
+     "Jaipur's summers are fierce, and from May into June dust storms can sweep in from the desert with little warning. Housing societies, schools, hotels and public gardens across the city still want outdoor play areas that children can use for most of the year. FunPlay Systems designs and builds playground equipment at our factory in Vasai, about 890 km away, and sends it to Rajasthan by road.",
+     "Two things decide whether a play area in Jaipur gets used: shade in the hot months and firm fixing against strong winds. We plan both on the layout drawing. Shade can come from trees, a building, or a gazebo or pergola from our Garden Decor range. Each piece is fixed firmly, grouted into the ground on open sites or self-standing on a prepared base, so a storm cannot shift it."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Jaipur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 890 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Jaipur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-jaipur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "How do you fix playground equipment against dust storms?",
-       "a": "On open ground we grout each post into a concrete base, and on paved areas we use a self-standing base suited to the site. Check bolts after strong winds and clean off sand before use."
-      },
-      {
-       "q": "Can you supply shade structures with the playground?",
-       "a": "Yes. Our Garden Decor range includes gazebos and pergolas. We place them on the same layout drawing as the play equipment and can send them in the same order."
-      },
-      {
-       "q": "Do you supply housing societies in Jaipur?",
-       "a": "Yes. Societies, schools, hotels and public gardens in Jaipur can order from us. We deliver from Vasai by road and install with our own team or a dealer in Rajasthan."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html",
-    "aText": "Rajasthan",
-    "spanText": "Jaipur",
-    "h2Text": "Playground equipment suppliers near Jaipur",
+    "topics": [
+     {
+      "title": "Shade and wind on an open Jaipur site",
+      "paragraphs": [
+       "Plan shade first for the slides and decks, since they take the sun most directly. A pergola over a seating area gives parents a cool place to wait near the play zone. Keep light shade sails away from the play area unless they are engineered for wind, because a dust storm can tear loose fittings. After a storm, sweep sand off slides and decks before children use them, since grit wears the plastic. Rubber flooring is far easier to clear than loose sand.",
+       [
+        "See our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor/pyramid-pergola.html"
+         },
+         "c": [
+          "Pyramid Pergola"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor/comfy-gazebo.html"
+         },
+         "c": [
+          "Comfy Gazebo"
+         ]
+        },
+        ", or ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-ajmer.html"
+         },
+         "c": [
+          "playground equipment in Ajmer"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g20.webp",
+       "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+      }
+     },
+     {
+      "title": "Kids play equipment for Jaipur playgrounds",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Jaipur site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house play structure with blue slide in a wooded park"
+      }
+     },
+     {
+      "title": "School playground equipment for Jaipur",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "Each age group gets its own zone on the layout drawing, so small children are not in the path of older ones. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "School playground equipment"
+         ]
+        },
+        " also has to survive daily use, which is why the posts are galvanised steel. The slides and climbers at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " show how a school courtyard can hold several activities at once."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Play areas for parks, societies and layouts in Jaipur",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Jaipur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 890 km away in a straight line, and goes to Jaipur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "How do you fix playground equipment against dust storms?",
+      "a": "On open ground we grout each post into a concrete base, and on paved areas we use a self-standing base suited to the site. Check bolts after strong winds and clean off sand before use."
+     },
+     {
+      "q": "Can you supply shade structures with the playground?",
+      "a": "Yes. Our Garden Decor range includes gazebos and pergolas. We place them on the same layout drawing as the play equipment and can send them in the same order."
+     },
+     {
+      "q": "Do you supply housing societies in Jaipur?",
+      "a": "Yes. Societies, schools, hotels and public gardens in Jaipur can order from us. We deliver from Vasai by road and install with our own team or a dealer in Rajasthan."
+     },
+     {
+      "q": "What is the price of playground equipment in Jaipur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-sikar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Sikar"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Jaipur?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Jaipur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Jaipur take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-alwar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Alwar"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ajmer.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Ajmer"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bharatpur.html"
-        },
-        "c": [
-         "Playground equipment in Bharatpur"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kota.html"
-        },
-        "c": [
-         "Playground equipment in Kota"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Jaipur",
+    "lead": "We also make and deliver playground equipment for these nearby places.",
+    "links": [
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
-        },
-        "c": [
-         "See all cities we serve in Rajasthan"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Sikar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikar.html"
+     },
+     {
+      "label": "Playground equipment in Alwar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-alwar.html"
+     },
+     {
+      "label": "Playground equipment in Ajmer",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ajmer.html"
+     },
+     {
+      "label": "Playground equipment in Bharatpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bharatpur.html"
+     },
+     {
+      "label": "Playground equipment in Kota",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kota.html"
+     },
+     {
+      "label": "All cities in Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
      }
     ]
    }
@@ -299,15 +538,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Rajasthan",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Jaipur",
+    "Jaipur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-jaipur.html"
    ]
   ],
@@ -332,6 +567,42 @@
    [
     "Do you supply housing societies in Jaipur?",
     "Yes. Societies, schools, hotels and public gardens in Jaipur can order from us. We deliver from Vasai by road and install with our own team or a dealer in Rajasthan."
+   ],
+   [
+    "What is the price of playground equipment in Jaipur?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Jaipur?",
+    "Yes. Schools, builders, societies and municipal bodies in Jaipur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Jaipur take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

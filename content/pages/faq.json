@@ -1,7 +1,7 @@
 {
  "path": "/faq.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment FAQs | FunPlay Systems",
   "description": "Answers on FunPlay playground equipment: product range, themes, materials, safety, warranty, installation, maintenance and pricing.",
@@ -26,221 +26,216 @@
  },
  "sections": [
   {
-   "component": "PlaygroundEquipmentFaqs",
+   "component": "TextPage",
    "props": {
-    "h1Text": "Playground Equipment FAQs"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "FAQs"
+     }
+    ],
+    "h1Text": "Playground Equipment FAQs",
+    "introText": "Answers to the questions customers ask us most.",
+    "navText": "Topics",
+    "parts": [
+     {
+      "id": "design",
+      "h2Text": "Customisation and design",
+      "questions": [
+       {
+        "qText": "What are the different types of playground equipment that you offer?",
+        "answers": [
+         {
+          "text": [
+           "We offer outdoor multi-play systems for children, with slides, swings, climbers, merry-go-rounds, spinners, spring riders and see-saws. We also make outdoor gym equipment for adults. ",
+           {
+            "tag": "a",
+            "attrs": {
+             "href": "/Products.html"
+            },
+            "c": [
+             "See all products"
+            ]
+           },
+           "."
+          ]
+         }
+        ]
+       },
+       {
+        "qText": "Do you also provide play systems based on a particular theme or location?",
+        "answers": [
+         {
+          "text": "We have many theme-based designs in our FunPlay Originals and CoreCraft ranges. We also take on custom design projects, depending on the scope of the design."
+         }
+        ]
+       },
+       {
+        "qText": "Can we choose the colours or change the design?",
+        "answers": [
+         {
+          "text": "Yes. All our products already come in balanced colour options, and we offer 12 colours in plastic and 7 colours in metal."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "safety",
+      "h2Text": "Safety and standards",
+      "questions": [
+       {
+        "qText": "How do you make sure that children are safe?",
+        "answers": [
+         {
+          "text": "All our products are designed as per the international safety standards."
+         }
+        ]
+       },
+       {
+        "qText": "How should we prepare the site before installation?",
+        "answers": [
+         {
+          "text": "Before the installation starts, please make sure of these points:"
+         }
+        ],
+        "list": [
+         {
+          "text": "The area is clear of rocks, debris and other obstructions"
+         },
+         {
+          "text": "The ground is level"
+         },
+         {
+          "text": "Water can drain away and does not collect"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "ordering",
+      "h2Text": "Ordering and delivery",
+      "questions": [
+       {
+        "qText": "How can I place an order?",
+        "answers": [
+         {
+          "text": [
+           "Call us on ",
+           {
+            "tag": "a",
+            "attrs": {
+             "href": "tel:+919028302266"
+            },
+            "c": [
+             "+91 90283 02266"
+            ]
+           },
+           " or write to ",
+           {
+            "tag": "a",
+            "attrs": {
+             "href": "mailto:sales@funplaysystems.com"
+            },
+            "c": [
+             "sales@funplaysystems.com"
+            ]
+           },
+           ". We will get in touch with you."
+          ]
+         }
+        ]
+       },
+       {
+        "qText": "How long does delivery take?",
+        "answers": [
+         {
+          "text": "Production takes at least 3 to 4 weeks."
+         }
+        ]
+       },
+       {
+        "qText": "Do you ship to other countries?",
+        "answers": [
+         {
+          "text": "Yes, we ship globally."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "warranty",
+      "h2Text": "Maintenance and warranty",
+      "questions": [
+       {
+        "qText": "How long does the equipment last?",
+        "answers": [
+         {
+          "text": "Around 10 years, depending on how much it is used."
+         }
+        ]
+       },
+       {
+        "qText": "How durable are your products?",
+        "answers": [
+         {
+          "text": "We give a 3-year warranty on all our products and 1 year of free after-sales service. We use corrosion-resistant GI pipes, impact-resistant LLDPE plastic and weatherproof composites."
+         }
+        ]
+       },
+       {
+        "qText": "What if a product gets damaged? Is the repair free?",
+        "answers": [
+         {
+          "text": "If a product gets damaged within one year of purchase, we repair or replace the damaged parts free of charge."
+         }
+        ]
+       },
+       {
+        "qText": "How do you maintain the play equipment?",
+        "answers": [
+         {
+          "text": "The first year of service is free. After that we offer an Annual Maintenance Contract (AMC). It covers servicing of moving parts, inspection of wooden parts and refinishing if required."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "environment",
+      "h2Text": "Environment",
+      "questions": [
+       {
+        "qText": "Are your products environment friendly?",
+        "answers": [
+         {
+          "text": "Mostly, yes. Our standard products are made from recyclable LLDPE plastic, and the wood we use is sustainably sourced. We also use composites made from recycled materials."
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   },
   {
-   "component": "Section5",
+   "component": "CtaBand",
    "props": {
-    "items": [
+    "h2Text": "Did we miss your question?",
+    "leadText": "Call us or send us a message. We are happy to help.",
+    "actions": [
      {
-      "aClass": "nav-link active",
-      "aHref": "#tab_seven1",
-      "iClass": "bi bi-file-text",
-      "spanText": "Customization And Design"
+      "label": "Contact us",
+      "href": "/contact-us.html"
      },
      {
-      "aClass": "nav-link",
-      "aHref": "#tab_seven2",
-      "iClass": "bi bi-bag-plus",
-      "spanText": "Safety And Standards "
-     },
-     {
-      "aClass": "nav-link",
-      "aHref": "#tab_seven3",
-      "iClass": "bi bi-credit-card-2-back",
-      "spanText": "Ordering And Delivery"
-     },
-     {
-      "aClass": "nav-link",
-      "aHref": "#tab_seven4",
-      "iClass": "bi bi-award",
-      "spanText": "Maintenace And Warranty"
-     },
-     {
-      "aClass": "nav-link",
-      "aHref": "#tab_seven5",
-      "iClass": "bi bi-info-square",
-      "spanText": "Environmental And Social Responsibility"
-     }
-    ],
-    "items2": [
-     {
-      "divClass": "accordion-item active-accordion",
-      "divClass2": "accordion-header border-bottom border-color-extra-medium-gray pt-0",
-      "aAriaExpanded": "true",
-      "aDataBsTarget": "#accordion-style-01-01",
-      "iClass": "feather icon-feather-minus",
-      "spanClass": "fw-500 fs-18",
-      "spanText": "What are the different types of playground equipment that you offer?",
-      "divClass3": "accordion-collapse collapse show",
-      "divId": "accordion-style-01-01",
-      "pText": "We offer outdoor multi-play systems for kids that includes Slides, Swings, Climbers, Merry-go-round’s, Spinners, Spring Riders and See-Saw. We also provide outdoor gym equipment’s for adults."
-     },
-     {
-      "divClass": "accordion-item",
-      "divClass2": "accordion-header border-bottom border-color-extra-medium-gray",
-      "aAriaExpanded": "false",
-      "aDataBsTarget": "#accordion-style-01-02",
-      "iClass": "feather icon-feather-plus",
-      "spanClass": "fw-500 fs-17",
-      "spanText": "Do you also provide play systems based on a particular theme/location?",
-      "divClass3": "accordion-collapse collapse",
-      "divId": "accordion-style-01-02",
-      "pText": "We have various theme-based designs already available in our recently launched catalogs i.e Funplay Originals and Funplay CoreCraft. Apart from that we also take customized design projects as per requirement depending on the scope of design."
-     },
-     {
-      "divClass": "accordion-item",
-      "divClass2": "accordion-header border-bottom border-color-light-medium-gray",
-      "aAriaExpanded": "false",
-      "aDataBsTarget": "#accordion-style-01-03",
-      "iClass": "feather icon-feather-plus",
-      "spanClass": "fw-500 fs-17",
-      "spanText": "Is there an option to choose colors of our choice or customization in any way?",
-      "divClass3": "accordion-collapse collapse",
-      "divId": "accordion-style-01-03",
-      "pText": "Yes, but all our products have a diverse and balanced color options available. We provide 12 color options in plastic and 7 color options in metals."
-     }
-    ],
-    "spanText": "What measures have been taken for ensuring the safety of kid?",
-    "pText": "All our products are designed as per the international safety standards.",
-    "spanText2": "What site preparation is required before installation?",
-    "pText2": "Before you begin the installation process, it is essential to ensure that",
-    "items3": [
-     {
-      "liText": "A. The proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liText": "B. Check that the site is correctly level."
-     },
-     {
-      "liText": "C. Provide proper drainage to avoid accumulation of water."
-     }
-    ],
-    "items4": [
-     {
-      "divId": "tab_seven3",
-      "divId2": "accordion-style-03",
-      "items": [
-       {
-        "divClass": "accordion-item active-accordion",
-        "divClass2": "accordion-header border-bottom border-color-extra-medium-gray pt-0",
-        "aAriaExpanded": "true",
-        "aDataBsParent": "#accordion-style-03",
-        "aDataBsTarget": "#accordion-style-03-01",
-        "iClass": "feather icon-feather-minus",
-        "spanText": "How can I place an order?",
-        "divClass3": "accordion-collapse collapse show",
-        "divDataBsParent": "#accordion-style-03",
-        "divId": "accordion-style-03-01",
-        "pText": "You can contact us on +91 9028302266 / +91 9028302266 or email us on Sales@funplaysystems,com for Enquiries & we shall get in touch with you."
-       },
-       {
-        "divClass": "accordion-item",
-        "divClass2": "accordion-header border-bottom border-color-extra-medium-gray",
-        "aAriaExpanded": "false",
-        "aDataBsParent": "#accordion-style-03",
-        "aDataBsTarget": "#accordion-style-03-02",
-        "iClass": "feather icon-feather-plus",
-        "spanText": "What is the lead time for delivery?",
-        "divClass3": "accordion-collapse collapse",
-        "divDataBsParent": "#accordion-style-03",
-        "divId": "accordion-style-03-02",
-        "pText": "We take minimum 3-4 weeks for the production."
-       },
-       {
-        "divClass": "accordion-item",
-        "divClass2": "accordion-header border-bottom border-color-light-medium-gray",
-        "aAriaExpanded": "false",
-        "aDataBsParent": "#accordion-style-03",
-        "aDataBsTarget": "#accordion-style-03-03",
-        "iClass": "feather icon-feather-plus",
-        "spanText": "Do you ship internationally",
-        "divClass3": "accordion-collapse collapse",
-        "divDataBsParent": "#accordion-style-03",
-        "divId": "accordion-style-03-03",
-        "pText": "Yes, we do ship globally."
-       }
-      ]
-     },
-     {
-      "divId": "tab_seven4",
-      "divId2": "accordion-style-04",
-      "items": [
-       {
-        "divClass": "accordion-item active-accordion",
-        "divClass2": "accordion-header border-bottom border-color-extra-medium-gray pt-0",
-        "aAriaExpanded": "true",
-        "aDataBsParent": "#accordion-style-04",
-        "aDataBsTarget": "#accordion-style-04-01",
-        "iClass": "feather icon-feather-minus",
-        "spanText": "1. What is the life span of these equipment?",
-        "divClass3": "accordion-collapse collapse show",
-        "divDataBsParent": "#accordion-style-04",
-        "divId": "accordion-style-04-01",
-        "pText": "Life span of our products is around 10 years depending on the usage."
-       },
-       {
-        "divClass": "accordion-item",
-        "divClass2": "accordion-header border-bottom border-color-extra-medium-gray",
-        "aAriaExpanded": "false",
-        "aDataBsParent": "#accordion-style-04",
-        "aDataBsTarget": "#accordion-style-04-02",
-        "iClass": "feather icon-feather-plus",
-        "spanText": "How durable are your products?",
-        "divClass3": "accordion-collapse collapse",
-        "divDataBsParent": "#accordion-style-04",
-        "divId": "accordion-style-04-02",
-        "pText": "We provide 3 years warranty on all our products and 1 year free After Sales Support services. We use corrosion resistant GI metal pipes, Impact resistant LLDPE plastic and Weather proof composites."
-       },
-       {
-        "divClass": "accordion-item",
-        "divClass2": "accordion-header border-bottom border-color-light-medium-gray",
-        "aAriaExpanded": "false",
-        "aDataBsParent": "#accordion-style-04",
-        "aDataBsTarget": "#accordion-style-04-03",
-        "iClass": "feather icon-feather-plus",
-        "spanText": "3. What if the products get damaged? Can I get it repaired for free?",
-        "divClass3": "accordion-collapse collapse",
-        "divDataBsParent": "#accordion-style-04",
-        "divId": "accordion-style-04-03",
-        "pText": "If the products get damaged within one year of purchase, we provide free replacement or repair of the damaged parts."
-       },
-       {
-        "divClass": "accordion-item",
-        "divClass2": "accordion-header border-bottom border-color-light-medium-gray",
-        "aAriaExpanded": "false",
-        "aDataBsParent": "#accordion-style-04",
-        "aDataBsTarget": "#accordion-style-04-04",
-        "iClass": "feather icon-feather-plus",
-        "spanText": "How do you maintain your play equipment?",
-        "divClass3": "accordion-collapse collapse",
-        "divDataBsParent": "#accordion-style-04",
-        "divId": "accordion-style-04-04",
-        "pText": "We provide 1-year free services. Post that we have an Annual maintenance Contract that includes servicing of moving parts, Inspection of wooden parts and refinishing if required."
-       }
-      ]
-     },
-     {
-      "divId": "tab_seven5",
-      "divId2": "accordion-style-05",
-      "items": [
-       {
-        "divClass": "accordion-item active-accordion",
-        "divClass2": "accordion-header border-bottom border-color-extra-medium-gray pt-0",
-        "aAriaExpanded": "true",
-        "aDataBsParent": "#accordion-style-05",
-        "aDataBsTarget": "#accordion-style-05-01",
-        "iClass": "feather icon-feather-minus",
-        "spanText": "Are your products environment friendly?",
-        "divClass3": "accordion-collapse collapse show",
-        "divDataBsParent": "#accordion-style-05",
-        "divId": "accordion-style-05-01",
-        "pText": "Yes, majorly! All our standard products are produced from recyclable LLDPE plastic. The wood we use is sustainably sourced. Moreover, we us composites produced from recycled materials."
-       }
-      ]
+      "label": "Call +91 90283 02266",
+      "href": "tel:+919028302266"
      }
     ]
    }
@@ -253,7 +248,7 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Playground Equipment FAQs",
+    "FAQs",
     "https://funplaysystems.com/faq.html"
    ]
   ],
@@ -261,56 +256,62 @@
   "faq": [
    [
     "What are the different types of playground equipment that you offer?",
-    "We offer outdoor multi-play systems for kids that includes Slides, Swings, Climbers, Merry-go-round’s, Spinners, Spring Riders and See-Saw. We also provide outdoor gym equipment’s for adults."
+    "We offer outdoor multi-play systems for children, with slides, swings, climbers, merry-go-rounds, spinners, spring riders and see-saws. We also make outdoor gym equipment for adults. See all products."
    ],
    [
-    "Do you also provide play systems based on a particular theme/location?",
-    "We have various theme-based designs already available in our recently launched catalogs i.e Funplay Originals and Funplay CoreCraft. Apart from that we also take customized design projects as per requirement depending on the scope of design."
+    "Do you also provide play systems based on a particular theme or location?",
+    "We have many theme-based designs in our FunPlay Originals and CoreCraft ranges. We also take on custom design projects, depending on the scope of the design."
    ],
    [
-    "Is there an option to choose colors of our choice or customization in any way?",
-    "Yes, but all our products have a diverse and balanced color options available. We provide 12 color options in plastic and 7 color options in metals."
+    "Can we choose the colours or change the design?",
+    "Yes. All our products already come in balanced colour options, and we offer 12 colours in plastic and 7 colours in metal."
    ],
    [
-    "What measures have been taken for ensuring the safety of kid?",
+    "How do you make sure that children are safe?",
     "All our products are designed as per the international safety standards."
    ],
    [
-    "What site preparation is required before installation?",
-    "Before you begin the installation process, it is essential to ensure that A. The proposed area is clear of any rocks, debris, or other obstructions. B. Check that the site is correctly level. C. Provide proper drainage to avoid accumulation of water."
+    "How should we prepare the site before installation?",
+    "Before the installation starts, please make sure of these points: The area is clear of rocks, debris and other obstructions. The ground is level. Water can drain away and does not collect."
    ],
    [
     "How can I place an order?",
-    "You can contact us on +91 9028302266 / +91 9028302266 or email us on Sales@funplaysystems,com for Enquiries & we shall get in touch with you."
+    "Call us on +91 90283 02266 or write to sales@funplaysystems.com. We will get in touch with you."
    ],
    [
-    "What is the lead time for delivery?",
-    "We take minimum 3-4 weeks for the production."
+    "How long does delivery take?",
+    "Production takes at least 3 to 4 weeks."
    ],
    [
-    "Do you ship internationally",
-    "Yes, we do ship globally."
+    "Do you ship to other countries?",
+    "Yes, we ship globally."
    ],
    [
-    "1. What is the life span of these equipment?",
-    "Life span of our products is around 10 years depending on the usage."
+    "How long does the equipment last?",
+    "Around 10 years, depending on how much it is used."
    ],
    [
     "How durable are your products?",
-    "We provide 3 years warranty on all our products and 1 year free After Sales Support services. We use corrosion resistant GI metal pipes, Impact resistant LLDPE plastic and Weather proof composites."
+    "We give a 3-year warranty on all our products and 1 year of free after-sales service. We use corrosion-resistant GI pipes, impact-resistant LLDPE plastic and weatherproof composites."
    ],
    [
-    "3. What if the products get damaged? Can I get it repaired for free?",
-    "If the products get damaged within one year of purchase, we provide free replacement or repair of the damaged parts."
+    "What if a product gets damaged? Is the repair free?",
+    "If a product gets damaged within one year of purchase, we repair or replace the damaged parts free of charge."
    ],
    [
-    "How do you maintain your play equipment?",
-    "We provide 1-year free services. Post that we have an Annual maintenance Contract that includes servicing of moving parts, Inspection of wooden parts and refinishing if required."
+    "How do you maintain the play equipment?",
+    "The first year of service is free. After that we offer an Annual Maintenance Contract (AMC). It covers servicing of moving parts, inspection of wooden parts and refinishing if required."
    ],
    [
     "Are your products environment friendly?",
-    "Yes, majorly! All our standard products are produced from recyclable LLDPE plastic. The wood we use is sustainably sourced. Moreover, we us composites produced from recycled materials."
+    "Mostly, yes. Our standard products are made from recyclable LLDPE plastic, and the wood we use is sustainably sourced. We also use composites made from recycled materials."
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css",
+  "/css/company.css",
+  "/css/landing.css"
+ ]
 }

@@ -169,3 +169,229 @@ html.fp-has-cursor .magic-cursor {
   background-size: cover !important;
   background-repeat: no-repeat !important;
 }
+
+/* Homepage catalogue popup (components/DownloadPopup.tsx). Mobile first: slim banner above a one-column form. */
+.fp-dl-dialog { position: relative; display: flex; flex-direction: column; width: 100%; max-width: 480px; max-height: 100%; overflow: hidden; border-radius: 10px; background: #fff; text-align: center; }
+.fp-dl-scroll { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.fp-dl-banner { flex: 0 0 100px; background: #12a89d url("/images/Download-Form-Banner.png") center / 190px no-repeat; }
+.fp-dl-body { padding: 18px 18px 20px; }
+.fp-dl-intro { display: block; font-size: 15px; line-height: 22px; }
+.fp-dl-dialog .fp-dl-title { margin: 2px 0 14px; font-size: 24px; line-height: 30px; letter-spacing: -0.5px; }
+.fp-dl-dialog .row { margin-right: -8px; margin-left: -8px; }
+.fp-dl-dialog .row [class*="col-"] { padding-right: 8px; padding-left: 8px; }
+/* 16px text stops iOS from zooming in when a field is focused */
+.fp-dl-dialog .form-control { height: 46px; min-height: 0; padding: 8px 16px; font-size: 16px; line-height: 28px; }
+.fp-dl-dialog textarea.form-control { height: 76px; resize: none; }
+.fp-dl-dialog .fp-dl-privacy { margin: 4px 0 12px; font-size: 13px; line-height: 19px; }
+.fp-dl-dialog button.mfp-close { top: 8px; right: 8px; z-index: 2; background: #fff; }
+@media (min-width: 768px) {
+  .fp-dl-dialog { max-width: 640px; }
+  .fp-dl-banner { flex-basis: 150px; background-size: 290px; }
+  .fp-dl-body { padding: 26px 32px 28px; }
+  .fp-dl-dialog .fp-dl-title { margin-bottom: 20px; font-size: 30px; line-height: 36px; }
+  .fp-dl-dialog textarea.form-control { height: 96px; }
+  .fp-dl-dialog .fp-dl-privacy { margin-bottom: 0; }
+}
+@media (min-width: 992px) {
+  .fp-dl-dialog { max-width: 960px; }
+  .fp-dl-scroll { flex-direction: row; }
+  .fp-dl-banner { flex: 0 0 38%; background-size: 135%; }
+  .fp-dl-body { flex: 1; min-width: 0; padding: 32px; }
+}
+
+/* The phone logo is for the phone header only (the menu button appears below 992px) */
+@media (min-width: 992px) {
+  header .navbar .navbar-brand .mobile-logo { display: none; }
+}
+
+/* Submit button of the popup forms (DownloadPopup, EnquiryForm). Not a theme .btn: that one loses its background on hover. */
+.fp-submit,
+.fp-submit:focus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 28px;
+  border: 0;
+  border-radius: 24px;
+  background: #cb3b45;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+.fp-submit:hover { background: #b3303a; color: #fff; box-shadow: 0 6px 16px rgba(203, 59, 69, 0.3); }
+.fp-submit:active { background: #982730; color: #fff; box-shadow: none; }
+.fp-submit:focus-visible { outline: 3px solid #232323; outline-offset: 2px; }
+.fp-submit:disabled { background: #cb3b45; color: #fff; opacity: 0.7; box-shadow: none; cursor: default; }
+@media (min-width: 768px) {
+  .fp-submit, .fp-submit:focus { width: auto; }
+}
+
+/* Main menu dropdowns and quote button (components/Header.tsx) */
+.fp-drop-toggle {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.fp-drop-panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.fp-drop-panel a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #232323;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+}
+.fp-drop-panel a:hover,
+.fp-drop-panel a:focus-visible {
+  background: #fdf0f1;
+  color: #b3303a;
+}
+.fp-drop-panel small {
+  display: block;
+  color: #5f5f5f;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.fp-drop-title {
+  margin: 0;
+  padding: 0 12px 6px;
+  color: #5f5f5f;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+.fp-drop-panel .fp-drop-all {
+  color: #b3303a;
+}
+.fp-quote {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.fp-quote,
+.fp-quote:focus {
+  min-height: 44px;
+  margin-left: 16px;
+  padding: 0 22px;
+  border-radius: 22px;
+  background: #cb3b45;
+  color: #fff;
+  font-size: 16px;
+}
+.fp-quote:hover {
+  background: #b3303a;
+  color: #fff;
+}
+
+@media (min-width: 992px) {
+  .navbar .navbar-nav .fp-drop {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .navbar .navbar-nav .fp-drop > a.nav-link {
+    padding-right: 4px;
+  }
+  .navbar .navbar-nav .fp-drop > .fp-drop-toggle {
+    padding-left: 4px;
+    padding-right: 12px;
+    font-size: 12px;
+  }
+  .fp-drop-toggle i {
+    transition: transform 0.2s;
+  }
+  .fp-drop.open .fp-drop-toggle i {
+    transform: rotate(180deg);
+  }
+  .fp-drop-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    width: 230px;
+    padding: 14px;
+    border-radius: 0 0 14px 14px;
+    background: #fff;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.14);
+  }
+  .fp-drop-panel.is-wide {
+    width: 540px;
+    padding: 20px;
+  }
+  .fp-drop.open .fp-drop-panel {
+    display: block;
+  }
+  .is-wide .fp-drop-groups {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .fp-drop-panel .fp-drop-all {
+    margin-top: 12px;
+    border-top: 1px solid #e8e8e8;
+    border-radius: 0 0 8px 8px;
+    padding-top: 14px;
+  }
+}
+
+@media (max-width: 991px) {
+  .fp-quote {
+    display: none;
+  }
+  .navbar .navbar-collapse {
+    max-height: calc(100vh - 96px);
+    max-height: calc(100dvh - 96px);
+  }
+  .navbar .navbar-nav .fp-drop {
+    position: relative;
+  }
+  .navbar .navbar-nav .fp-drop > .fp-drop-toggle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 48px;
+    height: 44px;
+    padding: 0;
+    text-align: center;
+  }
+  .fp-drop-toggle i {
+    transition: transform 0.2s;
+  }
+  .fp-drop.open .fp-drop-toggle i {
+    transform: rotate(180deg);
+  }
+  .fp-drop-panel {
+    display: none;
+    padding: 0 0 10px;
+  }
+  .fp-drop.open .fp-drop-panel {
+    display: block;
+  }
+  .fp-drop-panel a {
+    padding: 11px 12px;
+  }
+  .fp-drop-groups > div + div {
+    margin-top: 12px;
+  }
+}
+
+/* Tawk.to greeting: beside the chat icon, not above it (inside of the frame: chatMessage in lib/behaviors.ts) */
+#message-preview iframe {
+  translate: -68px 68px;
+  clip-path: inset(calc(100% - var(--chat-h, 100%)) 0 0 calc(100% - var(--chat-w, 100%)));
+}

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-kanpur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Kanpur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Kanpur. Made in our Vasai factory. Get a free quote.",
@@ -23,299 +23,523 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Kanpur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
-    },
-    "pText": "Multi Play Fun System"
-   }
-  },
-  {
-   "component": "CityDownSection",
-   "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Kanpur"
-    ],
-    "items": [
+    "crumbs": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Kanpur is one of the largest industrial cities in Uttar Pradesh, known for leather, textiles and its institutes of higher education, with old schools, new housing societies and large public parks. Buyers here have many options, so we are often asked how our own ranges differ. FunPlay Systems designs and makes all of them at our factory in Vasai, about 1,100 km away, and sends orders to Kanpur by road."
+      "label": "Home",
+      "href": "/"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We sell three families of play equipment. CoreCraft is our core range of multi play systems, themed stations, individual pieces, outdoor gym equipment and garden decor. Funplay Originals are structures designed by our own team, many inspired by Indian games and nature. The NexLev series covers our newer, larger play towers and wooden structures. Knowing which family to start with saves time when you share your site details."
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityExploreMoreCategories",
-   "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
      {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Which range suits your site",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "For a school or housing society on a fixed budget, CoreCraft is the usual starting point, since you can mix individual swings, slides and see-saws with one multi play system. If you want a play area with a clear identity, such as a school drawn to the idea of Indian games, look at Funplay Originals. For a large park or a premium project that wants a striking centrepiece, the NexLev towers are worth a look. Whichever range you choose, we talk through materials for Kanpur's hot summers and cold winters."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Browse ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft.html"
-           },
-           "c": [
-            "CoreCraft"
-           ]
-          },
-          ", ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/funplay-originals.html"
-           },
-           "c": [
-            "Funplay Originals"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/nexlev-series.html"
-           },
-           "c": [
-            "NexLev series"
-           ]
-          },
-          ", or see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
-           },
-           "c": [
-            "playground equipment in Lucknow"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
+      "label": "Kanpur"
      }
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Kanpur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,100 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Kanpur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-kanpur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Kanpur",
+    "points": [
+     "Multi play stations, swings, slides and climbers, made in our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Kanpur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "faq": {
-     "items": [
-      {
-       "q": "What is the difference between CoreCraft, Funplay Originals and NexLev?",
-       "a": "CoreCraft is our core range of play systems, individual pieces, outdoor gym and garden decor. Funplay Originals are designs by our own team, and NexLev covers newer, larger towers and wooden structures."
-      },
-      {
-       "q": "Can we mix products from different ranges?",
-       "a": "Yes. Many layouts combine a centrepiece from one range with individual pieces from CoreCraft. We plan them together on one layout drawing with the safe play area marked."
-      },
-      {
-       "q": "Do you supply housing societies in Kanpur?",
-       "a": "Yes. Societies, schools and parks across Kanpur can order from us. We deliver from Vasai by road and install with our own team or a dealer in North India."
-      }
-     ],
-     "id": "city-faq"
+    "formTitle": "Plan Your Playground in Kanpur"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall"
+     },
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+      "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Playground equipment for schools, societies and parks in Kanpur",
+    "paragraphs": [
+     "Kanpur is one of the largest industrial cities in Uttar Pradesh, known for leather, textiles and its institutes of higher education, with old schools, new housing societies and large public parks. Buyers here have many options, so we are often asked how our own ranges differ. FunPlay Systems designs and makes all of them at our factory in Vasai, about 1,100 km away, and sends orders to Kanpur by road.",
+     "We sell three families of play equipment. CoreCraft is our core range of multi play systems, themed stations, individual pieces, outdoor gym equipment and garden decor. Funplay Originals are structures designed by our own team, many inspired by Indian games and nature. The NexLev series covers our newer, larger play towers and wooden structures. Knowing which family to start with saves time when you share your site details."
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html",
-    "aText": "Delhi & Uttar Pradesh",
-    "spanText": "Kanpur",
-    "h2Text": "Playground equipment suppliers near Kanpur",
+    "topics": [
+     {
+      "title": "Which range suits your site",
+      "paragraphs": [
+       "For a school or housing society on a fixed budget, CoreCraft is the usual starting point, since you can mix individual swings, slides and see-saws with one multi play system. If you want a play area with a clear identity, such as a school drawn to the idea of Indian games, look at Funplay Originals. For a large park or a premium project that wants a striking centrepiece, the NexLev towers are worth a look. Whichever range you choose, we talk through materials for Kanpur's hot summers and cold winters.",
+       [
+        "Browse ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft.html"
+         },
+         "c": [
+          "CoreCraft"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals.html"
+         },
+         "c": [
+          "Funplay Originals"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series.html"
+         },
+         "c": [
+          "NexLev series"
+         ]
+        },
+        ", or see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+         },
+         "c": [
+          "playground equipment in Lucknow"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+       "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Kanpur",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Kanpur site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+       "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Kanpur",
+      "paragraphs": [
+       [
+        "Pre-primary and primary children should not share the same equipment. Small children do well with spring riders, toddler swings and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ". From about six years, they are ready for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", monkey bars and higher slides."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Children's park equipment for Kanpur",
+      "paragraphs": [
+       [
+        "Most families visit a park in the evening, so many children arrive together. A larger play station in the middle, swings at the edge and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/garden-decor.html"
+         },
+         "c": [
+          "benches or a gazebo"
+         ]
+        },
+        " close by keep the area easy to use. An ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-kanpur.html"
+         },
+         "c": [
+          "outdoor gym"
+         ]
+        },
+        " nearby gives adults something to do as well."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures and simple moving parts are the practical choice. For a new project, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "playground equipment for builders and developers"
+         ]
+        },
+        " is best fixed at the drawing stage, before roads and drains are laid. For municipal land, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " starts with who will use it and how it will be maintained."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g20.webp",
+       "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Kanpur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,100 km away in a straight line, and goes to Kanpur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "What is the difference between CoreCraft, Funplay Originals and NexLev?",
+      "a": "CoreCraft is our core range of play systems, individual pieces, outdoor gym and garden decor. Funplay Originals are designs by our own team, and NexLev covers newer, larger towers and wooden structures."
+     },
+     {
+      "q": "Can we mix products from different ranges?",
+      "a": "Yes. Many layouts combine a centrepiece from one range with individual pieces from CoreCraft. We plan them together on one layout drawing with the safe play area marked."
+     },
+     {
+      "q": "Do you supply housing societies in Kanpur?",
+      "a": "Yes. Societies, schools and parks across Kanpur can order from us. We deliver from Vasai by road and install with our own team or a dealer in North India."
+     },
+     {
+      "q": "How much does playground equipment cost in Kanpur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-unnao.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Unnao"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Kanpur?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Kanpur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Kanpur take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Lucknow"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Fatehpur"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
-        },
-        "c": [
-         "Playground equipment in Raebareli"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-orai.html"
-        },
-        "c": [
-         "Playground equipment in Orai"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Kanpur",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Kanpur? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kanpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kanpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Unnao",
+      "href": "/outdoor-playground-equipment-manufacturer-in-unnao.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-        },
-        "c": [
-         "See all cities we serve in Delhi & Uttar Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Playground equipment in Fatehpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
+     },
+     {
+      "label": "Playground equipment in Raebareli",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
+     },
+     {
+      "label": "Playground equipment in Orai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-orai.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kanpur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kanpur.html"
+     },
+     {
+      "label": "All cities in Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
      }
     ]
    }
@@ -328,15 +552,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Delhi & Uttar Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Kanpur",
+    "Kanpur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-kanpur.html"
    ]
   ],
@@ -361,6 +581,42 @@
    [
     "Do you supply housing societies in Kanpur?",
     "Yes. Societies, schools and parks across Kanpur can order from us. We deliver from Vasai by road and install with our own team or a dealer in North India."
+   ],
+   [
+    "How much does playground equipment cost in Kanpur?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Kanpur?",
+    "Yes. Schools, builders, societies and municipal bodies in Kanpur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Kanpur take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

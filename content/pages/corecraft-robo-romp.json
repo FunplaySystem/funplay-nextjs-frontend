@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/robo-romp.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Robot Playground Equipment | Robo Romp | FunPlay",
   "description": "Robo Romp robot-themed play towers by FunPlay with tube slides and climbing walls for ages 3–12. See models and get a quote.",
@@ -26,164 +26,195 @@
  },
  "sections": [
   {
-   "component": "RoboRompRobotThemedPlayground",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Robo Romp"
+     }
+    ],
+    "h1Text": [
+     "Robo Romp ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Futuristic play"
+       "Robot-Themed Playground Equipment"
       ]
      }
     ],
-    "h1Text": "Robo Romp Robot-Themed Playground Equipment"
+    "introText": "Robot-head canopies, tube slides and climbing walls for children aged 5 to 12. Choose a single tower for a site with limited room, or two and three towers joined by bridges.",
+    "models": [
+     "/corecraft/robo-romp/dual-bot.html",
+     "/corecraft/robo-romp/robo-kingdom.html",
+     "/corecraft/robo-romp/solo-fight-5.html",
+     "/corecraft/robo-romp/solo-fight-7.html",
+     "/corecraft/robo-romp/triple-threat.html"
+    ],
+    "countText": "5 robot play stations",
+    "photo": {
+     "src": "/images/Robo-Kingdom-product1-image.jpg",
+     "alt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+     "ratio": 1.75,
+     "zoom": 135.85,
+     "x": 16.86,
+     "bg": "rgb(255 255 255)",
+     "caption": "Robo Kingdom",
+     "href": "/corecraft/robo-romp/robo-kingdom.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
+    "h2Text": "All 5 robot play stations",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Dual Bot is a compact robot-themed play station from our Robo Romp series, with a robot-head canopy over the main deck and two slides coming off it.",
+        "imgSrc": "/images/Dual-Bot-product-catalogue.jpg",
+        "imgAlt": "Dual Bot robot-themed play station in orange with two slides",
+        "href": "/corecraft/robo-romp/dual-bot.html"
+       },
+       {
+        "text": "Robo Kingdom is a large robot-themed play station with two robot-head towers and a third tower under a pointed canopy.",
+        "imgSrc": "/images/Robo-Kingdom-product-catalogue.jpg",
+        "imgAlt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+        "href": "/corecraft/robo-romp/robo-kingdom.html"
+       },
+       {
+        "text": "Solo Fight-5 is a single robot-themed tower with two tube slides and a climbing wall, made for sites with limited room.",
+        "imgSrc": "/images/Solo-Fight-5-product-catalogue.jpg",
+        "imgAlt": "Solo Fight 5 robot-themed tower with two tube slides and climbing wall",
+        "href": "/corecraft/robo-romp/solo-fight-5.html"
+       },
+       {
+        "text": "Solo Fight 7 is a robot-themed tower with a ladder up one side and two spiral tube slides winding down from the deck.",
+        "imgSrc": "/images/Solo-Fight-7-product-catalogue.jpg",
+        "imgAlt": "Solo Fight 7 robot-themed tower with two spiral tube slides and ladder",
+        "href": "/corecraft/robo-romp/solo-fight-7.html"
+       },
+       {
+        "text": "Triple Threat puts climbing, sliding, swinging and hopping into one robot-themed play station.",
+        "imgSrc": "/images/Triple-Threat-product-catalogue.jpg",
+        "imgAlt": "Triple Threat robot-themed playground in orange and grey with slides, bridge and swing set",
+        "href": "/corecraft/robo-romp/triple-threat.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/robo-romp/dual-bot.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/robo-kingdom.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/solo-fight-5.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/solo-fight-7.html"
+     },
+     {
+      "href": "/corecraft/robo-romp/triple-threat.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
     "items": [
      {
-      "imgAlt": "Solo Fight 5 robot-themed tower with two tube slides and climbing wall",
-      "imgSrc": "/images/Solo-Fight-5-product-catalogue.jpg",
-      "aHref": "/corecraft/robo-romp/solo-fight-5.html",
-      "aText": " View Product ",
-      "spanText": "Solo Fight 5",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "16.2M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #283561 50%, #afbdd4 50%)"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #142e3b 50%, #43726e 50%)",
-         "marginLeft": "-10px"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #e17128 50%, #87cadc 50%)",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
      },
      {
-      "imgAlt": "Solo Fight 7 robot-themed tower with two spiral tube slides and ladder",
-      "imgSrc": "/images/Solo-Fight-7-product-catalogue.jpg",
-      "aHref": "/corecraft/robo-romp/solo-fight-7.html",
-      "aText": " View Product ",
-      "spanText": "Solo Fight 7",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "21.1M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #c62d27 50%, #b1bdd0 50%)"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #d96a25 50%, #326459 50%)",
-         "marginLeft": "-10px"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #e0bb43 50%, #182647 50%)",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
      },
      {
-      "imgAlt": "Dual Bot robot-themed play station in orange with two slides",
-      "imgSrc": "/images/Dual-Bot-product-catalogue.jpg",
-      "aHref": "/corecraft/robo-romp/dual-bot.html",
-      "aText": " View Product ",
-      "spanText": "Dual Bot",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "40.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #c62d27 50%, #70aecb 50%)"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #d96a25 50%, #326459 50%)",
-         "marginLeft": "-10px"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #e0bb43 50%, #182647 50%)",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
      }
     ],
-    "aText": " View Product ",
-    "spanText": "Triple Threat",
-    "spanText2": "5+ YEARS",
-    "spanText3": [
-     "67.2M",
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
-      ]
-     }
-    ],
-    "spanText4": "21 USERS",
-    "aText2": " View Product ",
-    "spanText5": "Robo Kingdom",
-    "spanText6": "5+ YEARS",
-    "spanText7": [
-     "119.2M",
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
      {
-      "tag": "sup",
-      "c": [
-       "2"
-      ]
+      "h3Text": "Garden Decor",
+      "text": "Benches, gazebos, pergolas, canopy swings and bins.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "h3Text": "Castle Crest",
+      "text": "Castle play stations with turrets and spire canopies.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "h3Text": "Clown Capade",
+      "text": "Circus play stations with jester-hat canopies.",
+      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+      "href": "/corecraft/clown-capade.html"
      }
-    ],
-    "spanText8": "21 USERS"
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/robo-romp.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Robo Romp equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -229,5 +260,10 @@
     "https://funplaysystems.com/corecraft/robo-romp/triple-threat.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

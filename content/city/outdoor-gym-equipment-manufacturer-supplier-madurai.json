@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-madurai.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Madurai | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Madurai. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Madurai",
  "data": {
@@ -29,303 +29,488 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Madurai"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Madurai",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For parks, colleges and hospitals in Madurai",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Madurai",
+    "source": "outdoor-gym-equipment-madurai"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Madurai"
+    "title": "Open gym sets for Madurai sites",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
+     {
+      "title": "Public garden set",
+      "text": "Shared machines that keep the queue short.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Senior citizens' set",
+      "text": "Low-impact machines with a seat or a firm handle.",
+      "photo": {
+       "src": "/images/Seating-Twister-Single-product-catalogue.jpg",
+       "alt": "Seating Twister Single outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       },
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Shoulder Twirl",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+       }
+      ]
+     },
+     {
+      "title": "College and hostel set",
+      "text": "Group training for students after class.",
+      "photo": {
+       "src": "/images/chest-press-double-product-catalogue.jpg",
+       "alt": "Chest Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Cross Fit",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+       },
+       {
+        "label": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Madurai",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Madurai's day starts early. Long before the shops open around the Meenakshi Amman Temple, walkers are out in the city's parks and on the Vaigai riverfront. FunPlay Systems is an outdoor gym equipment supplier in Madurai for these parks, schools, colleges, hospitals with large grounds and residential layouts. We make our machines at our factory in Vasai, about 1190 km away."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "The equipment travels to Tamil Nadu by road, and our installation team or a dealer in south India fixes it on site. Madurai is hot and dry for much of the year, with most of its rain coming late in the year from the northeast monsoon. Strong afternoon sun is the main concern. We suggest siting the gym under trees or a shade structure, and a light-coloured paver base stays cooler than dark stone."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "A park gym for Madurai's early walkers",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Early-morning groups often arrive together, so machines with more than one seat help. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
-           },
-           "c": [
-            "Twister Three Way"
-           ]
-          },
-          " lets three people twist side by side on one frame. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
-           },
-           "c": [
-            "Chest Press Cum Shoulder Press"
-           ]
-          },
-          " gives a full upper-body routine on a single footing. Both stand up to daily use in a busy park. Put them near the entrance or the end of the walking loop, where people naturally pause, and leave a clear strip around each frame for the queue."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Not far from Madurai, you can see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/dindigul-resorts-tamil-nadu.html"
-           },
-           "c": [
-            "resort playground in Dindigul"
-           ]
-          },
-          ". For children's equipment in the city, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-madurai.html"
-           },
-           "c": [
-            "playground equipment in Madurai"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Madurai",
+    "paragraphs": [
+     "Madurai's day starts early. Long before the shops open around the Meenakshi Amman Temple, walkers are out in the city's parks and on the Vaigai riverfront. FunPlay Systems is an outdoor gym equipment supplier in Madurai for these parks, schools, colleges, hospitals with large grounds and residential layouts. We make our machines at our factory in Vasai, about 1190 km away.",
+     "The equipment travels to Tamil Nadu by road, and our installation team or a dealer in south India fixes it on site. Madurai is hot and dry for much of the year, with most of its rain coming late in the year from the northeast monsoon. Strong afternoon sun is the main concern. We suggest siting the gym under trees or a shade structure, and a light-coloured paver base stays cooler than dark stone."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Madurai",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,190 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Tamil Nadu",
-       "value": "Resort playground, Dindigul",
-       "href": "/projects/dindigul-resorts-tamil-nadu.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Madurai",
-       "href": "/outdoor-playground-equipment-manufacturer-in-madurai.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Is the summer sun in Madurai a problem for outdoor gym machines?",
-       "a": "The galvanised frames and roto-moulded parts are made for outdoor heat. Shade is about the user's comfort, so place the machines under trees or a pergola and encourage early or evening use."
-      },
-      {
-       "q": "Can a hospital or college in Madurai set up an outdoor gym?",
-       "a": "Yes. Large grounds with a walking path work well. Send us the site plan or photos and the expected users, and we will suggest machines and a layout for approval."
-      },
-      {
-       "q": "How do I get a quote for Madurai?",
-       "a": "Call +91 902 830 2266 or email sales@funplaysystems.com with the site size, photos and the users you expect. Our sales team works Monday to Saturday, 9:00 AM to 6:30 PM."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "A park gym for Madurai's early walkers",
+      "paragraphs": [
+       [
+        "Early-morning groups often arrive together, so machines with more than one seat help. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+         },
+         "c": [
+          "Twister Three Way"
+         ]
+        },
+        " lets three people twist side by side on one frame. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+         },
+         "c": [
+          "Chest Press Cum Shoulder Press"
+         ]
+        },
+        " gives a full upper-body routine on a single footing. Both stand up to daily use in a busy park. Put them near the entrance or the end of the walking loop, where people naturally pause, and leave a clear strip around each frame for the queue."
+       ],
+       [
+        "Not far from Madurai, you can see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dindigul-resorts-tamil-nadu.html"
+         },
+         "c": [
+          "resort playground in Dindigul"
+         ]
+        },
+        ". For children's equipment in the city, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-madurai.html"
+         },
+         "c": [
+          "playground equipment in Madurai"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/twister-three-way-product-catalogue.jpg",
+       "alt": "Twister Three Way outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for colleges in Madurai",
+      "paragraphs": [
+       [
+        "College students can train outdoors for most of the year here, if the timing avoids the afternoon. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+         },
+         "c": [
+          "Cross Fit"
+         ]
+        },
+        " frame gives a sports class several stations in one place. Add a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+         },
+         "c": [
+          "Leg Press Double"
+         ]
+        },
+        " for lower body work. Pale paving under the frame keeps the area cooler to stand on."
+       ]
+      ],
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Garden exercise equipment for hospital grounds",
+      "paragraphs": [
+       [
+        "A quiet path in a hospital garden can hold two or three gentle machines for staff and visitors. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "Fun Walker Single"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+         },
+         "c": [
+          "Tai Chi wheels"
+         ]
+        },
+        " allow slow movement with a hand on the frame. Medical staff should decide who may use them, since this is fitness equipment and not a treatment."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Madurai Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Fun Walker Double",
+      "text": "An air walker for two people, with a low-impact walking movement.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+     },
+     {
+      "title": "Leg Press Double",
+      "text": "Two seated leg presses on one frame, for thighs, hips and calves.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+     },
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Madurai",
-    "h2Text": "Outdoor gym equipment suppliers near Madurai",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Madurai",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-tirunelveli.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Tirunelveli"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-coimbatore.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Coimbatore"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kochi.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kochi"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-hosur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Hosur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-bangalore.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Bangalore"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Madurai? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Madurai by road, about 1,190 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Is the summer sun in Madurai a problem for outdoor gym machines?",
+      "a": "The galvanised frames and roto-moulded parts are made for outdoor heat. Shade is about the user's comfort, so place the machines under trees or a pergola and encourage early or evening use."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Madurai?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Madurai and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "Can a hospital or college in Madurai set up an outdoor gym?",
+      "a": "Yes. Large grounds with a walking path work well. Send us the site plan or photos and the expected users, and we will suggest machines and a layout for approval."
+     },
+     {
+      "q": "How do I get a quote for Madurai?",
+      "a": "Call +91 902 830 2266 or email sales@funplaysystems.com with the site size, photos and the users you expect. Our sales team works Monday to Saturday."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Madurai?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 1,190 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Madurai take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-madurai.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Madurai"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Madurai",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Coimbatore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-coimbatore.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kochi",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kochi.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Hosur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-hosur.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Bangalore",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-bangalore.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Madurai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-madurai.html"
      }
     ]
    }
@@ -338,15 +523,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Madurai",
+    "Madurai",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-madurai.html"
    ]
   ],
@@ -365,12 +546,40 @@
     "The galvanised frames and roto-moulded parts are made for outdoor heat. Shade is about the user's comfort, so place the machines under trees or a pergola and encourage early or evening use."
    ],
    [
+    "What is the price of outdoor gym equipment in Madurai?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Madurai and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "Can a hospital or college in Madurai set up an outdoor gym?",
     "Yes. Large grounds with a walking path work well. Send us the site plan or photos and the expected users, and we will suggest machines and a layout for approval."
    ],
    [
     "How do I get a quote for Madurai?",
-    "Call +91 902 830 2266 or email sales@funplaysystems.com with the site size, photos and the users you expect. Our sales team works Monday to Saturday, 9:00 AM to 6:30 PM."
+    "Call +91 902 830 2266 or email sales@funplaysystems.com with the site size, photos and the users you expect. Our sales team works Monday to Saturday."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Madurai?",
+    "Yes. We send the order from our Vasai factory by road (about 1,190 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Madurai take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

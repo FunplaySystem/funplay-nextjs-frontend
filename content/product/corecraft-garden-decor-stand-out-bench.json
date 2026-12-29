@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Stand Out Bench"
   ],
   "line": "corecraft",
@@ -52,119 +52,231 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Stand Out Bench"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Stand Out Bench"
+     }
     ],
-    "pText": "FPGD005",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/stand-out-bench-product-image.jpg"
-       ],
-       "alts": [
-        "Stand Out Bench wooden-slat park bench with angular black steel frame"
-       ]
-      }
-     ],
-     "name": "Stand Out Bench"
-    },
-    "items": [
+    "h1Text": "Stand Out Bench",
+    "introText": "The Stand Out Bench gets its name from an unusual frame.",
+    "name": "Stand Out Bench",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Stand Out Bench wooden-slat park bench with angular black steel frame\"]",
-      "divDataImgs": "[\"/images/stand-out-bench-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/stand-out-bench-product-image.jpg",
+        "alt": "Stand Out Bench wooden-slat park bench with angular black steel frame",
+        "zoom": 196.25,
+        "x": 50.99,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD005"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Stand Out Bench",
+    "leadText": [
+     "It is part of our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Angular steel frame",
+      "pText": "At one end the black steel frame rises well above the backrest in an angular loop, while the far end of the seat rests on a single green post."
+     },
+     {
+      "h3Text": "Wooden slats",
+      "pText": "Wooden slats form the seat and back between the two."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "The uneven shape gives a modern campus, an IT park courtyard or a new residential project a seat that looks designed for the space."
+     },
+     {
+      "h3Text": "Frame colours",
+      "pText": "The listed colour is Sand Beige, but the photo shows a green leg, so confirm the frame colours you want."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD005"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "With a tall frame at one end and a single post at the other, this bench has to be fixed firmly, either bolted self-standing to a slab or grouted into soil. Check both fixing points and the slat screws at service visits. Children may try to climb the tall end, so place it away from play equipment and walkway corners.",
+    "warrantyText": "Size and warranty terms are shared with the quote, together with a layout drawing if you need one."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Atypical Bin",
+      "text": "The Atypical Bin is an outdoor dustbin with wooden slats around the body, held on a black steel stand.",
+      "imgSrc": "/images/atypical-bin-product-catalogue.jpg",
+      "imgAlt": "Atypical outdoor dustbin with wooden slats on a black stand",
+      "href": "/corecraft/garden-decor/atypical-bin.html"
+     },
+     {
+      "name": "Bastion Bench",
+      "text": "The Bastion Bench is a park bench with wooden slats on a black steel frame.",
+      "imgSrc": "/images/bastion-bench-product-catalogue.jpg",
+      "imgAlt": "Bastion outdoor bench with wooden slats and black steel frame",
+      "href": "/corecraft/garden-decor/bastion-bench.html"
+     },
+     {
+      "name": "Comfy Gazebo",
+      "text": "The Comfy Gazebo is a wooden garden gazebo with an eight-sided base, a sloped roof, railings around the sides and coloured window panels under the roof edge.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor/comfy-gazebo.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Stand Out Bench",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Chest Press Cum Shoulder Press",
+      "text": "The Chest Press Cum Shoulder Press combines two pressing machines on one frame, each with its own orange seat.",
+      "imgSrc": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+      "imgAlt": "Chest press cum shoulder press outdoor gym station with orange seats",
+      "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Parallel Bar Double",
+      "text": "The Parallel Bar Double is an Ocean Grey post with two sets of angled bars, one on each side, so two people can use it at once.",
+      "imgSrc": "/images/Parallel-Bar-Double-product-image.jpg",
+      "imgAlt": "Parallel Bar Double",
+      "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Stand Out Bench"
-      ]
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Stand Out Bench gets its name from an unusual frame. At one end the black steel frame rises well above the backrest in an angular loop, while the far end of the seat rests on a single green post. Wooden slats form the seat and back between the two. The uneven shape gives a modern campus, an IT park courtyard or a new residential project a seat that looks designed for the space. The listed colour is Sand Beige, but the photo shows a green leg, so confirm the frame colours you want. It is part of our CoreCraft garden decor range. Size and warranty terms are shared with the quote, together with a layout drawing if you need one."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "With a tall frame at one end and a single post at the other, this bench has to be fixed firmly, either bolted self-standing to a slab or grouted into soil. Check both fixing points and the slat screws at service visits. Children may try to climb the tall end, so place it away from play equipment and walkway corners."
-     }
-    ]
+    "path": "/corecraft/garden-decor/stand-out-bench.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Stand Out Bench",
+    "sku": "FPGD005",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -183,8 +295,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Stand Out Bench",
@@ -211,5 +323,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

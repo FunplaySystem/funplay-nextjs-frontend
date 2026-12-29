@@ -46,7 +46,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Crevice Cube"
   ],
   "line": "corecraft",
@@ -56,123 +56,241 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Crevice Cube"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Crevice Cube"
+     }
     ],
-    "pText": "FPGD013",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/crevice-cube-1-product-image.jpg",
-        "/images/crevice-cube-2-product-image.jpg",
-        "/images/crevice-cube-3-product-image.jpg"
-       ],
-       "alts": [
-        "Crevice Cube colourful cube seating blocks on black steel bases for gardens",
-        "Top view of Crevice Cube cube seating set showing coloured block tops",
-        "Side view of Crevice Cube cube seating in blue, yellow, teal and red blocks"
-       ]
-      }
-     ],
-     "name": "Crevice Cube"
-    },
-    "items": [
+    "h1Text": "Crevice Cube",
+    "introText": "Crevice Cube is a set of cube-shaped seats, each sitting on a black steel base, with tops in blue, yellow, teal and red.",
+    "name": "Crevice Cube",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Crevice Cube colourful cube seating blocks on black steel bases for gardens\", \"Top view of Crevice Cube cube seating set showing coloured block tops\", \"Side view of Crevice Cube cube seating in blue, yellow, teal and red blocks\"]",
-      "divDataImgs": "[\"/images/crevice-cube-1-product-image.jpg\", \"/images/crevice-cube-2-product-image.jpg\", \"/images/crevice-cube-3-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/crevice-cube-1-product-image.jpg",
+        "alt": "Crevice Cube colourful cube seating blocks on black steel bases for gardens",
+        "zoom": 144.55,
+        "x": 20.02,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/crevice-cube-2-product-image.jpg",
+        "alt": "Top view of Crevice Cube cube seating set showing coloured block tops",
+        "zoom": 144.55,
+        "x": 21.45,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/crevice-cube-3-product-image.jpg",
+        "alt": "Side view of Crevice Cube cube seating in blue, yellow, teal and red blocks",
+        "zoom": 123.05,
+        "x": 9.8,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD013"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Crevice Cube",
+    "leadText": [
+     "Crevice Cube belongs to our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor range"
+      ]
+     },
+     ". The listing gives the colour as Sand Beige, though the photos show coloured tops, so tell us which finish you want."
+    ],
+    "items": [
+     {
+      "h3Text": "Informal seating",
+      "pText": "The blocks can be spaced out in a row or a cluster as informal seating."
+     },
+     {
+      "h3Text": "For children and adults",
+      "pText": "Children like to hop between them, and adults can sit on them."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "They suit school courtyards, society gardens, mall forecourts and the edges of a play area."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD013"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "Each Crevice Cube block stands on its own steel base, fixed self-standing or grouted so it cannot be moved. Space the blocks so there is a clear walking gap between them. Check the base fixings during maintenance and wipe the tops after rain.",
+    "warrantyText": "We confirm the block size, the number of blocks in a set and the warranty in the quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Curve Bench",
+      "text": "The Curve Bench has a curved seat of wooden slats on black steel legs.",
+      "imgSrc": "/images/curve-bench-product-catalogue.jpg",
+      "imgAlt": "Curve Bench curved wooden-slat outdoor bench",
+      "href": "/corecraft/garden-decor/curve-bench.html"
+     },
+     {
+      "name": "Deluxe Swing",
+      "text": "Families who sit out in the evening usually head for a covered swing first, and the Deluxe Swing is made for that.",
+      "imgSrc": "/images/deluxe-swing-product-catalogue.jpg",
+      "imgAlt": "Deluxe Swing garden swing seat with red canopy",
+      "href": "/corecraft/garden-decor/deluxe-swing.html"
+     },
+     {
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Crevice Cube",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Fun Walker Single",
+      "text": "The Fun Walker Single is our one-person air walker, with orange foot pedals hung from a frame and handles to hold.",
+      "imgSrc": "/images/Fun-Walker-Single-product-catalogue.jpg",
+      "imgAlt": "Fun Walker Single outdoor air walker with orange pedals",
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Shoulder Press Double",
+      "text": "The Shoulder Press Double has two seats with handles above shoulder height, so two users can press upward side by side.",
+      "imgSrc": "/images/shoulder-press-double-product-catalogue.jpg",
+      "imgAlt": "Two-user shoulder press outdoor gym station with orange seats",
+      "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Crevice Cube"
-      ]
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Crevice Cube is a set of cube-shaped seats, each sitting on a black steel base, with tops in blue, yellow, teal and red. The blocks can be spaced out in a row or a cluster as informal seating. Children like to hop between them, and adults can sit on them. They suit school courtyards, society gardens, mall forecourts and the edges of a play area. Crevice Cube belongs to our CoreCraft garden decor range. The listing gives the colour as Sand Beige, though the photos show coloured tops, so tell us which finish you want. We confirm the block size, the number of blocks in a set and the warranty in the quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Each Crevice Cube block stands on its own steel base, fixed self-standing or grouted so it cannot be moved. Space the blocks so there is a clear walking gap between them. Check the base fixings during maintenance and wipe the tops after rain."
-     }
-    ]
+    "path": "/corecraft/garden-decor/crevice-cube.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Crevice Cube",
+    "sku": "FPGD013",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -191,8 +309,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Crevice Cube",
@@ -221,5 +339,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

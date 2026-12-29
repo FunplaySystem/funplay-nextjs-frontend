@@ -54,534 +54,307 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Clown Capade",
+      "href": "/corecraft/clown-capade.html"
+     },
+     {
+      "label": "Jambore 3"
+     }
+    ],
     "h1Text": [
      "Jambore 3 ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Circus Multi Play Station"
       ]
      }
     ],
-    "pText": "CLOMPFS02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Crazy Pink & Baby Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #ff385c 50%,\n                    #77c6ff 50%\n                  );\n                ",
-       "images": [
-        "/images/Jamboree-3-1.jpg",
-        "/images/Jamboree-3-2.jpg"
-       ],
-       "alts": [
-        "Jambore 3 clown-themed play station in pink and baby blue with jester-hat canopy, slide and climbing ladder",
-        "Top view of Jambore 3 clown-themed playground with round platform, slide and ladder"
-       ]
-      }
-     ],
-     "name": "Jambore 3"
-    },
-    "items": [
+    "introText": "Jambore 3 is a compact circus play station from our Clown Capade series.",
+    "name": "Jambore 3",
+    "ratio": 1.502,
+    "colours": [
      {
-      "divDataAlts": "[\"Jambore 3 clown-themed play station in pink and baby blue with jester-hat canopy, slide and climbing ladder\", \"Top view of Jambore 3 clown-themed playground with round platform, slide and ladder\"]",
-      "divDataImgs": "[\"/images/Jamboree-3-1.jpg\", \"/images/Jamboree-3-2.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ff385c 50%, #77c6ff 50% )"
-      },
-      "divText": "",
-      "spanText": "Crazy Pink & Baby Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Crazy Pink & Baby Blue",
+      "swatch": "linear-gradient( to right, #ff385c 50%, #77c6ff 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/clown-capade.html"
-        },
-        "c": [
-         "Clown Capade"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Jambore 3"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Jambore 3 is a compact circus play station from our Clown Capade series. A jester-hat canopy in Crazy Pink and Baby Blue sits over a round platform, with a climbing ladder on one side and a slide on the other. The playful canopy makes it easy to spot across a garden, which younger children like. It is designed for ages 3 to 9, and the play is simple: climb up the ladder and slide down. The product area is 9'11\" x 13'5\" and the safe play area is 15'11\" x 19'5\", so it suits a pre-school, a small society play corner or a restaurant garden. Capacity is listed as 15 children. Galvanised pipes, roto-moulded parts, composite laminates and play rope have a 3-year warranty. Ask us for a quote and a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/clown-capade/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-9 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Jamboree 3 ft height clown play station",
-    "imgSrc": "/images/Jamboree-3-ft-ht.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "302.26 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "408.94 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "For a pre-school or nursery buyer, Jambore 3 is low and simple to supervise, with one way up and one way down. The frame is galvanised pipe with roto-moulded canopy, platform parts and slide. It can be installed self-standing or grouted. Keep the safe zone of 15'11\" x 19'5\" soft underfoot and wipe the slide down after the monsoon season.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/Jamboree-3-1.jpg",
+        "alt": "Jambore 3 clown-themed play station in pink and baby blue with jester-hat canopy, slide and climbing ladder",
+        "zoom": 168.38,
+        "x": 31.47,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 9 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
+        "src": "/images/Jamboree-3-2.jpg",
+        "alt": "Top view of Jambore 3 clown-themed playground with round platform, slide and ladder",
+        "zoom": 168.42,
+        "x": 30.0,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "9'11\" x 13'5\""
+      "label": "Recommended age",
+      "value": "3 to 9 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15'11\" x 19'5\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "15'11\" x 19'5\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "CLOMPFS02"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Jambore 3",
+    "leadText": [
+     "Capacity is listed as 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/clown-capade.html"
+      },
+      "c": [
+       "Clown Capade circus play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Jester-hat canopy",
+      "pText": "A jester-hat canopy in Crazy Pink and Baby Blue sits over a round platform, with a climbing ladder on one side and a slide on the other."
+     },
+     {
+      "h3Text": "Easy to spot",
+      "pText": "The playful canopy makes it easy to spot across a garden, which younger children like."
+     },
+     {
+      "h3Text": "Simple play",
+      "pText": "It is designed for ages 3 to 9, and the play is simple: climb up the ladder and slide down."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Jambore 3",
+    "area": [
+     13.4167,
+     9.9167
+    ],
+    "safe": [
+     19.4167,
+     15.9167
+    ],
+    "areaLabel": "9'11\" x 13'5\"",
+    "safeLabel": "15'11\" x 19'5\"",
+    "leadText": "The product area is 9'11\" x 13'5\" and the safe play area is 15'11\" x 19'5\", so it suits a pre-school, a small society play corner or a restaurant garden. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'11\" x 13'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'11\" x 19'5\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "302.26 x 408.94 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Crazy Pink & Baby Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "CLOMPFS02"
+     },
+     {
+      "label": "Range",
+      "value": "Clown Capade"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Jamboree-3-ft-ht.jpg",
+     "imgAlt": "Top-view line drawing of Jamboree 3 ft height clown play station"
+    },
+    "careText": "For a pre-school or nursery buyer, Jambore 3 is low and simple to supervise, with one way up and one way down. The frame is galvanised pipe with roto-moulded canopy, platform parts and slide. It can be installed self-standing or grouted. Keep the safe zone of 15'11\" x 19'5\" soft underfoot and wipe the slide down after the monsoon season.",
+    "warrantyText": "Galvanised pipes, roto-moulded parts, composite laminates and play rope have a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/clown-capade.html"
+      },
+      "c": [
+       "Clown Capade"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Jambore 5",
+      "text": "Jambore 5 is the bigger sibling of Jambore 3, built for children aged 5 to 12 who want more of a challenge.",
+      "imgSrc": "/images/Jamboree-5-product-catalogue.jpg",
+      "imgAlt": "Jamboree 5 circus play station with spiral slide, trapeze bars and climbing net",
+      "href": "/corecraft/clown-capade/jambore-5.html"
+     },
+     {
+      "name": "Jumbo Jive",
+      "text": "Jumbo Jive is the largest piece in our Clown Capade series.",
+      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+      "href": "/corecraft/clown-capade/jumbo-jive.html"
+     },
+     {
+      "name": "Tumble Twin",
+      "text": "Tumble Twin has two clown towers in Crazy Pink and Banana Yellow, joined by a rope bridge, with slides on each side and a climbing panel to get up.",
+      "imgSrc": "/images/TumbleTwin-product-catalogue.jpg",
+      "imgAlt": "Tumble Twin twin-tower clown playground in pink and yellow with rope bridge",
+      "href": "/corecraft/clown-capade/tumble-twin.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Jambore 3",
+    "leadText": [
+     "Give children more to do around Jambore 3 with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/clown-capade/Jambore-3.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Jambore 3",
+    "sku": "CLOMPFS02",
+    "leadText": "Ask us for a quote and a layout drawing."
    }
   }
  ],
@@ -604,7 +377,7 @@
     "https://funplaysystems.com/corecraft/clown-capade.html"
    ],
    [
-    "Jambore 3 Circus Multi Play Station",
+    "Jambore 3",
     "https://funplaysystems.com/corecraft/clown-capade/Jambore-3.html"
    ]
   ],
@@ -653,5 +426,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

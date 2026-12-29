@@ -42,7 +42,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Luxury Swing"
   ],
   "line": "corecraft",
@@ -52,119 +52,227 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Luxury Swing"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Luxury Swing"
+     }
     ],
-    "pText": "FPGD011",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/luxury-swing-product-image.jpg"
-       ],
-       "alts": [
-        "Luxury Swing garden swing bench with red canopy on steel A-frame"
-       ]
-      }
-     ],
-     "name": "Luxury Swing"
-    },
-    "items": [
+    "h1Text": "Luxury Swing",
+    "introText": "The Luxury Swing is the simpler of our two canopy swings.",
+    "name": "Luxury Swing",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Luxury Swing garden swing bench with red canopy on steel A-frame\"]",
-      "divDataImgs": "[\"/images/luxury-swing-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/luxury-swing-product-image.jpg",
+        "alt": "Luxury Swing garden swing bench with red canopy on steel A-frame",
+        "zoom": 196.25,
+        "x": 49.66,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD011"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Luxury Swing",
+    "leadText": [
+     "It sits in our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor range"
+      ]
+     },
+     " with a listed colour of Sand Beige."
+    ],
+    "items": [
+     {
+      "h3Text": "A-frame and canopy",
+      "pText": "Its slatted wooden bench hangs from a straight steel A-frame, and a red pitched canopy runs along the top bar."
+     },
+     {
+      "h3Text": "Light on small lawns",
+      "pText": "With splayed legs and no side rails, it has a lighter look on a small lawn or a terrace garden."
+     },
+     {
+      "h3Text": "Who uses it",
+      "pText": "Older residents, couples and parents waiting for children all use a swing like this, so it fits housing societies, hotel gardens and club lawns."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD011"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "Swing chains and their top fixings should be inspected regularly, since a worn link or loose shackle is the usual fault on any hanging seat. The A-frame legs spread wide, so we mark their footprint before deciding on self-standing or grouted installation. Oil the hanging points before the monsoon and check the canopy bolts after strong wind.",
+    "warrantyText": "Exact dimensions and warranty terms are shared with the quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Maestro Bench",
+      "text": "Round, looped armrests in black steel give the Maestro Bench a more traditional look than our straight-legged benches.",
+      "imgSrc": "/images/maestro-bench-product-catalogue.jpg",
+      "imgAlt": "Maestro Bench wooden park bench with curved black armrests",
+      "href": "/corecraft/garden-decor/maestro-bench.html"
+     },
+     {
+      "name": "Pyramid Pergola",
+      "text": "The Pyramid Pergola stands on four tall wooden posts and carries a stepped pyramid roof finished in wood.",
+      "imgSrc": "/images/pyramid-pergola-1-product-catalogue.jpg",
+      "imgAlt": "Pyramid Pergola wooden garden pergola with pyramid roof",
+      "href": "/corecraft/garden-decor/pyramid-pergola.html"
+     },
+     {
+      "name": "Relaxed Bench",
+      "text": "Seen from the side, the Relaxed Bench has a black steel frame that bends back in one sweep, setting the backrest at a reclined angle.",
+      "imgSrc": "/images/relaxed-bench-product-catalogue.jpg",
+      "imgAlt": "Relaxed Bench wooden-slat outdoor bench with black steel frame",
+      "href": "/corecraft/garden-decor/relaxed-bench.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Luxury Swing",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Shoulder Press",
+      "text": "The single Shoulder Press in our Fun Fitness range has one orange seat with a backrest on a grey post, and two handles that reach forward above the user's head.",
+      "imgSrc": "/images/Shoulder-Press-product-image.jpg",
+      "imgAlt": "Shoulder Press",
+      "href": "/corecraft/fun-fitness-equipment/shoulder-press.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Chest Press",
+      "text": "The Chest Press is the single-user version of our outdoor pressing machine: one orange seat, a backrest and two handles at chest height.",
+      "imgSrc": "/images/chest-press-product-catalogue.jpg",
+      "imgAlt": "Single-user outdoor chest press station with orange seat",
+      "href": "/corecraft/fun-fitness-equipment/chest-press.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Luxury Swing"
-      ]
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Luxury Swing is the simpler of our two canopy swings. Its slatted wooden bench hangs from a straight steel A-frame, and a red pitched canopy runs along the top bar. With splayed legs and no side rails, it has a lighter look on a small lawn or a terrace garden. Older residents, couples and parents waiting for children all use a swing like this, so it fits housing societies, hotel gardens and club lawns. It sits in our CoreCraft garden decor range with a listed colour of Sand Beige. Exact dimensions and warranty terms are shared with the quote. Tell us where you want it and we will check the clearance on your layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Swing chains and their top fixings should be inspected regularly, since a worn link or loose shackle is the usual fault on any hanging seat. The A-frame legs spread wide, so we mark their footprint before deciding on self-standing or grouted installation. Oil the hanging points before the monsoon and check the canopy bolts after strong wind."
-     }
-    ]
+    "path": "/corecraft/garden-decor/luxury-swing.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Luxury Swing",
+    "sku": "FPGD011",
+    "leadText": "Tell us where you want it and we will check the clearance on your layout drawing."
    }
   }
  ],
@@ -183,8 +291,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Luxury Swing",
@@ -211,5 +319,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

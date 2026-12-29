@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-manipur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Manipur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Manipur. Made in our Vasai factory. Get a free quote.",
@@ -23,182 +23,475 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Manipur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
-    },
-    "pText": "Multi Play Fun System"
-   }
-  },
-  {
-   "component": "CityDownSection",
-   "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Manipur"
-    ],
-    "items": [
+    "crumbs": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "FunPlay Systems designs and manufactures outdoor playground equipment for schools, community grounds, parks and housing colonies in Manipur. Level open ground is easiest to find in the Imphal valley and the towns around it, such as Thoubal and Bishnupur. We also supply district headquarters in the surrounding hills, where sites are smaller and need more planning."
+      "label": "Home",
+      "href": "/"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "All equipment is built at our factory in Vasai, near Mumbai, and sent to Manipur by road. A local dealer or our own installation team then installs it, self-standing or grouted depending on the ground. Schools, churches and local clubs in the state often share one ground for play, sport and community events. We plan the playground in a corner that does not get in the way of football or gatherings. We also mark the safe play area on a layout drawing so everyone can see the space it needs."
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityExploreMoreCategories",
-   "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
      {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Valley weather and choosing equipment",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Imphal has mild summers, cold winter mornings and heavy monsoon rain. Low ground near Loktak and the rivers can stay wet for days, so raise the play area and give it a drainage slope. Rubber flooring under swings and slides is safer than bare earth, which turns to mud in the rains. Valley summers are mild, so drainage matters more here than shade. Check swing hangers and bolts after the monsoon, since damp months wear moving parts faster."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For a shared community ground, equipment that many children use at once works best, such as a merry-go-round, a double swing or a structure from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/funplay-originals/nature-sparsh.html"
-           },
-           "c": [
-            "Nature Sparsh"
-           ]
-          },
-          " range. Imphal buyers can read our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-imphal.html"
-           },
-           "c": [
-            "playground page for Imphal"
-           ]
-          },
-          ", and for older children and adults see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-manipur.html"
-           },
-           "c": [
-            "outdoor gym equipment in Manipur"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
+      "label": "Manipur"
      }
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Manipur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Manipur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-manipur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Manipur",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Manipur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
     },
-    "faq": {
-     "items": [
-      {
-       "q": "Can a playground share a ground with a football field?",
-       "a": "Yes, if it sits in a corner with clear space around it and away from the goal areas. Our layout drawing shows the safe play area so you can plan the rest of the ground around it."
-      },
-      {
-       "q": "Which surface is best under playground equipment in a wet valley?",
-       "a": "Rubber flooring on a raised, well-drained base. It softens falls and dries much faster than soil or grass after rain. We supply it along with the equipment."
-      },
-      {
-       "q": "Do you supply hill districts outside Imphal?",
-       "a": "Yes, wherever a truck can reach. Tell us the location and road access, and we will plan dispatch and installation with you."
-      }
-     ],
-     "id": "city-faq"
+    "formTitle": "Plan Your Playground in Manipur"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Playground equipment manufacturer and supplier for Manipur",
+    "paragraphs": [
+     "FunPlay Systems designs and manufactures outdoor playground equipment for schools, community grounds, parks and housing colonies in Manipur. Level open ground is easiest to find in the Imphal valley and the towns around it, such as Thoubal and Bishnupur. We also supply district headquarters in the surrounding hills, where sites are smaller and need more planning.",
+     "All equipment is built at our factory in Vasai, near Mumbai, and sent to Manipur by road. A local dealer or our own installation team then installs it, self-standing or grouted depending on the ground. Schools, churches and local clubs in the state often share one ground for play, sport and community events. We plan the playground in a corner that does not get in the way of football or gatherings. We also mark the safe play area on a layout drawing so everyone can see the space it needs."
+    ],
+    "photo": {
+     "src": "/images/g20.webp",
+     "alt": "FunPlay play station with orange slides and a swing set installed in a park"
     }
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn",
+   "component": "CityTopics",
    "props": {
-    "spanText": "Manipur",
-    "h2Text": "Cities we supply in Manipur",
+    "topics": [
+     {
+      "title": "Valley weather and choosing equipment",
+      "paragraphs": [
+       "Imphal has mild summers, cold winter mornings and heavy monsoon rain. Low ground near Loktak and the rivers can stay wet for days, so raise the play area and give it a drainage slope. Rubber flooring under swings and slides is safer than bare earth, which turns to mud in the rains. Valley summers are mild, so drainage matters more here than shade. Check swing hangers and bolts after the monsoon, since damp months wear moving parts faster.",
+       [
+        "For a shared community ground, equipment that many children use at once works best, such as a merry-go-round, a double swing or a structure from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals/nature-sparsh.html"
+         },
+         "c": [
+          "Nature Sparsh"
+         ]
+        },
+        " range. Imphal buyers can read our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-imphal.html"
+         },
+         "c": [
+          "playground page for Imphal"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Manipur",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       "For a site in Manipur, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "School playground equipment for Manipur",
+      "paragraphs": [
+       [
+        "Schools usually ask for equipment that is easy to watch over. One open zone per age group, with clear sight lines for the teacher on duty, works better than pieces scattered over the ground. Low ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "slides"
+         ]
+        },
+        " go near the nursery block and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " further out."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Manipur."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Children's park equipment for Manipur",
+      "paragraphs": [
+       [
+        "In a housing society, the play area is often close to parking, paths or a clubhouse. The layout drawing shows the clear ground each piece needs, so nothing swings into a walkway. Adults who come along can use ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " placed a little away from the children."
+       ],
+       [
+        "Before you ask for quotes, decide who will look after the equipment and how often it will be checked. The guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " explains this in more detail, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " will find advice on fitting play areas into new projects."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+       "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Manipur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Manipur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can a playground share a ground with a football field?",
+      "a": "Yes, if it sits in a corner with clear space around it and away from the goal areas. Our layout drawing shows the safe play area so you can plan the rest of the ground around it."
+     },
+     {
+      "q": "Which surface is best under playground equipment in a wet valley?",
+      "a": "Rubber flooring on a raised, well-drained base. It softens falls and dries much faster than soil or grass after rain. We supply it along with the equipment."
+     },
+     {
+      "q": "Do you supply hill districts outside Imphal?",
+      "a": "Yes, wherever a truck can reach. Tell us the location and road access, and we will plan dispatch and installation with you."
+     },
+     {
+      "q": "What is the price of playground equipment in Manipur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-imphal.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Imphal"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
+     },
+     {
+      "q": "Can I buy directly from the manufacturer in Manipur?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Manipur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Manipur take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+     },
+     {
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Cities we supply in Manipur",
+    "lead": "Open the page for your city to see local details.",
+    "links": [
+     {
+      "label": "Playground equipment in Imphal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-imphal.html"
      }
     ]
    }
@@ -211,11 +504,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Manipur",
+    "Manipur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-manipur.html"
    ]
   ],
@@ -239,6 +532,38 @@
    [
     "Do you supply hill districts outside Imphal?",
     "Yes, wherever a truck can reach. Tell us the location and road access, and we will plan dispatch and installation with you."
+   ],
+   [
+    "What is the price of playground equipment in Manipur?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Manipur?",
+    "Yes. Schools, builders, societies and municipal bodies in Manipur can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Manipur take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -1,16 +1,16 @@
 {
  "path": "/corecraft/fun-fitness-equipment.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Manufacturer | Fun Fitness | FunPlay",
-  "description": "39 outdoor gym machines by FunPlay: air walkers, leg press, chest press, twisters and multi-station gyms for parks and societies. Get a quote.",
+  "description": "41 outdoor gym machines by FunPlay: air walkers, leg press, chest press, twisters and multi-station gyms for parks and societies. Get a quote.",
   "canonical": "https://funplaysystems.com/corecraft/fun-fitness-equipment.html",
   "robots": null,
   "og": {
    "og:type": "website",
    "og:title": "Outdoor Gym Equipment Manufacturer | Fun Fitness | FunPlay",
-   "og:description": "39 outdoor gym machines by FunPlay: air walkers, leg press, chest press, twisters and multi-station gyms for parks and societies. Get a quote.",
+   "og:description": "41 outdoor gym machines by FunPlay: air walkers, leg press, chest press, twisters and multi-station gyms for parks and societies. Get a quote.",
    "og:url": "https://funplaysystems.com/corecraft/fun-fitness-equipment.html",
    "og:image": "https://funplaysystems.com/images/Fun-Walker-Single-product-catalogue.jpg",
    "og:site_name": "FunPlay Systems",
@@ -20,716 +20,455 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "bb71275d2f"
- ],
  "h1": "Outdoor Gym Equipment: Fun Fitness Range",
  "data": {
   "cardImage": "/images/Fun-Walker-Single-product-catalogue.jpg"
  },
  "sections": [
   {
-   "component": "OutdoorGymEquipmentFun",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness"
+     }
+    ],
+    "h1Text": [
+     "Outdoor Gym Equipment: ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Active play"
+       "Fun Fitness Range"
       ]
      }
     ],
-    "h1Text": "Outdoor Gym Equipment: Fun Fitness Range"
+    "introText": "Outdoor gym machines for parks, societies and walking tracks: air walkers, leg and chest presses, waist twisters, tai chi wheels and multi-station gyms. Many come as single and double machines, so two people can exercise side by side.",
+    "models": [
+     "/corecraft/fun-fitness-equipment/leg-press.html",
+     "/corecraft/fun-fitness-equipment/leg-press-double.html",
+     "/corecraft/fun-fitness-equipment/leg-extension.html",
+     "/corecraft/fun-fitness-equipment/pendulum.html",
+     "/corecraft/fun-fitness-equipment/pendulum-double.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html",
+     "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html",
+     "/corecraft/fun-fitness-equipment/chest-press.html",
+     "/corecraft/fun-fitness-equipment/chest-press-double.html",
+     "/corecraft/fun-fitness-equipment/shoulder-press.html",
+     "/corecraft/fun-fitness-equipment/shoulder-press-double.html",
+     "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html",
+     "/corecraft/fun-fitness-equipment/shoulder-twirl.html",
+     "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html",
+     "/corecraft/fun-fitness-equipment/tai-chi.html",
+     "/corecraft/fun-fitness-equipment/tai-chi-double.html",
+     "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/parallel-bar.html",
+     "/corecraft/fun-fitness-equipment/parallel-bar-double.html",
+     "/corecraft/fun-fitness-equipment/pull-up-station.html",
+     "/corecraft/fun-fitness-equipment/standing-twister-single.html",
+     "/corecraft/fun-fitness-equipment/seating-twister-single.html",
+     "/corecraft/fun-fitness-equipment/twister-three-way.html",
+     "/corecraft/fun-fitness-equipment/seating-twister-three-way.html",
+     "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html",
+     "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html",
+     "/corecraft/fun-fitness-equipment/abb-trainer.html",
+     "/corecraft/fun-fitness-equipment/leg-lift-post.html",
+     "/corecraft/fun-fitness-equipment/fun-walker-single.html",
+     "/corecraft/fun-fitness-equipment/fun-walker-double.html",
+     "/corecraft/fun-fitness-equipment/step-trainer.html",
+     "/corecraft/fun-fitness-equipment/ski-trainer.html",
+     "/corecraft/fun-fitness-equipment/fun-cycle.html",
+     "/corecraft/fun-fitness-equipment/fun-rider.html",
+     "/corecraft/fun-fitness-equipment/fun-rower.html",
+     "/corecraft/fun-fitness-equipment/6-station-multi-gym.html",
+     "/corecraft/fun-fitness-equipment/8-station-multi-gym.html",
+     "/corecraft/fun-fitness-equipment/cross-fit.html"
+    ],
+    "countText": "41 outdoor gym machines",
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-image.jpg",
+     "alt": "8 Station Multi Gym outdoor gym frame in ocean grey with eight exercise stations",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 51.8,
+     "bg": "rgb(255 255 255)",
+     "caption": "8 Station Multi Gym",
+     "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 41 outdoor gym machines",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Fun Walker Single outdoor air walker with orange pedals",
-      "imgSrc": "/images/Fun-Walker-Single-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/fun-walker-single.html",
-      "aText": " View Product ",
-      "divText": [
+      "id": "legs",
+      "h3Text": "Legs",
+      "items": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Fun Walker Single"
-        ]
+        "text": "Our single Leg Press has one orange seat and two footplates on a swinging arm.",
+        "imgSrc": "/images/leg-press-product-catalogue.jpg",
+        "imgAlt": "Single-user outdoor leg press with orange seat",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "text": "The Leg Press Double gives two people a seated leg press each, on one frame finished in lavender with orange seats.",
+        "imgSrc": "/images/leg-press-double-product-catalogue.jpg",
+        "imgAlt": "Two-user outdoor leg press with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "text": "The Leg Extension is a seated station in Ocean Grey for strengthening the front of the thighs.",
+        "imgSrc": "/images/Leg-Extension-product-catalogue.jpg",
+        "imgAlt": "Leg extension outdoor gym station in grey",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "text": "Our single Pendulum is a one-person swing step with an orange footplate.",
+        "imgSrc": "/images/pendulum-product-catalogue.jpg",
+        "imgAlt": "Single-user pendulum swing exerciser with orange footplate",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "text": "The Pendulum Double gives two people a swinging step each.",
+        "imgSrc": "/images/pendulum-double-product-catalogue.jpg",
+        "imgAlt": "Two-user pendulum swing exerciser with orange footplates",
+        "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+       },
+       {
+        "text": "The Leg Press Cum Pendulum joins two leg machines on one frame.",
+        "imgSrc": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+        "imgAlt": "Leg press cum pendulum outdoor gym combo with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+       },
+       {
+        "text": "On the Leg Press Cum Standing Twister, one user sits and pushes the footplates of the leg press while another stands on the twister and turns the hips from side to side.",
+        "imgSrc": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
+        "imgAlt": "Leg press cum standing twister outdoor gym combo with orange seat and wheel",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
+       },
+       {
+        "text": "The Leg Press Cum Parallel Bar pairs a seated leg press with a set of parallel bars.",
+        "imgSrc": "/images/Leg-Cum-Parallel-Bar-product-catalogue.jpg",
+        "imgAlt": "Leg press cum parallel bar outdoor gym station with orange seat",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
+       },
+       {
+        "text": "This three-in-one frame puts a leg press, an air walker and a seated twister together.",
+        "imgSrc": "/images/Leg-Press-Cum-fun-Walker-Cum-Seating-Twister-product-catalogue.jpg",
+        "imgAlt": "Leg press cum fun walker cum seating outdoor gym combo",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
        }
       ]
      },
      {
-      "imgAlt": "Fun Walker Double two-user outdoor air walker with orange pedals",
-      "imgSrc": "/images/Fun-Walker-Double-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/fun-walker-double.html",
-      "aText": " View Product ",
-      "divText": [
+      "id": "upper-body",
+      "h3Text": "Chest, shoulders and arms",
+      "items": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Fun Walker Double"
-        ]
+        "text": "The Chest Press is the single-user version of our outdoor pressing machine: one orange seat, a backrest and two handles at chest height.",
+        "imgSrc": "/images/chest-press-product-catalogue.jpg",
+        "imgAlt": "Single-user outdoor chest press station with orange seat",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "text": "The Chest Press Double has two seats facing pressing handles, so two people can do the same upper-body exercise side by side.",
+        "imgSrc": "/images/chest-press-double-product-catalogue.jpg",
+        "imgAlt": "Two-user outdoor chest press station with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "text": "The single Shoulder Press in our Fun Fitness range has one orange seat with a backrest on a grey post, and two handles that reach forward above the user's head.",
+        "imgSrc": "/images/Shoulder-Press-product-image.jpg",
+        "imgAlt": "Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press.html"
+       },
+       {
+        "text": "The Shoulder Press Double has two seats with handles above shoulder height, so two users can press upward side by side.",
+        "imgSrc": "/images/shoulder-press-double-product-catalogue.jpg",
+        "imgAlt": "Two-user shoulder press outdoor gym station with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+       },
+       {
+        "text": "The Chest Press Cum Shoulder Press combines two pressing machines on one frame, each with its own orange seat.",
+        "imgSrc": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+        "imgAlt": "Chest press cum shoulder press outdoor gym station with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "text": "The Shoulder Twirl is a single shoulder wheel on a post, finished in Ocean Grey.",
+        "imgSrc": "/images/Shoulder-twirl-product-catalogue.jpg",
+        "imgAlt": "Shoulder twirl outdoor gym wheel in grey",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+       },
+       {
+        "text": "The Shoulder Twirl Double has two shoulder wheels on one post, so two people can exercise side by side.",
+        "imgSrc": "/images/shoulder-twirl-double-product-catalogue.jpg",
+        "imgAlt": "Two-user shoulder twirl wheel outdoor gym station",
+        "href": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+       },
+       {
+        "text": "The Tai Chi is our single-user spinner, with two orange hand wheels set on a frame at chest height.",
+        "imgSrc": "/images/Tai-chi-product-catalogue.jpg",
+        "imgAlt": "Tai chi spinner outdoor gym station with two orange hand wheels",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "text": "The Tai Chi Double has two sets of orange hand wheels on one frame, so two people can do tai chi arm circles side by side.",
+        "imgSrc": "/images/Tai-chi-product-catalogue.jpg",
+        "imgAlt": "Tai chi spinner outdoor gym station with two orange hand wheels",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "text": "The Tai Chi Cum Standing Twister joins two standing stations.",
+        "imgSrc": "/images/Tai-chi-cum-standing-twister-product-catalogue.jpg",
+        "imgAlt": "Tai chi cum standing twister outdoor gym station with orange wheels",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html"
+       },
+       {
+        "text": "The Parallel Bar is a single station in Ocean Grey: one post with a pair of angled bars that a user grips on either side of the body.",
+        "imgSrc": "/images/parallel-bar-product-catalogue.jpg",
+        "imgAlt": "Parallel bar outdoor gym station in grey",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "text": "The Parallel Bar Double is an Ocean Grey post with two sets of angled bars, one on each side, so two people can use it at once.",
+        "imgSrc": "/images/Parallel-Bar-Double-product-image.jpg",
+        "imgAlt": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       },
+       {
+        "text": "The Pull Up Station in Ocean Grey combines an overhead bar for pull-ups with bars for dips.",
+        "imgSrc": "/images/pull-up-station-product-catalogue.jpg",
+        "imgAlt": "Pull-up station outdoor gym frame in grey",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
        }
       ]
      },
      {
-      "imgAlt": "Step trainer outdoor gym machine with orange pedals",
-      "imgSrc": "/images/Step-Trainer-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/step-trainer.html",
-      "aText": " View Product ",
-      "divText": [
+      "id": "waist",
+      "h3Text": "Waist and stomach",
+      "items": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Step Trainer"
-        ]
+        "text": "The Standing Twister Single is a one-person waist twister.",
+        "imgSrc": "/images/Standing-twister-Single-product-catalogue.jpg",
+        "imgAlt": "Standing twister single outdoor gym station with orange wheel and footplate",
+        "href": "/corecraft/fun-fitness-equipment/standing-twister-single.html"
+       },
+       {
+        "text": "The Seating Twister Single is a one-person seated waist twister with an orange seat and a handle wheel.",
+        "imgSrc": "/images/Seating-Twister-Single-product-catalogue.jpg",
+        "imgAlt": "Seating twister single outdoor gym station with orange seat and wheel",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+       },
+       {
+        "text": "The Twister Three Way is a standing waist twister for three people, with orange footplates around a central handle wheel.",
+        "imgSrc": "/images/twister-three-way-product-catalogue.jpg",
+        "imgAlt": "Three-way standing twister outdoor gym station with orange footplates",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "text": "The Seating Twister Three Way has three orange seats arranged around one frame, each with its own handle, so three people can do seated waist twists at the same time.",
+        "imgSrc": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+        "imgAlt": "Three-way seating twister outdoor gym station with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "text": "This combination reverses the mix of our other twister set: two seated waist-twist stations and one standing station on a single frame.",
+        "imgSrc": "/images/2-seating-cum-1-standing-twister-product-catalogue.jpg",
+        "imgAlt": "2 seating cum 1 standing twister outdoor gym equipment with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html"
+       },
+       {
+        "text": "The 1 Seating Cum 2 Standing Twister puts three waist-twist stations on one frame: one for a seated user and two for people standing.",
+        "imgSrc": "/images/1-seating-cum-2-standing-twister-product-catalogue.jpg",
+        "imgAlt": "1 seating cum 2 standing twister outdoor gym equipment with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html"
+       },
+       {
+        "text": "The Seating Twister Cum Tai Chi puts two gentle exercises on one frame.",
+        "imgSrc": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+        "imgAlt": "Seating twister cum tai chi outdoor gym station with orange wheels and seat",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "text": "The ABB Trainer is an outdoor bench for abdominal exercises, with a curved orange backrest.",
+        "imgSrc": "/images/abb-trainer-product-catalogue.jpg",
+        "imgAlt": "ABB trainer outdoor ab bench with orange backrest",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       },
+       {
+        "text": "The Leg Lift Post is a combination station around a single grey post.",
+        "imgSrc": "/images/Leg-Lift-Post-product-catalogue.jpg",
+        "imgAlt": "Leg lift post outdoor gym station with orange seat and wheel",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
        }
       ]
      },
      {
-      "imgAlt": "Ski trainer outdoor cross-country exerciser with orange footplates",
-      "imgSrc": "/images/Ski-Trainer-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/ski-trainer.html",
-      "aText": " View Product ",
-      "divText": [
+      "id": "cardio",
+      "h3Text": "Walking, cycling and rowing",
+      "items": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Ski Trainer"
-        ]
+        "text": "The Fun Walker Single is our one-person air walker, with orange foot pedals hung from a frame and handles to hold.",
+        "imgSrc": "/images/Fun-Walker-Single-product-catalogue.jpg",
+        "imgAlt": "Fun Walker Single outdoor air walker with orange pedals",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "text": "The Fun Walker Double is an air walker for two people.",
+        "imgSrc": "/images/Fun-Walker-Double-product-catalogue.jpg",
+        "imgAlt": "Fun Walker Double two-user outdoor air walker with orange pedals",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "text": "The Step Trainer is a stair-climbing machine with two orange foot pedals.",
+        "imgSrc": "/images/Step-Trainer-product-catalogue.jpg",
+        "imgAlt": "Step trainer outdoor gym machine with orange pedals",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "text": "The Ski Trainer copies the movement of cross-country skiing.",
+        "imgSrc": "/images/Ski-Trainer-product-catalogue.jpg",
+        "imgAlt": "Ski trainer outdoor cross-country exerciser with orange footplates",
+        "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+       },
+       {
+        "text": "The Fun Cycle is an outdoor exercise cycle with an orange seat and an orange steering wheel.",
+        "imgSrc": "/images/Fun-Cycle-product-catalogue.jpg",
+        "imgAlt": "Fun Cycle outdoor exercise cycle with orange seat and steering wheel",
+        "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+       },
+       {
+        "text": "The Fun Rider is a horse-rider machine with an orange seat and handlebar.",
+        "imgSrc": "/images/Fun-Rider-product-catalogue.jpg",
+        "imgAlt": "Fun Rider outdoor horse-rider exercise machine with orange seat",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       },
+       {
+        "text": "The Fun Rower copies a rowing action outdoors, with an orange seat and footrests.",
+        "imgSrc": "/images/Fun-Rower-product-catalogue.jpg",
+        "imgAlt": "Fun Rower outdoor rowing machine with orange seat and footrests",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
        }
       ]
      },
      {
-      "imgAlt": "Single-user outdoor chest press station with orange seat",
-      "imgSrc": "/images/chest-press-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/chest-press.html",
-      "aText": " View Product ",
-      "divText": [
+      "id": "multi",
+      "h3Text": "Multi-station gyms",
+      "items": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Chest Press"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Two-user outdoor chest press station with orange seats",
-      "imgSrc": "/images/chest-press-double-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/chest-press-double.html",
-      "aText": " View Product ",
-      "divText": [
+        "text": "The 6 Station Multi Gym is a hexagonal frame with six exercise stations around it, finished in orange and grey.",
+        "imgSrc": "/images/6-station-multi-gym-product-catalogue.jpg",
+        "imgAlt": "6 station multi gym outdoor fitness frame with orange seats and handles",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Chest Press Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Two-user shoulder press outdoor gym station with orange seats",
-      "imgSrc": "/images/shoulder-press-double-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/shoulder-press-double.html",
-      "aText": " View Product ",
-      "divText": [
+        "text": "The 8 Station Multi Gym is our larger multi-station frame, finished in Ocean Grey, with eight exercise stations on one structure.",
+        "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+        "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Shoulder Press Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Chest press cum shoulder press outdoor gym station with orange seats",
-      "imgSrc": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Chest Press Cum Shoulder Press"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Pull-up station outdoor gym frame in grey",
-      "imgSrc": "/images/pull-up-station-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/pull-up-station.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Pull Up Station"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Single-user outdoor leg press with orange seat",
-      "imgSrc": "/images/leg-press-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-press.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Press"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Two-user outdoor leg press with orange seats",
-      "imgSrc": "/images/leg-press-double-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-press-double.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Press Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Leg press cum parallel bar outdoor gym station with orange seat",
-      "imgSrc": "/images/Leg-Cum-Parallel-Bar-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Press Cum parallel Bar"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Leg press cum pendulum outdoor gym combo with orange seats",
-      "imgSrc": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Press Cum Pendulum"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Leg press cum standing twister outdoor gym combo with orange seat and wheel",
-      "imgSrc": "/images/leg-press-cum-standing-twister-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Press Cum Standing Twister"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Leg press cum fun walker cum seating outdoor gym combo",
-      "imgSrc": "/images/Leg-Press-Cum-fun-Walker-Cum-Seating-Twister-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Press Cum fun Walker Cum Seating Twister"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Leg extension outdoor gym station in grey",
-      "imgSrc": "/images/Leg-Extension-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-extension.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Extension"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Leg lift post outdoor gym station with orange seat and wheel",
-      "imgSrc": "/images/Leg-Lift-Post-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/leg-lift-post.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Leg Lift Post"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Tai chi spinner outdoor gym station with two orange hand wheels",
-      "imgSrc": "/images/Tai-chi-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/tai-chi.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Tai Chi"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Tai chi spinner outdoor gym station with two orange hand wheels",
-      "imgSrc": "/images/Tai-chi-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/tai-chi-double.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Tai Chi Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Tai chi cum standing twister outdoor gym station with orange wheels",
-      "imgSrc": "/images/Tai-chi-cum-standing-twister-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Tai Chi Cum Standing Twister"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Standing twister single outdoor gym station with orange wheel and footplate",
-      "imgSrc": "/images/Standing-twister-Single-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/standing-twister-single.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Standing Twister Single"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Seating twister single outdoor gym station with orange seat and wheel",
-      "imgSrc": "/images/Seating-Twister-Single-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/seating-twister-single.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Seating Twister Single"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Three-way standing twister outdoor gym station with orange footplates",
-      "imgSrc": "/images/twister-three-way-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/twister-three-way.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Twister Three Way"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Three-way seating twister outdoor gym station with orange seats",
-      "imgSrc": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Seating Twister Three Way"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "2 seating cum 1 standing twister outdoor gym equipment with orange seats",
-      "imgSrc": "/images/2-seating-cum-1-standing-twister-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "2 Seating Cum 1 Standing Twister"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "1 seating cum 2 standing twister outdoor gym equipment with orange seats",
-      "imgSrc": "/images/1-seating-cum-2-standing-twister-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "1 Seating Cum 2 Standing Twister"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Seating twister cum tai chi outdoor gym station with orange wheels and seat",
-      "imgSrc": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Seating Twister Cum Tai Chi"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Single-user pendulum swing exerciser with orange footplate",
-      "imgSrc": "/images/pendulum-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/pendulum.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Pendulum"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Two-user pendulum swing exerciser with orange footplates",
-      "imgSrc": "/images/pendulum-double-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/pendulum-double.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Pendulum Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Fun Rower outdoor rowing machine with orange seat and footrests",
-      "imgSrc": "/images/Fun-Rower-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/fun-rower.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Fun Rower"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Fun Rider outdoor horse-rider exercise machine with orange seat",
-      "imgSrc": "/images/Fun-Rider-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/fun-rider.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Fun Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Fun Cycle outdoor exercise cycle with orange seat and steering wheel",
-      "imgSrc": "/images/Fun-Cycle-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/fun-cycle.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Fun Cycle"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "ABB trainer outdoor ab bench with orange backrest",
-      "imgSrc": "/images/abb-trainer-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/abb-trainer.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "ABB Trainer"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Parallel bar outdoor gym station in grey",
-      "imgSrc": "/images/parallel-bar-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/parallel-bar.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Parallel Bar"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Shoulder twirl outdoor gym wheel in grey",
-      "imgSrc": "/images/Shoulder-twirl-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/shoulder-twirl.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Shoulder Twirl"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Two-user shoulder twirl wheel outdoor gym station",
-      "imgSrc": "/images/shoulder-twirl-double-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Shoulder Twirl Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Parallel bar outdoor gym station in grey",
-      "imgSrc": "/images/parallel-bar-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/parallel-bar.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Parallel Bar Double"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
-      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "8 Station Multi Gym"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "6 station multi gym outdoor fitness frame with orange seats and handles",
-      "imgSrc": "/images/6-station-multi-gym-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "6 Station Multi gym"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Cross Fit outdoor gym frame with monkey bars and exercise stations",
-      "imgSrc": "/images/cross-fit-product-catalogue.jpg",
-      "aHref": "/corecraft/fun-fitness-equipment/cross-fit.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Cross Fit"
-        ]
+        "text": "Cross Fit is a frame built for bodyweight training, with monkey bars, pull-up bars and several exercise stations on one structure.",
+        "imgSrc": "/images/cross-fit-product-catalogue.jpg",
+        "imgAlt": "Cross Fit outdoor gym frame with monkey bars and exercise stations",
+        "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every machine",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from CoreCraft",
+    "items": [
+     {
+      "h3Text": "Garden Decor",
+      "text": "Benches, gazebos, pergolas, canopy swings and bins.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "h3Text": "Castle Crest",
+      "text": "Castle play stations with turrets and spire canopies.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "h3Text": "Clown Capade",
+      "text": "Circus play stations with jester-hat canopies.",
+      "imgSrc": "/images/Jumbo-Jive-product-catalogue.jpg",
+      "imgAlt": "Jumbo Jive multi-colour circus playground with towers, slides and swings",
+      "href": "/corecraft/clown-capade.html"
+     },
+     {
+      "h3Text": "Forestia",
+      "text": "Jungle play stations with flower and tree canopies.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/fun-fitness-equipment.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "outdoor gym equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -755,44 +494,144 @@
   "pageType": "CollectionPage",
   "itemList": [
    [
-    "1 Seating Cum 2 Standing Twister Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html"
+    "Leg Press Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press.html"
    ],
    [
-    "2 Seating Cum 1 Standing Twister Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html"
+    "Leg Press Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-double.html"
    ],
    [
-    "6 Station Multi Gym Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+    "Leg Extension Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-extension.html"
    ],
    [
-    "8 Station Multi Gym Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+    "Pendulum Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pendulum.html"
    ],
    [
-    "Shoulder Twirl Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+    "Pendulum Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pendulum-double.html"
    ],
    [
-    "ABB Trainer Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/abb-trainer.html"
+    "Leg Press Cum Pendulum Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
    ],
    [
-    "Chest Press Cum Shoulder Press Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+    "Leg Press Cum Standing Twister Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
    ],
    [
-    "Chest Press Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-double.html"
+    "Leg Press Cum Parallel Bar Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
+   ],
+   [
+    "Leg Press Cum Fun Walker Cum Seating Twister Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
    ],
    [
     "Chest Press Outdoor Gym Equipment",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press.html"
    ],
    [
-    "Cross Fit Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/cross-fit.html"
+    "Chest Press Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-double.html"
+   ],
+   [
+    "Shoulder Press",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-press.html"
+   ],
+   [
+    "Shoulder Press Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+   ],
+   [
+    "Chest Press Cum Shoulder Press Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+   ],
+   [
+    "Shoulder Twirl Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+   ],
+   [
+    "Shoulder Twirl Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/Shoulder-twirl-double.html"
+   ],
+   [
+    "Tai Chi Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi.html"
+   ],
+   [
+    "Tai Chi Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi-double.html"
+   ],
+   [
+    "Tai Chi Cum Standing Twister Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html"
+   ],
+   [
+    "Parallel Bar Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/parallel-bar.html"
+   ],
+   [
+    "Parallel Bar Double",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+   ],
+   [
+    "Pull Up Station Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pull-up-station.html"
+   ],
+   [
+    "Standing Twister Single Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/standing-twister-single.html"
+   ],
+   [
+    "Seating Twister Single Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-single.html"
+   ],
+   [
+    "Twister Three Way Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/twister-three-way.html"
+   ],
+   [
+    "Seating Twister Three Way Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+   ],
+   [
+    "2 Seating Cum 1 Standing Twister Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html"
+   ],
+   [
+    "1 Seating Cum 2 Standing Twister Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html"
+   ],
+   [
+    "Seating Twister Cum Tai Chi Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+   ],
+   [
+    "ABB Trainer Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/abb-trainer.html"
+   ],
+   [
+    "Leg Lift Post Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-lift-post.html"
+   ],
+   [
+    "Fun Walker Single Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-single.html"
+   ],
+   [
+    "Fun Walker Double Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-double.html"
+   ],
+   [
+    "Step Trainer Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/step-trainer.html"
+   ],
+   [
+    "Ski Trainer Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/ski-trainer.html"
    ],
    [
     "Fun Cycle Outdoor Gym Equipment",
@@ -807,109 +646,22 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-rower.html"
    ],
    [
-    "Fun Walker Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-double.html"
+    "6 Station Multi Gym Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
    ],
    [
-    "Fun Walker Single Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/fun-walker-single.html"
+    "8 Station Multi Gym Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
    ],
    [
-    "Leg Extension Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-extension.html"
-   ],
-   [
-    "Leg Lift Post Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-lift-post.html"
-   ],
-   [
-    "Leg Press Cum Fun Walker Cum Seating Twister Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-fun-walker-cum-seating-twister.html"
-   ],
-   [
-    "Leg Press Cum Parallel Bar Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
-   ],
-   [
-    "Leg Press Cum Pendulum Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
-   ],
-   [
-    "Leg Press Cum Standing Twister Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-cum-standing-twister.html"
-   ],
-   [
-    "Leg Press Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press-double.html"
-   ],
-   [
-    "Leg Press Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/leg-press.html"
-   ],
-   [
-    "Parallel Bar Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/parallel-bar.html"
-   ],
-   [
-    "Pendulum Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pendulum-double.html"
-   ],
-   [
-    "Pendulum Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pendulum.html"
-   ],
-   [
-    "Pull Up Station Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/pull-up-station.html"
-   ],
-   [
-    "Seating Twister Cum Tai Chi Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
-   ],
-   [
-    "Seating Twister Single Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-single.html"
-   ],
-   [
-    "Seating Twister Three Way Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
-   ],
-   [
-    "Shoulder Press Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-press-double.html"
-   ],
-   [
-    "Shoulder Twirl Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/shoulder-twirl.html"
-   ],
-   [
-    "Ski Trainer Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/ski-trainer.html"
-   ],
-   [
-    "Standing Twister Single Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/standing-twister-single.html"
-   ],
-   [
-    "Step Trainer Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/step-trainer.html"
-   ],
-   [
-    "Tai Chi Cum Standing Twister Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi-cum-standing-twister.html"
-   ],
-   [
-    "Tai Chi Double Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi-double.html"
-   ],
-   [
-    "Tai Chi Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/tai-chi.html"
-   ],
-   [
-    "Twister Three Way Outdoor Gym Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment/twister-three-way.html"
+    "Cross Fit Outdoor Gym Equipment",
+    "https://funplaysystems.com/corecraft/fun-fitness-equipment/cross-fit.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

@@ -1,0 +1,716 @@
+{
+ "path": "/playground-slides.html",
+ "type": "page",
+ "header": "light",
+ "seo": {
+  "title": "Playground Slides: 3, 5 and 7 ft, 18 Designs | FunPlay",
+  "description": "Playground slides made in India in 3, 5 and 7 ft heights: straight, wave, curve, spiral and tunnel designs for schools, societies and parks. Get a free quote.",
+  "canonical": "https://funplaysystems.com/playground-slides.html",
+  "robots": "index, follow",
+  "og": {
+   "og:type": "website",
+   "og:title": "Playground Slides: 3, 5 and 7 ft, 18 Designs | FunPlay",
+   "og:description": "Playground slides made in India in 3, 5 and 7 ft heights: straight, wave, curve, spiral and tunnel designs for schools, societies and parks. Get a free quote.",
+   "og:url": "https://funplaysystems.com/playground-slides.html",
+   "og:image": "https://funplaysystems.com/images/projects/st-andrews-school-telengana/9.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/city-landing.css"
+ ],
+ "h1": "Playground Slides Manufacturer & Supplier in India",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Products",
+    "https://funplaysystems.com/Products.html"
+   ],
+   [
+    "Playground Slides",
+    "https://funplaysystems.com/playground-slides.html"
+   ]
+  ],
+  "service": {
+   "name": "Playground Slides Manufacturer & Supplier in India",
+   "serviceType": "Playground Slides supply",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Playground slides made in India in 3, 5 and 7 ft heights: straight, wave, curve, spiral and tunnel designs for schools, societies and parks. Get a free quote."
+  },
+  "faq": [
+   [
+    "What are the slides made of?",
+    "The chutes are roto-moulded plastic and the frames are galvanised steel."
+   ],
+   [
+    "Which slide is right for a housing society?",
+    "A 5 ft slide suits most primary school children. If toddlers use the same garden, add a 3 ft slide in its own corner."
+   ],
+   [
+    "How much space does a slide need?",
+    "It depends on the height and the shape. Send us the size of your site, and we will mark the free area around the slide on a layout drawing."
+   ],
+   [
+    "Can we choose the colour?",
+    "Yes. The slides are shown in our Play Red and Play Yellow colours, and we offer 12 plastic colours."
+   ],
+   [
+    "Can you add a slide to our present playground?",
+    "Send us photos and the sizes. We will tell you whether there is enough free space, and which slide can stand beside your equipment."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Playground Slides"
+     }
+    ],
+    "title": "Playground Slides Manufacturer & Supplier in India",
+    "tagline": "3 ft, 5 ft and 7 ft slides in 10 shapes",
+    "points": [
+     "18 slides made in our own factory",
+     "Straight, wave, curve, zig zag, spiral and tunnel shapes",
+     "Delivered and installed across India"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/9.jpg",
+     "alt": "Boy coming down a pink FunPlay slide at St. Andrews High School, Telangana"
+    },
+    "formTitle": "Get a Quote for Slides",
+    "source": "slides-page"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/st-andrews-school-telengana/6.jpg",
+      "alt": "Two children on a wide double slide at a school"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Upside-down house with a green tube slide at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "Orange tube slide and wave slides at a resort in Dindigul"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house with a long blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "Play station with four orange slides in a park"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/4.jpg",
+      "alt": "Yellow slide on a small play station at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/g16.webp",
+      "alt": "Blue tube slide and open slide on a play tower"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide cream slide on a wooden frame at a school"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Slides made by the people who sell them",
+    "paragraphs": [
+     "The slide is the piece every child runs to first. We design our slides, mould them in our own roto-moulding plant and build the steel frames at the same factory in Vasai, near Mumbai.",
+     "You can order a slide on its own, with a ladder or a tower, or choose a play station that has several slides on one structure."
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/6.jpg",
+     "alt": "Two children at the bottom of a wide slide at St. Andrews High School"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Our slides by height",
+    "lead": "Choose the height first, then open a shape to see its details.",
+    "groups": [
+     {
+      "title": "3 ft slides",
+      "text": "For toddlers and preschool children.",
+      "photo": {
+       "src": "/images/Slides-1-3foot.jpg",
+       "alt": "Straight Open Slide red and yellow straight open slide with steel ladder"
+      },
+      "links": [
+       {
+        "label": "Straight Open Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
+       },
+       {
+        "label": "Curve Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
+       },
+       {
+        "label": "Double Wave Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
+       },
+       {
+        "label": "Shrimp Slide (3 ft)",
+        "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
+       }
+      ]
+     },
+     {
+      "title": "5 ft slides",
+      "text": "For primary school children. The most common height.",
+      "photo": {
+       "src": "/images/Wave-Slide-product-catalogue.jpg",
+       "alt": "Red wave slide with steel ladder"
+      },
+      "links": [
+       {
+        "label": "Wave Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html"
+       },
+       {
+        "label": "Double Wave Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
+       },
+       {
+        "label": "S Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/s-slide.html"
+       },
+       {
+        "label": "Zig Zag Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html"
+       },
+       {
+        "label": "Spiral Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html"
+       },
+       {
+        "label": "Spiral Tunnel Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html"
+       },
+       {
+        "label": "Straight Tunnel Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
+       },
+       {
+        "label": "Curve Slide (5 ft)",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html"
+       }
+      ]
+     },
+     {
+      "title": "7 ft slides",
+      "text": "For older, confident children.",
+      "photo": {
+       "src": "/images/Straight-Open-Slide7-product-catalogue.jpg",
+       "alt": "Red and yellow straight open slide, 7 ft height, with steel ladder"
+      },
+      "links": [
+       {
+        "label": "Straight Open Slide (7 ft)",
+        "href": "/corecraft/individual-equipment/slide-7foot-height/straight-open-slide.html"
+       },
+       {
+        "label": "Curve Slide (7 ft)",
+        "href": "/corecraft/individual-equipment/slide-7foot-height/curve-slide.html"
+       },
+       {
+        "label": "Zig Zag Slide (7 ft)",
+        "href": "/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html"
+       },
+       {
+        "label": "Spiral Slide (7 ft)",
+        "href": "/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html"
+       },
+       {
+        "label": "Spiral Tunnel Slide (7 ft)",
+        "href": "/corecraft/individual-equipment/slide-7foot-height/spiral-tunnel-slide.html"
+       },
+       {
+        "label": "Straight Tunnel Slide (7 ft)",
+        "href": "/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html"
+       }
+      ]
+     }
+    ],
+    "square": true
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "Choose the height by age",
+      "paragraphs": [
+       [
+        "A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slide"
+         ]
+        },
+        " suits toddlers and preschool children. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+         },
+         "c": [
+          "5 ft slide"
+         ]
+        },
+        " suits most primary school children, so schools and housing societies choose it most."
+       ],
+       [
+        "A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+         },
+         "c": [
+          "7 ft slide"
+         ]
+        },
+        " gives a long, fast ride. It is for older children, and it needs a larger free area and a thicker safety surface."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/9.jpg",
+       "alt": "Boy coming down a pink slide at a school"
+      }
+     },
+     {
+      "title": "Open slide or tunnel slide?",
+      "paragraphs": [
+       "On an open slide, teachers and parents can see the child all the way down. A tunnel stays shaded and feels more exciting, but it hides the child for a moment.",
+       "A spiral slide winds round itself, so it gives a long ride on a small footprint. Two lanes side by side shorten the queue."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green tube slide on an upside-down house at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Where to place a slide",
+      "paragraphs": [
+       "Leave clear space at the bottom, with no bench, wall or other equipment in front. Turn the slide away from the afternoon sun where you can, and touch it before small children use it.",
+       [
+        "Lay rubber, turf with a shock pad or deep sand under the ladder and at the exit. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-fall-height-and-safety-surfacing-guide.html"
+         },
+         "c": [
+          "fall height and surfacing guide"
+         ]
+        },
+        " gives the details."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house with a blue slide in a wooded park"
+      }
+     },
+     {
+      "title": "Plastic, steel or fibreglass?",
+      "paragraphs": [
+       [
+        "We make our slides from roto-moulded plastic, on galvanised steel frames. Both are weather-proof and corrosion-resistant."
+       ],
+       [
+        "Read ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-slide-materials-compared.html"
+         },
+         "c": [
+          "how the slide materials compare"
+         ]
+        },
+        " for heat, safety and upkeep."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+       "alt": "Play station with red and blue slides at a resort in Dindigul"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Play Stations with Slides",
+    "cards": [
+     {
+      "title": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "photo": {
+       "src": "/images/Giant-Galore-product-catalogue.jpg",
+       "alt": "Giants Galore red and blue mega playground with towers and tube slides"
+      },
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "title": "Castle Crest",
+      "text": "Castle towers with slides, from small to large.",
+      "photo": {
+       "src": "/images/Royal-Rise-product-catalogue.jpg",
+       "alt": "Royal Rise castle playground in pink and sky blue with towers and slides"
+      },
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "title": "Woody",
+      "text": "Play towers with a wooden look and wide slides.",
+      "photo": {
+       "src": "/images/TETON-Img.jpg",
+       "alt": "Teton wooden play tower with green roof, double slide and monkey bars"
+      },
+      "href": "/nexlev-series/woody.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "From your enquiry to the first ride",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the height you want, the age of the children and a photo of the place."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "What are the slides made of?",
+      "a": "The chutes are roto-moulded plastic and the frames are galvanised steel."
+     },
+     {
+      "q": "Which slide is right for a housing society?",
+      "a": "A 5 ft slide suits most primary school children. If toddlers use the same garden, add a 3 ft slide in its own corner."
+     },
+     {
+      "q": "How much space does a slide need?",
+      "a": "It depends on the height and the shape. Send us the size of your site, and we will mark the free area around the slide on a layout drawing."
+     },
+     {
+      "q": "Can we choose the colour?",
+      "a": "Yes. The slides are shown in our Play Red and Play Yellow colours, and we offer 12 plastic colours."
+     },
+     {
+      "q": "Can you add a slide to our present playground?",
+      "a": "Send us photos and the sizes. We will tell you whether there is enough free space, and which slide can stand beside your equipment."
+     },
+     {
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Where we supply playground slides",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
+     {
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+     },
+     {
+      "label": "Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+     },
+     {
+      "label": "Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
+     },
+     {
+      "label": "Chandigarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
+     },
+     {
+      "label": "Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
+     },
+     {
+      "label": "Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+     },
+     {
+      "label": "Goa & Andaman and Nicobar Islands",
+      "href": "/outdoor-playground-equipment-manufacturer-in-goa-and-andaman-&-nicobar.html"
+     },
+     {
+      "label": "Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
+     },
+     {
+      "label": "Jharkhand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jharkhand.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
+     },
+     {
+      "label": "Kerala & Tamil Nadu",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kerala-and-tamilnadu.html"
+     },
+     {
+      "label": "Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
+     },
+     {
+      "label": "Manipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-manipur.html"
+     },
+     {
+      "label": "Meghalaya",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mizoram.html"
+     },
+     {
+      "label": "Nagaland",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagaland.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-playground-equipment-manufacturer-in-odisha.html"
+     },
+     {
+      "label": "Puducherry & Lakshadweep",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pondicherry-and-lakshadweep.html"
+     },
+     {
+      "label": "Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
+     },
+     {
+      "label": "Sikkim",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikkim.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
+     },
+     {
+      "label": "West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+     },
+     {
+      "label": "Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hyderabad.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-indore.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhopal.html"
+     },
+     {
+      "label": "Bengaluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chennai.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
+     }
+    ]
+   }
+  }
+ ]
+}

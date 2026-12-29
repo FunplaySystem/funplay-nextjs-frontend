@@ -142,5 +142,33 @@
   "cost": "5 Cr",
   "status": "Completed",
   "map": "#"
+ },
+ {
+  "title": "GAMI VED",
+  "location": "NAVI MUMBAI",
+  "image": "/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg",
+  "link": "/projects/gami-ved-nerul.html",
+  "status": "Completed"
+ },
+ {
+  "title": "RUSTOMJEE BELLA",
+  "location": "MUMBAI",
+  "image": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+  "link": "/projects/rustomjee-bella.html",
+  "status": "Completed"
+ },
+ {
+  "title": "INNOVATION GARDEN",
+  "location": "BENGALURU",
+  "image": "/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg",
+  "link": "/projects/innovation-garden-bengaluru.html",
+  "status": "Completed"
+ },
+ {
+  "title": "KEYA THE LAKE TERRACES",
+  "location": "BENGALURU",
+  "image": "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg",
+  "link": "/projects/keya-the-lake-terraces.html",
+  "status": "Completed"
  }
 ]

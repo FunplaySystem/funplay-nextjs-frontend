@@ -52,128 +52,223 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Slide-5foot-height",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+     },
+     {
+      "label": "Straight Tunnel Slide"
+     }
+    ],
     "h1Text": [
      "Straight Tunnel Slide ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "(5 ft)"
       ]
      }
     ],
-    "pText": "FPRS15",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #e20e35 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/Slides-3-5foot.jpg"
-       ],
-       "alts": [
-        "Straight Tunnel Slide red and yellow straight tunnel slide on a steel tower"
-       ]
-      }
-     ],
-     "name": "Straight Tunnel Slide"
-    },
-    "items": [
+    "introText": "Our 5 ft Straight Tunnel Slide runs a red and yellow enclosed tube straight down from a steel tower.",
+    "name": "Straight Tunnel Slide",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Straight Tunnel Slide red and yellow straight tunnel slide on a steel tower\"]",
-      "divDataImgs": "[\"/images/Slides-3-5foot.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #e20e35 50%, #fce300 50% )"
+      "name": "Play Red & Play Yellow",
+      "swatch": "linear-gradient( to right, #e20e35 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/Slides-3-5foot.jpg",
+        "alt": "Straight Tunnel Slide red and yellow straight tunnel slide on a steel tower",
+        "zoom": 196.25,
+        "x": 48.94,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPRS15"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Straight Tunnel Slide",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/slide-5foot-height.html"
       },
-      "divText": "",
-      "spanText": "Play Red & Play Yellow"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Quick and direct",
+      "pText": "It gives children the thrill of a tunnel without the turns of a spiral, so the ride is quick and direct."
+     },
+     {
+      "h3Text": "Closed tube",
+      "pText": "The closed tube means children cannot slip over the side on the way down."
+     },
+     {
+      "h3Text": "Easy to place and watch",
+      "pText": "A straight run is easier to fit along the edge of a garden or school ground than a spiral, and supervisors can see the tower and the exit from one spot."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Red & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPRS15"
+     },
+     {
+      "label": "Range",
+      "value": "Slide-5foot-height"
+     }
+    ],
+    "careText": "A galvanised steel tower supports the moulded tunnel sections. Installation is self-standing or grouted, chosen to suit the ground. Keep the exit clear and laid with rubber flooring, check the tunnel joints and tower steps at each maintenance visit, and clear any leaves or water from inside the tube after rain.",
+    "warrantyText": "Both the tower pipes and the tunnel mouldings are under warranty for 3 years."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+      },
+      "c": [
+       "our 5 ft slides"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Wave Slide",
+      "text": "The Wave Slide is a single red lane that rises and dips as it comes down from a 5 ft steel ladder.",
+      "imgSrc": "/images/Wave-Slide-product-catalogue.jpg",
+      "imgAlt": "Red wave slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html"
+     },
+     {
+      "name": "Zig Zag Slide",
+      "text": "The Zig Zag Slide changes direction more than once on its way down, with sharp turns in a red and yellow chute that starts at a 5 ft steel ladder.",
+      "imgSrc": "/images/zig-zag-slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow zig zag slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html"
+     },
+     {
+      "name": "Curve Slide",
+      "text": "At 5 ft high, this Curve Slide gives children a longer, faster ride than our 3 ft version while staying manageable for a primary school or society garden.",
+      "imgSrc": "/images/curve-slide5-product-catalogue.jpg",
+      "imgAlt": "Red and yellow curved slide, 5 ft, with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Straight Tunnel Slide",
+    "leadText": [
+     "Give children more to do around the Straight Tunnel Slide with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/slide-5foot-height.html"
-        },
-        "c": [
-         "Slide-5foot-height"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Straight Tunnel Slide"
-      ]
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Our 5 ft Straight Tunnel Slide runs a red and yellow enclosed tube straight down from a steel tower. It gives children the thrill of a tunnel without the turns of a spiral, so the ride is quick and direct. The closed tube means children cannot slip over the side on the way down. A straight run is easier to fit along the edge of a garden or school ground than a spiral, and supervisors can see the tower and the exit from one spot. Both the tower pipes and the tunnel mouldings are under warranty for 3 years. Send us your site measurements and we will place it on a layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "A galvanised steel tower supports the moulded tunnel sections. Installation is self-standing or grouted, chosen to suit the ground. Keep the exit clear and laid with rubber flooring, check the tunnel joints and tower steps at each maintenance visit, and clear any leaves or water from inside the tube after rain."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Straight Tunnel Slide",
+    "sku": "FPRS15",
+    "leadText": "Send us your site measurements and we will place it on a layout drawing."
    }
   }
  ],
@@ -196,7 +291,7 @@
     "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height.html"
    ],
    [
-    "Straight Tunnel Slide (5 ft)",
+    "Straight Tunnel Slide",
     "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
    ]
   ],
@@ -220,5 +315,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

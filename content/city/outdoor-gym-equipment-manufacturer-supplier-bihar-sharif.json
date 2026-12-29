@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-bihar-sharif.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Bihar Sharif | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Bihar Sharif. Made in our Vasai factory. Get a free.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Bihar Sharif",
  "data": {
@@ -29,298 +29,484 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Bihar Sharif"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Bihar Sharif",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For schools, offices and colonies in Bihar Sharif",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Bihar Sharif",
+    "source": "outdoor-gym-equipment-bihar-sharif"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Bihar Sharif"
+    "title": "Open gym sets for Bihar Sharif sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
+     {
+      "title": "Park set",
+      "text": "Easy machines for morning walkers and first-time users.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       }
+      ]
+     },
+     {
+      "title": "School set",
+      "text": "Simple strength stations for older students, with a teacher nearby.",
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       }
+      ]
+     },
+     {
+      "title": "Staff colony set",
+      "text": "A steady routine for residents of every age.",
+      "photo": {
+       "src": "/images/1-seating-cum-2-standing-twister-product-catalogue.jpg",
+       "alt": "1 Seating Cum 2 Standing Twister outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "1 Seating Cum 2 Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/1-seating-cum-2-standing-twister.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Chest Press Cum Shoulder Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+       },
+       {
+        "label": "Pendulum Double",
+        "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Bihar Sharif",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Bihar Sharif is the headquarters of Nalanda district, a short drive from the ruins of ancient Nalanda and the hills of Rajgir. FunPlay Systems supplies outdoor gym equipment in Bihar Sharif to schools, colleges, district and block offices, municipal parks and private colonies. Our machines are made at our factory in Vasai, about 1,450 km away, and sent to Bihar by road."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Many buyers here are school managements or colony committees with a modest budget who want to start small. That works well with outdoor gym equipment, because each machine stands on its own footing and new ones can be added beside it later. Tell us how much you want to spend this year and we will suggest the three or four machines that cover the most users. The plains here have hot summers and a heavy monsoon, so we build with galvanised frames and roto-moulded parts."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Getting the most from a small first order",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "A small first order should cover legs, upper body and core, so every visitor has something useful to do. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
-           },
-           "c": [
-            "Fun Walker Single"
-           ]
-          },
-          " is the machine most people try first. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
-           },
-           "c": [
-            "ABB Trainer"
-           ]
-          },
-          " is a curved bench for sit-ups and core work. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
-           },
-           "c": [
-            "Leg Lift Post"
-           ]
-          },
-          " adds seated leg raises with a hand wheel. Leave space on the layout for the next machines, so the gym grows in a neat line instead of filling gaps at random."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For a school that also wants play equipment, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-bihar-sharif.html"
-           },
-           "c": [
-            "playground equipment in Bihar Sharif"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Bihar Sharif",
+    "paragraphs": [
+     "Bihar Sharif is the headquarters of Nalanda district, a short drive from the ruins of ancient Nalanda and the hills of Rajgir. FunPlay Systems supplies outdoor gym equipment in Bihar Sharif to schools, colleges, district and block offices, municipal parks and private colonies. Our machines are made at our factory in Vasai, about 1,450 km away, and sent to Bihar by road.",
+     "Many buyers here are school managements or colony committees with a modest budget who want to start small. That works well with outdoor gym equipment, because each machine stands on its own footing and new ones can be added beside it later. Tell us how much you want to spend this year and we will suggest the three or four machines that cover the most users. The plains here have hot summers and a heavy monsoon, so we build with galvanised frames and roto-moulded parts."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Bihar Sharif",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,450 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Bihar Sharif",
-       "href": "/outdoor-playground-equipment-manufacturer-in-bihar-sharif.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can we start with only three outdoor gym machines?",
-       "a": "Yes. Three machines are a sensible start for a school or colony. We draw the full layout at the beginning, so later machines fit into the space you have kept for them."
-      },
-      {
-       "q": "Do you deliver to Nalanda district?",
-       "a": "Yes. We dispatch from our Vasai factory by road. Installation is done by our own team or a dealer covering eastern India."
-      },
-      {
-       "q": "How do we ask for a quote?",
-       "a": "Email sales@funplaysystems.com or call +91 902 830 2266 with the size of the area, a few photos and your budget for this year. We will reply with suggested machines and a layout."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Getting the most from a small first order",
+      "paragraphs": [
+       [
+        "A small first order should cover legs, upper body and core, so every visitor has something useful to do. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "Fun Walker Single"
+         ]
+        },
+        " is the machine most people try first. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+         },
+         "c": [
+          "ABB Trainer"
+         ]
+        },
+        " is a curved bench for sit-ups and core work. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+         },
+         "c": [
+          "Leg Lift Post"
+         ]
+        },
+        " adds seated leg raises with a hand wheel. Leave space on the layout for the next machines, so the gym grows in a neat line instead of filling gaps at random."
+       ],
+       [
+        "For a school that also wants play equipment, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-bihar-sharif.html"
+         },
+         "c": [
+          "playground equipment in Bihar Sharif"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor gym equipment for schools and colleges",
+      "paragraphs": [
+       [
+        "School managements often ask for machines that will survive heavy use at break time. Choose fixed stations first. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "Parallel Bar"
+         ]
+        },
+        " has no moving parts, and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " is familiar to students preparing for physical tests. Keep both away from the younger children's play area."
+       ]
+      ],
+      "photo": {
+       "src": "/images/parallel-bar-product-catalogue.jpg",
+       "alt": "Parallel Bar outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gyms for offices and residential colonies",
+      "paragraphs": [
+       [
+        "A block office or a colony has visitors as well as residents, so the machines must be simple. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+         },
+         "c": [
+          "Tai Chi Double"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+         },
+         "c": [
+          "Seating Twister Single"
+         ]
+        },
+        " can be used in ordinary clothes. Fix them on a raised base near the entrance, where the caretaker can see them."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Seating-Twister-Single-product-catalogue.jpg",
+       "alt": "Seating Twister Single outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Bihar Sharif Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "6 Station Multi Gym",
+      "text": "Six exercise stations around one compact frame, for groups.",
+      "photo": {
+       "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+       "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+     },
+     {
+      "title": "Leg Press Double",
+      "text": "Two seated leg presses on one frame, for thighs, hips and calves.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+     },
+     {
+      "title": "Cross Fit",
+      "text": "Monkey bars, pull-up bars and exercise stations on one frame.",
+      "photo": {
+       "src": "/images/cross-fit-product-catalogue.jpg",
+       "alt": "Cross Fit outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/cross-fit.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Bihar Sharif",
-    "h2Text": "Outdoor gym equipment suppliers near Bihar Sharif",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Bihar Sharif",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-jehanabad.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Jehanabad"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-patna.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Patna"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-hajipur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Hajipur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-bhagalpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Bhagalpur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-varanasi.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Varanasi"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Bihar Sharif? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Bihar Sharif by road, about 1,450 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can we start with only three outdoor gym machines?",
+      "a": "Yes. Three machines are a sensible start for a school or colony. We draw the full layout at the beginning, so later machines fit into the space you have kept for them."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Bihar Sharif?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "Do you deliver to Nalanda district?",
+      "a": "Yes. We dispatch from our Vasai factory by road. Installation is done by our own team or a dealer covering eastern India."
+     },
+     {
+      "q": "How do we ask for a quote?",
+      "a": "Email sales@funplaysystems.com or call +91 902 830 2266 with the size of the area, a few photos and your budget for this year. We will reply with suggested machines and a layout."
+     },
+     {
+      "q": "How long will an order for Bihar Sharif take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bihar-sharif.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bihar Sharif"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Can children use outdoor gym equipment?",
+      "a": "The machines are made for adults and older teenagers. Younger children need play equipment made for their age, in a separate area. Put a sign with the minimum age beside the machines."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Bihar Sharif",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Jehanabad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-jehanabad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Patna",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-patna.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Varanasi",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-varanasi.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Bihar Sharif",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar-sharif.html"
      }
     ]
    }
@@ -333,15 +519,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Bihar Sharif",
+    "Bihar Sharif",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-bihar-sharif.html"
    ]
   ],
@@ -360,12 +542,40 @@
     "Yes. Three machines are a sensible start for a school or colony. We draw the full layout at the beginning, so later machines fit into the space you have kept for them."
    ],
    [
+    "What is the price of outdoor gym equipment in Bihar Sharif?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+   ],
+   [
     "Do you deliver to Nalanda district?",
     "Yes. We dispatch from our Vasai factory by road. Installation is done by our own team or a dealer covering eastern India."
    ],
    [
     "How do we ask for a quote?",
     "Email sales@funplaysystems.com or call +91 902 830 2266 with the size of the area, a few photos and your budget for this year. We will reply with suggested machines and a layout."
+   ],
+   [
+    "How long will an order for Bihar Sharif take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Can children use outdoor gym equipment?",
+    "The machines are made for adults and older teenagers. Younger children need play equipment made for their age, in a separate area. Put a sign with the minimum age beside the machines."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

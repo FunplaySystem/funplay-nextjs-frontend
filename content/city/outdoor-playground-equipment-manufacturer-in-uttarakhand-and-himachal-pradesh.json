@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment, Uttarakhand & Himachal Pradesh",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Uttarakhand & Himachal Pradesh. Made in our Vasai factory. Get a.",
@@ -22,231 +22,483 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Uttarakhand & Himachal Pradesh",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Uttarakhand & Himachal Pradesh",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Uttarakhand & Himachal Pradesh by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+     "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Uttarakhand & Himachal Pradesh"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Uttarakhand & Himachal Pradesh"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Uttarakhand and Himachal Pradesh share the Himalayan foothills, cold winters and a large visitor economy, but the sites we plan in each are quite different. FunPlay Systems designs and manufactures outdoor playground equipment for boarding and day schools, hotels and resorts, cantonments, municipal parks and housing projects in both states."
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "In Uttarakhand, Dehradun is known for its old boarding schools and has growing residential areas. Haridwar and Rishikesh are pilgrimage towns on the Ganga with ashrams and riverside hotels, and Nainital and Mussoorie are hill stations full of hotels. In Himachal, Shimla, Manali and Dharamshala have hotels, resorts and schools on steep ground, and towns in the lower hills have more level sites. We make every piece at our factory in Vasai, near Mumbai, send it by road and install it with our team or a dealer in north India. Share your site size, the age group and photos, and we will send a layout drawing with the safe play area marked."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+      "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityTopFactorsWhichMake",
-   "props": {
-    "h3Text": "Top Factors Which Play an Important Role in Making Us a Top-Level Outdoor Playground Equipment Manufacturer in Uttarakhand & Himachal Pradesh?",
-    "items": [
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-1-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Eco-friendly tools",
-      "pText": "Our play equipment is made from safe and tested materials. They do not harm your children or the environment in any way. Besides, the royal finishing work and beautiful colors of our tools attract the kids. Our group of craftsmen creates every product after following environmental norms and all the best practices."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-2-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "On-time services",
-      "pText": "The deadline is everything for our team. We work immediately after receiving the order from the client. All our products are delivered within the specified time limits and without any quality compromise. We keep accuracy in every work and install playground equipment within the given deadline."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-3-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Experience of 15+ years",
-      "pText": "One reason that makes us an exceptional Outdoor Playground Equipment manufacturer in Uttarakhand & Himachal Pradesh is our work experience. We have been working in this field for over 15 years and gained a lot of exposure across the nation. With sound industry experience, our company has become the leading manufacturer of playground equipment. Apart from that, we have highly trained staff that makes creative products using their skills."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-4-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Durable products",
-      "pText": "Low-grade equipment might look pretty but do not stay for long. It is because they contain cheap quality raw materials. We pick the top quality raw materials to make playground equipment. Once installed, our playground equipment can work for many years. Apart from that, they do not need regular maintenance, replacement of parts, or servicing. Your kids can enjoy playing with our superb quality equipment for many coming years."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-5-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Wide range of products",
-      "pText": "Our professional workers make different kinds of equipment for the playground. We make products such as merry go round, spring tider, swing, toddler rocker, see-saw, and many others. Our playground equipment has amazing colors, shapes, and designs. In addition to that, the products manufactured by us give every physical exercise to your kids including jumping, running, and walking, and so on. We design the equipment according to the age of the children."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-6-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Always in top 5 Google search results",
-      "pText": "Search for the leading Playground Equipment manufacturer in Uttarakhand & Himachal Pradesh on Google or any other search engine and you will see our company’s name in the first five results. You can also check the reviews provided by our existing customers to understand more about our products and services."
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Valleys, high hills and snow",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "The plains and valley towns, such as Dehradun and Haridwar, have hot summers and a heavy monsoon, so plan drainage and shade. Higher towns such as Shimla and Manali get cold winters and snow, and the ground can freeze. There, install between spring and autumn so grouting sets well, clear snow off decks and check fittings after winter."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Hill roads can close during the monsoon, so plan delivery with us before the rains. Hotels often choose wooden structures from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/nexlev-series/castle.html"
-           },
-           "c": [
-            "NexLev wooden castle range"
-           ]
-          },
-          ". Dehradun buyers can read our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-dehradun.html"
-           },
-           "c": [
-            "playground page for Dehradun"
-           ]
-          },
-          " and Shimla buyers our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-shimla.html"
-           },
-           "c": [
-            "playground page for Shimla"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Uttarakhand & Himachal Pradesh",
+    "paragraphs": [
+     "Uttarakhand and Himachal Pradesh share the Himalayan foothills, cold winters and a large visitor economy, but the sites we plan in each are quite different. FunPlay Systems designs and manufactures outdoor playground equipment for boarding and day schools, hotels and resorts, cantonments, municipal parks and housing projects in both states.",
+     "In Uttarakhand, Dehradun is known for its old boarding schools and has growing residential areas. Haridwar and Rishikesh are pilgrimage towns on the Ganga with ashrams and riverside hotels, and Nainital and Mussoorie are hill stations full of hotels. In Himachal, Shimla, Manali and Dharamshala have hotels, resorts and schools on steep ground, and towns in the lower hills have more level sites. We make every piece at our factory in Vasai, near Mumbai, send it by road and install it with our team or a dealer in north India. Share your site size, the age group and photos, and we will send a layout drawing with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Uttarakhand & Himachal Pradesh",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can a boarding school order a full playground in one go?",
-       "a": "Yes. Send the ground plan and the age groups of your students. We suggest equipment for each group, show it on one layout drawing with the safe play areas marked, and install it after you approve."
-      },
-      {
-       "q": "Is it possible to install a playground on a hillside hotel property?",
-       "a": "Yes, on a level terrace or a cut pad with drainage. Compact play towers fit small terraces. Fence any edge with a drop, and send photos so we can suggest the right base."
-      },
-      {
-       "q": "Will snow damage the equipment?",
-       "a": "Galvanised steel and roto-moulded plastic are weather-proof. Clear heavy snow from decks and roofs, keep children off icy surfaces and check bolts and swing hangers when the snow melts."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+     "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn",
+   "component": "CityTopics",
    "props": {
-    "spanText": "Uttarakhand & Himachal Pradesh",
-    "h2Text": "Cities we supply in Uttarakhand & Himachal Pradesh",
+    "topics": [
+     {
+      "title": "Valleys, high hills and snow",
+      "paragraphs": [
+       "The plains and valley towns, such as Dehradun and Haridwar, have hot summers and a heavy monsoon, so plan drainage and shade. Higher towns such as Shimla and Manali get cold winters and snow, and the ground can freeze. There, install between spring and autumn so grouting sets well, clear snow off decks and check fittings after winter.",
+       [
+        "Hill roads can close during the monsoon, so plan delivery with us before the rains. Hotels often choose wooden structures from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series/castle.html"
+         },
+         "c": [
+          "NexLev wooden castle range"
+         ]
+        },
+        ". Dehradun buyers can read our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-dehradun.html"
+         },
+         "c": [
+          "playground page for Dehradun"
+         ]
+        },
+        " and Shimla buyers our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-shimla.html"
+         },
+         "c": [
+          "playground page for Shimla"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Uttarakhand & Himachal Pradesh",
+      "paragraphs": [
+       [
+        "Our outdoor play equipment covers the pieces children look for first. There are ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", climbers and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". You can order single pieces for a small plot, or a multi play station that joins slides, climbers and decks in one structure."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Uttarakhand & Himachal Pradesh, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+       "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+      }
+     },
+     {
+      "title": "School playground equipment for Uttarakhand & Himachal Pradesh",
+      "paragraphs": [
+       [
+        "Pre-primary and primary children should not share the same equipment. Small children do well with spring riders, toddler swings and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ". From about six years, they are ready for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", monkey bars and higher slides."
+       ],
+       [
+        "Send us the number of students and a photo of the ground, and we will draw the zones for your school in Uttarakhand & Himachal Pradesh. For an example, see the courtyard we equipped at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        ", or read more about our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Park and housing society playgrounds in Uttarakhand & Himachal Pradesh",
+      "paragraphs": [
+       [
+        "A park in a residential area has to work for toddlers, older children and the adults who bring them. We plan children's park equipment around a central play station, with swings to one side and benches in view of both. Paths stay outside the safe play area of each piece. If there is room for adults to exercise too, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ],
+       [
+        "The base matters as much as the equipment, so plan drainage and flooring together with the layout. Our pages for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " and on ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " are a useful start for a project in Uttarakhand & Himachal Pradesh."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Uttarakhand & Himachal Pradesh",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Uttarakhand & Himachal Pradesh by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Can a boarding school order a full playground in one go?",
+      "a": "Yes. Send the ground plan and the age groups of your students. We suggest equipment for each group, show it on one layout drawing with the safe play areas marked, and install it after you approve."
+     },
+     {
+      "q": "Is it possible to install a playground on a hillside hotel property?",
+      "a": "Yes, on a level terrace or a cut pad with drainage. Compact play towers fit small terraces. Fence any edge with a drop, and send photos so we can suggest the right base."
+     },
+     {
+      "q": "Will snow damage the equipment?",
+      "a": "Galvanised steel and roto-moulded plastic are weather-proof. Clear heavy snow from decks and roofs, keep children off icy surfaces and check bolts and swing hangers when the snow melts."
+     },
+     {
+      "q": "How much does playground equipment cost in Uttarakhand & Himachal Pradesh?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-dehradun.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Dehradun"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Uttarakhand & Himachal Pradesh?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Uttarakhand & Himachal Pradesh, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Uttarakhand & Himachal Pradesh take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-haridwar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Haridwar"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-shimla.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Shimla"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
+     },
+     {
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+     },
+     {
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Cities we supply in Uttarakhand & Himachal Pradesh",
+    "lead": "Open the page for your city to see local details.",
+    "links": [
+     {
+      "label": "Playground equipment in Dehradun",
+      "href": "/outdoor-playground-equipment-manufacturer-in-dehradun.html"
+     },
+     {
+      "label": "Playground equipment in Shimla",
+      "href": "/outdoor-playground-equipment-manufacturer-in-shimla.html"
      }
     ]
    }
@@ -259,11 +511,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Playground Equipment, Uttarakhand & Himachal Pradesh",
+    "Uttarakhand & Himachal Pradesh",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
    ]
   ],
@@ -287,6 +539,42 @@
    [
     "Will snow damage the equipment?",
     "Galvanised steel and roto-moulded plastic are weather-proof. Clear heavy snow from decks and roofs, keep children off icy surfaces and check bolts and swing hangers when the snow melts."
+   ],
+   [
+    "How much does playground equipment cost in Uttarakhand & Himachal Pradesh?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Uttarakhand & Himachal Pradesh?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Uttarakhand & Himachal Pradesh, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Uttarakhand & Himachal Pradesh take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

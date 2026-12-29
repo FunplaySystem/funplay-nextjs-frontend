@@ -1,7 +1,7 @@
 {
  "path": "/gallery.html",
  "type": "page",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Installation Photo Gallery | FunPlay Systems",
   "description": "Photos of FunPlay playgrounds, outdoor gyms and play structures installed at schools, housing societies and parks across India.",
@@ -26,18 +26,243 @@
  },
  "sections": [
   {
-   "component": "PlaygroundInstallationGallery",
+   "component": "ProjectHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Gallery"
+     }
+    ],
     "h1Text": "Playground Installation Gallery",
-    "h2Text": "Gallery"
+    "introText": "Real play areas at schools, housing societies, parks and private gardens in India. All of them were built by FunPlay.",
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "Play station among palm trees at Dighe Garden, Thane"
+    },
+    "facts": [
+     {
+      "label": "On this page",
+      "value": "22 photos, 1 video"
+     },
+     {
+      "label": "Installed in India",
+      "value": "15,000+ play areas"
+     }
+    ],
+    "buttons": [
+     {
+      "label": "See all photos",
+      "href": "#photos"
+     },
+     {
+      "label": "See our projects",
+      "href": "/Projects.html"
+     }
+    ]
    }
   },
   {
-   "component": "DownSection",
+   "component": "GalleryPhotos",
    "props": {
-    "spanText": "Gallery of Joy",
-    "h3Text": "Capturing Moments of Fun and Adventure",
-    "pText": "Discover the magic we bring to each playground. Our gallery showcases the blend of innovation and enjoyment in every design."
+    "h2Text": "Photos from our sites",
+    "leadText": "Tap a photo to see it larger.",
+    "types": [
+     "Multi-play stations",
+     "Wooden play and tree houses",
+     "Climbers, swings and riders"
+    ],
+    "photos": [
+     {
+      "src": "/images/nicon-vista-play-station-video.jpg",
+      "alt": "Play station with tube slide, bridge and swings at Nicon Vista, Mumbai",
+      "captionText": "Video: Nicon Vista, Mumbai",
+      "type": "Multi-play stations",
+      "video": "/images/nicon-vista-play-station-video.mp4",
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park",
+      "captionText": "Tree house with a blue slide",
+      "type": "Wooden play and tree houses"
+     },
+     {
+      "src": "/images/g10.jpg",
+      "alt": "Children sliding down a wide slide on a wooden play frame with climbing wall",
+      "captionText": "St. Andrews High School, Telangana",
+      "type": "Wooden play and tree houses",
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "src": "/images/jungle-play-tower-ahmedabad.webp",
+      "alt": "Jungle-themed play tower with spiral slide in Ahmedabad, Gujarat",
+      "captionText": "Jungle tower, Ahmedabad",
+      "type": "Multi-play stations"
+     },
+     {
+      "src": "/images/children-dolphin-rider-society.jpg",
+      "alt": "Children on a blue dolphin rider at a housing society",
+      "captionText": "Dolphin rider at a housing society",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/castle-play-station-navalur.webp",
+      "alt": "Castle-themed play station with orange slides in Navalur, Tamil Nadu",
+      "captionText": "Castle play station, Navalur",
+      "type": "Multi-play stations"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings",
+      "captionText": "Nest swings",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "Tree-house play structure with umbrella canopies and swing on artificial grass",
+      "captionText": "Tree house with swings on artificial grass",
+      "type": "Wooden play and tree houses"
+     },
+     {
+      "src": "/images/g19.webp",
+      "alt": "Child climbing a rope net climber on grass",
+      "captionText": "Rope net climber",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/g04.jpg",
+      "alt": "Multi-play station with tube slides on the podium of a housing society in Mumbai",
+      "captionText": "Nicon Vista, Mumbai",
+      "type": "Multi-play stations",
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide",
+      "captionText": "Climber with slide and net",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/g8.jpg",
+      "alt": "Wooden play area with swings and slides on orange rubber flooring at a school",
+      "captionText": "St. Andrews High School, Telangana",
+      "type": "Wooden play and tree houses",
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "src": "/images/girl-climbing-spinner-discs.jpg",
+      "alt": "Girl climbing a pole of red and blue discs",
+      "captionText": "Climbing pole with discs",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/g3.jpg",
+      "alt": "Play house with yellow and purple slides in a bungalow garden",
+      "captionText": "Play house in a private garden",
+      "type": "Multi-play stations"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "Multi-play station with red slides on a blue rubber surface at a housing society",
+      "captionText": "Play station at a housing society",
+      "type": "Multi-play stations"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Boy riding a yellow horse spring rider on a rubber safety surface",
+      "captionText": "Spring rider",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/play-area-jogeshwari-mumbai.webp",
+      "alt": "Play area with climbing wall, swings and riders at a residential tower in Jogeshwari West, Mumbai",
+      "captionText": "Housing tower in Jogeshwari West, Mumbai",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "Play station with orange slides and swing set in a park",
+      "captionText": "Play station with swings in a park",
+      "type": "Multi-play stations"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across pods at different heights",
+      "captionText": "Stepping pods at St. Andrews High School",
+      "type": "Climbers, swings and riders",
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "src": "/images/g9.jpg",
+      "alt": "Wooden play equipment with tyre see-saws at a school",
+      "captionText": "Tyre see-saws at St. Andrews High School",
+      "type": "Wooden play and tree houses",
+      "href": "/projects/st-andrews-school.html"
+     },
+     {
+      "src": "/images/g16.webp",
+      "alt": "Multi-play station with blue tube slides",
+      "captionText": "Play station with tube slides",
+      "type": "Multi-play stations"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing on a geometric rope net climber",
+      "captionText": "Net climber",
+      "type": "Climbers, swings and riders"
+     },
+     {
+      "src": "/images/g18.webp",
+      "alt": "Revolving play pole installed in a landscaped park",
+      "captionText": "Revolving pole in a park",
+      "type": "Climbers, swings and riders"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "sky": true,
+    "h2Text": "See a whole project",
+    "leadText": "Our project pages show one site at a time, with more photos.",
+    "items": [
+     {
+      "h3Text": "Dighe Garden",
+      "text": "Public garden in Thane, Maharashtra",
+      "imgSrc": "/images/projects/dighe-garden-thane/5.jpg",
+      "imgAlt": "Play station among palm trees at Dighe Garden, Thane",
+      "href": "/projects/dighe-garden.html"
+     },
+     {
+      "h3Text": "Raymond",
+      "text": "Housing in Thane, Maharashtra",
+      "imgSrc": "/images/projects/raymond-thane/1.webp",
+      "imgAlt": "Rope climbers and slides beside the towers of the Raymond project, Thane",
+      "href": "/projects/raymond-thane.html"
+     },
+     {
+      "h3Text": "SWR Railways",
+      "text": "Railway site in Bengaluru, Karnataka",
+      "imgSrc": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "imgAlt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru",
+      "href": "/projects/swr-railways.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a play area like these",
+    "leadText": "Did you see something you like? Tell us about your site and we will send you a quote.",
+    "range": true,
+    "source": "gallery-page"
    }
   }
  ],
@@ -48,10 +273,16 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Playground Installation Gallery",
+    "Gallery",
     "https://funplaysystems.com/gallery.html"
    ]
   ],
   "pageType": "CollectionPage"
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css",
+  "/css/company.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

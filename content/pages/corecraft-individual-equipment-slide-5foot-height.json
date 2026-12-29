@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/slide-5foot-height.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "5 ft Playground Slides | FunPlay Systems",
   "description": "5 ft playground slides by FunPlay: wave, spiral, tunnel and zig zag slides for ages 3–8. Made in India. Get a quote.",
@@ -26,173 +26,188 @@
  },
  "sections": [
   {
-   "component": "FtPlaygroundSlides",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Kid Safe"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "5 ft Slides"
      }
     ],
-    "h1Text": "5 ft Playground Slides"
+    "h1Text": "5 ft Playground Slides",
+    "introText": "The middle height in our slide range, for ages 3 to 8. Open chutes come straight, curved, wavy, spiral or zig zag, and two models are closed tunnels.",
+    "models": [
+     "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/s-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html"
+    ],
+    "countText": "8 mid-height slides",
+    "photo": {
+     "src": "/images/Slides-5-5foot.jpg",
+     "alt": "Spiral Slide red spiral slide with steel ladder",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 47.82,
+     "bg": "rgb(255 255 255)",
+     "caption": "Spiral Slide",
+     "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 8 mid-height slides",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Red wave slide with steel ladder",
-        "imgSrc": "/images/Wave-Slide-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Wave Slide"
-          ]
-         }
-        ]
+        "text": "The 5 ft Double Wave Slide has two red lanes running side by side, each with a wave profile, and a wide steel ladder so two children can climb together.",
+        "imgSrc": "/images/double-wave-slide-product-catalogue-5.jpg",
+        "imgAlt": "Red double-lane wave slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
        },
        {
-        "imgAlt": "Red S-shaped slide with steel ladder",
+        "text": "The S Slide turns twice on the way down, first one way and then the other, in a red S-shaped chute fed by a steel ladder.",
         "imgSrc": "/images/S-Slide-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/slide-5foot-height/s-slide.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "S Slide"
-          ]
-         }
-        ]
+        "imgAlt": "Red S-shaped slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/s-slide.html"
        },
        {
-        "imgAlt": "Red and yellow curved slide, 5 ft, with steel ladder",
-        "imgSrc": "/images/curve-slide5-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Curve Slide"
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Red and yellow straight tunnel slide on a steel tower",
-        "imgSrc": "/images/Straight-Tunnel-Slide-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Straight Tunnel Slide"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Red and yellow spiral tunnel slide on a steel play tower",
-        "imgSrc": "/images/Spiral-Tunnel-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Spiral Tunnel Slide"
-          ]
-         }
-        ]
-       },
-       {
-        "imgAlt": "Red spiral slide with steel ladder",
+        "text": "A spiral slide takes up less floor space than a straight one of the same height, because the chute wraps around itself.",
         "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html",
-        "aText": " View Product ",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "d-inline-block text-dark-gray fs-19 fw-600"
-          },
-          "c": [
-           "Spiral Slide"
-          ]
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Red and yellow zig zag slide with steel ladder",
-      "imgSrc": "/images/zig-zag-slide-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html",
-      "aText": " View Product ",
-      "divText": [
+        "imgAlt": "Red spiral slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Zig Zag Slide"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Red double-lane wave slide with steel ladder",
-      "imgSrc": "/images/double-wave-slide-product-catalogue-5.jpg",
-      "aHref": "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html",
-      "aText": " View Product ",
-      "divText": [
+        "text": "The 5 ft Spiral Tunnel Slide is a red and yellow enclosed tube that spirals down from a steel tower.",
+        "imgSrc": "/images/Spiral-Tunnel-product-catalogue.jpg",
+        "imgAlt": "Red and yellow spiral tunnel slide on a steel play tower",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html"
+       },
        {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Double Wave Slide"
-        ]
+        "text": "Our 5 ft Straight Tunnel Slide runs a red and yellow enclosed tube straight down from a steel tower.",
+        "imgSrc": "/images/Straight-Tunnel-Slide-product-catalogue.jpg",
+        "imgAlt": "Red and yellow straight tunnel slide on a steel tower",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
+       },
+       {
+        "text": "The Wave Slide is a single red lane that rises and dips as it comes down from a 5 ft steel ladder.",
+        "imgSrc": "/images/Wave-Slide-product-catalogue.jpg",
+        "imgAlt": "Red wave slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html"
+       },
+       {
+        "text": "The Zig Zag Slide changes direction more than once on its way down, with sharp turns in a red and yellow chute that starts at a 5 ft steel ladder.",
+        "imgSrc": "/images/zig-zag-slide-product-catalogue.jpg",
+        "imgAlt": "Red and yellow zig zag slide with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html"
+       },
+       {
+        "text": "At 5 ft high, this Curve Slide gives children a longer, faster ride than our 3 ft version while staying manageable for a primary school or society garden.",
+        "imgSrc": "/images/curve-slide5-product-catalogue.jpg",
+        "imgAlt": "Red and yellow curved slide, 5 ft, with steel ladder",
+        "href": "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
+     {
+      "h3Text": "7 ft Slides",
+      "text": "Tall open and tunnel slides for ages 5 to 12.",
+      "imgSrc": "/images/Spiral-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow spiral tunnel slide on a steel tower with ladder",
+      "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+     },
+     {
+      "h3Text": "Spring Riders",
+      "text": "Animals and vehicles on springs, for small children.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "h3Text": "Swings",
+      "text": "Two-seat, toddler, nest and mother-child swings.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/slide-5foot-height.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a 5 ft slide",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -248,7 +263,16 @@
    [
     "Zig Zag Slide (5 ft)",
     "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html"
+   ],
+   [
+    "Curve Slide",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/curve-slide.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

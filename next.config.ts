@@ -13,6 +13,7 @@ function literal(p: string) {
 const redirects: Redirect[] = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content", "redirects.json"), "utf8"));
 
 const nextConfig: NextConfig = {
+  devIndicators: false,
   pageExtensions: ["ts", "tsx", "md", "mdx"],
   // Images are pre-optimised by scripts/optimize-images.mjs (WebP variants + compressed originals).
   images: { unoptimized: true },

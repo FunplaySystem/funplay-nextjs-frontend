@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Dumbo Rider"
+   "Dumbo Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,219 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Dumbo Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Dumbo Spring Rider"
+     }
     ],
-    "pText": "FPSR02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Green",
-       "swatch": "background-color: #498176",
-       "images": [
-        "/images/product-coming-soon.jpg"
-       ],
-       "alts": [
-        "\"Image coming soon\" graphic, replace with a real Dumbo Rider photo"
-       ]
-      }
-     ],
-     "name": "Dumbo Spring Rider"
-    },
-    "items": [
+    "h1Text": "Dumbo Spring Rider",
+    "introText": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+    "name": "Dumbo Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"\\\"Image coming soon\\\" graphic, replace with a real Dumbo Rider photo\"]",
-      "divDataImgs": "[\"/images/product-coming-soon.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#498176"
+      "name": "Green",
+      "swatch": "#498176",
+      "views": [
+       {
+        "src": "/images/product-coming-soon.jpg",
+        "alt": "\"Image coming soon\" graphic, replace with a real Dumbo Rider photo",
+        "zoom": 196.25,
+        "x": 48.12,
+        "bg": "rgb(233 233 233)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR02"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Dumbo Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Green"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Rock and bounce",
+      "pText": "Like the others in the range, it carries one small child on a steel spring, and children rock or bounce it while holding on."
+     },
+     {
+      "h3Text": "Low and gentle",
+      "pText": "Spring riders are simple, low and gentle, which makes them a safe-feeling first ride for toddlers."
+     },
+     {
+      "h3Text": "Mix the characters",
+      "pText": "Societies and play schools often buy two or three different characters so that children can choose their favourite."
+     },
+     {
+      "h3Text": "Place it beside",
+      "pText": "If you are planning a toddler corner, the Dumbo Rider can sit beside our duck, horse or dinosaur riders."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Green"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR02"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "Its body is roto-moulded and fixed to a steel spring. We install it self-standing or with grouting. Keep the ground around the rider clear and soft, check the spring for wear and the base bolts for tightness during maintenance, and replace a worn spring promptly.",
+    "warrantyText": "Its roto-moulded body has a 3-year warranty and the spring a 1-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     },
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Dumbo Spring Rider",
+    "leadText": [
+     "Give children more to do around the Dumbo Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Flower Spinner",
+      "text": "Shaped like a flower and finished in Royal Turquoise, the Flower Spinner is a single-seat spinner for children in the 3 to 6 years Key User Group.",
+      "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
+      "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
+      "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Dumbo Rider"
-      ]
+      "name": "Double Wave Slide",
+      "text": "Two lanes side by side make the 3 ft Double Wave Slide a favourite for small children who like to slide with a friend.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Dumbo Spring Rider is one of our character spring riders, finished in Green. Like the others in the range, it carries one small child on a steel spring, and children rock or bounce it while holding on. Spring riders are simple, low and gentle, which makes them a safe-feeling first ride for toddlers. Societies and play schools often buy two or three different characters so that children can choose their favourite. If you are planning a toddler corner, the Dumbo Rider can sit beside our duck, horse or dinosaur riders. Its roto-moulded body has a 3-year warranty and the spring a 1-year warranty. Ask us for a photo and a quote."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Its body is roto-moulded and fixed to a steel spring. We install it self-standing or with grouting. Keep the ground around the rider clear and soft, check the spring for wear and the base bolts for tightness during maintenance, and replace a worn spring promptly."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Dumbo Spring Rider",
+    "sku": "FPSR02",
+    "leadText": "Ask us for a photo and a quote."
    }
   }
  ],
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

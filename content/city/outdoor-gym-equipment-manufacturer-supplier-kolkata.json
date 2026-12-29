@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-kolkata.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Kolkata | FunPlay Systems",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Kolkata. Made in our Vasai factory. Get a free quote.",
@@ -20,8 +20,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Kolkata",
  "data": {
@@ -29,298 +29,494 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Kolkata"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Kolkata",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For complexes, clubs and parks in Kolkata",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Kolkata",
+    "source": "outdoor-gym-equipment-kolkata"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Kolkata"
+    "title": "Open gym sets for Kolkata sites",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
+     {
+      "title": "Apartment garden set",
+      "text": "A small group of machines for residents of different ages.",
+      "photo": {
+       "src": "/images/Fun-Rider-product-catalogue.jpg",
+       "alt": "Fun Rider outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Rider",
+        "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       }
+      ]
+     },
+     {
+      "title": "Public garden set",
+      "text": "Shared machines that keep the queue short.",
+      "photo": {
+       "src": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+       "alt": "Seating Twister Three Way outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       }
+      ]
+     },
+     {
+      "title": "Community ground set",
+      "text": "Machines for clubs, members and visitors.",
+      "photo": {
+       "src": "/images/2-seating-cum-1-standing-twister-product-catalogue.jpg",
+       "alt": "2 Seating Cum 1 Standing Twister outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "2 Seating Cum 1 Standing Twister",
+        "href": "/corecraft/fun-fitness-equipment/2-seating-cum-1-standing-twister.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Kolkata",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Kolkata's morning walkers already fill the city's lakes, maidans and neighbourhood parks, so an open-air gym rarely stands idle here. FunPlay Systems is an outdoor gym equipment supplier in Kolkata for the municipal corporation, housing complexes, schools and clubs. We manufacture every Fun Fitness machine at our Vasai factory, about 1640 km away, and bring it to the city by road for installation."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Most enquiries come from three kinds of site. Housing complexes in New Town and Salt Lake want a compact set beside their walking track. Neighbourhood clubs and parks need sturdy machines that can take crowds, and schools ask for stations that teenagers and staff can share. In each case we start with the ground. Kolkata waterlogs quickly in the monsoon, so we mark a raised, well-drained base on the layout."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Machines that handle Kolkata's crowds and rain",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Where many people arrive at once, multi-user machines shorten the queue. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
-           },
-           "c": [
-            "Twister Three Way"
-           ]
-          },
-          " takes three people on one frame, and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
-           },
-           "c": [
-            "Fun Walker Double"
-           ]
-          },
-          " lets two walkers train side by side. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
-           },
-           "c": [
-            "Leg Press Cum Parallel Bar"
-           ]
-          },
-          " combines a leg workout with dips and support holds on a single footing. Galvanised frames cope with Kolkata's humidity, and the moving parts carry a 1-year warranty."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "During the monsoon months, water can sit on low ground for days. Grouting the machines into a raised concrete footing keeps the base clear. For children's play areas in the same park, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
-           },
-           "c": [
-            "playground equipment in Kolkata"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Kolkata",
+    "paragraphs": [
+     "Kolkata's morning walkers already fill the city's lakes, maidans and neighbourhood parks, so an open-air gym rarely stands idle here. FunPlay Systems is an outdoor gym equipment supplier in Kolkata for the municipal corporation, housing complexes, schools and clubs. We manufacture every Fun Fitness machine at our Vasai factory, about 1640 km away, and bring it to the city by road for installation.",
+     "Most enquiries come from three kinds of site. Housing complexes in New Town and Salt Lake want a compact set beside their walking track. Neighbourhood clubs and parks need sturdy machines that can take crowds, and schools ask for stations that teenagers and staff can share. In each case we start with the ground. Kolkata waterlogs quickly in the monsoon, so we mark a raised, well-drained base on the layout."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Kolkata",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,640 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Kolkata",
-       "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Does FunPlay supply open gym equipment to municipal parks in Kolkata?",
-       "a": "Yes. We supply parks, housing complexes, schools and clubs. Send us the site size and photos, and we will return a layout drawing and a quote that your committee or department can review."
-      },
-      {
-       "q": "How do I keep an outdoor gym in good order through the monsoon?",
-       "a": "Check the bolts and moving parts once the heavy rain ends, clear standing water around the footings and wipe down the handles. We share a simple maintenance routine when the machines are handed over."
-      },
-      {
-       "q": "Can you install machines inside a housing complex in New Town or Salt Lake?",
-       "a": "Yes. We plan around the space you have, whether it is a podium, a lawn or a strip along the boundary wall, and mark clear space around each station on the drawing."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Machines that handle Kolkata's crowds and rain",
+      "paragraphs": [
+       [
+        "Where many people arrive at once, multi-user machines shorten the queue. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+         },
+         "c": [
+          "Twister Three Way"
+         ]
+        },
+        " takes three people on one frame, and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+         },
+         "c": [
+          "Fun Walker Double"
+         ]
+        },
+        " lets two walkers train side by side. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/leg-press-cum-parallel-bar.html"
+         },
+         "c": [
+          "Leg Press Cum Parallel Bar"
+         ]
+        },
+        " combines a leg workout with dips and support holds on a single footing. Galvanised frames cope with Kolkata's humidity, and the moving parts carry a 1-year warranty."
+       ],
+       [
+        "During the monsoon months, water can sit on low ground for days. Grouting the machines into a raised concrete footing keeps the base clear. For children's play areas in the same park, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+         },
+         "c": [
+          "playground equipment in Kolkata"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/twister-three-way-product-catalogue.jpg",
+       "alt": "Twister Three Way outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for neighbourhood clubs",
+      "paragraphs": [
+       [
+        "Clubs here look after their own grounds and know who uses them. That makes it easy to choose. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " and a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+         },
+         "c": [
+          "Chest Press Double"
+         ]
+        },
+        " serve the evening sports crowd, while a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+         },
+         "c": [
+          "seated twister"
+         ]
+        },
+        " serves older members. Keep the machines clear of the space needed for pandals and events."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for housing complexes in New Town and Salt Lake",
+      "paragraphs": [
+       [
+        "A complex with a walking track can place one machine at each bend instead of a single cluster. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+         },
+         "c": [
+          "Fun Rower"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pendulum-double.html"
+         },
+         "c": [
+          "Pendulum Double"
+         ]
+        },
+        " add variety for regular walkers. If the only free space is a podium, ask your engineer to approve the slab before the layout is final."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Rower-product-catalogue.jpg",
+       "alt": "Fun Rower outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Kolkata Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Ski Trainer",
+      "text": "A full-body cardio movement with no motor and no impact.",
+      "photo": {
+       "src": "/images/Ski-Trainer-product-catalogue.jpg",
+       "alt": "Ski Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/ski-trainer.html"
+     },
+     {
+      "title": "Leg Press Cum Pendulum",
+      "text": "Two exercises on one base, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg Press Cum Pendulum outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+     },
+     {
+      "title": "Chest Press Cum Shoulder Press",
+      "text": "Pressing exercises for the chest and shoulders on one frame.",
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CitySteps",
    "props": {
-    "aHref": "/outdoor-gym-equipment-manufacturer-supplier-india.html",
-    "aText": "Outdoor gym equipment across India",
-    "spanText": "Kolkata",
-    "h2Text": "Outdoor gym equipment suppliers near Kolkata",
-    "items": [
+    "title": "Outdoor gym delivery and installation in Kolkata",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-south-dumdum.html"
-        },
-        "c": [
-         "Outdoor gym equipment in South Dum Dum"
-        ]
-       }
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-barasat.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Barasat"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-uluberia.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Uluberia"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-chinsurah.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Chinsurah"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-kharagpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Kharagpur"
-        ]
-       }
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
       ]
      }
     ],
-    "items2": [
+    "steps": [
      {
-      "pText": [
-       "Looking for playground equipment in Kolkata? ",
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Kolkata by road, about 1,640 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Does FunPlay supply open gym equipment to municipal parks in Kolkata?",
+      "a": "Yes. We supply parks, housing complexes, schools and clubs. Send us the site size and photos, and we will return a layout drawing and a quote that your committee or department can review."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Kolkata?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Kolkata and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "How do I keep an outdoor gym in good order through the monsoon?",
+      "a": "Check the bolts and moving parts once the heavy rain ends, clear standing water around the footings and wipe down the handles. We share a simple maintenance routine when the machines are handed over."
+     },
+     {
+      "q": "Can you install machines inside a housing complex in New Town or Salt Lake?",
+      "a": "Yes. We plan around the space you have, whether it is a podium, a lawn or a strip along the boundary wall, and mark clear space around each station on the drawing."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Kolkata?",
+      "a": "Yes. The machines are made at our factory in Vasai, Maharashtra, about 1,640 km away in a straight line, and travel by road. Our own team or a dealer in the region installs them at your site."
+     },
+     {
+      "q": "How long will an order for Kolkata take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kolkata"
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
         ]
        }
       ]
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
-        },
-        "c": [
-         "See all cities we serve in Outdoor gym equipment across India"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Kolkata",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in South Dum Dum",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-south-dumdum.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Uluberia",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-uluberia.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kharagpur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kharagpur.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
      }
     ]
    }
@@ -333,15 +529,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Kolkata",
+    "Kolkata",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-kolkata.html"
    ]
   ],
@@ -360,12 +552,40 @@
     "Yes. We supply parks, housing complexes, schools and clubs. Send us the site size and photos, and we will return a layout drawing and a quote that your committee or department can review."
    ],
    [
+    "What is the price of outdoor gym equipment in Kolkata?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Kolkata and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "How do I keep an outdoor gym in good order through the monsoon?",
     "Check the bolts and moving parts once the heavy rain ends, clear standing water around the footings and wipe down the handles. We share a simple maintenance routine when the machines are handed over."
    ],
    [
     "Can you install machines inside a housing complex in New Town or Salt Lake?",
     "Yes. We plan around the space you have, whether it is a podium, a lawn or a strip along the boundary wall, and mark clear space around each station on the drawing."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Kolkata?",
+    "Yes. The machines are made at our factory in Vasai, Maharashtra, about 1,640 km away in a straight line, and travel by road. Our own team or a dealer in the region installs them at your site."
+   ],
+   [
+    "How long will an order for Kolkata take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

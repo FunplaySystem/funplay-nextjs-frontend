@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-gujarat.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Gujarat | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Gujarat. Made in our Vasai factory. Get a free quote.",
@@ -23,400 +23,497 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Gujarat",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Gujarat"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Gujarat",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Gujarat by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+     "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Gujarat"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Gujarat"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Gujarat is our neighbouring state, and its southern districts are a short road trip from our factory in Vasai East. FunPlay Systems designs and manufactures outdoor playground equipment for builders, housing societies, schools, municipal gardens and industrial townships across Gujarat. We send each order by road, and our installation team or a dealer installs it on site, self-standing or grouted. Sites from Valsad to Kutch follow the same process and get the same warranty."
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "The state is large, and its weather changes from region to region. South Gujarat around Surat and Valsad gets heavy monsoon rain, while Kutch and north Gujarat stay dry and dusty for most of the year. Saurashtra has a long coastline with salt air in its port towns. We plan each site from its size, the age group and photos, and the local climate decides the materials and the surface we suggest. A site in Valsad and one in Bhuj rarely get the same advice."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityTopFactorsWhichMake",
-   "props": {
-    "h3Text": "Top factors which make us Outdoor Playground Equipment manufacturer in Surat",
-    "items": [
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-1-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Happy clients",
-      "pText": "We have worked for many clients in the past. Our myriad of playground equipment helps growing children to get good physical activities. We manufacture every type of equipment that boosts the energy of the kids. All the customers are completely satisfied with our product quality and recommend our names to people looking for Outdoor Playground Equipment manufacturer in Surat."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all md-mb-30px mt-30px",
-      "iClass": "bi bi-2-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Skilled workers",
-      "pText": "Our team consists of dedicated and talented craftsmen. They have more knowledge of designing the amazing playground equipment. Apart from that, our working team takes care of during the manufacturing cycles. They use hand gloves and cover the face with a mask. Besides, our skilled team has a license to develop various types of playground equipment."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-3-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Effective after-sales service",
-      "pText": "This is one of the best reasons that make us reputable Outdoor Playground Equipment manufacturer in Surat. We provide high-quality after-sales services to our clients. If they have any issues with the products, we repair them or replace them with new ones. We do not charge extra fees for repairs or replacement if the product is in the warranty period."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-4-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Customized equipment and tools",
-      "pText": "We design a comprehensive range of playground equipment for kids. They include swings, integrated play systems, climbers, and others. Our team will show catalogs to every client before finalizing the deal. You can choose any product from our list or tell us your requirements. Our skilled group will manufacture the products as per the specification and needs of every client."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-5-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Top-quality products",
-      "pText": "Our company’s policy is to offer the best quality playground tools. To make each product unique, we choose durable materials. We also check the raw materials before using them in the manufacturing of any equipment. Apart from that, we hire supervisors to maintain a strict quality process. Our playground equipment does not damage the land or pollute the environment. It is also safe for all the kids of any age."
-     },
-     {
-      "divClass": "col icon-with-text-style-04 transition-inner-all xs-mb-30px mt-30px",
-      "iClass": "bi bi-6-circle icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "Always in top results in Google",
-      "pText": "Just type ‘Outdoor Playground Equipment manufacturer in Surat’ on Google search bar and hit enter. There is no doubt that we will be available in the top 3 search results due to our diligence performance in the market and 100% commitment towards work."
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Planning for Gujarat's different climates",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "In Surat, Navsari and Valsad, the monsoon from June to September brings enough rain to waterlog flat ground, so a raised base with a drainage slope and rubber flooring matters most. In Ahmedabad, Gandhinagar and north Gujarat, the bigger challenge is summer heat. Place slides out of the afternoon sun and pick lighter colours for decks."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Kutch adds dust and very dry winds, and coastal towns such as Bhavnagar, Porbandar and Jamnagar get salt in the air. Galvanised steel and roto-moulded plastic handle all of these conditions, since the zinc coating protects the steel. Our page for ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-surat.html"
-           },
-           "c": [
-            "Surat"
-           ]
-          },
-          " covers the south in more detail."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Who buys playground equipment in Gujarat",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Builders in Ahmedabad, Surat, Vadodara and Rajkot usually need a play area finished before possession, often on a fixed plot shown in the brochure. Schools across the state want equipment for several age groups on one ground. Industrial townships and staff colonies near GIDC estates and the refinery belt around Jamnagar want sturdy equipment for employees' families. These sites often have open land, so a larger structure with separate toddler pieces fits well."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For city pages, see ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
-           },
-           "c": [
-            "Vadodara"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-rajkot.html"
-           },
-           "c": [
-            "Rajkot"
-           ]
-          },
-          ". Municipal gardens can look at our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/funplay-originals/timeless-play.html"
-           },
-           "c": [
-            "Timeless Play"
-           ]
-          },
-          " structures, based on traditional games such as chausar and fugadi."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Gujarat",
+    "paragraphs": [
+     "Gujarat is our neighbouring state, and its southern districts are a short road trip from our factory in Vasai East. FunPlay Systems designs and manufactures outdoor playground equipment for builders, housing societies, schools, municipal gardens and industrial townships across Gujarat. We send each order by road, and our installation team or a dealer installs it on site, self-standing or grouted. Sites from Valsad to Kutch follow the same process and get the same warranty.",
+     "The state is large, and its weather changes from region to region. South Gujarat around Surat and Valsad gets heavy monsoon rain, while Kutch and north Gujarat stay dry and dusty for most of the year. Saurashtra has a long coastline with salt air in its port towns. We plan each site from its size, the age group and photos, and the local climate decides the materials and the surface we suggest. A site in Valsad and one in Bhuj rarely get the same advice."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Gujarat",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Gujarat",
-       "value": "Praharsh Highland",
-       "href": "/projects/praharsh-highland.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you install playground equipment across Gujarat?",
-       "a": "Yes. We send equipment by road from Vasai to every part of the state, from Valsad and Surat to Ahmedabad, Rajkot and Kutch, and install it with our own team or a dealer."
-      },
-      {
-       "q": "Which surface suits a play area in south Gujarat's heavy rain?",
-       "a": "Rubber flooring on a slightly raised, well-drained base. It cushions falls and dries quickly after a downpour, so children are not left playing on mud. We can supply the flooring along with the equipment."
-      },
-      {
-       "q": "Can you plan play areas for an industrial township?",
-       "a": "Yes. Share the plan of the colony, the open spaces set aside for play and the ages of the children living there. We suggest equipment for each space and mark the safe play areas on a layout drawing."
-      },
-      {
-       "q": "Can our architect work the play area into the master plan?",
-       "a": "Yes. We send a layout drawing showing every piece and the clear space it needs around it. Your architect can fit it into the master plan before civil work starts, which avoids moving drains or paths later."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+     "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn",
+   "component": "CityTopics",
    "props": {
-    "spanText": "Gujarat",
-    "h2Text": "Cities we supply in Gujarat",
+    "topics": [
+     {
+      "title": "Planning for Gujarat's different climates",
+      "paragraphs": [
+       "In Surat, Navsari and Valsad, the monsoon from June to September brings enough rain to waterlog flat ground, so a raised base with a drainage slope and rubber flooring matters most. In Ahmedabad, Gandhinagar and north Gujarat, the bigger challenge is summer heat. Place slides out of the afternoon sun and pick lighter colours for decks.",
+       "Kutch adds dust and very dry winds, and coastal towns such as Bhavnagar, Porbandar and Jamnagar get salt in the air. Galvanised steel and roto-moulded plastic handle all of these conditions, since the zinc coating protects the steel."
+      ],
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house play structure with blue slide in a wooded park"
+      }
+     },
+     {
+      "title": "Who buys playground equipment in Gujarat",
+      "paragraphs": [
+       "Builders in Ahmedabad, Surat, Vadodara and Rajkot usually need a play area finished before possession, often on a fixed plot shown in the brochure. Schools across the state want equipment for several age groups on one ground. Industrial townships and staff colonies near GIDC estates and the refinery belt around Jamnagar want sturdy equipment for employees' families. These sites often have open land, so a larger structure with separate toddler pieces fits well.",
+       [
+        "For city pages, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
+         },
+         "c": [
+          "Vadodara"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-rajkot.html"
+         },
+         "c": [
+          "Rajkot"
+         ]
+        },
+        ". Municipal gardens can look at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals/timeless-play.html"
+         },
+         "c": [
+          "Timeless Play"
+         ]
+        },
+        " structures, based on traditional games such as chausar and fugadi."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+       "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Gujarat",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       [
+        "For a site in Gujarat, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them. For finished work in Gujarat, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/praharsh-highland.html"
+         },
+         "c": [
+          "Praharsh Highland"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Gujarat",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "Work on a running school is easier to plan for a holiday, so share your dates early. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground page"
+         ]
+        },
+        " covers the options, and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        " shows a finished project with slides, climbers and rubber flooring."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Gujarat",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Gujarat by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you install playground equipment across Gujarat?",
+      "a": "Yes. We send equipment by road from Vasai to every part of the state, from Valsad and Surat to Ahmedabad, Rajkot and Kutch, and install it with our own team or a dealer."
+     },
+     {
+      "q": "Which surface suits a play area in south Gujarat's heavy rain?",
+      "a": "Rubber flooring on a slightly raised, well-drained base. It cushions falls and dries quickly after a downpour, so children are not left playing on mud. We can supply the flooring along with the equipment."
+     },
+     {
+      "q": "Can you plan play areas for an industrial township?",
+      "a": "Yes. Share the plan of the colony, the open spaces set aside for play and the ages of the children living there. We suggest equipment for each space and mark the safe play areas on a layout drawing."
+     },
+     {
+      "q": "Can our architect work the play area into the master plan?",
+      "a": "Yes. We send a layout drawing showing every piece and the clear space it needs around it. Your architect can fit it into the master plan before civil work starts, which avoids moving drains or paths later."
+     },
+     {
+      "q": "How much does playground equipment cost in Gujarat?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Ahmedabad"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Gujarat?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Gujarat, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Gujarat take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-anand.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Anand"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhavnagar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bhavnagar"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gandhidham.html"
-        },
-        "c": [
-         "Playground equipment in Gandhidham"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gandhinagar.html"
-        },
-        "c": [
-         "Playground equipment in Gandhinagar"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jamnagar.html"
-        },
-        "c": [
-         "Playground equipment in Jamnagar"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Cities we supply in Gujarat",
+    "lead": "Open the page for your city to see local details.",
+    "links": [
+     {
+      "label": "Playground equipment in Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-junagadh.html"
-        },
-        "c": [
-         "Playground equipment in Junagadh"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Anand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-anand.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mehsana.html"
-        },
-        "c": [
-         "Playground equipment in Mehsana"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bhavnagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhavnagar.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-morbi.html"
-        },
-        "c": [
-         "Playground equipment in Morbi"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Gandhidham",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gandhidham.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nadiad.html"
-        },
-        "c": [
-         "Playground equipment in Nadiad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Gandhinagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gandhinagar.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rajkot.html"
-        },
-        "c": [
-         "Playground equipment in Rajkot"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Jamnagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jamnagar.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-surendranagar-dudhrej.html"
-        },
-        "c": [
-         "Playground equipment in Surendranagar Dudhrej"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Junagadh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-junagadh.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
-        },
-        "c": [
-         "Playground equipment in Vadodara"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Morbi",
+      "href": "/outdoor-playground-equipment-manufacturer-in-morbi.html"
+     },
+     {
+      "label": "Playground equipment in Nadiad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nadiad.html"
+     },
+     {
+      "label": "Playground equipment in Rajkot",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajkot.html"
+     },
+     {
+      "label": "Playground equipment in Vadodara",
+      "href": "/outdoor-playground-equipment-manufacturer-in-vadodara.html"
      }
     ]
    }
@@ -429,11 +526,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Gujarat",
+    "Gujarat",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-gujarat.html"
    ]
   ],
@@ -461,6 +558,38 @@
    [
     "Can our architect work the play area into the master plan?",
     "Yes. We send a layout drawing showing every piece and the clear space it needs around it. Your architect can fit it into the master plan before civil work starts, which avoids moving drains or paths later."
+   ],
+   [
+    "How much does playground equipment cost in Gujarat?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Gujarat?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Gujarat, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Gujarat take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

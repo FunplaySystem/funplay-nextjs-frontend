@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Chandigarh | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Chandigarh. Made in our Vasai factory. Get a free quote.",
@@ -23,174 +23,448 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Chandigarh",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Chandigarh"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Chandigarh",
+    "points": [
+     "Play equipment for schools, societies and parks, from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Chandigarh by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+     "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Chandigarh"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Chandigarh"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "FunPlay Systems designs and builds outdoor playground equipment for Chandigarh's sector parks, schools, residents' welfare associations and group housing societies. The city was planned with a park in nearly every sector, which gives children more open space than most Indian cities. The question for most buyers is which equipment will hold up to daily use and both of the city's extreme seasons."
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We make everything at our 45,000 sq ft factory in Vasai, Maharashtra, and send it to Chandigarh by road. Our team or a dealer in north India installs it, self-standing or grouted. We also cover the rest of the tricity, including Panchkula and Mohali, where newer societies plan a play area beside the clubhouse. Send us the size of your park or garden, the age group of the children and a few photos. We will then suggest equipment and draw a layout with the safe play area marked."
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+     },
+     {
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Planning a sector park playground",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Chandigarh summers are hot and dry, and winter brings fog and near-freezing mornings. Galvanised steel and roto-moulded plastic cope with both, and they keep their colour well. Place slides so they do not face the afternoon sun, and keep the play area near the path but away from parking."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Most sector parks are used by children of very different ages, so split the space. A ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands/tiny-tot.html"
-           },
-           "c": [
-            "Tiny Tot"
-           ]
-          },
-          " station or spring riders suit toddlers, while older children want a multi play system with climbers, such as one from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/castle-crest.html"
-           },
-           "c": [
-            "Castle Crest"
-           ]
-          },
-          " range. Panchkula buyers can see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-panchkula.html"
-           },
-           "c": [
-            "playground page for Panchkula"
-           ]
-          },
-          ", and for adults see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-chandigarh.html"
-           },
-           "c": [
-            "outdoor gym equipment in Chandigarh"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Planning a playground in Chandigarh",
+    "paragraphs": [
+     "FunPlay Systems designs and builds outdoor playground equipment for Chandigarh's sector parks, schools, residents' welfare associations and group housing societies. The city was planned with a park in nearly every sector, which gives children more open space than most Indian cities. The question for most buyers is which equipment will hold up to daily use and both of the city's extreme seasons.",
+     "We make everything at our 45,000 sq ft factory in Vasai, Maharashtra, and send it to Chandigarh by road. Our team or a dealer in north India installs it, self-standing or grouted. We also cover the rest of the tricity, including Panchkula and Mohali, where newer societies plan a play area beside the clubhouse. Send us the size of your park or garden, the age group of the children and a few photos. We will then suggest equipment and draw a layout with the safe play area marked."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Chandigarh",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Chandigarh",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-chandigarh.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can a residents' welfare association buy playground equipment directly?",
-       "a": "Yes. Associations deal with us directly. Share the park size and photos, approve the layout and quote, and we manufacture, dispatch and install the equipment."
-      },
-      {
-       "q": "How should a park playground be split between toddlers and older children?",
-       "a": "Keep a separate zone for children under five, with low equipment such as spring riders and small slides. Older children get the taller structures, with enough clear space between the two zones."
-      },
-      {
-       "q": "Do you install playgrounds in Mohali?",
-       "a": "Yes. Mohali, Panchkula and Zirakpur are all covered. Equipment comes by road from our Vasai factory and is installed by our own team or a dealer close to the tricity."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+     "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
     }
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityTopics",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Chandigarh Contact Immediately"
+    "topics": [
+     {
+      "title": "Planning a sector park playground",
+      "paragraphs": [
+       "Chandigarh summers are hot and dry, and winter brings fog and near-freezing mornings. Galvanised steel and roto-moulded plastic cope with both, and they keep their colour well. Place slides so they do not face the afternoon sun, and keep the play area near the path but away from parking.",
+       [
+        "Most sector parks are used by children of very different ages, so split the space. A ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands/tiny-tot.html"
+         },
+         "c": [
+          "Tiny Tot"
+         ]
+        },
+        " station or spring riders suit toddlers, while older children want a multi play system with climbers, such as one from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/castle-crest.html"
+         },
+         "c": [
+          "Castle Crest"
+         ]
+        },
+        " range."
+       ]
+      ],
+      "photo": {
+       "src": "/images/g20.webp",
+       "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+      }
+     },
+     {
+      "title": "Kids play equipment for Chandigarh playgrounds",
+      "paragraphs": [
+       [
+        "The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft.html"
+         },
+         "c": [
+          "CoreCraft range"
+         ]
+        },
+        " holds most of what a playground needs: ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", slides in three heights, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ". Each product page lists the size of the piece and the safe play area it needs, which helps when you plan the plot."
+       ],
+       "You do not have to buy everything at once. Many buyers fix the full layout for their Chandigarh site first, install the main structure and leave marked space for swings or a climber in the next budget."
+      ],
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Chandigarh",
+      "paragraphs": [
+       [
+        "Break time is short, so a school playground has to keep a whole class busy together. Wide slides, climbers with more than one route and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " help with that. Nursery children need their own corner with low decks and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        "."
+       ],
+       [
+        "Send us the number of students and a photo of the ground, and we will draw the zones for your school in Chandigarh. For an example, see the courtyard we equipped at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        ", or read more about our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+       "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn2",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "aText": "Home",
-    "text": " › ",
-    "aText2": "Our Network",
-    "text2": " › ",
-    "spanText": "Chandigarh",
-    "h2Text": "Cities we supply in Chandigarh"
+    "title": "Playground equipment delivery and installation in Chandigarh",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Chandigarh by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can a residents' welfare association buy playground equipment directly?",
+      "a": "Yes. Associations deal with us directly. Share the park size and photos, approve the layout and quote, and we manufacture, dispatch and install the equipment."
+     },
+     {
+      "q": "How should a park playground be split between toddlers and older children?",
+      "a": "Keep a separate zone for children under five, with low equipment such as spring riders and small slides. Older children get the taller structures, with enough clear space between the two zones."
+     },
+     {
+      "q": "Do you install playgrounds in Mohali?",
+      "a": "Yes. Mohali, Panchkula and Zirakpur are all covered. Equipment comes by road from our Vasai factory and is installed by our own team or a dealer close to the tricity."
+     },
+     {
+      "q": "How much does playground equipment cost in Chandigarh?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "How long will an order for Chandigarh take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Chandigarh",
+    "lead": "Looking for another location? These pages cover the places around Chandigarh.",
+    "links": [
+     {
+      "label": "Playground equipment in Ambala",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ambala.html"
+     },
+     {
+      "label": "Playground equipment in Karnal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnal.html"
+     },
+     {
+      "label": "Playground equipment in Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
+     },
+     {
+      "label": "Playground equipment in Jalandhar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jalandhar.html"
+     },
+     {
+      "label": "Playground equipment in Amritsar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-amritsar.html"
+     },
+     {
+      "label": "Playground equipment in Rohtak",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rohtak.html"
+     }
+    ]
    }
   }
  ],
@@ -201,11 +475,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Chandigarh",
+    "Chandigarh",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
    ]
   ],
@@ -229,6 +503,34 @@
    [
     "Do you install playgrounds in Mohali?",
     "Yes. Mohali, Panchkula and Zirakpur are all covered. Equipment comes by road from our Vasai factory and is installed by our own team or a dealer close to the tricity."
+   ],
+   [
+    "How much does playground equipment cost in Chandigarh?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "How long will an order for Chandigarh take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

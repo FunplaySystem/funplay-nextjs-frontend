@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series/solitaire.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Twin-Tower Play Structures | NexLev Solitaire | FunPlay",
   "description": "NexLev Solitaire twin-tower play structures with net bridges and tube slides. See Chalet and Jager. Get a quote.",
@@ -26,59 +26,169 @@
  },
  "sections": [
   {
-   "component": "NexlevSolitairePlayTowers",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "NexLev Solitaire Play Towers",
-    "h2Text": "Solitaire"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Solitaire"
+     }
+    ],
+    "h1Text": [
+     "NexLev Solitaire ",
+     {
+      "tag": "span",
+      "c": [
+       "Play Towers"
+      ]
+     }
+    ],
+    "introText": "Two play towers with a strong shape of their own: Chalet, a box tower, and Jager, two round barrel towers joined by a rope net bridge.",
+    "models": [
+     "/nexlev-series/solitaire/chalet.html",
+     "/nexlev-series/solitaire/jager.html"
+    ],
+    "countText": "2 play towers",
+    "photo": {
+     "src": "/images/JAGER-A.jpg",
+     "alt": "Jager twin barrel towers linked by a net bridge with red tube slides",
+     "ratio": 1.75,
+     "zoom": 144.55,
+     "x": 22.12,
+     "bg": "rgb(239 239 239)",
+     "caption": "Jager",
+     "href": "/nexlev-series/solitaire/jager.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "The two play towers",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Chalet box-tower playground with red and cream spiral tube slide",
-      "imgSrc": "/images/CHALET-Img.jpg",
-      "aHref": "/nexlev-series/solitaire/chalet.html",
-      "aText": " View Product ",
-      "spanText": "Chalet",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "42.9M",
+      "items": [
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "35 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#e0cfa4 0% 33.33%, #ca2716 33.33% 66.66%, #3f120d 66.66% 100%)"
-      }
-     },
-     {
-      "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
-      "imgSrc": "/images/JAGER-Img.jpg",
-      "aHref": "/nexlev-series/solitaire/jager.html",
-      "aText": " View Product ",
-      "spanText": "Jager",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "86.9M",
+        "text": "Chalet is a box-tower play structure from the Solitaire series of our NexLev range.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/CHALET-Img.jpg",
+        "imgAlt": "Chalet box-tower playground with red and cream spiral tube slide",
+        "href": "/nexlev-series/solitaire/chalet.html"
+       },
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
+        "text": "Jager is built from two round towers shaped like barrels, joined by a rope net bridge.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/JAGER-Img.jpg",
+        "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
+        "href": "/nexlev-series/solitaire/jager.html"
        }
-      ],
-      "spanText4": "45 USERS",
-      "divStyle": {
-       "background": "conic-gradient(#4b2c31 0% 33.33%, #dd7772 33.33% 66.66%, #5d718a 66.66% 100%)"
-      }
+      ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/nexlev-series/solitaire/chalet.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/solitaire/jager.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from NexLev Series",
+    "items": [
+     {
+      "h3Text": "Woody",
+      "text": "Wooden-look play houses, towers, swings and a bench.",
+      "imgSrc": "/images/SKUHOOM-Img.jpg",
+      "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+      "href": "/nexlev-series/woody.html"
+     },
+     {
+      "h3Text": "Abstract",
+      "text": "Sculptural towers with wavy poles and stacked cubes.",
+      "imgSrc": "/images/EROMOFY-img.jpg",
+      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+      "href": "/nexlev-series/abstract.html"
+     },
+     {
+      "h3Text": "Castle",
+      "text": "Wooden-look forts with towers and tube slides.",
+      "imgSrc": "/images/arthur-product-catalogue.jpg",
+      "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
+      "href": "/nexlev-series/castle.html"
+     },
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series/solitaire.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev Solitaire equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -112,5 +222,10 @@
     "https://funplaysystems.com/nexlev-series/solitaire/jager.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

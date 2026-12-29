@@ -1,0 +1,41 @@
+/* Site footer with the moving playground skyline (components/Footer.tsx). */
+.fp-footer, .fp-footer * { box-sizing: border-box; }
+.fp-footer { background: #ffffff; font-family: var(--font-nunito), Nunito, sans-serif; font-size: 16px; line-height: 24px; color: #c3c7cf; padding: 32px 0 0; }
+.fp-footer .fp-skyline { overflow: hidden; }
+.fp-footer .fp-skyline-track { display: flex; width: max-content; animation: fp-skyline-scroll 45s linear infinite; }
+.fp-footer .fp-scene { display: block; flex: none; width: 1440px; height: 170px; }
+@keyframes fp-skyline-scroll { to { transform: translateX(-1440px); } }
+@media (prefers-reduced-motion: reduce) { .fp-footer .fp-skyline-track { animation: none; } }
+.fp-footer .fp-ground { background: #15171c; padding: 64px 24px 32px; }
+.fp-footer .fp-wrap { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px; }
+.fp-footer .fp-contact { display: flex; flex-wrap: wrap; gap: 40px 48px; }
+.fp-footer .fp-pitch { flex: 1 1 260px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.fp-footer h2, .fp-footer h3 { letter-spacing: normal; text-transform: none; }
+.fp-footer .fp-title { margin: 0; font-family: var(--font-quicksand), Quicksand, sans-serif; font-weight: 600; font-size: 36px; line-height: 44px; color: #ffffff; text-wrap: balance; }
+.fp-footer .fp-button { display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 26px; background: #cb3b45; color: #ffffff; font-weight: 700; font-size: 17px; text-decoration: none; }
+.fp-footer .fp-button:hover { background: #b3303a; color: #ffffff; }
+.fp-footer .fp-details { flex: 3 1 320px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; }
+.fp-footer .fp-label { margin: 0 0 4px; font-family: inherit; font-size: 16px; line-height: 24px; font-weight: 600; color: #c3c7cf; }
+.fp-footer .fp-phone { display: block; padding: 6px 0; font-family: var(--font-quicksand), Quicksand, sans-serif; font-weight: 700; font-size: 24px; line-height: 32px; color: #ffffff; text-decoration: none; white-space: nowrap; }
+.fp-footer .fp-mail { display: block; padding: 10px 0; color: #ffffff; text-decoration: none; }
+.fp-footer .fp-address { margin: 0; padding: 8px 0 4px; font-style: normal; line-height: inherit; color: #ffffff; }
+.fp-footer .fp-hours { margin: 0; padding: 4px 0; }
+.fp-footer .fp-map { display: inline-block; padding: 10px 0; font-weight: 700; color: #ffffff; text-decoration: underline; text-underline-offset: 4px; }
+.fp-footer .fp-links { display: flex; flex-wrap: wrap; gap: 40px 48px; border-top: 1px solid #343841; padding-top: 48px; }
+.fp-footer .fp-brand { flex: 1 1 260px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.fp-footer .fp-logo { display: block; }
+.fp-footer .fp-logoimg { display: block; width: 184px; height: auto; max-height: none; }
+.fp-footer .fp-about { margin: 0; max-width: 300px; }
+.fp-footer .fp-social { display: flex; gap: 4px; margin-left: -11px; }
+.fp-footer .fp-icon { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #ffffff; }
+.fp-footer .fp-nav { flex: 3 1 320px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 32px 24px; }
+/* desktop: a wider first column keeps the service names on one line */
+@media (min-width: 1200px) { .fp-footer .fp-nav { grid-template-columns: 1.6fr 1.05fr .75fr .7fr; } }
+.fp-footer .fp-heading { margin: 0 0 6px; font-family: var(--font-quicksand), Quicksand, sans-serif; font-weight: 700; font-size: 18px; line-height: 26px; color: #ffffff; }
+.fp-footer .fp-link { display: block; padding: 9px 0; color: #c3c7cf; text-decoration: none; }
+.fp-footer .fp-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; border-top: 1px solid #343841; padding: 20px 96px 0 0; font-size: 15px; color: #a4a9b4; }
+.fp-footer .fp-copy { padding: 9px 0; }
+.fp-footer .fp-small { padding: 9px 0; color: #c3c7cf; text-decoration: none; }
+.fp-footer .fp-strong { color: #ffffff; font-weight: 700; }
+.fp-footer .fp-link:hover, .fp-footer .fp-small:hover, .fp-footer .fp-phone:hover, .fp-footer .fp-mail:hover { color: #ffffff; text-decoration: underline; text-underline-offset: 4px; }
+.fp-footer a:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; border-radius: 4px; }

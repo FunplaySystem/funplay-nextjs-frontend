@@ -1,17 +1,20 @@
 {
  "path": "/projects/royal-mangalam.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Royal Mangalam, Mumbai: Playground Project | FunPlay",
   "description": "See the play and fitness area FunPlay Systems installed at Royal Mangalam in Mumbai. Photos of playground equipment for a residential community.",
   "canonical": "https://funplaysystems.com/projects/royal-mangalam.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/royal-mangalam-mumbai/2.jpg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": null,
@@ -22,33 +25,140 @@
  },
  "sections": [
   {
-   "component": "RoyalMangalam",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Royal Mangalam",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "MUMBAI"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "A shared space at Royal Mangalam in Mumbai where play, fitness and leisure sit side by side."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Royal Mangalam"
+     }
+    ],
+    "h1Text": "Royal Mangalam",
+    "introText": "A shared space at Royal Mangalam in Mumbai where play, fitness and leisure sit side by side. The play corner sits under the building, so it uses a compact climbing cube with crawl holes and game panels.",
+    "photo": {
+     "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+     "alt": "Climbing cube with yellow bars at Royal Mangalam, Mumbai"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Mumbai, Maharashtra"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Royal Mangalam",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "royal-mangalam",
+    "photos": [
+     {
+      "src": "/images/projects/royal-mangalam-mumbai/1.jpg",
+      "alt": "Semi-indoor play corner beside curved steps at Royal Mangalam, Mumbai"
+     },
+     {
+      "src": "/images/projects/royal-mangalam-mumbai/feature-image.png",
+      "alt": "Royal Mangalam entrance lit up at night"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeCollections",
    "props": {
-    "pText": "Products Installed"
+    "id": "similar",
+    "sky": true,
+    "h2Text": "Ranges for a site like this",
+    "leadText": "Start here if you want a similar playground.",
+    "items": [
+     {
+      "h3Text": "Wall Play",
+      "text": "Peg board, figure climber and play house for small sites.",
+      "imgSrc": "/images/udanchu-product-catalogue.jpg",
+      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+      "href": "/funplay-originals/wall-play.html"
+     },
+     {
+      "h3Text": "Conceptual",
+      "text": "One-of-a-kind concepts for landmark projects.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Turquoise Grandeure",
+      "text": "Gujarat. An outdoor play and leisure space that brings families together.",
+      "imgSrc": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "imgAlt": "Play station with palm-tree posts between buildings at Turquoise Grandeure, Gujarat",
+      "href": "/projects/turquoise-grandeure.html"
+     },
+     {
+      "h3Text": "Nicon Vista",
+      "text": "Mumbai, Maharashtra. A modern play zone for the residents.",
+      "imgSrc": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "imgAlt": "Multi play station with tube slides at Nicon Vista, Mumbai",
+      "href": "/projects/nicon-vista.html"
+     },
+     {
+      "h3Text": "St. Andrews High School",
+      "text": "Telangana. A school playground built for learning, climbing and active breaks.",
+      "imgSrc": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "imgAlt": "Children on a wooden play tower at St. Andrews High School, Telangana",
+      "href": "/projects/st-andrews-school.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/royal-mangalam.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Royal Mangalam",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -72,5 +182,6 @@
    "name": "Royal Mangalam",
    "location": "MUMBAI"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

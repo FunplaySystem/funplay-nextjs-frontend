@@ -1,29 +1,22 @@
 import type { Metadata } from "next";
+import type { ComponentType } from "react";
 import PageShell from "@/components/PageShell";
-import { buildMetadata, section, type PageMeta } from "@/lib/page";
+import { sections, type SectionName } from "@/components/templates/city";
+import { buildMetadata, type PageMeta } from "@/lib/page";
 import meta from "@/content/pages/outdoor-play-equipment.json";
-import HeroSection, { type HeroSectionProps } from "@/components/pages/outdoor-play-equipment/HeroSection";
-import Section5, { type Section5Props } from "@/components/pages/outdoor-play-equipment/Section5";
-import AboutUs, { type AboutUsProps } from "@/components/pages/outdoor-play-equipment/AboutUs";
-import DownSection, { type DownSectionProps } from "@/components/pages/outdoor-play-equipment/DownSection";
-import Products, { type ProductsProps } from "@/components/pages/outdoor-play-equipment/Products";
-import WhatTheySayAbout, { type WhatTheySayAboutProps } from "@/components/pages/outdoor-play-equipment/WhatTheySayAbout";
-import WhyChooseUs, { type WhyChooseUsProps } from "@/components/pages/outdoor-play-equipment/WhyChooseUs";
 
-const page = meta as PageMeta;
+const page = meta as unknown as PageMeta;
 
 export const metadata: Metadata = buildMetadata(page);
 
+/** Main outdoor playground equipment page: same design and section components as the city pages. */
 export default function Page() {
   return (
     <PageShell page={page}>
-      <HeroSection {...section<HeroSectionProps>(page, "HeroSection")} />
-      <Section5 {...section<Section5Props>(page, "Section5")} />
-      <AboutUs {...section<AboutUsProps>(page, "AboutUs")} />
-      <DownSection {...section<DownSectionProps>(page, "DownSection")} />
-      <Products {...section<ProductsProps>(page, "Products")} />
-      <WhatTheySayAbout {...section<WhatTheySayAboutProps>(page, "WhatTheySayAbout")} />
-      <WhyChooseUs {...section<WhyChooseUsProps>(page, "WhyChooseUs")} />
+      {(page.sections ?? []).map((s) => {
+        const C = sections[s.component as SectionName] as ComponentType<Record<string, unknown>>;
+        return <C key={s.component} {...s.props} />;
+      })}
     </PageShell>
   );
 }

@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Merry Go Round",
-   "Bucket Spinner MGR"
+   "Bucket Spinner Merry-Go-Round"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/merry-go-round.html",
@@ -52,290 +52,237 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Bucket Spinner Merry-Go-Round"
-    ],
-    "pText": "FPSP01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Baby Blue",
-       "swatch": "background-color: #5497b1",
-       "images": [
-        "/images/BUCKET-SPINNER-Product-Image.jpg"
-       ],
-       "alts": [
-        "Bucket Spinner MGR light blue bucket spinner seat on a red tilted post"
-       ]
-      }
-     ],
-     "name": "Bucket Spinner Merry-Go-Round"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Bucket Spinner MGR light blue bucket spinner seat on a red tilted post\"]",
-      "divDataImgs": "[\"/images/BUCKET-SPINNER-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#5497b1"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Merry Go Round",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "label": "Bucket Spinner Merry-Go-Round"
+     }
+    ],
+    "h1Text": "Bucket Spinner Merry-Go-Round",
+    "introText": "The Bucket Spinner is a single light blue bucket seat mounted on a red tilted post.",
+    "name": "Bucket Spinner Merry-Go-Round",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Baby Blue",
+      "swatch": "#5497b1",
+      "views": [
+       {
+        "src": "/images/BUCKET-SPINNER-Product-Image.jpg",
+        "alt": "Bucket Spinner MGR light blue bucket spinner seat on a red tilted post",
+        "zoom": 196.25,
+        "x": 45.57,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "1"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSP01"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Bucket Spinner Merry-Go-Round",
+    "leadText": [
+     "The seat comes in Baby Blue. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
       },
-      "divText": "",
-      "spanText": "Baby Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground merry-go-rounds"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Tilted post",
+      "pText": "A child sits inside the bucket and spins, and the tilt of the post makes each turn rise and dip a little."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Deep seat",
+      "pText": "The deep seat holds the child securely, which is why it suits the 3 to 6 years Key User Group."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/merry-go-round.html"
-        },
-        "c": [
-         "Merry Go Round"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Bucket Spinner MGR"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Bucket Spinner is a single light blue bucket seat mounted on a red tilted post. A child sits inside the bucket and spins, and the tilt of the post makes each turn rise and dip a little. The deep seat holds the child securely, which is why it suits the 3 to 6 years Key User Group. Only one child rides at a time, so it works best as one of several small pieces in a nursery or society play corner rather than the main attraction. The seat comes in Baby Blue. Our standard warranty gives 3 years on galvanised pipes and roto-moulded parts and 1 year on bearings. Ask us where a Bucket Spinner would fit beside your existing equipment."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The post is galvanised steel and the bucket seat is roto-moulded, so neither rusts in wet weather. Installation is self-standing or grouted. The spin depends on its bearing, so check at every maintenance visit that the seat turns smoothly. Leave clear space around it so a turning child cannot strike a nearby frame.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 to 6 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "1"
+      "h3Text": "One rider at a time",
+      "pText": "Only one child rides at a time, so it works best as one of several small pieces in a nursery or society play corner rather than the main attraction."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
+      "label": "Recommended age",
+      "value": "3 to 6 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "1 child"
+     },
+     {
+      "label": "Colour",
+      "value": "Baby Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSP01"
+     },
+     {
+      "label": "Range",
+      "value": "Merry Go Round"
+     }
+    ],
+    "careText": "The post is galvanised steel and the bucket seat is roto-moulded, so neither rusts in wet weather. Installation is self-standing or grouted. The spin depends on its bearing, so check at every maintenance visit that the seat turns smoothly. Leave clear space around it so a turning child cannot strike a nearby frame.",
+    "warrantyText": "Our standard warranty gives 3 years on galvanised pipes and roto-moulded parts and 1 year on bearings."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
+      },
+      "c": [
+       "our merry-go-rounds"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Cage Spinner",
+      "text": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around.",
+      "imgSrc": "/images/cage-spinner-product-catalogue.jpg",
+      "imgAlt": "Cage spinner with orange seat inside a steel basket",
+      "href": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
+     },
+     {
+      "name": "Flower Spinner",
+      "text": "Shaped like a flower and finished in Royal Turquoise, the Flower Spinner is a single-seat spinner for children in the 3 to 6 years Key User Group.",
+      "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
+      "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
+      "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Bucket Spinner Merry-Go-Round",
+    "leadText": [
+     "Give children more to do around the Bucket Spinner Merry-Go-Round with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     },
+     {
+      "name": "Shrimp Slide",
+      "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+      "imgAlt": "Red shrimp slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Bucket Spinner Merry-Go-Round",
+    "sku": "FPSP01",
+    "leadText": "Ask us where a Bucket Spinner would fit beside your existing equipment."
    }
   }
  ],
@@ -386,5 +333,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

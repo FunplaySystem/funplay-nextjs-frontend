@@ -52,128 +52,225 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Fun Fitness Equipment",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "label": "Pull Up Station"
+     }
+    ],
     "h1Text": [
      "Pull Up Station ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Outdoor Gym Equipment"
       ]
      }
     ],
-    "pText": "FFE028",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Ocean Grey",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #adbcbb 50%,\n                    #adbcbb 50%\n                  );\n                ",
-       "images": [
-        "/images/Pull-Up-Station-product-image.jpg"
-       ],
-       "alts": [
-        "Pull Up Station outdoor pull-up and dip station in ocean grey"
-       ]
-      }
-     ],
-     "name": "Pull Up Station"
-    },
-    "items": [
+    "introText": "The Pull Up Station in Ocean Grey combines an overhead bar for pull-ups with bars for dips.",
+    "name": "Pull Up Station",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Pull Up Station outdoor pull-up and dip station in ocean grey\"]",
-      "divDataImgs": "[\"/images/Pull-Up-Station-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )"
+      "name": "Ocean Grey",
+      "swatch": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )",
+      "views": [
+       {
+        "src": "/images/Pull-Up-Station-product-image.jpg",
+        "alt": "Pull Up Station outdoor pull-up and dip station in ocean grey",
+        "zoom": 196.25,
+        "x": 49.04,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FFE028"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How the Pull Up Station is used",
+    "leadText": [
+     "It belongs to our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
       },
-      "divText": "",
-      "spanText": "Ocean Grey"
+      "c": [
+       "Fun Fitness range"
+      ]
+     },
+     ". Its height and footprint have not been listed yet."
+    ],
+    "items": [
+     {
+      "h3Text": "How to use it",
+      "pText": "Users hang from the top bar and pull the chin up to it, or support themselves on the lower bars and lower and raise the body."
+     },
+     {
+      "h3Text": "Who it suits",
+      "pText": "It is aimed at stronger users such as college students, police and security staff, and sports teams, and it gives a park gym a strength corner."
+     },
+     {
+      "h3Text": "For beginners",
+      "pText": "Beginners can still hang from the bar or do assisted pull-ups with their feet on the ground."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Ocean Grey"
+     },
+     {
+      "label": "Product code",
+      "value": "FFE028"
+     },
+     {
+      "label": "Range",
+      "value": "Fun Fitness Equipment"
+     }
+    ],
+    "careText": "Hanging and dropping are part of every pull-up, so lay rubber flooring under the whole station. The frame is normally grouted, because users load it with their full weight. There are no moving parts, so maintenance is mainly checking welds and bolts and keeping the bar grip clean.",
+    "warrantyText": "We will confirm the Pull Up Station warranty with your quote; our standard term for galvanised pipes is 3 years."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "our Fun Fitness range"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Seating Twister Cum Tai Chi",
+      "text": "The Seating Twister Cum Tai Chi puts two gentle exercises on one frame.",
+      "imgSrc": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+      "imgAlt": "Seating twister cum tai chi outdoor gym station with orange wheels and seat",
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+     },
+     {
+      "name": "Seating Twister Single",
+      "text": "The Seating Twister Single is a one-person seated waist twister with an orange seat and a handle wheel.",
+      "imgSrc": "/images/Seating-Twister-Single-product-catalogue.jpg",
+      "imgAlt": "Seating twister single outdoor gym station with orange seat and wheel",
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+     },
+     {
+      "name": "Seating Twister Three Way",
+      "text": "The Seating Twister Three Way has three orange seats arranged around one frame, each with its own handle, so three people can do seated waist twists at the same time.",
+      "imgSrc": "/images/Seating-twister-Three-Way-product-catalogue.jpg",
+      "imgAlt": "Three-way seating twister outdoor gym station with orange seats",
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Pull Up Station",
+    "leadText": [
+     "Give people a place to rest, meet and drop litter with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Stand Out Bench",
+      "text": "The Stand Out Bench gets its name from an unusual frame.",
+      "imgSrc": "/images/stand-out-bench-product-catalogue.jpg",
+      "imgAlt": "Stand Out Bench wooden-slat bench with angular steel frame",
+      "href": "/corecraft/garden-decor/stand-out-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "DNA Pergola",
+      "text": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+      "imgSrc": "/images/dna-pergola-1-product-catalogue.jpg",
+      "imgAlt": "DNA Pergola wavy wooden walkway pergola with figures for scale",
+      "href": "/corecraft/garden-decor/dna-pergola.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Pull Up Station"
-      ]
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Pull Up Station in Ocean Grey combines an overhead bar for pull-ups with bars for dips. Users hang from the top bar and pull the chin up to it, or support themselves on the lower bars and lower and raise the body. It is aimed at stronger users such as college students, police and security staff, and sports teams, and it gives a park gym a strength corner. Beginners can still hang from the bar or do assisted pull-ups with their feet on the ground. It belongs to our Fun Fitness range. Its height and footprint have not been listed yet. We will confirm the Pull Up Station warranty with your quote; our standard term for galvanised pipes is 3 years."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Hanging and dropping are part of every pull-up, so lay rubber flooring under the whole station. The frame is normally grouted, because users load it with their full weight. There are no moving parts, so maintenance is mainly checking welds and bolts and keeping the bar grip clean."
-     }
-    ]
+    "path": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Pull Up Station",
+    "sku": "FFE028",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -196,7 +293,7 @@
     "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
    ],
    [
-    "Pull Up Station Outdoor Gym Equipment",
+    "Pull Up Station",
     "https://funplaysystems.com/corecraft/fun-fitness-equipment/pull-up-station.html"
    ]
   ],
@@ -220,5 +317,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

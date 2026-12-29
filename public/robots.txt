@@ -1,4 +1,4 @@
-# robots.txt for https://www.funplaysystems.com  (updated 2026-12-24)
+# robots.txt for https://funplaysystems.com
 
 User-agent: *
 Allow: /
@@ -51,4 +51,4 @@ Disallow: /
 User-agent: meta-externalagent
 Disallow: /
 
-Sitemap: https://www.funplaysystems.com/sitemap.xml
+Sitemap: https://funplaysystems.com/sitemap.xml

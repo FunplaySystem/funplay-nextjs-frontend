@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Individual Playground Equipment: Slides, Swings | FunPlay",
   "description": "Buy individual playground equipment from FunPlay: slides, swings, see saws, merry-go-rounds, spring riders and climbers. Made in India.",
@@ -26,163 +26,510 @@
  },
  "sections": [
   {
-   "component": "IndividualPlaygroundEquipment",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Craft your own playground"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment"
      }
     ],
-    "h1Text": "Individual Playground Equipment"
+    "h1Text": "Individual Playground Equipment",
+    "introText": "Single pieces to craft your own playground. Start with a slide and a swing, add a climber for older children and a spring rider for toddlers, and leave clear space around each one.",
+    "models": [
+     "/corecraft/individual-equipment/climber/abstract-climber.html",
+     "/corecraft/individual-equipment/climber/balancing-beam.html",
+     "/corecraft/individual-equipment/climber/balancing-bridge.html",
+     "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+     "/corecraft/individual-equipment/climber/crest-climber.html",
+     "/corecraft/individual-equipment/climber/disc-challenger.html",
+     "/corecraft/individual-equipment/climber/droopy-climber.html",
+     "/corecraft/individual-equipment/climber/hopping-pod.html",
+     "/corecraft/individual-equipment/climber/Igloo-climber.html",
+     "/corecraft/individual-equipment/climber/jumping-jacks.html",
+     "/corecraft/individual-equipment/climber/leo-climber.html",
+     "/corecraft/individual-equipment/climber/loop-climber.html",
+     "/corecraft/individual-equipment/climber/monkey-climber.html",
+     "/corecraft/individual-equipment/climber/mushroom-climber.html",
+     "/corecraft/individual-equipment/climber/net-rock-climber.html",
+     "/corecraft/individual-equipment/climber/orbit-climber.html",
+     "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+     "/corecraft/individual-equipment/climber/straight-net.html",
+     "/corecraft/individual-equipment/climber/tornado-climber.html",
+     "/corecraft/individual-equipment/climber/trampoline.html",
+     "/corecraft/individual-equipment/climber/wall-rock-climber.html",
+     "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+     "/corecraft/individual-equipment/merry-go-round/animal-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/cage-spinner.html",
+     "/corecraft/individual-equipment/merry-go-round/flower-spinner.html",
+     "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/horse-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html",
+     "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/double-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/horse-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html",
+     "/corecraft/individual-equipment/see-saw/standing-see-saw.html",
+     "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html",
+     "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/s-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html",
+     "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/curve-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/spiral-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/straight-open-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html",
+     "/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html",
+     "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html",
+     "/corecraft/individual-equipment/spring-rider/alligator-rider.html",
+     "/corecraft/individual-equipment/spring-rider/bike-rider.html",
+     "/corecraft/individual-equipment/spring-rider/dino-rider.html",
+     "/corecraft/individual-equipment/spring-rider/duck-rider.html",
+     "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
+     "/corecraft/individual-equipment/spring-rider/horse-rider.html",
+     "/corecraft/individual-equipment/spring-rider/see-horse-rider.html",
+     "/corecraft/individual-equipment/swing/curve-post-swing.html",
+     "/corecraft/individual-equipment/swing/double-arc-swing.html",
+     "/corecraft/individual-equipment/swing/double-post-swing.html",
+     "/corecraft/individual-equipment/swing/double-swing.html",
+     "/corecraft/individual-equipment/swing/giraffe-swing.html",
+     "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
+     "/corecraft/individual-equipment/swing/mother-child-swing.html",
+     "/corecraft/individual-equipment/swing/toddler-swing.html"
+    ],
+    "countText": "73 models in 8 groups",
+    "photo": {
+     "src": "/images/GIRRAFE-SWING-Product-Image.jpg",
+     "alt": "Giraffe Swing curved teal swing frame with orange round nest seat",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 49.96,
+     "bg": "rgb(255 255 255)",
+     "caption": "Giraffe Swing",
+     "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+    }
    }
   },
   {
-   "component": "DownSection",
+   "component": "RangeCollections",
    "props": {
+    "id": "collections",
+    "h2Text": "Choose by type",
+    "leadText": "Slides come in three heights, so you can match the age of the children.",
     "items": [
      {
-      "aHref": "/corecraft/individual-equipment/slide-3foot-height.html",
-      "aAriaLabel": "Slide 3Ft Height",
-      "imgAlt": "Red and yellow curved slide, 3 ft height",
-      "imgSrc": "/images/slide3-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Slide 3Ft Height",
-      "pText": "Toddler friendly",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Climbers",
+      "text": "Rope nets, domes, rock walls and monkey bars.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber.html",
+      "models": [
+       "/corecraft/individual-equipment/climber/abstract-climber.html",
+       "/corecraft/individual-equipment/climber/balancing-beam.html",
+       "/corecraft/individual-equipment/climber/balancing-bridge.html",
+       "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+       "/corecraft/individual-equipment/climber/crest-climber.html",
+       "/corecraft/individual-equipment/climber/disc-challenger.html",
+       "/corecraft/individual-equipment/climber/droopy-climber.html",
+       "/corecraft/individual-equipment/climber/hopping-pod.html",
+       "/corecraft/individual-equipment/climber/Igloo-climber.html",
+       "/corecraft/individual-equipment/climber/jumping-jacks.html",
+       "/corecraft/individual-equipment/climber/leo-climber.html",
+       "/corecraft/individual-equipment/climber/loop-climber.html",
+       "/corecraft/individual-equipment/climber/monkey-climber.html",
+       "/corecraft/individual-equipment/climber/mushroom-climber.html",
+       "/corecraft/individual-equipment/climber/net-rock-climber.html",
+       "/corecraft/individual-equipment/climber/orbit-climber.html",
+       "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+       "/corecraft/individual-equipment/climber/straight-net.html",
+       "/corecraft/individual-equipment/climber/tornado-climber.html",
+       "/corecraft/individual-equipment/climber/trampoline.html",
+       "/corecraft/individual-equipment/climber/wall-rock-climber.html",
+       "/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
+      ],
+      "countText": "22 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/slide-5foot-height.html",
-      "aAriaLabel": "Slide 5 Ft Height",
-      "imgAlt": "Red and yellow straight tunnel slide, 5 ft height",
-      "imgSrc": "/images/slide5-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Slide 5 Ft Height",
-      "pText": "Kid Safe",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Merry-Go-Rounds",
+      "text": "Platforms with seats or rails, and single spinners.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round.html",
+      "models": [
+       "/corecraft/individual-equipment/merry-go-round/animal-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/cage-spinner.html",
+       "/corecraft/individual-equipment/merry-go-round/flower-spinner.html",
+       "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/horse-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html",
+       "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+      ],
+      "countText": "11 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/slide-7foot-height.html",
-      "aAriaLabel": "Slide 7 Ft Height",
-      "imgAlt": "Red and yellow spiral tunnel slide, 7 ft height, on a steel tower",
-      "imgSrc": "/images/slide7-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Slide 7 Ft Height",
-      "pText": "Thrilling slides",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html",
+      "models": [
+       "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/double-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/horse-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html",
+       "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+      ],
+      "countText": "6 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/merry-go-round.html",
-      "aAriaLabel": "Merry Go Round",
-      "imgAlt": "Animal merry-go-round with colourful bird seats",
-      "imgSrc": "/images/merry-go-gound-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Merry Go Round",
-      "pText": "Classic carousel",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "3 ft Slides",
+      "text": "Low slides for toddlers and pre-schools.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height.html",
+      "models": [
+       "/corecraft/individual-equipment/slide-3foot-height/curve-slide.html",
+       "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html",
+       "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html",
+       "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
+      ],
+      "countText": "4 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/swing.html",
-      "aAriaLabel": "Swing",
-      "imgAlt": "Two-seat swing with curved teal posts and yellow seats",
-      "imgSrc": "/images/swings-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Swing",
-      "pText": "Soaring Fun",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "5 ft Slides",
+      "text": "Open, spiral and tunnel slides for ages 3 to 8.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html",
+      "models": [
+       "/corecraft/individual-equipment/slide-5foot-height/curve-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/s-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/wave-slide.html",
+       "/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html"
+      ],
+      "countText": "8 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/spring-rider.html",
-      "aAriaLabel": "Spring Rider",
-      "imgAlt": "Blue elephant-shaped spring rider with colourful spots",
-      "imgSrc": "/images/Spring-Riders-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Spring Rider",
-      "pText": "Bouncy Enjoyment",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "7 ft Slides",
+      "text": "Tall open and tunnel slides for ages 5 to 12.",
+      "imgSrc": "/images/Spiral-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow spiral tunnel slide on a steel tower with ladder",
+      "href": "/corecraft/individual-equipment/slide-7foot-height.html",
+      "models": [
+       "/corecraft/individual-equipment/slide-7foot-height/curve-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/spiral-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/straight-open-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html",
+       "/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html"
+      ],
+      "countText": "6 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/see-saw.html",
-      "aAriaLabel": "See Saw",
-      "imgAlt": "Deluxe multi see saw with four blue seats, see saw range",
-      "imgSrc": "/images/See-Saw-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "See Saw",
-      "pText": "Balanced Play",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Spring Riders",
+      "text": "Animals and vehicles on springs, for small children.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html",
+      "models": [
+       "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html",
+       "/corecraft/individual-equipment/spring-rider/alligator-rider.html",
+       "/corecraft/individual-equipment/spring-rider/bike-rider.html",
+       "/corecraft/individual-equipment/spring-rider/dino-rider.html",
+       "/corecraft/individual-equipment/spring-rider/duck-rider.html",
+       "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
+       "/corecraft/individual-equipment/spring-rider/horse-rider.html",
+       "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+      ],
+      "countText": "8 models"
      },
      {
-      "aHref": "/corecraft/individual-equipment/climber.html",
-      "aAriaLabel": "Climber",
-      "imgAlt": "S Bridge climber with red overhead ladder on yellow posts",
-      "imgSrc": "/images/climber-image-thumb.jpg",
-      "divText": "CoreCraft",
-      "spanText": "Climber",
-      "pText": "Adventure Climb",
-      "items": [
-       {
-        "divClass": "position-absolute left-0px top-150px w-100 h-100 bg-gradient-gray-light-dark-transparent z-index-minus-1 opacity-9"
-       },
-       {
-        "divClass": "box-overlay bg-gradient-gray-light-dark-transparent z-index-minus-1"
-       }
-      ]
+      "h3Text": "Swings",
+      "text": "Two-seat, toddler, nest and mother-child swings.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing.html",
+      "models": [
+       "/corecraft/individual-equipment/swing/curve-post-swing.html",
+       "/corecraft/individual-equipment/swing/double-arc-swing.html",
+       "/corecraft/individual-equipment/swing/double-post-swing.html",
+       "/corecraft/individual-equipment/swing/double-swing.html",
+       "/corecraft/individual-equipment/swing/giraffe-swing.html",
+       "/corecraft/individual-equipment/swing/in-curve-post-swing.html",
+       "/corecraft/individual-equipment/swing/mother-child-swing.html",
+       "/corecraft/individual-equipment/swing/toddler-swing.html"
+      ],
+      "countText": "8 models"
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which models fit your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size and the models that fit move to the top.",
+    "models": [
+     {
+      "href": "/corecraft/individual-equipment/climber/abstract-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/balancing-beam.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/balancing-bridge.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/crest-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/disc-challenger.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/droopy-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/hopping-pod.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/Igloo-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/jumping-jacks.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/leo-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/loop-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/monkey-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/mushroom-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/net-rock-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/orbit-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/s-bridge-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/straight-net.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/tornado-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/trampoline.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "Our other ranges",
+    "items": [
+     {
+      "h3Text": "Play Lands",
+      "text": "Large play stations with linked towers and several slides.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "h3Text": "Castle Crest",
+      "text": "Castle play stations with turrets and spire canopies.",
+      "imgSrc": "/images/Royal-Rise-product-catalogue.jpg",
+      "imgAlt": "Royal Rise castle playground in pink and sky blue with towers and slides",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "h3Text": "Fun Fitness",
+      "text": "Outdoor gym machines for parks and societies.",
+      "imgSrc": "/images/8-station-multi-gym-product-catalogue.jpg",
+      "imgAlt": "8 station multi gym outdoor fitness frame with orange seats",
+      "href": "/corecraft/fun-fitness-equipment.html"
+     },
+     {
+      "h3Text": "Garden Decor",
+      "text": "Benches, gazebos, pergolas, canopy swings and bins.",
+      "imgSrc": "/images/comfy-gazebo-1-product-catalogue.jpg",
+      "imgAlt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows",
+      "href": "/corecraft/garden-decor.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "individual playground equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -208,293 +555,42 @@
   "pageType": "CollectionPage",
   "itemList": [
    [
-    "Igloo Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/Igloo-climber.html"
+    "Playground Climbers and Climbing Frames",
+    "https://funplaysystems.com/corecraft/individual-equipment/climber.html"
    ],
    [
-    "Abstract Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/abstract-climber.html"
+    "Playground Merry-Go-Rounds",
+    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round.html"
    ],
    [
-    "Balancing Beam",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/balancing-beam.html"
+    "Playground See Saws",
+    "https://funplaysystems.com/corecraft/individual-equipment/see-saw.html"
    ],
    [
-    "Balancing Bridge",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/balancing-bridge.html"
+    "3 ft Playground Slides",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height.html"
    ],
    [
-    "Crawling Tunnel",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/crawling-tunnel.html"
+    "5 ft Playground Slides",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height.html"
    ],
    [
-    "Crest Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/crest-climber.html"
+    "7 ft Playground Slides",
+    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height.html"
    ],
    [
-    "Disc Challanger Playground Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/disc-challenger.html"
+    "Playground Spring Riders",
+    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider.html"
    ],
    [
-    "Droopy Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/droopy-climber.html"
-   ],
-   [
-    "Hopping Pod Playground Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/hopping-pod.html"
-   ],
-   [
-    "Jumping Jacks Playground Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/jumping-jacks.html"
-   ],
-   [
-    "Leo Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/leo-climber.html"
-   ],
-   [
-    "Loop Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/loop-climber.html"
-   ],
-   [
-    "Monkey Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/monkey-climber.html"
-   ],
-   [
-    "Mushroom Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/mushroom-climber.html"
-   ],
-   [
-    "Net Rock Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/net-rock-climber.html"
-   ],
-   [
-    "Orbit Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/orbit-climber.html"
-   ],
-   [
-    "S Bridge Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/s-bridge-climber.html"
-   ],
-   [
-    "Straight Net Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/straight-net.html"
-   ],
-   [
-    "Tornado Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/tornado-climber.html"
-   ],
-   [
-    "Trampoline",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/trampoline.html"
-   ],
-   [
-    "Wall Rock Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/wall-rock-climber.html"
-   ],
-   [
-    "Wheel Thrill Climber",
-    "https://funplaysystems.com/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
-   ],
-   [
-    "Animal Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
-   ],
-   [
-    "Bucket Spinner Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
-   ],
-   [
-    "Cage Spinner",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
-   ],
-   [
-    "Flower Spinner",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
-   ],
-   [
-    "Four Seater Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
-   ],
-   [
-    "Horse Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
-   ],
-   [
-    "Jumbo Four Seater Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
-   ],
-   [
-    "Laminate Standing Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
-   ],
-   [
-    "Roto Platform Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
-   ],
-   [
-    "Roto Seating Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
-   ],
-   [
-    "Roto Wheel Go Round Merry-Go-Round",
-    "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
-   ],
-   [
-    "Deluxe Junior See Saw",
-    "https://funplaysystems.com/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
-   ],
-   [
-    "Deluxe Multi See Saw",
-    "https://funplaysystems.com/corecraft/individual-equipment/see-saw/deluxe-multi-see-saw.html"
-   ],
-   [
-    "Double See Saw",
-    "https://funplaysystems.com/corecraft/individual-equipment/see-saw/double-see-saw.html"
-   ],
-   [
-    "Horse See Saw",
-    "https://funplaysystems.com/corecraft/individual-equipment/see-saw/horse-see-saw.html"
-   ],
-   [
-    "Rainbow See Saw",
-    "https://funplaysystems.com/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
-   ],
-   [
-    "Standing See Saw",
-    "https://funplaysystems.com/corecraft/individual-equipment/see-saw/standing-see-saw.html"
-   ],
-   [
-    "Curve Slide (3 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/curve-slide.html"
-   ],
-   [
-    "Double Wave Slide (3 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
-   ],
-   [
-    "Shrimpm Slide (3 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
-   ],
-   [
-    "Straight Open Slide (3 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
-   ],
-   [
-    "Double Wave Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/double-wave-slide.html"
-   ],
-   [
-    "S Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/s-slide.html"
-   ],
-   [
-    "Spiral Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/spiral-slide.html"
-   ],
-   [
-    "Spiral Tunnel Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/spiral-tunnel-slide.html"
-   ],
-   [
-    "Straight Tunnel Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/straight-tunnel-slide.html"
-   ],
-   [
-    "Wave Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/wave-slide.html"
-   ],
-   [
-    "Zig Zag Slide (5 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-5foot-height/zig-zag-slide.html"
-   ],
-   [
-    "Curve Slide (7 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/curve-slide.html"
-   ],
-   [
-    "Spiral Slide (7 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/spiral-slide.html"
-   ],
-   [
-    "Spiral Tunnel Slide (7 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/spiral-tunnel-slide.html"
-   ],
-   [
-    "Straight Open Slide (7 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/straight-open-slide.html"
-   ],
-   [
-    "Strtaight Tunnel Slide (7 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/strtaight-tunnel-slide.html"
-   ],
-   [
-    "Zig Zag Slide (7 ft)",
-    "https://funplaysystems.com/corecraft/individual-equipment/slide-7foot-height/zig-zag-slide.html"
-   ],
-   [
-    "Aeroplane Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
-   ],
-   [
-    "Alligator Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/alligator-rider.html"
-   ],
-   [
-    "Bike Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/bike-rider.html"
-   ],
-   [
-    "Dino Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/dino-rider.html"
-   ],
-   [
-    "Duck Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/duck-rider.html"
-   ],
-   [
-    "Dumbo Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
-   ],
-   [
-    "Horse Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/horse-rider.html"
-   ],
-   [
-    "See Horse Spring Rider",
-    "https://funplaysystems.com/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
-   ],
-   [
-    "Curve Post Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/curve-post-swing.html"
-   ],
-   [
-    "Double Arc Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/double-arc-swing.html"
-   ],
-   [
-    "Double Post Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/double-post-swing.html"
-   ],
-   [
-    "Double Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/double-swing.html"
-   ],
-   [
-    "Giraffe Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/giraffe-swing.html"
-   ],
-   [
-    "In-Curve Post Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/in-curve-post-swing.html"
-   ],
-   [
-    "Mother Child Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/mother-child-swing.html"
-   ],
-   [
-    "Toddler Swing",
-    "https://funplaysystems.com/corecraft/individual-equipment/swing/toddler-swing.html"
+    "Playground Swings and Swing Sets",
+    "https://funplaysystems.com/corecraft/individual-equipment/swing.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

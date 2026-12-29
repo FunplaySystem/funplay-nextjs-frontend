@@ -5,18 +5,20 @@ import { CUSTOMER_TYPES, STATES } from "@/lib/site";
 import { recaptchaToken } from "@/lib/behaviors";
 
 /*
-  Homepage catalogue popup (replaces js/popup-injector.js). Same markup classes and look as the
-  original: it appears about a second after the page has loaded, at most once per browser
+  Catalogue popup of the homepage and the service pages (replaces js/popup-injector.js). Same markup classes and look as the
+  original: it appears 30 seconds after the page has loaded, at most once per browser
   session. Flow: details form -> /api/download validates, emails the lead and saves it to the CMS
-  -> the browser downloads the catalogue and the popup closes.
+  -> /thank-you.html, which starts the catalogue download (lib/behaviors.ts).
 */
 
 const SEEN_KEY = "fp_catalogue_popup_seen";
-const SHOW_DELAY_MS = 1000;
+const SHOW_DELAY_MS = 30_000;
+/** wait before asking again when the visitor is busy with a form or another popup */
+const RETRY_MS = 10_000;
 
 type Msg = { text: string; tone: "ok" | "error" } | null;
 type Errors = Partial<Record<string, string>>;
-type ApiResult = { ok?: boolean; message?: string; download?: string };
+type ApiResult = { ok?: boolean; message?: string; download?: string; redirect?: string };
 
 const FALLBACK = "Something went wrong. Please try again, or call us.";
 
@@ -45,6 +47,13 @@ function startDownload(url: string) {
   document.body.appendChild(a);
   a.click();
   a.remove();
+}
+
+/** True while the visitor is filling in a form on the page. */
+function fillingForm(): boolean {
+  return Array.from(document.querySelectorAll<HTMLFormElement>('form[action^="/api/"]')).some(
+    (f) => f.contains(document.activeElement) || Array.from(f.elements).some((e) => (e instanceof HTMLInputElement && e.type !== "hidden" && e.value !== e.defaultValue) || (e instanceof HTMLTextAreaElement && e.value !== e.defaultValue)),
+  );
 }
 
 /** Mirrors the server rules in app/api/download/route.ts. */
@@ -79,24 +88,34 @@ export default function DownloadPopup() {
   const formRef = useRef<HTMLFormElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
 
-  // Show once per session, shortly after the page has finished loading.
+  // Show once per session, SHOW_DELAY_MS after the page has finished loading.
   useEffect(() => {
     if (seenThisSession()) return;
     let timer: number | undefined;
-    const show = () => {
-      timer = window.setTimeout(() => {
-        if (seenThisSession()) return;
-        // don't steal the screen while another popup (contact form, search) is open
-        if (document.querySelector(".mfp-wrap") || document.body.classList.contains("show-search-popup")) return;
-        markSeen();
-        lastFocus.current = document.activeElement as HTMLElement | null;
-        setOpen(true);
-      }, SHOW_DELAY_MS);
+    const tryShow = () => {
+      if (seenThisSession()) return;
+      // don't cover a form the visitor is filling in, or another popup (contact form, search)
+      if (fillingForm() || document.querySelector(".mfp-wrap") || document.body.classList.contains("show-search-popup")) {
+        timer = window.setTimeout(tryShow, RETRY_MS);
+        return;
+      }
+      markSeen();
+      lastFocus.current = document.activeElement as HTMLElement | null;
+      setOpen(true);
     };
+    const show = () => {
+      timer = window.setTimeout(tryShow, SHOW_DELAY_MS);
+    };
+    // someone who already sent an enquiry is not asked again
+    const onSubmit = (e: Event) => {
+      if ((e.target as HTMLFormElement).getAttribute?.("action")?.startsWith("/api/")) markSeen();
+    };
+    document.addEventListener("submit", onSubmit, true);
     if (document.readyState === "complete") show();
     else window.addEventListener("load", show, { once: true });
     return () => {
       window.removeEventListener("load", show);
+      document.removeEventListener("submit", onSubmit, true);
       window.clearTimeout(timer);
     };
   }, []);
@@ -169,11 +188,15 @@ export default function DownloadPopup() {
       if (token) fd.set("g-recaptcha-response", token);
       const r = await post(fd);
       if (r.ok && r.download) {
-        startDownload(r.download);
         try {
           (window as unknown as { dataLayer?: unknown[] }).dataLayer?.push({ event: "catalogue_download" });
         } catch { }
-        close();
+        try {
+          window.sessionStorage.setItem("fp_download", r.download);
+        } catch {
+          startDownload(r.download);
+        }
+        window.location.href = r.redirect || "/thank-you.html";
       } else {
         setMsg({ text: r.message || FALLBACK, tone: "error" });
       }
@@ -202,37 +225,32 @@ export default function DownloadPopup() {
     <div
       className="download-form-container"
       id="popup"
-      style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100%", background: "rgba(0, 0, 0, 0.6)", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 9999, padding: "15px", overflowY: "auto" }}
+      style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100%", background: "rgba(0, 0, 0, 0.6)", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 9999, padding: "12px", overflowY: "auto" }}
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) close();
       }}
     >
       <div
         ref={dialogRef}
-        className="container p-0"
+        className="fp-dl-dialog"
         role="dialog"
         aria-modal="true"
         aria-labelledby={id("title")}
         aria-describedby={id("intro")}
-        style={{ background: "#fff", textAlign: "center", position: "relative", maxHeight: "100%", display: "flex", flexDirection: "column", overflow: "hidden" }}
       >
         <button title="Close (Esc)" type="button" className="mfp-close" aria-label="Close catalogue download" onClick={close}>
           ×
         </button>
         {/* the content scrolls inside the popup on small screens; the close button stays in the corner */}
-        <div style={{ display: "flex", flexWrap: "wrap", minHeight: 0, overflowY: "auto", overscrollBehavior: "contain" }}>
-          <div
-            className="col-lg-5 cover-background md-h-600px xs-h-400px"
-            style={{ backgroundImage: "url('/images/Download-Form-Banner.png')", backgroundSize: "cover", backgroundPosition: "center", minHeight: "300px", flex: 1 }}
-            aria-hidden="true"
-          ></div>
-          <div style={{ flex: 1 }} className="col-lg-7">
-            <div className="p-5 bg-white">
-              <span className="fs-18 mb-5px" id={id("intro")}>
+        <div className="fp-dl-scroll">
+          <div className="fp-dl-banner" aria-hidden="true"></div>
+          <div className="fp-dl-body">
+            <div>
+              <span className="fp-dl-intro" id={id("intro")}>
                 Ready to bring fun to your space?
               </span>
-              <h3 className="fw-600 text-dark-gray mb-5" id={id("title")}>
-                Download our 2025 Catalogue
+              <h3 className="fp-dl-title fw-600 text-dark-gray" id={id("title")}>
+                Download our Catalogue
               </h3>
               <form ref={formRef} action="/api/download" method="post" className="row contact-form-style-02" noValidate onSubmit={submitForm} aria-busy={busy || undefined}>
                 <div className="fp-row-contents" style={{ display: "contents" }}>
@@ -283,7 +301,7 @@ export default function DownloadPopup() {
                   </div>
                 </div>
 
-                <div className="col-md-12 mb-15px">
+                <div className="col-md-12">
                   <span
                     id="error-msg"
                     role={msg?.tone === "error" ? "alert" : "status"}
@@ -294,12 +312,12 @@ export default function DownloadPopup() {
                   </span>
                 </div>
                 <div className="col-md-7">
-                  <p className="fs-16 text-center text-md-start">We are committed to protecting your privacy. We will never collect information about you without your explicit consent.</p>
+                  <p className="fp-dl-privacy text-center text-md-start">We are committed to protecting your privacy. We will never collect information about you without your explicit consent.</p>
                 </div>
-                <div className="col-md-5 text-center text-md-end sm-mt-20px">
+                <div className="col-md-5 text-center text-md-end">
                   <div className="fp-hp" aria-hidden="true"><input type="text" name="website" tabIndex={-1} autoComplete="off" aria-label="Leave this field empty" /></div>
-                  <button className="btn btn-dark" id="download-form-submit-button" type="submit" disabled={busy} aria-busy={busy || undefined}>
-                    {busy ? "please wait..." : "download now"}
+                  <button className="fp-submit" id="download-form-submit-button" type="submit" disabled={busy} aria-busy={busy || undefined}>
+                    {busy ? "Please wait…" : "Download Now"}
                   </button>
                 </div>
               </form>

@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series/escapade.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Adventure Play Structures | NexLev Escapade | FunPlay",
   "description": "NexLev Escapade adventure structures: net climbers, obstacle courses and towers for ages 5–14. Get a quote.",
@@ -26,195 +26,241 @@
  },
  "sections": [
   {
-   "component": "NexlevEscapadeAdventurePlay",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "NexLev Escapade Adventure Play Structures",
-    "h2Text": "Escapade"
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "items": [
+    "crumbs": [
      {
-      "items": [
-       {
-        "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
-        "imgSrc": "/images/AVIATOR-img.jpg",
-        "aHref": "/nexlev-series/escapade/aviator.html",
-        "aText": " View Product ",
-        "spanText": "Aviator",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "103.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "45 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #794c73 0% 33.33%, #acf33f 33.33% 66.66%, #21528d 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Combat obstacle-course play structure with climbing wall, rings and slide",
-        "imgSrc": "/images/COMBAT-img.jpg",
-        "aHref": "/nexlev-series/escapade/combat.html",
-        "aText": " View Product ",
-        "spanText": "Combat",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "59.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "35 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #288896 0% 33.33%, #b85279 33.33% 66.66%, #2d589d 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Crossette adventure play structure with wavy net bridge, tunnel and yellow slide",
-        "imgSrc": "/images/CROSSETTE-img.jpg",
-        "aHref": "/nexlev-series/escapade/crossette.html",
-        "aText": " View Product ",
-        "spanText": "Crossette",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "59.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "35 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #f04742 0% 33.33%, #ffbd04 33.33% 66.66%, #9a6caa 66.66% 100% )"
-        }
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "items": [
-       {
-        "imgAlt": "Frolic adventure circuit with net climbers, stepping pods and balance beams",
-        "imgSrc": "/images/FROLIC-img.jpg",
-        "aHref": "/nexlev-series/escapade/frolic.html",
-        "aText": " View Product ",
-        "spanText": "Frolic",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "27.9M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "35 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #2b80d0 0% 33.33%, #2bd4eb 33.33% 66.66%, #5b9348 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
-        "imgSrc": "/images/Image-coming-soon.jpg",
-        "aHref": "/nexlev-series/escapade/frisk.html",
-        "aText": " View Product ",
-        "spanText": "Frisk",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "18.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "20 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #ff0000 0% 33.33%, #0000ff 33.33% 66.66%, #00ff00 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Tidal coastal-themed playground with climbing panels, net climber and slides",
-        "imgSrc": "/images/TIDAL-Img.jpg",
-        "aHref": "/nexlev-series/escapade/tidal.html",
-        "aText": " View Product ",
-        "spanText": "Tidal",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "61.2M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "35 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #ea7b74 0% 33.33%, #255a8e 33.33% 66.66%, #340c04 66.66% 100% )"
-        }
-       }
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Escapade"
+     }
+    ],
+    "h1Text": [
+     "NexLev Escapade ",
+     {
+      "tag": "span",
+      "c": [
+       "Adventure Play Structures"
       ]
      }
     ],
-    "items2": [
+    "introText": "Obstacle courses, rope nets and climbing runs for children who like to keep moving. The series goes from Tri Trap, a small climbing frame, to Aviator, an aeroplane made almost entirely of rope net.",
+    "models": [
+     "/nexlev-series/escapade/aviator.html",
+     "/nexlev-series/escapade/combat.html",
+     "/nexlev-series/escapade/crossette.html",
+     "/nexlev-series/escapade/frisk.html",
+     "/nexlev-series/escapade/frolic.html",
+     "/nexlev-series/escapade/thunder-bolt.html",
+     "/nexlev-series/escapade/tidal.html",
+     "/nexlev-series/escapade/tri-trap.html"
+    ],
+    "countText": "8 adventure structures",
+    "photo": {
+     "src": "/images/AVIATOR-A.jpg",
+     "alt": "Aviator aeroplane-shaped rope net play structure in lemon green with purple slides",
+     "ratio": 1.75,
+     "zoom": 144.55,
+     "x": 21.75,
+     "bg": "rgb(249 249 248)",
+     "caption": "Aviator",
+     "href": "/nexlev-series/escapade/aviator.html"
+    }
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "All 8 adventure structures",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Thunder Bolt climbing course with climbing wall, ring traverse and red slide",
-      "imgSrc": "/images/THUNDER-BOLT-img.jpg",
-      "aHref": "/nexlev-series/escapade/thunder-bolt.html",
-      "aText": " View Product ",
-      "spanText": "Thunder Bolt",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "39.4M",
+      "items": [
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "35 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #e22819 0% 33.33%, #325125 33.33% 66.66%, #000000 66.66% 100% )"
-      }
-     },
-     {
-      "imgAlt": "Tri Trap triangle climbing frame with climbing wall, ring climber and pink slide",
-      "imgSrc": "/images/TRI-TRAP-img.jpg",
-      "aHref": "/nexlev-series/escapade/tri-trap.html",
-      "aText": " View Product ",
-      "spanText": "Tri Trap",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "13.2M",
+        "text": "Aviator is an adventure play structure shaped like an aeroplane, made almost entirely of rope net.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/AVIATOR-img.jpg",
+        "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+        "href": "/nexlev-series/escapade/aviator.html"
+       },
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
+        "text": "Combat is built as an obstacle course. Children work through a climbing wall, monkey bars, hanging rings and bridges, then finish on a red slide.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/COMBAT-img.jpg",
+        "imgAlt": "Combat obstacle-course play structure with climbing wall, rings and slide",
+        "href": "/nexlev-series/escapade/combat.html"
+       },
+       {
+        "text": "Crossette is an adventure structure in Mango Yellow and Cherry Red built for children who like to keep moving.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/CROSSETTE-img.jpg",
+        "imgAlt": "Crossette adventure play structure with wavy net bridge, tunnel and yellow slide",
+        "href": "/nexlev-series/escapade/crossette.html"
+       },
+       {
+        "text": "Frisk is the compact member of the Escapade series.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Image-coming-soon.jpg",
+        "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+        "href": "/nexlev-series/escapade/frisk.html"
+       },
+       {
+        "text": "Frolic is a play circuit without a tower.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/FROLIC-img.jpg",
+        "imgAlt": "Frolic adventure circuit with net climbers, stepping pods and balance beams",
+        "href": "/nexlev-series/escapade/frolic.html"
+       },
+       {
+        "text": "Thunder Bolt is a climbing course in Cherry Red.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/THUNDER-BOLT-img.jpg",
+        "imgAlt": "Thunder Bolt climbing course with climbing wall, ring traverse and red slide",
+        "href": "/nexlev-series/escapade/thunder-bolt.html"
+       },
+       {
+        "text": "Tidal pairs two slides with a long climbing run, so children always have a choice of what to do next.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/TIDAL-Img.jpg",
+        "imgAlt": "Tidal coastal-themed playground with climbing panels, net climber and slides",
+        "href": "/nexlev-series/escapade/tidal.html"
+       },
+       {
+        "text": "Tri Trap is a small climbing frame built on a triangle, with a different way up on each face.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/TRI-TRAP-img.jpg",
+        "imgAlt": "Tri Trap triangle climbing frame with climbing wall, ring climber and pink slide",
+        "href": "/nexlev-series/escapade/tri-trap.html"
        }
-      ],
-      "spanText4": "20 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #e68d89 0% 33.33%, #216452 33.33% 66.66%, #d7352a 66.66% 100% )"
-      }
+      ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/nexlev-series/escapade/aviator.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/combat.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/crossette.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/frisk.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/frolic.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/thunder-bolt.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/tidal.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/escapade/tri-trap.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from NexLev Series",
+    "items": [
+     {
+      "h3Text": "Pinnacle",
+      "text": "Tepee towers with slides, nets and bridges.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series/pinnacle.html"
+     },
+     {
+      "h3Text": "Solitaire",
+      "text": "A box tower and a pair of barrel towers.",
+      "imgSrc": "/images/JAGER-Img.jpg",
+      "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
+      "href": "/nexlev-series/solitaire.html"
+     },
+     {
+      "h3Text": "Woody",
+      "text": "Wooden-look play houses, towers, swings and a bench.",
+      "imgSrc": "/images/SKUHOOM-Img.jpg",
+      "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+      "href": "/nexlev-series/woody.html"
+     },
+     {
+      "h3Text": "Abstract",
+      "text": "Sculptural towers with wavy poles and stacked cubes.",
+      "imgSrc": "/images/EROMOFY-img.jpg",
+      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+      "href": "/nexlev-series/abstract.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series/escapade.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev Escapade equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -272,5 +318,10 @@
     "https://funplaysystems.com/nexlev-series/escapade/tri-trap.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

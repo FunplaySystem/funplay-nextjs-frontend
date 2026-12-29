@@ -15,3 +15,6 @@
 @import "../styles/fonts.css" layer(base);
 @import "../styles/site.css" layer(components);
 @import "../styles/blog.css" layer(components);
+/* Footer: not in a layer, so it wins over the legacy theme */
+@import "../styles/footer.css";
+@import "../styles/breadcrumbs.css";

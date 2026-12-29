@@ -70,636 +70,375 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "divStyle": {
-     "backgroundColor": "#fff6d9",
-     "borderRadius": "10px",
-     "paddingBottom": "5px"
-    },
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Nature Sparsh",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "label": "Aviral"
+     }
+    ],
     "h1Text": [
      "Aviral ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Nature Play Station"
       ]
      }
     ],
-    "pText": "FONS02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Banana Yellow",
-       "swatch": "background-color: #dcb228",
-       "images": [
-        "/images/Aviral-1.jpg",
-        "/images/Aviral-2.jpg",
-        "/images/Aviral-3.jpg",
-        "/images/Aviral-4.jpg",
-        "/images/Aviral-5.jpg",
-        "/images/Aviral-6.jpg",
-        "/images/Aviral-7.jpg",
-        "/images/Aviral-8.jpg",
-        "/images/Aviral-9.jpg",
-        "/images/Aviral-10.jpg"
-       ],
-       "alts": [
-        "Aviral banana yellow multi play station with tube slide and overhead net bridge",
-        "Aerial view of Aviral on a yellow hopscotch safety surface",
-        "Aviral play station with yellow tube slide, net bridge and spring climbers",
-        "Side view of Aviral with open slide, tube slide and overhead hopscotch ladder",
-        "Top-angle view of Aviral multi play station on a yellow surface",
-        "Front view of Aviral showing slide, climber and hopscotch net bridge",
-        "Aviral yellow multi play station with tube slide and overhead net walkway",
-        "Side view of Aviral with open slide, net bridge and tube slide",
-        "Aerial view of Aviral playground on a curved yellow safety surface",
-        "Aviral yellow play station with tube slide, black frame and rope net bridge"
-       ]
-      }
-     ],
-     "name": "Aviral"
-    },
-    "items": [
+    "introText": "Aviral is a multi play station in Banana Yellow with a minimal, open design.",
+    "name": "Aviral",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Aviral banana yellow multi play station with tube slide and overhead net bridge\", \"Aerial view of Aviral on a yellow hopscotch safety surface\", \"Aviral play station with yellow tube slide, net bridge and spring climbers\", \"Side view of Aviral with open slide, tube slide and overhead hopscotch ladder\", \"Top-angle view of Aviral multi play station on a yellow surface\", \"Front view of Aviral showing slide, climber and hopscotch net bridge\", \"Aviral yellow multi play station with tube slide and overhead net walkway\", \"Side view of Aviral with open slide, net bridge and tube slide\", \"Aerial view of Aviral playground on a curved yellow safety surface\", \"Aviral yellow play station with tube slide, black frame and rope net bridge\"]",
-      "divDataImgs": "[\"/images/Aviral-1.jpg\", \"/images/Aviral-2.jpg\", \"/images/Aviral-3.jpg\", \"/images/Aviral-4.jpg\", \"/images/Aviral-5.jpg\", \"/images/Aviral-6.jpg\", \"/images/Aviral-7.jpg\", \"/images/Aviral-8.jpg\", \"/images/Aviral-9.jpg\", \"/images/Aviral-10.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#dcb228"
-      },
-      "divText": "",
-      "spanText": "Banana Yellow"
+      "name": "Banana Yellow",
+      "swatch": "#dcb228",
+      "views": [
+       {
+        "src": "/images/Aviral-1.jpg",
+        "alt": "Aviral banana yellow multi play station with tube slide and overhead net bridge",
+        "zoom": 111.09,
+        "x": 5.49,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-2.jpg",
+        "alt": "Aerial view of Aviral on a yellow hopscotch safety surface",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-3.jpg",
+        "alt": "Aviral play station with yellow tube slide, net bridge and spring climbers",
+        "zoom": 100.0,
+        "x": 0.0,
+        "bg": "rgb(255 245 217)"
+       },
+       {
+        "src": "/images/Aviral-4.jpg",
+        "alt": "Side view of Aviral with open slide, tube slide and overhead hopscotch ladder",
+        "zoom": 101.03,
+        "x": 0.46,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-5.jpg",
+        "alt": "Top-angle view of Aviral multi play station on a yellow surface",
+        "zoom": 144.55,
+        "x": 24.31,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-6.jpg",
+        "alt": "Front view of Aviral showing slide, climber and hopscotch net bridge",
+        "zoom": 122.39,
+        "x": 11.13,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-7.jpg",
+        "alt": "Aviral yellow multi play station with tube slide and overhead net walkway",
+        "zoom": 113.72,
+        "x": 6.86,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-8.jpg",
+        "alt": "Side view of Aviral with open slide, net bridge and tube slide",
+        "zoom": 104.13,
+        "x": 1.52,
+        "bg": "rgb(255 246 217)"
+       },
+       {
+        "src": "/images/Aviral-9.jpg",
+        "alt": "Aerial view of Aviral playground on a curved yellow safety surface",
+        "zoom": 144.55,
+        "x": 22.12,
+        "bg": "rgb(255 245 218)"
+       },
+       {
+        "src": "/images/Aviral-10.jpg",
+        "alt": "Aviral yellow play station with tube slide, black frame and rope net bridge",
+        "zoom": 113.01,
+        "x": 7.04,
+        "bg": "rgb(255 245 218)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "32'5\" x 26'9\""
+     },
+     {
+      "label": "Product code",
+      "value": "FONS02"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Aviral",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh play stations"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Overhead hopscotch ladder",
+      "pText": "Its standout feature is an overhead hopscotch ladder, and the photos show it standing on a yellow hopscotch-pattern safety surface."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Climbers, bridge and slides",
+      "pText": "Children climb spring climbers, cross an overhead net bridge and come down by a tube slide or an open slide."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Younger and older together",
+      "pText": "The station is open to ages 3 to 12, so younger siblings can play alongside older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/nature-sparsh.html"
-        },
-        "c": [
-         "Nature Sparsh"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Sliding, climbing and hopping build coordination, cooperative play, creativity and confidence with height."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       "Aviral"
-      ]
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Hopping",
+      "icon": "/images/hoping.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Aviral",
+    "area": [
+     27.4167,
+     21.75
+    ],
+    "safe": [
+     32.4167,
+     26.75
+    ],
+    "areaLabel": "27'5\" x 21'9\"",
+    "safeLabel": "32'5\" x 26'9\"",
+    "leadText": "It takes up to 15 children, covers 27'5\" x 21'9\" and needs a safe play area of 32'5\" x 26'9\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "27'5\" x 21'9\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "32'5\" x 26'9\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "835.66 x 662.94 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Sliding, climbing, hopping"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Coordination, cooperative play, creativity, height exploration"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Banana Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FONS02"
+     },
+     {
+      "label": "Range",
+      "value": "Nature Sparsh"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Aviral-top.jpg",
+     "imgAlt": "Top-view line drawing of Aviral play structure"
+    },
+    "careText": "Aviral is among the larger Nature Sparsh stations, so plan for the full 32'5\" x 26'9\" zone before choosing a spot. It is fixed self-standing or grouted. The spring climbers should be checked for wear, since springs carry a 1-year warranty. Inspect the net bridge and both slides as part of routine maintenance.",
+    "warrantyText": "The pipes, moulded parts, laminates and rope carry a 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Aviral is a multi play station in Banana Yellow with a minimal, open design. Its standout feature is an overhead hopscotch ladder, and the photos show it standing on a yellow hopscotch-pattern safety surface. Children climb spring climbers, cross an overhead net bridge and come down by a tube slide or an open slide. The station is open to ages 3 to 12, so younger siblings can play alongside older children. It takes up to 15 children, covers 27'5\" x 21'9\" and needs a safe play area of 32'5\" x 26'9\". Sliding, climbing and hopping build coordination, cooperative play, creativity and confidence with height. The pipes, moulded parts, laminates and rope carry a 3-year warranty. Ask us for a quote for your park or society."
+      "name": "Barrel Barrel",
+      "text": "Barrel Barrel is a play tower in the shape of a wooden barrel, with a Baby Blue wavy slide and a cage on top.",
+      "imgSrc": "/images/barrel-barrel-product-catalogue.jpg",
+      "imgAlt": "Barrel Barrel wooden play tower with blue wavy slide on grass",
+      "href": "/funplay-originals/nature-sparsh/barrel-barrel.html"
+     },
+     {
+      "name": "Card Cook",
+      "text": "Card Cook is a card-themed play station in Sea Green and blue, built from folded panels with cut-outs.",
+      "imgSrc": "/images/card-crook-product-catalogue.jpg",
+      "imgAlt": "Card Cook play station with red slide and net climber",
+      "href": "/funplay-originals/nature-sparsh/card-cook.html"
+     },
+     {
+      "name": "Card Pyramid",
+      "text": "Card Pyramid builds a house of playing cards at child scale.",
+      "imgSrc": "/images/card-pyramid-product-catalogue.webp",
+      "imgAlt": "Card Pyramid triangular play tower in yellow and red",
+      "href": "/funplay-originals/nature-sparsh/card-pyramid.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/nature-sparsh/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Aviral",
+    "leadText": [
+     "Give children more to do around Aviral with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Coordination"
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Cooperative Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Creativity"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Height Exploration"
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Aviral play structure",
-    "imgSrc": "/images/Aviral-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "835.66 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "662.94 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/nature-sparsh/aviral.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Aviral is among the larger Nature Sparsh stations, so plan for the full 32'5\" x 26'9\" zone before choosing a spot. It is fixed self-standing or grouted. The spring climbers should be checked for wear, since springs carry a 1-year warranty. Inspect the net bridge and both slides as part of routine maintenance.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hopping",
-      "imgSrc": "/images/hoping.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hopping"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Coordination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cooperative Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Creativity"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Height Exploration"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "27'5\" x 21'9\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "32'5\" x 26'9\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Aviral",
+    "sku": "FONS02",
+    "leadText": "Ask us for a quote for your park or society."
    }
   }
  ],
@@ -722,7 +461,7 @@
     "https://funplaysystems.com/funplay-originals/nature-sparsh.html"
    ],
    [
-    "Aviral Nature Play Station",
+    "Aviral",
     "https://funplaysystems.com/funplay-originals/nature-sparsh/aviral.html"
    ]
   ],
@@ -783,5 +522,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

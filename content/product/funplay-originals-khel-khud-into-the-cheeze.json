@@ -56,590 +56,314 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "divStyle": {
-     "backgroundColor": "#ddd6ac",
-     "borderRadius": "10px",
-     "paddingBottom": "5px"
-    },
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Khel Khud",
+      "href": "/funplay-originals/khel-khud.html"
+     },
+     {
+      "label": "Into The Cheeze"
+     }
+    ],
     "h1Text": [
      "Into The Cheeze ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Indian Games Play Equipment"
       ]
      }
     ],
-    "pText": "FOKK05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Banana Yellow",
-       "swatch": "background-color: #dac548",
-       "images": [
-        "/images/Into-The-Cheeze-1.jpg",
-        "/images/Into-The-Cheeze.jpg",
-        "/images/Into-The-Cheeze-2.jpg"
-       ],
-       "alts": [
-        "Into The Cheeze cheese-themed yellow tower with spiral tube slide and climbing panel",
-        "Close view of Into The Cheeze yellow spiral tube slide and cheese wedge tower",
-        "Top view of Into The Cheeze cheese-shaped tower with spiral slide"
-       ]
-      }
-     ],
-     "name": "Into The Cheeze"
-    },
-    "items": [
+    "introText": "Into The Cheeze is a yellow tower made of stacked cheese slices, with a spiral tube slide wrapping down one side.",
+    "name": "Into The Cheeze",
+    "ratio": 1.439,
+    "colours": [
      {
-      "divDataAlts": "[\"Into The Cheeze cheese-themed yellow tower with spiral tube slide and climbing panel\", \"Close view of Into The Cheeze yellow spiral tube slide and cheese wedge tower\", \"Top view of Into The Cheeze cheese-shaped tower with spiral slide\"]",
-      "divDataImgs": "[\"/images/Into-The-Cheeze-1.jpg\", \"/images/Into-The-Cheeze.jpg\", \"/images/Into-The-Cheeze-2.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#dac548"
-      },
-      "divText": "",
-      "spanText": "Banana Yellow"
+      "name": "Banana Yellow",
+      "swatch": "#dac548",
+      "views": [
+       {
+        "src": "/images/Into-The-Cheeze-1.jpg",
+        "alt": "Into The Cheeze cheese-themed yellow tower with spiral tube slide and climbing panel",
+        "zoom": 175.79,
+        "x": 42.84,
+        "bg": "rgb(221 214 172)"
+       },
+       {
+        "src": "/images/Into-The-Cheeze.jpg",
+        "alt": "Close view of Into The Cheeze yellow spiral tube slide and cheese wedge tower",
+        "zoom": 175.79,
+        "x": 37.35,
+        "bg": "rgb(221 214 172)"
+       },
+       {
+        "src": "/images/Into-The-Cheeze-2.jpg",
+        "alt": "Top view of Into The Cheeze cheese-shaped tower with spiral slide",
+        "zoom": 175.79,
+        "x": 44.21,
+        "bg": "rgb(221 214 172)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "18'5\" x 13'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOKK05"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Into The Cheeze",
+    "leadText": [
+     "It is designed for ages 5 to 12 and holds up to 15 children. It comes in Banana Yellow. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/khel-khud.html"
+      },
+      "c": [
+       "Khel-Khud play equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Slice by slice",
+      "pText": "Each layer is a different climbing step, so children work their way up slice by slice and then slide back down through the cheese."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Play on it builds upper body strength, pretend play and creative exploration."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/khel-khud.html"
-        },
-        "c": [
-         "Khel Khud"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Into The Cheeze"
-      ]
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Into The Cheeze",
+    "area": [
+     13.0,
+     8.1667
+    ],
+    "safe": [
+     18.4167,
+     13.5833
+    ],
+    "areaLabel": "13' x 8'2\"",
+    "safeLabel": "18'5\" x 13'7\"",
+    "leadText": "The tower is compact at 13' x 8'2\" and needs a safe play area of 18'5\" x 13'7\", which suits a small society garden or preschool yard. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "13' x 8'2\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "18'5\" x 13'7\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "396.24 x 248.92 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Sliding, climbing"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Upper body strength, pretend and play, creative exploration"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Banana Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FOKK05"
+     },
+     {
+      "label": "Range",
+      "value": "Khel Khud"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Into-The-Cheese-top.jpg",
+     "imgAlt": "Top-view line drawing of Into The Cheese play tower and slide"
+    },
+    "careText": "The cheese wedges and spiral slide are roto-moulded, supported on galvanised pipe. The tower stands self-standing or grouted, depending on the ground. Because the slide spirals, leave clear space at its exit inside the 18'5\" x 13'7\" zone. Check the climbing panel holds and the slide joints periodically.",
+    "warrantyText": "Our 3-year warranty covers galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/khel-khud.html"
+      },
+      "c": [
+       "Khel-Khud"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Into The Cheeze is a yellow tower made of stacked cheese slices, with a spiral tube slide wrapping down one side. Each layer is a different climbing step, so children work their way up slice by slice and then slide back down through the cheese. It is designed for ages 5 to 12 and holds up to 15 children. The tower is compact at 13' x 8'2\" and needs a safe play area of 18'5\" x 13'7\", which suits a small society garden or preschool yard. Play on it builds upper body strength, pretend play and creative exploration. It comes in Banana Yellow. Our 3-year warranty covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Ask us how it fits your corner."
+      "name": "Itsy Bitsy",
+      "text": "Itsy Bitsy is a spider-themed playground in Cherry Red.",
+      "imgSrc": "/images/Itsy-Bitsy-product-catalogue.jpg",
+      "imgAlt": "Itsy Bitsy spider-themed play tower with red slide on a web-pattern surface",
+      "href": "/funplay-originals/khel-khud/itsy-bitsy.html"
+     },
+     {
+      "name": "Roo Pocket",
+      "text": "Roo Pocket is a kangaroo-shaped play tower in Banana Yellow for younger children, aged 3 to 9.",
+      "imgSrc": "/images/Roo-Pocket-product-catalogue.jpg",
+      "imgAlt": "Roo Pocket kangaroo-themed play tower with trampoline and slide",
+      "href": "/funplay-originals/khel-khud/roo-pocket.html"
+     },
+     {
+      "name": "Shapestatic",
+      "text": "Shapestatic is a climbing structure made of big geometric shapes.",
+      "imgSrc": "/images/Shapetastic-product-catalogue.jpg",
+      "imgAlt": "Shapestatic climber with blue sphere, red cube cage and rope tunnel",
+      "href": "/funplay-originals/khel-khud/shapestatic.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/khel-khud/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Into The Cheeze",
+    "leadText": [
+     "Give children more to do around Into The Cheeze with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Upper Body Strength"
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Pretend and Play"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Creative Exploration"
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Into The Cheese play tower and slide",
-    "imgSrc": "/images/Into-The-Cheese-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "396.24 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "248.92 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/khel-khud/into-the-cheeze.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "The cheese wedges and spiral slide are roto-moulded, supported on galvanised pipe. The tower stands self-standing or grouted, depending on the ground. Because the slide spirals, leave clear space at its exit inside the 18'5\" x 13'7\" zone. Check the climbing panel holds and the slide joints periodically.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Upper Body Strength"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Pretend and Play"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Creative Exploration"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "13’ x 8’2”"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "18’5” x 13’7”"
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Into The Cheeze",
+    "sku": "FOKK05",
+    "leadText": "Ask us how it fits your corner."
    }
   }
  ],
@@ -662,7 +386,7 @@
     "https://funplaysystems.com/funplay-originals/khel-khud.html"
    ],
    [
-    "Into The Cheeze Indian Games Play Equipment",
+    "Into The Cheeze",
     "https://funplaysystems.com/funplay-originals/khel-khud/into-the-cheeze.html"
    ]
   ],
@@ -713,8 +437,15 @@
     [
      "Colour options",
      "Banana Yellow"
+    ],
+    [
+     "Safe play area",
+     "18'5\" x 13'7\""
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

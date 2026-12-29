@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series/castle.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Wooden Castle Playgrounds | NexLev Series | FunPlay",
   "description": "NexLev wooden-finish castle playgrounds with towers, bridges and tube slides for schools and resorts. Get a quote.",
@@ -26,107 +26,193 @@
  },
  "sections": [
   {
-   "component": "NexlevWoodenCastlePlaygrounds",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Castle"
+     }
+    ],
+    "h1Text": [
+     "NexLev Wooden ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
       "c": [
-       "Majestic forts"
+       "Castle Playgrounds"
       ]
      }
     ],
-    "h1Text": "NexLev Wooden Castle Playgrounds"
+    "introText": "Brown, wooden-look forts with battlements, flags, tube slides and rope nets. These are big playgrounds made for a crowd of children at once.",
+    "models": [
+     "/nexlev-series/castle/arthur.html",
+     "/nexlev-series/castle/gonthina.html",
+     "/nexlev-series/castle/palamu.html",
+     "/nexlev-series/castle/sunspear.html"
+    ],
+    "countText": "4 wooden-look forts",
+    "photo": {
+     "src": "/images/ARTHUR-A.jpg",
+     "alt": "Arthur brown wooden-look castle playground with turquoise and pink slides",
+     "ratio": 1.685,
+     "zoom": 150.13,
+     "x": 24.99,
+     "bg": "rgb(251 251 251)",
+     "caption": "Arthur",
+     "href": "/nexlev-series/castle/arthur.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 4 wooden-look forts",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
-      "imgSrc": "/images/arthur-product-catalogue.jpg",
-      "aHref": "/nexlev-series/castle/arthur.html",
-      "aText": " View Product ",
-      "spanText": "Arthur",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "94.0M",
+      "items": [
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "99 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #ff0000 0% 33.33%, #0000ff 33.33% 66.66%, #00ff00 66.66% 100% )"
-      }
-     },
-     {
-      "imgAlt": "Gonthina twin-tower fort playground with green tube slides and rope bridge",
-      "imgSrc": "/images/GONTHINA-img.jpg",
-      "aHref": "/nexlev-series/castle/gonthina.html",
-      "aText": " View Product ",
-      "spanText": "Gonthina",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "110.2M",
+        "text": "Arthur is a wooden-look castle playground in brown, with battlements, flags and four towers.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/arthur-product-catalogue.jpg",
+        "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
+        "href": "/nexlev-series/castle/arthur.html"
+       },
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "80 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #b3eb51 0% 33.33%, #495d33 33.33% 66.66%, #6d3524 66.66% 100% )"
-      }
-     },
-     {
-      "imgAlt": "Palamu castle-themed fort playground with blue tube slides and climbing wall",
-      "imgSrc": "/images/PALAMU-img.jpg",
-      "aHref": "/nexlev-series/castle/palamu.html",
-      "aText": " View Product ",
-      "spanText": "Palamu",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "110.2M",
+        "text": "Gonthina is a twin-tower fort in brown with green tube slides.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/GONTHINA-img.jpg",
+        "imgAlt": "Gonthina twin-tower fort playground with green tube slides and rope bridge",
+        "href": "/nexlev-series/castle/gonthina.html"
+       },
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
+        "text": "Palamu is a castle playground built round a single hexagonal fort tower.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/PALAMU-img.jpg",
+        "imgAlt": "Palamu castle-themed fort playground with blue tube slides and climbing wall",
+        "href": "/nexlev-series/castle/palamu.html"
+       },
+       {
+        "text": "Sunspear is a brown fort playground with Cherry Red tube slides and rope net climbers.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/SUNSPEAR-A.jpg",
+        "imgAlt": "Sunspear brown fort playground with red tube slides and rope net climbers",
+        "href": "/nexlev-series/castle/sunspear.html"
        }
-      ],
-      "spanText4": "80 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #2d5885 0% 33.33%, #393d46 33.33% 66.66%, #f48b85 66.66% 100% )"
-      }
-     }
-    ],
-    "aText": " View Product ",
-    "spanText": "Sunspear",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "89.4M",
-     {
-      "tag": "sup",
-      "c": [
-       "2"
       ]
      }
-    ],
-    "spanText4": "60 USERS",
-    "items2": [
-     {},
-     {}
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/nexlev-series/castle/arthur.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/castle/gonthina.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/castle/palamu.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/castle/sunspear.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from NexLev Series",
+    "items": [
+     {
+      "h3Text": "Escapade",
+      "text": "Obstacle courses, rope nets and climbing runs.",
+      "imgSrc": "/images/AVIATOR-img.jpg",
+      "imgAlt": "Aviator aeroplane-shaped net climber with purple slides",
+      "href": "/nexlev-series/escapade.html"
+     },
+     {
+      "h3Text": "Pinnacle",
+      "text": "Tepee towers with slides, nets and bridges.",
+      "imgSrc": "/images/PRIME-Img.jpg",
+      "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+      "href": "/nexlev-series/pinnacle.html"
+     },
+     {
+      "h3Text": "Solitaire",
+      "text": "A box tower and a pair of barrel towers.",
+      "imgSrc": "/images/JAGER-Img.jpg",
+      "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
+      "href": "/nexlev-series/solitaire.html"
+     },
+     {
+      "h3Text": "Woody",
+      "text": "Wooden-look play houses, towers, swings and a bench.",
+      "imgSrc": "/images/SKUHOOM-Img.jpg",
+      "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+      "href": "/nexlev-series/woody.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series/castle.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev Castle equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -168,5 +254,10 @@
     "https://funplaysystems.com/nexlev-series/castle/sunspear.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

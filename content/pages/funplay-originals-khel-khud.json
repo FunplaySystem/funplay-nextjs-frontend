@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/khel-khud.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Indian Games Play Equipment | Khel Khud | FunPlay",
   "description": "Khel Khud play equipment inspired by Indian games and stories: Chausar, Patang, Fugadi, Shinga and more by FunPlay Originals.",
@@ -26,218 +26,235 @@
  },
  "sections": [
   {
-   "component": "KhelKhudIndianGamesInspired",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Khel Khud Indian Games-Inspired Play Equipment",
-    "h2Text": "Khel Khud"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Khel Khud"
+     }
+    ],
+    "h1Text": [
+     "Khel Khud ",
+     {
+      "tag": "span",
+      "c": [
+       "Indian Games-Inspired Play Equipment"
+      ]
+     }
+    ],
+    "introText": "A playful set of structures with a story behind each one: a kangaroo tower, a stack of cheese slices, a spider playground, a candy station and a see saw with a new action.",
+    "models": [
+     "/funplay-originals/khel-khud/bellatrix.html",
+     "/funplay-originals/khel-khud/candilicious-play.html",
+     "/funplay-originals/khel-khud/goblin-gully.html",
+     "/funplay-originals/khel-khud/into-the-cheeze.html",
+     "/funplay-originals/khel-khud/itsy-bitsy.html",
+     "/funplay-originals/khel-khud/roo-pocket.html",
+     "/funplay-originals/khel-khud/shapestatic.html",
+     "/funplay-originals/khel-khud/sky-hop.html",
+     "/funplay-originals/khel-khud/toddlers-twist.html"
+    ],
+    "countText": "9 play structures",
+    "photo": {
+     "src": "/images/candilicious-1.jpg",
+     "alt": "Candilicious Play candy-themed play station with yellow panels and red tube slide",
+     "ratio": 1.75,
+     "zoom": 144.55,
+     "x": 21.45,
+     "bg": "rgb(255 255 255)",
+     "caption": "Candilicious Play",
+     "href": "/funplay-originals/khel-khud/candilicious-play.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 9 play structures",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Bellatrix star-shaped geometric climber with red slide",
+        "text": "Bellatrix is a star-shaped geometric climbing frame in our Khel-Khud collection.",
         "imgSrc": "/images/Bellatrix-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/bellatrix.html",
-        "aText": " View Product ",
-        "spanText": "Bellatrix",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "22.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d21832 0% 33.33%, #dec82b 33.33% 66.66%, #788a94 66.66% 100% )"
-        }
+        "imgAlt": "Bellatrix star-shaped geometric climber with red slide",
+        "href": "/funplay-originals/khel-khud/bellatrix.html"
        },
        {
-        "imgAlt": "Itsy Bitsy spider-themed play tower with red slide on a web-pattern surface",
-        "imgSrc": "/images/Itsy-Bitsy-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/itsy-bitsy.html",
-        "aText": " View Product ",
-        "spanText": "Itsy Bitsy",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "32.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d1213c 0% 33.33%, #4e5ad1 33.33% 66.66%, #0a0a16 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Shapestatic climber with blue sphere, red cube cage and rope tunnel",
-        "imgSrc": "/images/Shapetastic-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/shapestatic.html",
-        "aText": " View Product ",
-        "spanText": "Shapestatic",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "34.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #0b4486 0% 33.33%, #a83135 33.33% 66.66%, #e4b812 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Roo Pocket kangaroo-themed play tower with trampoline and slide",
-        "imgSrc": "/images/Roo-Pocket-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/roo-pocket.html",
-        "aText": " View Product ",
-        "spanText": "Roo Pocket",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "6.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e4b812 0% 33.33%, #e4b812 33.33% 66.66%, #e4b812 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Into The Cheese yellow tower with spiral tube slide",
-        "imgSrc": "/images/Into-The-Cheeze-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/into-the-cheeze.html",
-        "aText": " View Product ",
-        "spanText": "Into The Cheeze",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA.M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #e4b812 0% 33.33%, #e4b812 33.33% 66.66%, #e4b812 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+        "text": "Candilicious Play is a candy-themed play station with yellow candy panels, a red bead panel, a climbing net and tube slides in red and blue.",
         "imgSrc": "/images/candilicious-play-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/candilicious-play.html",
-        "aText": " View Product ",
-        "spanText": "Candilicious Play",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "29.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #c0b536 0% 33.33%, #cf344e 33.33% 66.66%, #7798a6 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Toddlers Twist play cube with green slide and swing on a pink surface",
-        "imgSrc": "/images/Todlers-Twist-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/toddlers-twist.html",
-        "aText": " View Product ",
-        "spanText": "Toddlers Twist",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "20.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #3c6159 50%, #dd1366 50% )"
-        }
+        "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+        "href": "/funplay-originals/khel-khud/candilicious-play.html"
        },
        {
-        "imgAlt": "Goblin Gully tunnel play structure with green and grey tubes and red slide",
+        "text": "Goblin Gully is built around one long crawl tube that links two slides, with a star-shaped net climber in the middle.",
         "imgSrc": "/images/goblin-gully-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/goblin-gully.html",
-        "aText": " View Product ",
-        "spanText": "Goblin Gully",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "34.8M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #3d655e 0% 33.33%, #bfc8d4 33.33% 66.66%, #c7183c 66.66% 100% )"
-        }
+        "imgAlt": "Goblin Gully tunnel play structure with green and grey tubes and red slide",
+        "href": "/funplay-originals/khel-khud/goblin-gully.html"
        },
        {
-        "imgAlt": "Sky Hop wooden crane-shaped hopping post with stepping pads",
+        "text": "Into The Cheeze is a yellow tower made of stacked cheese slices, with a spiral tube slide wrapping down one side.",
+        "imgSrc": "/images/Into-The-Cheeze-product-catalogue.jpg",
+        "imgAlt": "Into The Cheese yellow tower with spiral tube slide",
+        "href": "/funplay-originals/khel-khud/into-the-cheeze.html"
+       },
+       {
+        "text": "Itsy Bitsy is a spider-themed playground in Cherry Red.",
+        "imgSrc": "/images/Itsy-Bitsy-product-catalogue.jpg",
+        "imgAlt": "Itsy Bitsy spider-themed play tower with red slide on a web-pattern surface",
+        "href": "/funplay-originals/khel-khud/itsy-bitsy.html"
+       },
+       {
+        "text": "Roo Pocket is a kangaroo-shaped play tower in Banana Yellow for younger children, aged 3 to 9.",
+        "imgSrc": "/images/Roo-Pocket-product-catalogue.jpg",
+        "imgAlt": "Roo Pocket kangaroo-themed play tower with trampoline and slide",
+        "href": "/funplay-originals/khel-khud/roo-pocket.html"
+       },
+       {
+        "text": "Shapestatic is a climbing structure made of big geometric shapes.",
+        "imgSrc": "/images/Shapetastic-product-catalogue.jpg",
+        "imgAlt": "Shapestatic climber with blue sphere, red cube cage and rope tunnel",
+        "href": "/funplay-originals/khel-khud/shapestatic.html"
+       },
+       {
+        "text": "Sky Hop gives the old seesaw a new action. Instead of sitting and bumping, a child holds the bars, pulls with their body weight and hops upward off the stepping pads.",
         "imgSrc": "/images/Sky-Hop-product-catalogue.jpg",
-        "aHref": "/funplay-originals/khel-khud/sky-hop.html",
-        "aText": " View Product ",
-        "spanText": "Sky Hop",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "2.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #405057 50%, #f5caa0 50% )"
-        }
+        "imgAlt": "Sky Hop wooden crane-shaped hopping post with stepping pads",
+        "href": "/funplay-originals/khel-khud/sky-hop.html"
+       },
+       {
+        "text": "Toddlers Twist is a play cube for the youngest group in a playground, ages 3 to 8.",
+        "imgSrc": "/images/Todlers-Twist-product-catalogue.jpg",
+        "imgAlt": "Toddlers Twist play cube with green slide and swing on a pink surface",
+        "href": "/funplay-originals/khel-khud/toddlers-twist.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/funplay-originals/khel-khud/bellatrix.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/candilicious-play.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/goblin-gully.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/into-the-cheeze.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/itsy-bitsy.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/roo-pocket.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/shapestatic.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/sky-hop.html"
+     },
+     {
+      "href": "/funplay-originals/khel-khud/toddlers-twist.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Organic Play",
+      "text": "Snail, parrot, hen and leaf shapes to climb and slide.",
+      "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+      "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "h3Text": "Timeless Play",
+      "text": "Kite, chausar, puzzle and fugadi at playground size.",
+      "imgSrc": "/images/Chausar-product-catalogue.jpg",
+      "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
+      "href": "/funplay-originals/timeless-play.html"
+     },
+     {
+      "h3Text": "Wall Play",
+      "text": "Peg board, figure climber and play house for small sites.",
+      "imgSrc": "/images/udanchu-product-catalogue.jpg",
+      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+      "href": "/funplay-originals/wall-play.html"
+     },
+     {
+      "h3Text": "Conceptual",
+      "text": "One-of-a-kind concepts for landmark projects.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/khel-khud.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Khel Khud equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -299,5 +316,10 @@
     "https://funplaysystems.com/funplay-originals/khel-khud/toddlers-twist.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

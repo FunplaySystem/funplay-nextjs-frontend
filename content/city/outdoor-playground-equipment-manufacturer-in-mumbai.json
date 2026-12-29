@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-mumbai.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Mumbai | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Mumbai. Made in our Vasai factory. Get a free quote.",
@@ -23,428 +23,532 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Mumbai",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Mumbai"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Mumbai",
+    "points": [
+     "Play equipment for societies, schools, builders and gardens",
+     "Layouts for small plots, podiums and terraces",
+     "Made in our Vasai factory and installed on site in Mumbai"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Mumbai"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Mumbai"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Our factory in Vasai East sits just north of Mumbai, so the city is home ground for us. FunPlay Systems has designed and manufactured outdoor playground equipment since 2002, and everything we supply to Mumbai is made in our own 45,000 sq ft unit, then delivered by road and installed by our team."
+      "src": "/images/projects/raymond-thane/2.webp",
+      "alt": "Tepee play tower with a climbing wall at the Raymond project, Thane"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Mumbai sites are rarely simple. Gardens are small, podium play areas sit on top of parking levels, the monsoon is heavy and long, and in the western suburbs the sea air is never far away. We plan equipment, materials and layouts around those limits, for housing societies, schools, builders and municipal gardens across the city and suburbs."
+      "src": "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg",
+      "alt": "Climbing wall and spiral slide at Rustomjee Bella, Mumbai"
+     },
+     {
+      "src": "/images/projects/royal-mangalam-mumbai/2.jpg",
+      "alt": "Climbing cube in an indoor play corner at Royal Mangalam, Mumbai"
+     },
+     {
+      "src": "/images/projects/raymond-thane/1.webp",
+      "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/gami-ved-nerul/play-station-climbing-wall.jpg",
+      "alt": "Play station with an orange spiral slide and yellow climbing wall at Gami Ved, Nerul"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/star-trail.jpg",
+      "alt": "Children on the net and rope trail between blue posts at Nakshatravan, Thane"
+     },
+     {
+      "src": "/images/g2.jpg",
+      "alt": "FunPlay multi play station with red slides on a blue rubber surface at a housing society"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Our projects in Mumbai",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "We have built play areas for residential projects in the city, including ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/nicon-vista.html"
-           },
-           "c": [
-            "Nicon Vista"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/royal-mangalam.html"
-           },
-           "c": [
-            "Royal Mangalam"
-           ]
-          },
-          ". Both pages show the finished equipment, so a committee or developer can see what a FunPlay installation looks like before asking for a quote."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Close by, we have also worked on ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/raymond-thane.html"
-           },
-           "c": [
-            "Raymond in Thane"
-           ]
-          },
-          " and the public gardens at ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/dighe-garden.html"
-           },
-           "c": [
-            "Dighe Garden"
-           ]
-          },
-          ". Ask us for a site visit if you want to see equipment that has been through a few Mumbai monsoons."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Podium and terrace play areas",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Many new towers in Mumbai put the children's area on a podium or terrace rather than at ground level. That changes the brief. Footings cannot be dug deep, so we choose a fixing method that suits the slab and check load and waterproofing with your consultant before anything is drilled."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Height also matters on a podium. Compact play stations from our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft.html"
-           },
-           "c": [
-            "CoreCraft range"
-           ]
-          },
-          " keep fall heights modest and fit tight footprints, and rubber safety flooring protects both the children and the slab below."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Built for the monsoon and sea air",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Four months of rain and salty air from the coast are hard on steel. Our posts are protected by a zinc coating along their whole length, and the slides and panels are roto-moulded from UV-protected plastic, so the steel resists rust and the colour holds in strong sun."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Drainage is the other half of the job. On ground-level sites we leave a slope under the safety surface so water does not pool, and we place swings and slide exits away from low corners where water collects. Our guide to ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/blog/school-playground-surface-materials-which-one-is-best.html"
-           },
-           "c": [
-            "playground surface materials"
-           ]
-          },
-          " compares the options."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Schools, societies and nearby cities",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Mumbai schools often have one shared ground for assembly, sport and play, so we design units that sit along the edge and leave the centre open. For societies, two or three well-chosen pieces usually do more than one large set squeezed into a small garden."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "We also supply ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
-           },
-           "c": [
-            "Navi Mumbai"
-           ]
-          },
-          ", ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
-           },
-           "c": [
-            "Thane"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-mira-bhayandar.html"
-           },
-           "c": [
-            "Mira Bhayandar"
-           ]
-          },
-          ". For exercise stations next to a play area, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
-           },
-           "c": [
-            "outdoor gym equipment in Mumbai"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment for societies, schools and gardens in Mumbai",
+    "paragraphs": [
+     "Our factory in Vasai East sits just north of Mumbai, so the city is home ground for us. FunPlay Systems has designed and made outdoor playground equipment since 2002. Everything we supply to Mumbai is built in our own 45,000 sq ft unit and sent to your site by road.",
+     "Mumbai sites are rarely simple. Gardens are small, many play areas sit on top of parking levels, and the monsoon is long and heavy. In the western suburbs the sea is never far away. We plan the equipment, the materials and the layout around those limits, from Colaba to Borivali and Mulund."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Mumbai",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 33 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Mumbai",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Where is your factory, and do you install in Mumbai yourselves?",
-       "a": "Our factory is in Vasai East, just north of Mumbai. We manufacture the equipment there, deliver it by road and install it with our own team, which also makes spare parts and service visits simple to arrange."
-      },
-      {
-       "q": "Can you install playground equipment on a podium or terrace?",
-       "a": "Yes, in most cases. We choose equipment with modest fall heights and a fixing method that suits the slab, and we confirm load and waterproofing details with your structural consultant before installation."
-      },
-      {
-       "q": "Will the equipment rust near the sea?",
-       "a": "Our steel posts are protected by a zinc coating along their whole length and the plastic parts are UV-protected, so they are made for Mumbai's coastal air and heavy rain. Regular cleaning and a yearly check keep them in good shape."
-      },
-      {
-       "q": "How do we get a quote for our society or school?",
-       "a": "Send us the garden or ground size, a few photos and the age groups you expect. Call +91 902 830 2266 or email sales@funplaysystems.com, Monday to Saturday, 9:00 AM to 6:30 PM, and we will suggest a layout and a quote."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/rustomjee-bella/green-slide.jpg",
+     "alt": "Green and pink slide on the play tower between the buildings at Rustomjee Bella"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html",
-    "aText": "Maharashtra",
-    "spanText": "Mumbai",
-    "h2Text": "Playground equipment suppliers near Mumbai",
+    "topics": [
+     {
+      "title": "Playgrounds we have built in Mumbai",
+      "paragraphs": [
+       [
+        "We have finished play areas for housing projects in the city. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/nicon-vista.html"
+         },
+         "c": [
+          "Nicon Vista"
+         ]
+        },
+        " has a multi play station with tube slides between its buildings. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/royal-mangalam.html"
+         },
+         "c": [
+          "Royal Mangalam"
+         ]
+        },
+        " has a play corner under the building, built around a compact climbing cube."
+       ],
+       [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/rustomjee-bella.html"
+         },
+         "c": [
+          "Rustomjee Bella"
+         ]
+        },
+        " has a slide and climbing tower on a bright rubber floor. Close by, you can also see our work at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond"
+         ]
+        },
+        " and the public garden at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dighe-garden.html"
+         },
+         "c": [
+          "Dighe Garden"
+         ]
+        },
+        ", both in Thane."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/royal-mangalam-mumbai/1.jpg",
+       "alt": "Semi-indoor play corner beside curved steps at Royal Mangalam, Mumbai"
+      }
+     },
+     {
+      "title": "Podium and terrace play areas",
+      "paragraphs": [
+       "Many new towers in Mumbai place the children’s area on a podium or terrace. Deep holes cannot be dug there, so we use the self-standing method. Share the slab details early, so that your consultant can confirm the load, drainage and waterproofing.",
+       [
+        "Height matters on a podium too. Compact stations from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft.html"
+         },
+         "c": [
+          "CoreCraft range"
+         ]
+        },
+        " suit tight spaces, and rubber flooring cushions falls and covers the hard slab."
+       ]
+      ],
+      "photo": {
+       "src": "/images/play-area-jogeshwari-mumbai.webp",
+       "alt": "Play area with climbing wall, swings and riders at a residential tower in Jogeshwari West, Mumbai"
+      }
+     },
+     {
+      "title": "Heavy rain and sea air",
+      "paragraphs": [
+       "From June to September Mumbai gets some of the heaviest rain of any big Indian city, and places near the coast get salt in the air all year. Our posts are galvanised, and the slides and panels are roto-moulded plastic, which does not rust.",
+       [
+        "Drainage is the other half of the job. The ground under the safety surface needs a slope so that water runs off. Keep swings and slide exits away from low corners. Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/school-playground-surface-materials-which-one-is-best.html"
+         },
+         "c": [
+          "playground surface materials"
+         ]
+        },
+        " compares the choices."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/2.jpg",
+       "alt": "Blue and orange play station with twin towers at Dighe Garden"
+      }
+     },
+     {
+      "title": "Small gardens and shared school grounds",
+      "paragraphs": [
+       "A Mumbai school often has one ground for assembly, sport and play. We can plan units along the edge and leave the centre open. In a small society garden, two or three well-chosen pieces usually do more than one large set squeezed in.",
+       [
+        "Older children like to climb, so a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climber"
+         ]
+        },
+        " gives a lot of play on little ground. For adults who walk in the same garden, add a few machines from our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
+         },
+         "c": [
+          "outdoor gym equipment in Mumbai"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/gami-ved-nerul/merry-go-round.jpg",
+       "alt": "Merry-go-round with yellow and pink rails at Gami Ved, Nerul"
+      }
+     },
+     {
+      "title": "Choosing play equipment for a Mumbai site",
+      "paragraphs": [
+       [
+        "Start with the age group. Toddlers need ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        " in a corner of their own. For ages above that, a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        " joins slides, climbers and decks in one structure, which saves floor space."
+       ],
+       [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "Swings"
+         ]
+        },
+        " are a favourite, but they need clear ground in front and behind. If your plot is narrow, a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saw"
+         ]
+        },
+        " or a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-round"
+         ]
+        },
+        " may fit better. We mark this on the layout drawing before you decide."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/3.webp",
+       "alt": "Pink slide and rock climbing wall at the Raymond project, Thane"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Mumbai",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 33 km away in a straight line, and goes to Mumbai by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Where is your factory, and who installs the equipment in Mumbai?",
+      "a": "Our factory is in Vasai East, just north of Mumbai. We make the equipment there, send it by road and install it with our own team or a dealer. Being close also makes spare parts and service visits simpler to arrange."
+     },
+     {
+      "q": "Can you install playground equipment on a podium or terrace in Mumbai?",
+      "a": "Yes, in most cases. We use the self-standing method, which does not need deep holes in the slab, and suggest equipment that suits the space. Your structural consultant should confirm the load and waterproofing before installation."
+     },
+     {
+      "q": "Will the equipment rust near the sea?",
+      "a": "Galvanised steel and roto-moulded plastic resist rust far better than painted mild steel. Rinse the equipment with fresh water now and then, keep the drains clear and follow the care steps we hand over after installation."
+     },
+     {
+      "q": "Can you fit a play area into a small society garden?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-panvel.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Panvel"
+         "Yes. Send us the length and width of the garden with a few photos. We suggest pieces that fit and mark the safe play area of each one on a layout drawing. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         ", for example, needs about 11'1\" x 13'3\"."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can the work be done during the monsoon?",
+      "a": "Production carries on through the monsoon. Work on open ground depends on the rain, because concrete and rubber flooring need dry conditions. If you want the play area ready for June, send your enquiry early in the year."
+     },
+     {
+      "q": "How long will an order for Mumbai take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport from Vasai is short, and installation follows. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much does playground equipment cost in Mumbai?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Thane"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Mumbai?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Mumbai, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ambarnath.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Ambarnath"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ulhasnagar.html"
-        },
-        "c": [
-         "Playground equipment in Ulhasnagar"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kalyan-dombivli.html"
-        },
-        "c": [
-         "Playground equipment in Kalyan Dombivli"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Mumbai",
+    "lead": "Looking for another location? These pages cover the places around Mumbai.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Mumbai? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Mumbai"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mira Bhayandar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mira-bhayandar.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-        },
-        "c": [
-         "See all cities we serve in Maharashtra"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Playground equipment in Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Playground equipment in Vasai-Virar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-vasai-virar.html"
+     },
+     {
+      "label": "Playground equipment in Bhiwandi",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhiwandi.html"
+     },
+     {
+      "label": "Playground equipment in Kalyan Dombivli",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Mumbai",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-mumbai.html"
+     },
+     {
+      "label": "All cities in Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
      }
     ]
    }
@@ -457,15 +561,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Maharashtra",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Mumbai",
+    "Mumbai",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-mumbai.html"
    ]
   ],
@@ -473,26 +573,63 @@
    "name": "Outdoor Playground Equipment Manufacturer & Supplier in Mumbai",
    "serviceType": "Outdoor playground equipment supply and installation",
    "areaServed": {
-    "name": "Mumbai"
+    "city": "Mumbai",
+    "state": "Maharashtra"
    },
    "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Mumbai. Made in our Vasai factory. Get a free quote."
   },
   "faq": [
    [
-    "Where is your factory, and do you install in Mumbai yourselves?",
-    "Our factory is in Vasai East, just north of Mumbai. We manufacture the equipment there, deliver it by road and install it with our own team, which also makes spare parts and service visits simple to arrange."
+    "Where is your factory, and who installs the equipment in Mumbai?",
+    "Our factory is in Vasai East, just north of Mumbai. We make the equipment there, send it by road and install it with our own team or a dealer. Being close also makes spare parts and service visits simpler to arrange."
    ],
    [
-    "Can you install playground equipment on a podium or terrace?",
-    "Yes, in most cases. We choose equipment with modest fall heights and a fixing method that suits the slab, and we confirm load and waterproofing details with your structural consultant before installation."
+    "Can you install playground equipment on a podium or terrace in Mumbai?",
+    "Yes, in most cases. We use the self-standing method, which does not need deep holes in the slab, and suggest equipment that suits the space. Your structural consultant should confirm the load and waterproofing before installation."
    ],
    [
     "Will the equipment rust near the sea?",
-    "Our steel posts are protected by a zinc coating along their whole length and the plastic parts are UV-protected, so they are made for Mumbai's coastal air and heavy rain. Regular cleaning and a yearly check keep them in good shape."
+    "Galvanised steel and roto-moulded plastic resist rust far better than painted mild steel. Rinse the equipment with fresh water now and then, keep the drains clear and follow the care steps we hand over after installation."
    ],
    [
-    "How do we get a quote for our society or school?",
-    "Send us the garden or ground size, a few photos and the age groups you expect. Call +91 902 830 2266 or email sales@funplaysystems.com, Monday to Saturday, 9:00 AM to 6:30 PM, and we will suggest a layout and a quote."
+    "Can you fit a play area into a small society garden?",
+    "Yes. Send us the length and width of the garden with a few photos. We suggest pieces that fit and mark the safe play area of each one on a layout drawing. A small curve post swing, for example, needs about 11'1\" x 13'3\"."
+   ],
+   [
+    "Can the work be done during the monsoon?",
+    "Production carries on through the monsoon. Work on open ground depends on the rain, because concrete and rubber flooring need dry conditions. If you want the play area ready for June, send your enquiry early in the year."
+   ],
+   [
+    "How long will an order for Mumbai take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport from Vasai is short, and installation follows. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much does playground equipment cost in Mumbai?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Mumbai?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Mumbai, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

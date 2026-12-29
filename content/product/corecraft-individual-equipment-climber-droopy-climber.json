@@ -52,290 +52,250 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Droopy Climber"
-    ],
-    "pText": "FPCL05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #99bebf 50%,\n                    #99bebf 50%\n                  );\n                ",
-       "images": [
-        "/images/DROOPY-CLIMBER-Product-Image.jpg"
-       ],
-       "alts": [
-        "Droopy Climber teal overhead ladder climber with side ladders and bird figure"
-       ]
-      }
-     ],
-     "name": "Droopy Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Droopy Climber teal overhead ladder climber with side ladders and bird figure\"]",
-      "divDataImgs": "[\"/images/DROOPY-CLIMBER-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #99bebf 50%, #99bebf 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Droopy Climber"
+     }
+    ],
+    "h1Text": "Droopy Climber",
+    "introText": "A red bird perched on the top bar gives the Droopy Climber its character.",
+    "name": "Droopy Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Horizon Teal",
+      "swatch": "linear-gradient( to right, #99bebf 50%, #99bebf 50% )",
+      "views": [
+       {
+        "src": "/images/DROOPY-CLIMBER-Product-Image.jpg",
+        "alt": "Droopy Climber teal overhead ladder climber with side ladders and bird figure",
+        "zoom": 196.25,
+        "x": 48.74,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "16'2\" x 8'"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL05"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Droopy Climber",
+    "leadText": [
+     "It is finished in Horizon Teal. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Triangular hand grips",
+      "pText": "Below it, a teal overhead ladder with triangular hand grips spans two upright frames, each with a ladder for getting up and down."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Droopy Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "A red bird perched on the top bar gives the Droopy Climber its character. Below it, a teal overhead ladder with triangular hand grips spans two upright frames, each with a ladder for getting up and down. Children grab the triangles one after another to move across, which builds grip and upper-body strength, and the bird gives younger ones something to point at and talk about. The product area is 11'2\" x 3', narrow enough for the side of a society garden, and the safe play area is 16'2\" x 8'. It is finished in Horizon Teal. Its galvanised pipe, roto-moulded parts, composite laminates and play rope are covered by our 3-year warranty. For a red and yellow option, see the Crest Climber, or ask us for a layout and quote."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "Galvanised uprights carry the overhead ladder and are grouted or installed self-standing to suit the soil. Check the hand grips and the fixing of the bird figure at each service visit. Rubber flooring under the full run of grips is the right surface, because children will drop from the bars. Keep the 16'2\" x 8' zone free of benches.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Upper-body strength",
+      "pText": "Children grab the triangles one after another to move across, which builds grip and upper-body strength, and the bird gives younger ones something to point at and talk about."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Droopy Climber",
+    "area": [
+     11.1667,
+     3.0
+    ],
+    "safe": [
+     16.1667,
+     8.0
+    ],
+    "areaLabel": "11'2\" x 3'",
+    "safeLabel": "16'2\" x 8'",
+    "leadText": "The product area is 11'2\" x 3', narrow enough for the side of a society garden, and the safe play area is 16'2\" x 8'. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "11'2\" x 3'"
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "16'2\" x 8'"
+      "label": "Product area",
+      "value": "11'2\" x 3'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "16'2\" x 8'"
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL05"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "Galvanised uprights carry the overhead ladder and are grouted or installed self-standing to suit the soil. Check the hand grips and the fixing of the bird figure at each service visit. Rubber flooring under the full run of grips is the right surface, because children will drop from the bars. Keep the 16'2\" x 8' zone free of benches.",
+    "warrantyText": "Its galvanised pipe, roto-moulded parts, composite laminates and play rope are covered by our 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Hopping Pod",
+      "text": "Hopping Pod is a line of five round pods on single posts, stepping up and down in height along the row, in green, mustard, navy, yellow and red.",
+      "imgSrc": "/images/hopping-pod-product-catalogue.jpg",
+      "imgAlt": "Hopping Pod set of colourful stepping pods on posts",
+      "href": "/corecraft/individual-equipment/climber/hopping-pod.html"
+     },
+     {
+      "name": "Igloo Climber",
+      "text": "Igloo Climber is a round frame of curved grey steel arches with a rope net stretched across the top and down the sides.",
+      "imgSrc": "/images/igloo-climber-product-catalogue.jpg",
+      "imgAlt": "Igloo Climber dome rope net climber with hanging seats",
+      "href": "/corecraft/individual-equipment/climber/Igloo-climber.html"
+     },
+     {
+      "name": "Jumping Jacks",
+      "text": "Jumping Jacks is a cluster of round bounce pads, each mounted on a coil spring above a square base plate.",
+      "imgSrc": "/images/jumping-jacks-product-catalogue.jpg",
+      "imgAlt": "Jumping Jacks set of spring bounce pads in assorted colours",
+      "href": "/corecraft/individual-equipment/climber/jumping-jacks.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Droopy Climber",
+    "leadText": [
+     "Give children more to do around the Droopy Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/droopy-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Droopy Climber",
+    "sku": "FPCL05",
+    "leadText": "For a red and yellow option, see the Crest Climber, or ask us for a layout and quote."
    }
   }
  ],
@@ -390,5 +350,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

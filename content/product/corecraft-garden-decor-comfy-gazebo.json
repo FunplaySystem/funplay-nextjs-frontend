@@ -46,7 +46,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "Comfy Gazebo"
   ],
   "line": "corecraft",
@@ -56,123 +56,241 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Comfy Gazebo"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "Comfy Gazebo"
+     }
     ],
-    "pText": "FPGD001",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/comfy-gazebo-1-product-image.jpg",
-        "/images/comfy-gazebo-2-product-image.jpg",
-        "/images/comfy-gazebo-3-product-image.jpg"
-       ],
-       "alts": [
-        "Comfy Gazebo hexagonal wooden garden gazebo with coloured window panels",
-        "Side view of Comfy Gazebo wooden garden gazebo with seating inside",
-        "Top view of Comfy Gazebo octagonal wooden gazebo roof"
-       ]
-      }
-     ],
-     "name": "Comfy Gazebo"
-    },
-    "items": [
+    "h1Text": "Comfy Gazebo",
+    "introText": "The Comfy Gazebo is a wooden garden gazebo with an eight-sided base, a sloped roof, railings around the sides and coloured window panels under the roof edge.",
+    "name": "Comfy Gazebo",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Comfy Gazebo hexagonal wooden garden gazebo with coloured window panels\", \"Side view of Comfy Gazebo wooden garden gazebo with seating inside\", \"Top view of Comfy Gazebo octagonal wooden gazebo roof\"]",
-      "divDataImgs": "[\"/images/comfy-gazebo-1-product-image.jpg\", \"/images/comfy-gazebo-2-product-image.jpg\", \"/images/comfy-gazebo-3-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/comfy-gazebo-1-product-image.jpg",
+        "alt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured window panels",
+        "zoom": 196.25,
+        "x": 58.65,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/comfy-gazebo-2-product-image.jpg",
+        "alt": "Side view of Comfy Gazebo wooden garden gazebo with seating inside",
+        "zoom": 196.25,
+        "x": 50.37,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/comfy-gazebo-3-product-image.jpg",
+        "alt": "Top view of Comfy Gazebo octagonal wooden gazebo roof",
+        "zoom": 196.25,
+        "x": 45.47,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD001"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the Comfy Gazebo",
+    "leadText": [
+     "The listed colour is Sand Beige. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Shaded sitting",
+      "pText": "The side view shows seating inside, so it works as a shaded sitting area in a park, a resort lawn or a society garden."
+     },
+     {
+      "h3Text": "Near a play area",
+      "pText": "Placed near a play area, it gives parents a place out of the sun while they watch their children."
+     },
+     {
+      "h3Text": "Matching pieces",
+      "pText": "It is part of our CoreCraft garden decor range, which also includes the Repose Gazebo and two pergola designs."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD001"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "A gazebo needs a level, well-drained base, and we usually grout it so it stays fixed in strong wind. The roof and posts should be checked for loose fixings after the monsoon. Keep gutters and the floor clear of leaves, and recoat exposed wood as part of regular upkeep.",
+    "warrantyText": "Size, seating capacity and warranty terms come with the quote."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Crevice Cube",
+      "text": "Crevice Cube is a set of cube-shaped seats, each sitting on a black steel base, with tops in blue, yellow, teal and red.",
+      "imgSrc": "/images/crevice-cube-1-product-catalogue.jpg",
+      "imgAlt": "Crevice Cube colourful cube seating blocks on steel bases",
+      "href": "/corecraft/garden-decor/crevice-cube.html"
+     },
+     {
+      "name": "Curve Bench",
+      "text": "The Curve Bench has a curved seat of wooden slats on black steel legs.",
+      "imgSrc": "/images/curve-bench-product-catalogue.jpg",
+      "imgAlt": "Curve Bench curved wooden-slat outdoor bench",
+      "href": "/corecraft/garden-decor/curve-bench.html"
+     },
+     {
+      "name": "Deluxe Swing",
+      "text": "Families who sit out in the evening usually head for a covered swing first, and the Deluxe Swing is made for that.",
+      "imgSrc": "/images/deluxe-swing-product-catalogue.jpg",
+      "imgAlt": "Deluxe Swing garden swing seat with red canopy",
+      "href": "/corecraft/garden-decor/deluxe-swing.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Comfy Gazebo",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Fun Rider",
+      "text": "The Fun Rider is a horse-rider machine with an orange seat and handlebar.",
+      "imgSrc": "/images/Fun-Rider-product-catalogue.jpg",
+      "imgAlt": "Fun Rider outdoor horse-rider exercise machine with orange seat",
+      "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Seating Twister Cum Tai Chi",
+      "text": "The Seating Twister Cum Tai Chi puts two gentle exercises on one frame.",
+      "imgSrc": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+      "imgAlt": "Seating twister cum tai chi outdoor gym station with orange wheels and seat",
+      "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Comfy Gazebo"
-      ]
+      "name": "Roto Seating Merry-Go-Round",
+      "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+      "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Comfy Gazebo is a wooden garden gazebo with an eight-sided base, a sloped roof, railings around the sides and coloured window panels under the roof edge. The side view shows seating inside, so it works as a shaded sitting area in a park, a resort lawn or a society garden. Placed near a play area, it gives parents a place out of the sun while they watch their children. It is part of our CoreCraft garden decor range, which also includes the Repose Gazebo and two pergola designs. The listed colour is Sand Beige. Size, seating capacity and warranty terms come with the quote. Ask us to place the Comfy Gazebo on your layout drawing."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "A gazebo needs a level, well-drained base, and we usually grout it so it stays fixed in strong wind. The roof and posts should be checked for loose fixings after the monsoon. Keep gutters and the floor clear of leaves, and recoat exposed wood as part of regular upkeep."
-     }
-    ]
+    "path": "/corecraft/garden-decor/comfy-gazebo.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Comfy Gazebo",
+    "sku": "FPGD001",
+    "leadText": "Ask us to place the Comfy Gazebo on your layout drawing."
    }
   }
  ],
@@ -191,8 +309,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "Comfy Gazebo",
@@ -221,5 +339,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

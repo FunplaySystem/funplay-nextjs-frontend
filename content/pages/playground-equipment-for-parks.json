@@ -1,0 +1,713 @@
+{
+ "path": "/playground-equipment-for-parks.html",
+ "type": "page",
+ "header": "light",
+ "seo": {
+  "title": "Playground Equipment for Parks and Municipalities | FunPlay",
+  "description": "Playground equipment for public parks and municipal gardens in India: large play stations, climbers and open gyms. Get a layout and quote.",
+  "canonical": "https://funplaysystems.com/playground-equipment-for-parks.html",
+  "robots": "index, follow",
+  "og": {
+   "og:type": "website",
+   "og:title": "Playground Equipment for Parks and Municipalities | FunPlay",
+   "og:description": "Playground equipment for public parks and municipal gardens in India: large play stations, climbers and open gyms. Get a layout and quote.",
+   "og:url": "https://funplaysystems.com/playground-equipment-for-parks.html",
+   "og:image": "https://funplaysystems.com/images/homelp2.jpg"
+  },
+  "twitter": {}
+ },
+ "css": [
+  "/css/city-landing.css"
+ ],
+ "h1": "Playground Equipment for Public Parks & Municipalities in India",
+ "schema": {
+  "breadcrumb": [
+   [
+    "Home",
+    "https://funplaysystems.com/"
+   ],
+   [
+    "Industries",
+    "https://funplaysystems.com/industry.html"
+   ],
+   [
+    "Parks and Municipal",
+    "https://funplaysystems.com/playground-equipment-for-parks.html"
+   ]
+  ],
+  "service": {
+   "name": "Playground Equipment for Public Parks & Municipalities in India",
+   "serviceType": "Parks and Municipal supply",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Playground equipment for public parks and municipal gardens in India: large play stations, climbers and open gyms. Get a layout and quote."
+  },
+  "faq": [
+   [
+    "Can you help with the tender specification?",
+    "We can give you sizes, materials, product codes and a layout drawing."
+   ],
+   [
+    "How long does the equipment last?",
+    "Around 10 years, depending on how much it is used. Regular maintenance makes the biggest difference in a public park."
+   ],
+   [
+    "Can you supply the gym and the playground together?",
+    "Yes. We make both, so one team can plan and install them."
+   ],
+   [
+    "Which surface is best for a park?",
+    "Rubber keeps its shape better than sand where many children play. Read our guide to planning a park playground."
+   ],
+   [
+    "Which play station holds the most children?",
+    "Giants Galore is the largest unit in our Play Lands range. It covers 54'5\" x 47'1\" before the safe zone is added."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Industries",
+      "href": "/industry.html"
+     },
+     {
+      "label": "Parks and Municipal"
+     }
+    ],
+    "title": "Playground Equipment for Public Parks & Municipalities in India",
+    "tagline": "For municipal gardens, parks and public spaces",
+    "points": [
+     "Large play stations, climbers and open-air gyms",
+     "Sizes, product codes and layout drawing for your tender",
+     "Delivered and installed across India"
+    ],
+    "photo": {
+     "src": "/images/homelp2.jpg",
+     "alt": "Large FunPlay play station with purple and green slides in a park beside tower blocks"
+    },
+    "formTitle": "Plan Your Park Playground",
+    "source": "parks-page"
+   }
+  },
+  {
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
+   "props": {
+    "title": "Our Gallery",
+    "photos": [
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "Play station among palm trees at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/3.jpg",
+      "alt": "Play station with tube slide and climbing wall at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/7.jpg",
+      "alt": "Outdoor gym machines at Dighe Garden, Thane"
+     },
+     {
+      "src": "/images/projects/nakshatra-van-thane/1.jpg",
+      "alt": "Two children climbing through hanging rings at Nakshatravan, Thane"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "Play station with blue roofs at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+      "alt": "Play station and dome climber at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "Play station with orange slides and swings in a park"
+     },
+     {
+      "src": "/images/g18.webp",
+      "alt": "Climbing post in a curved play area in a park"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityIntro",
+   "props": {
+    "title": "Equipment for gardens that whole neighbourhoods use",
+    "paragraphs": [
+     "A public park is busy from morning to night, and nobody checks who climbs on what. The equipment has to be strong, simple and easy to look after.",
+     "We have worked with municipal corporations, railways, defence and other public bodies. Every structure is made at our own 45,000 sq. ft. factory in Vasai, near Mumbai."
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+    }
+   }
+  },
+  {
+   "component": "CityMachines",
+   "props": {
+    "title": "Equipment for busy parks",
+    "lead": "Open a product to see its size, safe play area and product code.",
+    "groups": [
+     {
+      "title": "Large play stations",
+      "text": "One structure for many children at the same time.",
+      "photo": {
+       "src": "/images/Giant-Galore-product-catalogue.jpg",
+       "alt": "Giants Galore red and blue mega playground with towers and tube slides"
+      },
+      "links": [
+       {
+        "label": "Fun Field Multi Play Station",
+        "href": "/corecraft/play-lands/fun-field.html"
+       },
+       {
+        "label": "Giants Galore Multi Play Station",
+        "href": "/corecraft/play-lands/giants-galore.html"
+       },
+       {
+        "label": "We Wonderland Multi Play Station",
+        "href": "/corecraft/play-lands/we-wonderland.html"
+       },
+       {
+        "label": "King Kong Play Park Jungle Multi Play Station",
+        "href": "/corecraft/forestia/king-kong-play-park.html"
+       },
+       {
+        "label": "All Play Lands",
+        "href": "/corecraft/play-lands.html"
+       }
+      ]
+     },
+     {
+      "title": "Climbers and nets",
+      "text": "They hold many children on a small footprint.",
+      "photo": {
+       "src": "/images/igloo-climber-product-catalogue.jpg",
+       "alt": "Igloo Climber dome rope net climber with hanging seats"
+      },
+      "links": [
+       {
+        "label": "Igloo Climber",
+        "href": "/corecraft/individual-equipment/climber/Igloo-climber.html"
+       },
+       {
+        "label": "All climbers",
+        "href": "/corecraft/individual-equipment/climber.html"
+       },
+       {
+        "label": "Escapade courses",
+        "href": "/nexlev-series/escapade.html"
+       }
+      ]
+     },
+     {
+      "title": "Open-air gym",
+      "text": "For adults and teenagers, beside the walking path.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 station multi gym outdoor fitness frame with orange seats"
+      },
+      "links": [
+       {
+        "label": "8 Station Multi Gym Outdoor Gym Equipment",
+        "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+       },
+       {
+        "label": "All outdoor gym equipment",
+        "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+       }
+      ]
+     }
+    ],
+    "square": true
+   }
+  },
+  {
+   "component": "CityTopics",
+   "props": {
+    "topics": [
+     {
+      "title": "A place for every age",
+      "paragraphs": [
+       [
+        "Most parks work best with four zones: toddlers, children of 5 to 12 years, teenagers and adults, and a place for families to sit. Paths and planting keep them apart."
+       ],
+       [
+        "Play at ground level and wide paths help children with disabilities to join in. Read about ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/growing-need-for-inclusive-playgrounds-in-indian-communities.html"
+         },
+         "c": [
+          "inclusive playgrounds"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/3.jpg",
+       "alt": "Play station with tube slide at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "For your tender or proposal",
+      "paragraphs": [
+       "Each product page lists the product area, the safe play area and the code. We can add a layout drawing of your site with the free space marked around every piece.",
+       [
+        "Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-equipment-tender-specification.html"
+         },
+         "c": [
+          "playground tender specifications"
+         ]
+        },
+        " explains what to ask every supplier for."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "Play station and dome climber at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Public projects we have worked on",
+      "paragraphs": [
+       [
+        "See ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dighe-garden.html"
+         },
+         "c": [
+          "Dighe Garden"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/nakshatravan.html"
+         },
+         "c": [
+          "Nakshatravan"
+         ]
+        },
+        ", two public gardens in Thane."
+       ],
+       [
+        "In Bengaluru we worked on a site for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/swr-railways.html"
+         },
+         "c": [
+          "SWR Railways"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/nakshatra-van-thane/1.jpg",
+       "alt": "Two children climbing through hanging rings at Nakshatravan, Thane"
+      }
+     },
+     {
+      "title": "Upkeep after the opening",
+      "paragraphs": [
+       "Choose fixed structures with few moving parts, and set aside money for maintenance from the start. The equipment lasts around 10 years, depending on how much it is used.",
+       [
+        "Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/playground-equipment-warranty-and-amc.html"
+         },
+         "c": [
+          "warranty and AMC guide"
+         ]
+        },
+        " explains what a yearly contract covers."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/7.jpg",
+       "alt": "Outdoor gym machines at Dighe Garden, Thane"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {
+    "noun": "Public Parks",
+    "cards": [
+     {
+      "title": "Preschool Equipment",
+      "text": "Low slides, riders and swings for a toddler zone.",
+      "photo": {
+       "src": "/images/g14.jpg",
+       "alt": "Boy riding a yellow horse spring rider"
+      },
+      "href": "/preschool-playground-equipment.html"
+     },
+     {
+      "title": "Swing Sets",
+      "text": "Double, toddler, nest and arc swings for parks.",
+      "photo": {
+       "src": "/images/swing-product-page.jpg",
+       "alt": "Two children on a FunPlay arc swing set"
+      },
+      "href": "/outdoor-playground-swing-sets-manufacturers-in-india.html"
+     },
+     {
+      "title": "Benches, Gazebos and Bins",
+      "text": "Seats and shade that face the play area.",
+      "photo": {
+       "src": "/images/comfy-gazebo-1-product-catalogue.jpg",
+       "alt": "Comfy Gazebo hexagonal wooden garden gazebo with coloured windows"
+      },
+      "href": "/corecraft/garden-decor.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "From your site plan to the opening day",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the site plan or tender document, the age groups and a few photos."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
+   "props": {
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can you help with the tender specification?",
+      "a": "We can give you sizes, materials, product codes and a layout drawing."
+     },
+     {
+      "q": "How long does the equipment last?",
+      "a": "Around 10 years, depending on how much it is used. Regular maintenance makes the biggest difference in a public park."
+     },
+     {
+      "q": "Can you supply the gym and the playground together?",
+      "a": "Yes. We make both, so one team can plan and install them."
+     },
+     {
+      "q": "Which surface is best for a park?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Rubber keeps its shape better than sand where many children play. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/planning-a-public-park-playground.html"
+          },
+          "c": [
+           "Read our guide to planning a park playground"
+          ]
+         },
+         "."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Which play station holds the most children?",
+      "a": "Giants Galore is the largest unit in our Play Lands range. It covers 54'5\" x 47'1\" before the safe zone is added."
+     },
+     {
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Where we supply parks and municipal bodies",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
+     {
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+     },
+     {
+      "label": "Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
+     },
+     {
+      "label": "Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
+     },
+     {
+      "label": "Chandigarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
+     },
+     {
+      "label": "Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
+     },
+     {
+      "label": "Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+     },
+     {
+      "label": "Goa & Andaman and Nicobar Islands",
+      "href": "/outdoor-playground-equipment-manufacturer-in-goa-and-andaman-&-nicobar.html"
+     },
+     {
+      "label": "Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
+     },
+     {
+      "label": "Jharkhand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jharkhand.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
+     },
+     {
+      "label": "Kerala & Tamil Nadu",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kerala-and-tamilnadu.html"
+     },
+     {
+      "label": "Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
+     },
+     {
+      "label": "Manipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-manipur.html"
+     },
+     {
+      "label": "Meghalaya",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mizoram.html"
+     },
+     {
+      "label": "Nagaland",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagaland.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-playground-equipment-manufacturer-in-odisha.html"
+     },
+     {
+      "label": "Puducherry & Lakshadweep",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pondicherry-and-lakshadweep.html"
+     },
+     {
+      "label": "Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
+     },
+     {
+      "label": "Sikkim",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikkim.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
+     },
+     {
+      "label": "West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+     },
+     {
+      "label": "Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hyderabad.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-indore.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhopal.html"
+     },
+     {
+      "label": "Bengaluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chennai.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -78,600 +78,377 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "label": "Shinga"
+     }
+    ],
     "h1Text": [
      "Shinga ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Spiral Climber"
       ]
      }
     ],
-    "pText": "FOO05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange",
-       "swatch": "\n                  background: conic-gradient(\n                    #d84e0c 0% 33.33%,\n                    #d84e0c 33.33% 66.66%,\n                    #d84e0c 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Shinga-1.jpg",
-        "/images/Shinga-2.jpg",
-        "/images/Shinga-8.jpg",
-        "/images/Shinga-9.jpg",
-        "/images/Shinga-10.jpg"
-       ],
-       "alts": [
-        "Shinga bull-horn spiral climbers in play orange on a grass mound",
-        "Shinga orange spiral horn climbers with wavy balance path",
-        "Front view of Shinga two spiral horn climbers facing each other",
-        "Shinga pair of orange horn-shaped spiral climbers with balance beam between",
-        "Side view of Shinga orange horn climbers on a grass base"
-       ]
-      },
-      {
-       "name": "Cherry Red",
-       "swatch": "\n                  background: conic-gradient(\n                    #932321 0% 33.33%,\n                    #932321 33.33% 66.66%,\n                    #932321 66.66% 100%\n                  );\n                  margin-left: -10px;\n                ",
-       "images": [
-        "/images/Shinga-3.jpg",
-        "/images/Shinga-4.jpg",
-        "/images/Shinga-5.jpg",
-        "/images/Shinga-6.jpg",
-        "/images/Shinga-7.jpg"
-       ],
-       "alts": [
-        "Shinga bull-horn spiral climbers in cherry red on a grass base",
-        "Front view of Shinga red spiral horn climbers with wavy balance path",
-        "Shinga cherry red horn climbers facing each other on a grass mound",
-        "Side view of Shinga red spiral horn climbers",
-        "Shinga two red horn-shaped spiral climbers with balance beam"
-       ]
-      }
-     ],
-     "name": "Shinga"
-    },
-    "items": [
+    "introText": "Shinga is a pair of spiral climbers shaped like a bull's horns, facing each other across a wavy balance path that forms the head.",
+    "name": "Shinga",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Shinga bull-horn spiral climbers in play orange on a grass mound\", \"Shinga orange spiral horn climbers with wavy balance path\", \"Front view of Shinga two spiral horn climbers facing each other\", \"Shinga pair of orange horn-shaped spiral climbers with balance beam between\", \"Side view of Shinga orange horn climbers on a grass base\"]",
-      "divDataImgs": "[\"/images/Shinga-1.jpg\", \"/images/Shinga-2.jpg\", \"/images/Shinga-8.jpg\", \"/images/Shinga-9.jpg\", \"/images/Shinga-10.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #d84e0c 0% 33.33%, #d84e0c 33.33% 66.66%, #d84e0c 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Play Orange"
+      "name": "Play Orange",
+      "swatch": "conic-gradient( #d84e0c 0% 33.33%, #d84e0c 33.33% 66.66%, #d84e0c 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Shinga-1.jpg",
+        "alt": "Shinga bull-horn spiral climbers in play orange on a grass mound",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(163 219 208)"
+       },
+       {
+        "src": "/images/Shinga-2.jpg",
+        "alt": "Shinga orange spiral horn climbers with wavy balance path",
+        "zoom": 144.55,
+        "x": 22.28,
+        "bg": "rgb(163 219 208)"
+       },
+       {
+        "src": "/images/Shinga-8.jpg",
+        "alt": "Front view of Shinga two spiral horn climbers facing each other",
+        "zoom": 144.55,
+        "x": 22.2,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Shinga-9.jpg",
+        "alt": "Shinga pair of orange horn-shaped spiral climbers with balance beam between",
+        "zoom": 142.63,
+        "x": 21.24,
+        "bg": "rgb(162 220 208)"
+       },
+       {
+        "src": "/images/Shinga-10.jpg",
+        "alt": "Side view of Shinga orange horn climbers on a grass base",
+        "zoom": 135.05,
+        "x": 17.45,
+        "bg": "rgb(162 220 208)"
+       }
+      ]
      },
      {
-      "divDataAlts": "[\"Shinga bull-horn spiral climbers in cherry red on a grass base\", \"Front view of Shinga red spiral horn climbers with wavy balance path\", \"Shinga cherry red horn climbers facing each other on a grass mound\", \"Side view of Shinga red spiral horn climbers\", \"Shinga two red horn-shaped spiral climbers with balance beam\"]",
-      "divDataImgs": "[\"/images/Shinga-3.jpg\", \"/images/Shinga-4.jpg\", \"/images/Shinga-5.jpg\", \"/images/Shinga-6.jpg\", \"/images/Shinga-7.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #932321 0% 33.33%, #932321 33.33% 66.66%, #932321 66.66% 100% )",
-       "marginLeft": "-10px"
-      },
-      "divText": "",
-      "spanText": "Cherry Red"
+      "name": "Cherry Red",
+      "swatch": "conic-gradient( #932321 0% 33.33%, #932321 33.33% 66.66%, #932321 66.66% 100% ); margin-left: -10px",
+      "views": [
+       {
+        "src": "/images/Shinga-3.jpg",
+        "alt": "Shinga bull-horn spiral climbers in cherry red on a grass base",
+        "zoom": 123.72,
+        "x": 11.41,
+        "bg": "rgb(243 209 208)"
+       },
+       {
+        "src": "/images/Shinga-4.jpg",
+        "alt": "Front view of Shinga red spiral horn climbers with wavy balance path",
+        "zoom": 114.14,
+        "x": 7.25,
+        "bg": "rgb(243 209 208)"
+       },
+       {
+        "src": "/images/Shinga-5.jpg",
+        "alt": "Shinga cherry red horn climbers facing each other on a grass mound",
+        "zoom": 131.36,
+        "x": 15.41,
+        "bg": "rgb(243 209 208)"
+       },
+       {
+        "src": "/images/Shinga-6.jpg",
+        "alt": "Side view of Shinga red spiral horn climbers",
+        "zoom": 125.07,
+        "x": 11.95,
+        "bg": "rgb(243 209 208)"
+       },
+       {
+        "src": "/images/Shinga-7.jpg",
+        "alt": "Shinga two red horn-shaped spiral climbers with balance beam",
+        "zoom": 135.65,
+        "x": 18.25,
+        "bg": "rgb(243 209 208)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "27'10\" x 9'9\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOO05"
+     },
+     {
+      "label": "Colours",
+      "value": "2 choices"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Shinga",
+    "leadText": [
+     "The age range is 5 to 12, with room for 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Meet in the middle",
+      "pText": "Children climb up a horn from either side, meet in the middle and cross over, so two groups play towards each other."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Colours",
+      "pText": "The photos show it in Play Orange on a grass mound, and Cherry Red is also offered."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Climbing and balancing build interaction and parallel play."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/organic-play.html"
-        },
-        "c": [
-         "Organic Play"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Shinga"
-      ]
+      "text": "Balancing",
+      "icon": "/images/Balancing.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Shinga",
+    "area": [
+     22.8333,
+     4.75
+    ],
+    "safe": [
+     27.8333,
+     9.75
+    ],
+    "areaLabel": "22'10\" x 4'9\"",
+    "safeLabel": "27'10\" x 9'9\"",
+    "leadText": "The climber is long and narrow, 22'10\" x 4'9\", with a safe play area of 27'10\" x 9'9\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "22'10\" x 4'9\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "27'10\" x 9'9\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "695.96 x 144.78 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, balancing"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Interaction, parallel play"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colours",
+      "value": "Play Orange; Cherry Red"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO05"
+     },
+     {
+      "label": "Range",
+      "value": "Organic Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Shinga-top.jpg",
+     "imgAlt": "Top-view line drawing of Shinga horn climbers"
+    },
+    "careText": "Shinga's horns are galvanised pipe spirals with roto-moulded and composite parts on the balance path. It is installed self-standing or grouted, and a grass mound needs a firm concrete footing beneath. Keep impact flooring or soft ground along both horns, and inspect the spiral joints and balance path regularly.",
+    "warrantyText": "Its galvanised pipe and moulded parts carry our 3-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Shinga is a pair of spiral climbers shaped like a bull's horns, facing each other across a wavy balance path that forms the head. Children climb up a horn from either side, meet in the middle and cross over, so two groups play towards each other. The photos show it in Play Orange on a grass mound, and Cherry Red is also offered. The age range is 5 to 12, with room for 15 children. The climber is long and narrow, 22'10\" x 4'9\", with a safe play area of 27'10\" x 9'9\". Climbing and balancing build interaction and parallel play. Its galvanised pipe and moulded parts carry our 3-year warranty. Ask us whether a mound or a flat base suits your site."
+      "name": "Toucan",
+      "text": "Toucan is a bird-shaped play structure built for children who like to climb back up the slide.",
+      "imgSrc": "/images/Toucan-product-catalogue.jpg",
+      "imgAlt": "Toucan bird-shaped play structure with arched climber and blue slide",
+      "href": "/funplay-originals/organic-play/toucan.html"
+     },
+     {
+      "name": "Unt Savari",
+      "text": "Unt Savari is a camel spring rider in Mango Yellow that brings a desert ride into the play park.",
+      "imgSrc": "/images/Unt-Savari-product-catalogue.jpg",
+      "imgAlt": "Unt Savari camel-shaped spring rider in mango yellow",
+      "href": "/funplay-originals/organic-play/unt-savari.html"
+     },
+     {
+      "name": "Cipu Sittu",
+      "text": "Cipu Sittu is a merry-go-round with a sea theme.",
+      "imgSrc": "/images/Cippu-Sittu-product-catalogue.jpg",
+      "imgAlt": "Cipu Sittu sky blue shark-fin merry-go-round",
+      "href": "/funplay-originals/organic-play/cipu-sittu.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/organic-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Shinga",
+    "leadText": [
+     "Give children more to do around Shinga with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Interaction"
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Parallel Play"
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Shinga horn climbers",
-    "imgSrc": "/images/Shinga-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "695.96 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "144.78 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/organic-play/shinga.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Shinga's horns are galvanised pipe spirals with roto-moulded and composite parts on the balance path. It is installed self-standing or grouted, and a grass mound needs a firm concrete footing beneath. Keep impact flooring or soft ground along both horns, and inspect the spiral joints and balance path regularly.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Balancing",
-      "imgSrc": "/images/Balancing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balancing"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Interaction"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Parallel Play"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "22'10\" x 4'9\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "27'10\" x 9'9\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Shinga",
+    "sku": "FOO05",
+    "leadText": "Ask us whether a mound or a flat base suits your site."
    }
   }
  ],
@@ -694,7 +471,7 @@
     "https://funplaysystems.com/funplay-originals/organic-play.html"
    ],
    [
-    "Shinga Spiral Climber",
+    "Shinga",
     "https://funplaysystems.com/funplay-originals/organic-play/shinga.html"
    ]
   ],
@@ -756,5 +533,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

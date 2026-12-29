@@ -119,7 +119,7 @@ fpReady(() => {
                 .then(({ ok, d }) => {
                     if (!ok) throw new Error((d && d.message) || 'Something went wrong. Please try again.');
                     form.reset();
-                    window.location.href = '/thank-you-campaign.html';
+                    window.location.href = '/thank-you.html';
                 })
                 .catch(err => {
                     errorDisplay.textContent = err && err.message && err.message !== 'Failed to fetch' ? err.message : 'Something went wrong. Please try again.';

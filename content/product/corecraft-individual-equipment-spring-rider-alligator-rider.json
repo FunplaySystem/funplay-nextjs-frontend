@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Alligator Rider"
+   "Alligator Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,215 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Alligator Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Alligator Spring Rider"
+     }
     ],
-    "pText": "FPSR05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Knight Blue",
-       "swatch": "background-color: #2a4588",
-       "images": [
-        "/images/Spring-Riders-6.jpg"
-       ],
-       "alts": [
-        "Alligator Rider blue alligator-shaped spring rider for kids"
-       ]
-      }
-     ],
-     "name": "Alligator Spring Rider"
-    },
-    "items": [
+    "h1Text": "Alligator Spring Rider",
+    "introText": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+    "name": "Alligator Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Alligator Rider blue alligator-shaped spring rider for kids\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-6.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#2a4588"
+      "name": "Knight Blue",
+      "swatch": "#2a4588",
+      "views": [
+       {
+        "src": "/images/Spring-Riders-6.jpg",
+        "alt": "Alligator Rider blue alligator-shaped spring rider for kids",
+        "zoom": 196.25,
+        "x": 47.2,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR05"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Alligator Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Knight Blue"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "A wide, stable seat",
+      "pText": "The alligator's length gives a wide, stable seat, and a child can lean forward or back to make it move."
+     },
+     {
+      "h3Text": "A gentle first ride",
+      "pText": "Spring riders are often the first piece a toddler tries on their own, because the movement is gentle and they stay close to the ground."
+     },
+     {
+      "h3Text": "Themes",
+      "pText": "The Alligator Spring Rider fits a water or jungle theme in a society garden, play school or resort kids' area."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR05"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "A roto-moulded alligator body is fixed to a steel spring. It can be installed self-standing or by grouting. Keep the area around the alligator's head and tail clear, place it on rubber flooring, and check that the spring has not lost its bounce and that all bolts are tight.",
+    "warrantyText": "Our warranty runs 3 years on roto-moulded parts and 1 year on the spring."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Alligator Spring Rider",
+    "leadText": [
+     "Give children more to do around the Alligator Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Giraffe Swing",
+      "text": "A tall curved teal frame shaped like a giraffe holds a single orange nest seat on the Giraffe Swing.",
+      "imgSrc": "/images/girrafe-swing-product-catalogue.jpg",
+      "imgAlt": "Giraffe swing with curved teal frame and orange nest seat",
+      "href": "/corecraft/individual-equipment/swing/giraffe-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Horse See Saw",
+      "text": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children.",
+      "imgSrc": "/images/horse-see-saw-product-catalogue.jpg",
+      "imgAlt": "Horse see saw with two blue horse-shaped seats",
+      "href": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Alligator Rider"
-      ]
+      "name": "Double Wave Slide",
+      "text": "Two lanes side by side make the 3 ft Double Wave Slide a favourite for small children who like to slide with a friend.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/double-wave-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring. The alligator's length gives a wide, stable seat, and a child can lean forward or back to make it move. Spring riders are often the first piece a toddler tries on their own, because the movement is gentle and they stay close to the ground. The Alligator Spring Rider fits a water or jungle theme in a society garden, play school or resort kids' area. Our warranty runs 3 years on roto-moulded parts and 1 year on the spring. Send us a photo of your toddler area for suggestions."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "A roto-moulded alligator body is fixed to a steel spring. It can be installed self-standing or by grouting. Keep the area around the alligator's head and tail clear, place it on rubber flooring, and check that the spring has not lost its bounce and that all bolts are tight."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Alligator Spring Rider",
+    "sku": "FPSR05",
+    "leadText": "Send us a photo of your toddler area for suggestions."
    }
   }
  ],
@@ -211,5 +307,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

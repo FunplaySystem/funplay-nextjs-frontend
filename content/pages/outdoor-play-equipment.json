@@ -10,470 +10,682 @@
   "og": {},
   "twitter": {}
  },
+ "css": [
+  "/css/city-landing.css"
+ ],
  "data": {
   "cardImage": "/images/about_us.jpg"
  },
  "sections": [
   {
-   "component": "HeroSection",
+   "component": "CityHeroForm",
    "props": {
-    "h1Text": "Discover the Thrill of Outdoor Play",
-    "divText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-20 w-70 md-w-85 mb-25px fw-300 d-inline-block"
-      },
-      "c": [
-       "Explore our premium range of outdoor play equipment that promises endless fun and adventure for kids of all ages."
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment"
      }
     ],
-    "spanText": "Enquire Now",
-    "h2Text": "Enquire Now",
-    "items": [
-     {
-      "inputClass": "box-shadow-quadruple-large input-name form-control required",
-      "inputName": "name",
-      "inputPlaceholder": "Your name*",
-      "inputType": "text",
-      "inputAriaLabel": "Your name"
-     },
-     {
-      "inputClass": "box-shadow-quadruple-large form-control required",
-      "inputName": "email",
-      "inputPlaceholder": "Your email address*",
-      "inputType": "email",
-      "inputAriaLabel": "Your email address"
-     },
-     {
-      "inputClass": "box-shadow-quadruple-large form-control required",
-      "inputName": "phone",
-      "inputPlaceholder": "Your phone number*",
-      "inputType": "tel",
-      "inputAriaLabel": "Your phone number",
-      "inputPattern": "^[0-9]{10}$",
-      "inputRequired": true,
-      "inputTitle": "Please enter a valid 10 digit phone number only."
-     },
-     {
-      "inputClass": "box-shadow-quadruple-large form-control required",
-      "inputName": "location",
-      "inputPlaceholder": "Your location*",
-      "inputType": "text",
-      "inputAriaLabel": "Your location"
-     }
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in India",
+    "points": [
+     "Multi play stations, swings, slides and climbers from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered and installed across India"
     ],
-    "items2": [
-     {
-      "selectName": "state",
-      "selectAriaLabel": "State",
-      "items": [
-       {
-        "optionValue": "",
-        "optionText": "Please select your state*"
-       },
-       {
-        "optionValue": "Andaman and Nicobar Islands",
-        "optionText": "Andaman and Nicobar Islands"
-       },
-       {
-        "optionValue": "Andhra Pradesh",
-        "optionText": "Andhra Pradesh"
-       },
-       {
-        "optionValue": "Arunachal Pradesh",
-        "optionText": "Arunachal Pradesh"
-       },
-       {
-        "optionValue": "Assam",
-        "optionText": "Assam"
-       },
-       {
-        "optionValue": "Bihar",
-        "optionText": "Bihar"
-       },
-       {
-        "optionValue": "Chandigarh",
-        "optionText": "Chandigarh"
-       },
-       {
-        "optionValue": "Chhattisgarh",
-        "optionText": "Chhattisgarh"
-       },
-       {
-        "optionValue": "Dadra and Nagar Haveli",
-        "optionText": "Dadra and Nagar Haveli"
-       },
-       {
-        "optionValue": "Daman and Diu",
-        "optionText": "Daman and Diu"
-       },
-       {
-        "optionValue": "Delhi",
-        "optionText": "Delhi"
-       },
-       {
-        "optionValue": "Goa",
-        "optionText": "Goa"
-       },
-       {
-        "optionValue": "Gujarat",
-        "optionText": "Gujarat"
-       },
-       {
-        "optionValue": "Haryana",
-        "optionText": "Haryana"
-       },
-       {
-        "optionValue": "Himachal Pradesh",
-        "optionText": "Himachal Pradesh"
-       },
-       {
-        "optionValue": "Jammu and Kashmir",
-        "optionText": "Jammu and Kashmir"
-       },
-       {
-        "optionValue": "Jharkhand",
-        "optionText": "Jharkhand"
-       },
-       {
-        "optionValue": "Karnataka",
-        "optionText": "Karnataka"
-       },
-       {
-        "optionValue": "Kerala",
-        "optionText": "Kerala"
-       },
-       {
-        "optionValue": "Ladakh",
-        "optionText": "Ladakh"
-       },
-       {
-        "optionValue": "Lakshadweep",
-        "optionText": "Lakshadweep"
-       },
-       {
-        "optionValue": "Madhya Pradesh",
-        "optionText": "Madhya Pradesh"
-       },
-       {
-        "optionValue": "Maharashtra",
-        "optionText": "Maharashtra"
-       },
-       {
-        "optionValue": "Manipur",
-        "optionText": "Manipur"
-       },
-       {
-        "optionValue": "Meghalaya",
-        "optionText": "Meghalaya"
-       },
-       {
-        "optionValue": "Mizoram",
-        "optionText": "Mizoram"
-       },
-       {
-        "optionValue": "Nagaland",
-        "optionText": "Nagaland"
-       },
-       {
-        "optionValue": "Odisha",
-        "optionText": "Odisha"
-       },
-       {
-        "optionValue": "Puducherry",
-        "optionText": "Puducherry"
-       },
-       {
-        "optionValue": "Punjab",
-        "optionText": "Punjab"
-       },
-       {
-        "optionValue": "Rajasthan",
-        "optionText": "Rajasthan"
-       },
-       {
-        "optionValue": "Sikkim",
-        "optionText": "Sikkim"
-       },
-       {
-        "optionValue": "Tamil Nadu",
-        "optionText": "Tamil Nadu"
-       },
-       {
-        "optionValue": "Telangana",
-        "optionText": "Telangana"
-       },
-       {
-        "optionValue": "Tripura",
-        "optionText": "Tripura"
-       },
-       {
-        "optionValue": "Uttar Pradesh",
-        "optionText": "Uttar Pradesh"
-       },
-       {
-        "optionValue": "Uttarakhand",
-        "optionText": "Uttarakhand"
-       },
-       {
-        "optionValue": "West Bengal",
-        "optionText": "West Bengal"
-       }
-      ]
-     },
-     {
-      "selectName": "customerType",
-      "selectAriaLabel": "Category",
-      "items": [
-       {
-        "optionValue": "",
-        "optionText": "Select your category"
-       },
-       {
-        "optionValue": "Architect",
-        "optionText": "Architect"
-       },
-       {
-        "optionValue": "Builder",
-        "optionText": "Builder"
-       },
-       {
-        "optionValue": "Clubs and Resort",
-        "optionText": "Clubs and Resort"
-       },
-       {
-        "optionValue": "Corporate",
-        "optionText": "Corporate"
-       },
-       {
-        "optionValue": "Dealer",
-        "optionText": "Dealer"
-       },
-       {
-        "optionValue": "Government",
-        "optionText": "Government"
-       },
-       {
-        "optionValue": "Hotels",
-        "optionText": "Hotels"
-       },
-       {
-        "optionValue": "Society",
-        "optionText": "Society"
-       },
-       {
-        "optionValue": "School",
-        "optionText": "School"
-       },
-       {
-        "optionValue": "Others",
-        "optionText": "Others"
-       }
-      ]
-     }
-    ],
-    "buttonText": "Submit"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+     "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
+    },
+    "formTitle": "Plan Your Playground",
+    "source": "outdoor-play-equipment"
    }
   },
   {
-   "component": "Section5",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "divClass": "col last-paragraph-no-margin sm-mb-40px",
-      "h2Text": "21+",
-      "pText": "Years Of Experiences"
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
      },
      {
-      "divClass": "col last-paragraph-no-margin sm-mb-40px",
-      "h2Text": "150+",
-      "pText": "Employees"
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
      },
      {
-      "divClass": "col last-paragraph-no-margin xs-mb-40px",
-      "h2Text": "15,000+",
-      "pText": "Installations Nationwide"
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "FunPlay park play station with tube slide at the SWR Railways project, Bengaluru"
      },
      {
-      "divClass": "col last-paragraph-no-margin",
-      "h2Text": "45,000",
-      "pText": "Sq. ft. Manufacturing Facility"
+      "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+      "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/projects/dighe-garden-thane/5.jpg",
+      "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
      }
     ]
    }
   },
   {
-   "component": "AboutUs",
+   "component": "CityIntro",
    "props": {
-    "h3Text": "Who We Are",
-    "pText": "As an innovative designer, manufacturer, and supplier of playground equipment, Funplay is dedicated towards creating safe and enjoyable play experiences for children. We take pride in our focus on safety, speed, and adding value to enrich kids' lives. Our mission goes beyond structures to nurture life skills for a well-rounded future.",
-    "aText": "Enquire Now"
+    "title": "Outdoor playground equipment made in our own factory",
+    "paragraphs": [
+     "FunPlay Systems designs, manufactures and supplies outdoor playground equipment for schools, builders, housing societies, resorts and public parks across India. We have been making playgrounds since 2002, and every order is built at our 45,000 sq. ft. factory in Vasai, near Mumbai.",
+     "Child safety is our biggest driving force. We have put years of research into understanding what appeals to children, and we make products to engage every child. Our focus is on safety, speed and value, so that children get a play area that also helps them build skills for life."
+    ],
+    "photo": {
+     "src": "/images/about_us2.jpg",
+     "alt": "Child walking down a wide slide on a FunPlay tree-canopy play structure"
+    }
    }
   },
   {
-   "component": "DownSection",
+   "component": "CityTopics",
    "props": {
-    "h3Text": "Outdoor Play Systems",
-    "pText": "Child Safety is our biggest driving force. We have put in years of research to understand what really appeals to children and developed products to engage every child.",
-    "aText": "Enquire Now"
+    "topics": [
+     {
+      "title": "Three ranges of outdoor play equipment",
+      "paragraphs": [
+       [
+        "Our equipment comes in three ranges. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft.html"
+         },
+         "c": [
+          "CoreCraft"
+         ]
+        },
+        " covers themed multi play stations, slides, swings, climbers, spring riders and garden furniture. ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals.html"
+         },
+         "c": [
+          "Funplay Originals"
+         ]
+        },
+        " are play structures designed by our own team, inspired by Indian games, origami and nature. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/nexlev-series.html"
+         },
+         "c": [
+          "NexLev Series"
+         ]
+        },
+        " brings wooden-finish towers, castles and adventure courses."
+       ],
+       [
+        "You can order single pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", or a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        " that joins slides, climbers and decks in one structure."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+       "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools",
+      "paragraphs": [
+       [
+        "A school ground is used by many children at once, in short breaks. Wide slides and climbers with more than one route keep the queue moving. Nursery classes need their own area with low pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ", spring riders and toddler swings."
+       ],
+       [
+        "Each age group gets its own zone on the layout drawing. See our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        ", or the finished courtyard at ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School in Telangana"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Play areas for builders, housing societies and parks",
+      "paragraphs": [
+       [
+        "Builders usually need the play area ready before possession, so it is best planned at the drawing stage. Share the site plan and we will show the equipment, the safe play area around each piece and the flooring. Our page for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/builders.html"
+         },
+         "c": [
+          "builders and developers"
+         ]
+        },
+        " explains how this works."
+       ],
+       [
+        "Public parks get the heaviest use, so fixed structures with few moving parts are the practical choice. Our guide to ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/blog/planning-a-public-park-playground.html"
+         },
+         "c": [
+          "planning a public park playground"
+         ]
+        },
+        " covers users, upkeep and tenders. For adults, ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/open-air-gym-equipment-manufacturer-and-supplier-in-india.html"
+         },
+         "c": [
+          "outdoor gym equipment"
+         ]
+        },
+        " can go in a separate corner."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     },
+     {
+      "title": "Play equipment for resorts, hotels and clubs",
+      "paragraphs": [
+       "A play area gives families a reason to stay longer. Resorts often choose one large feature structure and place swings, see saws and climbers around it, so children of different ages can play at the same time.",
+       [
+        "See the playground we supplied for a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/dindigul-resorts-tamil-nadu.html"
+         },
+         "c": [
+          "resort in Dindigul, Tamil Nadu"
+         ]
+        },
+        ", and more finished work on our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/Projects.html"
+         },
+         "c": [
+          "projects page"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/6.webp",
+       "alt": "FunPlay play stations and see-saw on a green lawn at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Designed, moulded and built by our own team",
+      "paragraphs": [
+       "Our in-house design team works on original concepts, and many of our products are protected by design registration. We run our own roto-moulding plant in Vasai, so slides, panels and roofs are made under the same roof as the steel frames.",
+       "The posts are galvanised steel and the plastic parts are roto-moulded. Both are weather-proof and corrosion-resistant. After the free service period you can take an annual maintenance contract, which covers servicing of moving parts, inspection of wooden parts and refinishing where needed."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+       "alt": "FunPlay play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "Products",
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
    "props": {
-    "h3Text": "Our Products",
-    "aText": " Enquire Now"
+    "title": "From your plot to a finished playground",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and sent to your site. Island orders also need sea transport."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
    }
   },
   {
-   "component": "WhatTheySayAbout",
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityReviews",
    "props": {
-    "h3Text": "What they say about us",
+    "title": "What our clients say",
+    "reviews": [
+     {
+      "quote": "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive.",
+      "name": "Nayan Shah, Damji Shamji Shah Group",
+      "logo": {
+       "src": "/images/dmlogo.jpg",
+       "alt": "Damji Shamji Shah Group logo"
+      }
+     },
+     {
+      "quote": "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems.",
+      "name": "Jaideep Construction",
+      "logo": {
+       "src": "/images/logo-dark.png",
+       "alt": "Jaideep Construction logo"
+      }
+     },
+     {
+      "quote": "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play.",
+      "name": "Sanjay, Aditya Birla Group",
+      "logo": {
+       "src": "/images/Aditya_Birla_Group_Logo.jpg",
+       "alt": "Aditya Birla Group logo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "imgSrc": "/images/dmlogo.jpg",
-      "divText": [
+      "q": "What is outdoor playground equipment?",
+      "a": "It is equipment made for children to climb, slide, swing, spin and balance outdoors. It includes multi play stations, slides, swings, see saws, merry-go-rounds, climbers and spring riders, built from materials that can stay outside all year."
+     },
+     {
+      "q": "How much does outdoor playground equipment cost in India?",
+      "a": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "mb-10px fw-500 d-table fs-18 lh-28 text-dark-gray"
-        },
+        "tag": "p",
         "c": [
-         "Fun Play Systems Pvt. Ltd. has been instrumental in helping us tailor our playground structures within budget while adding popular elements. Their expertise and professionalism are impressive."
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fs-15 text-uppercase fw-700 text-dark-gray ls-1px"
-        },
-        "c": [
-         "Nayan Shah, Damji Shamji Shah Group"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote."
         ]
        }
       ]
      },
      {
-      "imgSrc": "/images/logo-dark.png",
-      "divText": [
+      "q": "Do you deliver and install across India?",
+      "a": "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+     },
+     {
+      "q": "How long does an order take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "mb-10px fw-500 d-table fs-18 lh-28 text-dark-gray"
-        },
+        "tag": "p",
         "c": [
-         "We at Jaideep Construction have been using Fun Play Systems’ equipment for its safety, aesthetics, and durability. From product selection to after-sales service, their support has been exceptional. We highly recommend Fun Play Systems."
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fs-15 text-uppercase fw-700 text-dark-gray ls-1px"
-        },
-        "c": [
-         "Jaideep Construction"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "imgSrc": "/images/Aditya_Birla_Group_Logo.jpg",
-      "imgDecoding": "async",
-      "imgLoading": "lazy",
-      "divText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "mb-10px fw-500 d-table fs-18 lh-28 text-dark-gray"
-        },
+        "tag": "p",
         "c": [
-         "The Multi-activity design from Fun Play Systems has been a huge hit. The children enjoy the spacious, well-designed play area, which has positively impacted their outdoor play."
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fs-15 text-uppercase fw-700 text-dark-gray ls-1px"
-        },
-        "c": [
-         "Sanjay, Aditya Birl Group"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design."
         ]
        }
       ]
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "aText": " Enquire Now",
-    "items2": [
-     {
-      "divClass": "swiper-button-previous-nav swiper-button-prev md-left-0px",
-      "iClass": "feather icon-feather-arrow-left icon-extra-medium text-dark-gray"
-     },
-     {
-      "divClass": "swiper-button-next-nav swiper-button-next md-right-0px",
-      "iClass": "feather icon-feather-arrow-right icon-extra-medium text-dark-gray"
-     }
-    ],
-    "h3Text2": "Clientele",
-    "aText2": " Enquire Now"
+    "heading": "Frequently asked questions",
+    "id": "faq"
    }
   },
   {
-   "component": "WhyChooseUs",
+   "component": "CityNearby",
    "props": {
-    "h3Text": "Why choose us?",
-    "items": [
+    "title": "Where we supply outdoor playground equipment",
+    "lead": "Choose your state or city to see local details.",
+    "links": [
      {
-      "iClass": "bi bi-chat-quote icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "We Design Original Concepts",
-      "pText": "We have dedicated R&D Team to work upon innovative concepts. Mostt of our products are also protected by design registration."
+      "label": "Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
      },
      {
-      "iClass": "bi bi-bar-chart-line icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "We Craft Unique Play Experiences",
-      "pText": "All our products are crafted with play as the central character, emphasizing the importance of creating enjoyable experiences."
+      "label": "Assam",
+      "href": "/outdoor-playground-equipment-manufacturer-in-assam.html"
      },
      {
-      "iClass": "bi bi-megaphone icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "We Develop Inhouse",
-      "pText": "Inhouse Roto Molding Plant, Tested and Certified Raw Materials, Weather proof and Corrosion Resistant Materials, Customization Options Available"
+      "label": "Bihar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bihar.html"
      },
      {
-      "iClass": "bi bi-gear icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "We provide After-Sales Service",
-      "pText": "Post that we have an Annual Maintenance Contract (AMC) that includes servicing of moving parts, inspection of wooden parts, and refinishing if required."
+      "label": "Chandigarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandigarh.html"
      },
      {
-      "iClass": "bi bi-gear icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "We Prioritize Safety and Quality",
-      "pText": "Our products meet the highest safety standards and undergo rigorous quality checks to ensure durability and reliability. We are committed to providing safe play environments for children of all ages."
+      "label": "Chhattisgarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chhattisgarh.html"
      },
      {
-      "iClass": "bi bi-gear icon-extra-large text-gradient-emerald-blue-emerald-green mb-20px",
-      "spanText": "We Support Sustainable Practices",
-      "pText": "Our manufacturing processes incorporate eco-friendly practices, using recyclable materials and minimizing waste. We believe in contributing positively to the environment while delivering top-notch play equipment."
+      "label": "Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
+     },
+     {
+      "label": "Goa & Andaman and Nicobar Islands",
+      "href": "/outdoor-playground-equipment-manufacturer-in-goa-and-andaman-&-nicobar.html"
+     },
+     {
+      "label": "Gujarat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gujarat.html"
+     },
+     {
+      "label": "Jharkhand",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jharkhand.html"
+     },
+     {
+      "label": "Karnataka & Andhra Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karnataka-and-andhrapradesh.html"
+     },
+     {
+      "label": "Kerala & Tamil Nadu",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kerala-and-tamilnadu.html"
+     },
+     {
+      "label": "Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
+     },
+     {
+      "label": "Manipur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-manipur.html"
+     },
+     {
+      "label": "Meghalaya",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meghalaya.html"
+     },
+     {
+      "label": "Mizoram",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mizoram.html"
+     },
+     {
+      "label": "Nagaland",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagaland.html"
+     },
+     {
+      "label": "Odisha",
+      "href": "/outdoor-playground-equipment-manufacturer-in-odisha.html"
+     },
+     {
+      "label": "Puducherry & Lakshadweep",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pondicherry-and-lakshadweep.html"
+     },
+     {
+      "label": "Rajasthan",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rajasthan.html"
+     },
+     {
+      "label": "Sikkim",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sikkim.html"
+     },
+     {
+      "label": "Uttarakhand & Himachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-uttarakhand-and-himachal-pradesh.html"
+     },
+     {
+      "label": "West Bengal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-westbengal.html"
+     },
+     {
+      "label": "Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mumbai.html"
+     },
+     {
+      "label": "Navi Mumbai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-navi-mumbai.html"
+     },
+     {
+      "label": "Thane",
+      "href": "/outdoor-playground-equipment-manufacturer-in-thane.html"
+     },
+     {
+      "label": "Pune",
+      "href": "/outdoor-playground-equipment-manufacturer-in-pune.html"
+     },
+     {
+      "label": "Nagpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nagpur.html"
+     },
+     {
+      "label": "Nashik",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nashik.html"
+     },
+     {
+      "label": "Hyderabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hyderabad.html"
+     },
+     {
+      "label": "Indore",
+      "href": "/outdoor-playground-equipment-manufacturer-in-indore.html"
+     },
+     {
+      "label": "Bhopal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhopal.html"
+     },
+     {
+      "label": "Bengaluru",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bangalore.html"
+     },
+     {
+      "label": "Chennai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chennai.html"
+     },
+     {
+      "label": "Ahmedabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmedabad.html"
+     },
+     {
+      "label": "Kolkata",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kolkata.html"
+     },
+     {
+      "label": "Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+     },
+     {
+      "label": "Gurgaon",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gurgaon.html"
+     },
+     {
+      "label": "Ludhiana",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ludhiana.html"
      }
-    ],
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer & Supplier of Outdoor Play Equipment"
-      ]
-     }
-    ],
-    "aText": " Enquire Now"
+    ]
    }
   }
  ],
- "h1": "Discover the Thrill of Outdoor Play",
+ "h1": "Outdoor Playground Equipment Manufacturer & Supplier in India",
  "schema": {
   "breadcrumb": [
    [
@@ -481,8 +693,54 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Discover the Thrill of Outdoor Play",
+    "Outdoor Playground Equipment",
     "https://funplaysystems.com/outdoor-play-equipment.html"
+   ]
+  ],
+  "service": {
+   "name": "Outdoor Playground Equipment Manufacturer & Supplier in India",
+   "serviceType": "Outdoor playground equipment supply and installation",
+   "areaServed": {
+    "country": "India"
+   },
+   "description": "Explore FunPlay's range of outdoor playground equipment: play stations, slides, swings and climbers for schools, societies and parks across India. Enquire now."
+  },
+  "faq": [
+   [
+    "What is outdoor playground equipment?",
+    "It is equipment made for children to climb, slide, swing, spin and balance outdoors. It includes multi play stations, slides, swings, see saws, merry-go-rounds, climbers and spring riders, built from materials that can stay outside all year."
+   ],
+   [
+    "How much does outdoor playground equipment cost in India?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote."
+   ],
+   [
+    "Do you deliver and install across India?",
+    "Yes. The equipment is made at our factory in Vasai, Maharashtra, and sent to your site. Our own team or a regional dealer installs it, either grouted into the ground or self-standing."
+   ],
+   [
+    "How long does an order take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design."
+   ],
+   [
+    "What warranty do you give?",
+    "Three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and one year on springs, bearings and spare parts, for manufacturing defects. We also provide one year of free after-sales service."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

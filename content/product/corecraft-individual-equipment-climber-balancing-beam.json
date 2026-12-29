@@ -52,290 +52,250 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Balancing Beam"
-    ],
-    "pText": "FPCL16",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #7c8ca0 0% 33.33%,\n                    #bb1e10 33.33% 66.66%,\n                    #e1e300 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/BALANCING-BEAM-Climber-Product-Image.jpg"
-       ],
-       "alts": [
-        "Balancing Beam set of three low balancing beams for children in teal, yellow and red"
-       ]
-      }
-     ],
-     "name": "Balancing Beam"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Balancing Beam set of three low balancing beams for children in teal, yellow and red\"]",
-      "divDataImgs": "[\"/images/BALANCING-BEAM-Climber-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #7c8ca0 0% 33.33%, #bb1e10 33.33% 66.66%, #e1e300 66.66% 100% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Balancing Beam"
+     }
+    ],
+    "h1Text": "Balancing Beam",
+    "introText": "Three low beams make up this set, each a rounded rail on short legs, in teal, yellow and red.",
+    "name": "Balancing Beam",
+    "ratio": 1.425,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #7c8ca0 0% 33.33%, #bb1e10 33.33% 66.66%, #e1e300 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/BALANCING-BEAM-Climber-Product-Image.jpg",
+        "alt": "Balancing Beam set of three low balancing beams for children in teal, yellow and red",
+        "zoom": 177.52,
+        "x": 36.45,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "7'9\" x 17'11\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL16"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Balancing Beam",
+    "leadText": [
+     "It is listed as Multi Color. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Multi Color"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "A path to balance on",
+      "pText": "Laid out at different angles, they give children a path to walk heel to toe, step from one beam to the next and hold their arms out for balance."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Balancing Beam"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Three low beams make up this set, each a rounded rail on short legs, in teal, yellow and red. Laid out at different angles, they give children a path to walk heel to toe, step from one beam to the next and hold their arms out for balance. Because the beams sit close to the ground, younger children can try them alongside older ones, and teachers can use them for simple balance drills during games periods. The product area is 2'9\" x 12'11\", and the safe play area is 7'9\" x 17'11\". It is listed as Multi Color. Our 3-year warranty applies to the galvanised pipe, roto-moulded parts and composite laminates. Ask us to fit the Balancing Beam into your layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "Each beam stands on short legs that are grouted or installed self-standing. Set the three beams on level ground with rubber flooring or another soft surface around them, inside the 7'9\" x 17'11\" zone. Check the leg fixings during routine maintenance and keep the beam tops clean, as mud or algae after rain makes them slippery.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Close to the ground",
+      "pText": "Because the beams sit close to the ground, younger children can try them alongside older ones, and teachers can use them for simple balance drills during games periods."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Balancing Beam",
+    "area": [
+     12.9167,
+     2.75
+    ],
+    "safe": [
+     17.9167,
+     7.75
+    ],
+    "areaLabel": "2'9\" x 12'11\"",
+    "safeLabel": "7'9\" x 17'11\"",
+    "leadText": "The product area is 2'9\" x 12'11\", and the safe play area is 7'9\" x 17'11\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2'9\" x 12'11\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "7'9\" x 17'11\""
+      "label": "Product area",
+      "value": "2'9\" x 12'11\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "7'9\" x 17'11\""
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL16"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "Each beam stands on short legs that are grouted or installed self-standing. Set the three beams on level ground with rubber flooring or another soft surface around them, inside the 7'9\" x 17'11\" zone. Check the leg fixings during routine maintenance and keep the beam tops clean, as mud or algae after rain makes them slippery.",
+    "warrantyText": "Our 3-year warranty applies to the galvanised pipe, roto-moulded parts and composite laminates."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Balancing Bridge",
+      "text": "Balancing Bridge is a long, low crossing of round stepping pads in blue and orange, hung between steel end frames.",
+      "imgSrc": "/images/balancing-bridge-product-catalogue.jpg",
+      "imgAlt": "Balancing bridge with colourful stepping pads on a steel frame",
+      "href": "/corecraft/individual-equipment/climber/balancing-bridge.html"
+     },
+     {
+      "name": "Crawling Tunnel",
+      "text": "Crawling through a tube and popping out at the far end is one of the first games small children invent, and the Crawling Tunnel is built around it.",
+      "imgSrc": "/images/crawling-tunnel-product-catalogue.jpg",
+      "imgAlt": "Crawling tunnel play unit in orange and blue",
+      "href": "/corecraft/individual-equipment/climber/crawling-tunnel.html"
+     },
+     {
+      "name": "Crest Climber",
+      "text": "The Crest Climber is an overhead ladder with an upright ladder at each end, finished in Play Red and Play Yellow.",
+      "imgSrc": "/images/loop-climber-product-catalogue.jpg",
+      "imgAlt": "Loop Climber overhead ladder in red with bird figure",
+      "href": "/corecraft/individual-equipment/climber/crest-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Balancing Beam",
+    "leadText": [
+     "Give children more to do around the Balancing Beam with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/balancing-beam.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Balancing Beam",
+    "sku": "FPCL16",
+    "leadText": "Ask us to fit the Balancing Beam into your layout."
    }
   }
  ],
@@ -390,5 +350,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/conceptual.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Concept Play Structures | FunPlay Originals",
   "description": "One-of-a-kind concept play structures designed in-house by FunPlay Originals for parks, townships and landmark projects.",
@@ -26,195 +26,178 @@
  },
  "sections": [
   {
-   "component": "ConceptualPlayStructures",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Conceptual Play Structures",
-    "h2Text": "Conceptual"
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "items": [
+    "crumbs": [
      {
-      "items": [
-       {
-        "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
-        "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
-        "aHref": "/funplay-originals/conceptual/lady-musance.html",
-        "aText": " View Product ",
-        "spanText": "Lady Musance",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d74951 0% 16.66%, #fede51 16.66% 33.33%, #7c8ca0 33.33% 50%, #134d5b 50% 66.66%, #99bebf 66.66% 83.33%, #313238 83.33% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Ground Hogs play pods on raised green platforms with child figures for scale",
-        "imgSrc": "/images/Ground-Hogs-product-catalogue.jpg",
-        "aHref": "/funplay-originals/conceptual/ground-hogs.html",
-        "aText": " View Product ",
-        "spanText": "Ground Hogs",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #5d361e 0% 33.33%, #c7bb88 33.33% 66.66%, #8d976b 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "City Strange concept illustration with tube slides, cage tower and house panels",
-        "imgSrc": "/images/City-Strange-product-catalogue2.jpg",
-        "aHref": "/funplay-originals/conceptual/city-strange.html",
-        "aText": " View Product ",
-        "spanText": "City Strange",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #4cb2d6 0% 33.33%, #b9152e 33.33% 66.66%, #354777 66.66% 100% )"
-        }
-       }
-      ]
+      "label": "Home",
+      "href": "/"
      },
      {
-      "items": [
-       {
-        "imgAlt": "Chidiyaan concept illustration with bird-faced dome climber and slides",
-        "imgSrc": "/images/Chidiyaan-product-catalogue.jpg",
-        "aHref": "/funplay-originals/conceptual/chidiyaan.html",
-        "aText": " View Product ",
-        "spanText": "Chidiyaan",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d5003e 0% 33.33%, #2765c9 33.33% 66.66%, #e0ca47 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Witchs Enchantment concept illustration with cauldron climber, lantern tower and slides",
-        "imgSrc": "/images/Witchs-Enchantment-product-catalogue.jpg",
-        "aHref": "/funplay-originals/conceptual/witchs-enchantment.html",
-        "aText": " View Product ",
-        "spanText": "Witchs Enchantment",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #317162 0% 20%, #59b7c9 20% 40%, #3a28b6 40% 60%, #cf3301 60% 80%, #23170d 80% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Limlet play cluster with arch climber, slide, nest swing and spinner on a purple surface",
-        "imgSrc": "/images/Limlet-product-catalogue2.jpg",
-        "aHref": "/funplay-originals/conceptual/limlet.html",
-        "aText": " View Product ",
-        "spanText": "Limlet",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #e0b24a 50%, #d83609 50% )"
-        }
-       }
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Conceptual"
+     }
+    ],
+    "h1Text": [
+     "Conceptual ",
+     {
+      "tag": "span",
+      "c": [
+       "Play Structures"
       ]
      }
     ],
-    "items2": [
+    "introText": "One-of-a-kind concepts from our own design team, for parks, townships and landmark projects. Each one is drawn around an idea: a flamingo, a witch's story, a city, or a woman whose body is a guitar.",
+    "models": [
+     "/funplay-originals/conceptual/chidiyaan.html",
+     "/funplay-originals/conceptual/city-strange.html",
+     "/funplay-originals/conceptual/flamingo-park.html",
+     "/funplay-originals/conceptual/ground-hogs.html",
+     "/funplay-originals/conceptual/junk-park.html",
+     "/funplay-originals/conceptual/lady-musance.html",
+     "/funplay-originals/conceptual/limlet.html",
+     "/funplay-originals/conceptual/witchs-enchantment.html"
+    ],
+    "countText": "8 concept designs",
+    "photo": {
+     "src": "/images/Lady-Musance-2.jpg",
+     "alt": "Concept drawing of Lady Musance music-themed slide and play structure with dimensions",
+     "ratio": 1.75,
+     "zoom": 138.53,
+     "x": 17.53,
+     "bg": "rgb(253 235 215)",
+     "caption": "Lady Musance",
+     "href": "/funplay-originals/conceptual/lady-musance.html"
+    }
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "All 8 concept designs",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
-      "imgAlt": "Junk Park ice-cream-themed play area with cone climber and cup slide",
-      "imgSrc": "/images/Junk-Park-product-catalogue.jpg",
-      "aHref": "/funplay-originals/conceptual/junk-park.html",
-      "aText": " View Product ",
-      "spanText": "Junk Park",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "NA",
+      "items": [
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #c8687b 0% 25%, #5cc6e4 25% 50%, #8f94cd 50% 75%, #d2cc00 75% 100% )"
-      }
-     },
-     {
-      "imgAlt": "Flamingo Park concept sketch with red curved climbers, net and seating on a blue base",
-      "imgSrc": "/images/Flamingo-Park-product-catalogue2.jpg",
-      "aHref": "/funplay-originals/conceptual/flamingo-park.html",
-      "aText": " View Product ",
-      "spanText": "Flamingo Park",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "NA",
+        "text": "Chidiyaan is a concept play area from Funplay Originals, the range our own design team develops.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Chidiyaan-product-catalogue.jpg",
+        "imgAlt": "Chidiyaan concept illustration with bird-faced dome climber and slides",
+        "href": "/funplay-originals/conceptual/chidiyaan.html"
+       },
        {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
+        "text": "City Strange is a multi-level concept structure from Funplay Originals, built on a city theme.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/City-Strange-product-catalogue2.jpg",
+        "imgAlt": "City Strange concept illustration with tube slides, cage tower and house panels",
+        "href": "/funplay-originals/conceptual/city-strange.html"
+       },
+       {
+        "text": "Flamingo Park uses tall red curved frames shaped like flamingo necks to hold swings, a hammock swing and a net climber.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Flamingo-Park-product-catalogue2.jpg",
+        "imgAlt": "Flamingo Park concept sketch with red curved climbers, net and seating on a blue base",
+        "href": "/funplay-originals/conceptual/flamingo-park.html"
+       },
+       {
+        "text": "Ground Hogs is a set of play pods on raised platforms, designed by our team as public seating that children can also play in.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Ground-Hogs-product-catalogue.jpg",
+        "imgAlt": "Ground Hogs play pods on raised green platforms with child figures for scale",
+        "href": "/funplay-originals/conceptual/ground-hogs.html"
+       },
+       {
+        "text": "Junk Park turns familiar junk food into play pieces, with a message about healthy eating built into the design.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Junk-Park-product-catalogue.jpg",
+        "imgAlt": "Junk Park ice-cream-themed play area with cone climber and cup slide",
+        "href": "/funplay-originals/conceptual/junk-park.html"
+       },
+       {
+        "text": "Lady Musance takes its name from music and dance.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+        "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+        "href": "/funplay-originals/conceptual/lady-musance.html"
+       },
+       {
+        "text": "Limlet is a concept play area from our Funplay Originals Conceptual collection, laid out as a cluster of pieces rather than one tower.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Limlet-product-catalogue2.jpg",
+        "imgAlt": "Limlet play cluster with arch climber, slide, nest swing and spinner on a purple surface",
+        "href": "/funplay-originals/conceptual/limlet.html"
+       },
+       {
+        "text": "Witch's Enchantment is a themed play area built around a story of witches and wizards.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/Witchs-Enchantment-product-catalogue.jpg",
+        "imgAlt": "Witchs Enchantment concept illustration with cauldron climber, lantern tower and slides",
+        "href": "/funplay-originals/conceptual/witchs-enchantment.html"
        }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #d40726 0% 33.33%, #416d71 33.33% 66.66%, #ba6d18 66.66% 100% )"
-      }
+      ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Nature Sparsh",
+      "text": "Barrel, arch and card-house play stations.",
+      "imgSrc": "/images/aviral-product-catalogue.jpg",
+      "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "h3Text": "Kagzi",
+      "text": "Paper boat, plane, bird and frog as play structures.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals/kagzi.html"
+     },
+     {
+      "h3Text": "Khel Khud",
+      "text": "Story-led towers, climbers and a new kind of see saw.",
+      "imgSrc": "/images/candilicious-play-product-catalogue.jpg",
+      "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+      "href": "/funplay-originals/khel-khud.html"
+     },
+     {
+      "h3Text": "Organic Play",
+      "text": "Snail, parrot, hen and leaf shapes to climb and slide.",
+      "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+      "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+      "href": "/funplay-originals/organic-play.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/conceptual.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Conceptual equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -272,5 +255,10 @@
     "https://funplaysystems.com/funplay-originals/conceptual/witchs-enchantment.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

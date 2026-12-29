@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment Supplier in Ahmednagar | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Ahmednagar. Made in our Vasai factory. Get a free.",
@@ -20,180 +20,486 @@
    "twitter:card": "summary_large_image"
   }
  },
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Ahmednagar",
  "data": {
   "cardImage": null
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Ahmednagar"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Ahmednagar",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For gardens, schools and campuses in Ahmednagar",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Ahmednagar",
+    "source": "outdoor-gym-equipment-ahmednagar"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Ahmednagar"
+    "title": "Open gym sets for Ahmednagar sites",
+    "lead": "Three starting points. Swap any machine to suit your users and space.",
+    "groups": [
+     {
+      "title": "Sports period set",
+      "text": "Machines a class can rotate through.",
+      "photo": {
+       "src": "/images/Step-Trainer-product-catalogue.jpg",
+       "alt": "Step Trainer outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Parallel Bar Double",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       },
+       {
+        "label": "Leg Extension",
+        "href": "/corecraft/fun-fitness-equipment/leg-extension.html"
+       },
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       }
+      ]
+     },
+     {
+      "title": "Park set",
+      "text": "Easy machines for morning walkers and first-time users.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Double",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "Seating Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-three-way.html"
+       },
+       {
+        "label": "Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
+       },
+       {
+        "label": "Chest Press",
+        "href": "/corecraft/fun-fitness-equipment/chest-press.html"
+       }
+      ]
+     },
+     {
+      "title": "Residents' set",
+      "text": "Daily exercise for mornings and evenings.",
+      "photo": {
+       "src": "/images/Seating-Twister-Cum-Tai-Chi-product-catalogue.jpg",
+       "alt": "Seating Twister Cum Tai Chi outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Seating Twister Cum Tai Chi",
+        "href": "/corecraft/fun-fitness-equipment/seating-twister-cum-tai-chi.html"
+       },
+       {
+        "label": "Fun Rower",
+        "href": "/corecraft/fun-fitness-equipment/fun-rower.html"
+       },
+       {
+        "label": "Leg Press Cum Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+       },
+       {
+        "label": "Chest Press Double",
+        "href": "/corecraft/fun-fitness-equipment/chest-press-double.html"
+       },
+       {
+        "label": "6 Station Multi Gym",
+        "href": "/corecraft/fun-fitness-equipment/6-station-multi-gym.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Ahmednagar",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Ahmednagar is about 200 km from our factory in Vasai, close enough that an outdoor gym project here needs very little extra planning. FunPlay Systems supplies outdoor gym equipment in Ahmednagar to municipal gardens, schools, colleges, housing societies and institutional campuses. We make the Fun Fitness machines ourselves, bring them by road and install them with our own team."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "The district sits in the rain shadow of the Sahyadri hills, so it gets far less rain than Mumbai and long, dry, hot summers. That means dust more than mud. Footplates and seats pick up a fine layer of dust, and moving parts last longer if someone wipes them down and checks the bearings now and then. We give you a simple maintenance routine at handover. Ground here is often hard and rocky, which suits grouted installation well. For a campus with large open spaces, you can spread stations out along a jogging route rather than in one block."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Choosing machines for a dry Ahmednagar campus",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Schools and colleges here usually want equipment that students and staff can both use. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
-           },
-           "c": [
-            "Parallel Bar"
-           ]
-          },
-          " is popular with students for dips and leg raises. The ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
-           },
-           "c": [
-            "Fun Rider"
-           ]
-          },
-          " gives a steady full-body workout without impact, which suits older staff. Both have galvanised frames covered by our 3-year warranty, and both stand up well to dust. You can see a finished site in our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/projects/raymond-thane.html"
-           },
-           "c": [
-            "Raymond project in Thane"
-           ]
-          },
-          ", and if you also need equipment for children, look at our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-ahmednagar.html"
-           },
-           "c": [
-            "playground equipment in Ahmednagar"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Ahmednagar",
+    "paragraphs": [
+     "Ahmednagar is about 200 km from our factory in Vasai, close enough that an outdoor gym project here needs very little extra planning. FunPlay Systems supplies outdoor gym equipment in Ahmednagar to municipal gardens, schools, colleges, housing societies and institutional campuses. We make the Fun Fitness machines ourselves, bring them by road and install them with our own team.",
+     "The district sits in the rain shadow of the Sahyadri hills, so it gets far less rain than Mumbai and long, dry, hot summers. That means dust more than mud. Footplates and seats pick up a fine layer of dust, and moving parts last longer if someone wipes them down and checks the bearings now and then. We give you a simple maintenance routine at handover. Ground here is often hard and rocky, which suits grouted installation well. For a campus with large open spaces, you can spread stations out along a jogging route rather than in one block."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Ahmednagar",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 200 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Ahmednagar",
-       "href": "/outdoor-playground-equipment-manufacturer-in-ahmednagar.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can your team visit a site in Ahmednagar before we order?",
-       "a": "Most projects start with photos and measurements sent by phone or email. Ahmednagar is close to our Vasai factory, so speak to our sales team on +91 902 830 2266 about what your site needs."
-      },
-      {
-       "q": "How do we keep outdoor gym machines working in dusty conditions?",
-       "a": "Wipe seats and footplates regularly and keep moving joints clean. Report any stiffness to our after-sales team early. Bearings and springs carry a 1-year warranty against manufacturing defects."
-      },
-      {
-       "q": "Is grouting better than self-standing on rocky ground?",
-       "a": "Grouting usually suits hard, uneven ground because each post is set firmly in concrete. Send us photos of the surface and we will recommend the method for each machine."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+     "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Choosing machines for a dry Ahmednagar campus",
+      "paragraphs": [
+       [
+        "Schools and colleges here usually want equipment that students and staff can both use. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+         },
+         "c": [
+          "Parallel Bar"
+         ]
+        },
+        " is popular with students for dips and leg raises. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-rider.html"
+         },
+         "c": [
+          "Fun Rider"
+         ]
+        },
+        " gives a steady full-body workout without impact, which suits older staff. Both have galvanised frames covered by our 3-year warranty, and both stand up well to dust. You can see a finished site in our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond project in Thane"
+         ]
+        },
+        ", and if you also need equipment for children, look at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-ahmednagar.html"
+         },
+         "c": [
+          "playground equipment in Ahmednagar"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/parallel-bar-product-catalogue.jpg",
+       "alt": "Parallel Bar outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Park gym equipment for municipal gardens",
+      "paragraphs": [
+       [
+        "A garden in a dry district needs shade before it needs more machines. Fix the first stations under existing trees and leave room to extend the line later. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "air walker"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+         },
+         "c": [
+          "seated twister"
+         ]
+        },
+        " are easy first machines for visitors who have never used an open gym."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Open gym equipment for housing societies in Ahmednagar",
+      "paragraphs": [
+       [
+        "A society of a few buildings rarely needs more than four or five stations. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/chest-press-cum-shoulder-press.html"
+         },
+         "c": [
+          "Chest Press Cum Shoulder Press"
+         ]
+        },
+        " covers the upper body on one frame, and a leg machine balances it. Because the factory is about 200 km away, adding a machine next year is not a difficult order."
+       ]
+      ],
+      "photo": {
+       "src": "/images/chest-cum-shoulder-press-product-catalogue.jpg",
+       "alt": "Chest Press Cum Shoulder Press outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Ahmednagar | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Ahmednagar Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Leg Press Cum Pendulum",
+      "text": "Two exercises on one base, for sites with less space.",
+      "photo": {
+       "src": "/images/leg-press-cum-pendulum-product-catalogue.jpg",
+       "alt": "Leg Press Cum Pendulum outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+     },
+     {
+      "title": "Shoulder Press Double",
+      "text": "Upper body training for two people on one frame.",
+      "photo": {
+       "src": "/images/shoulder-press-double-product-catalogue.jpg",
+       "alt": "Shoulder Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/shoulder-press-double.html"
+     },
+     {
+      "title": "Fun Cycle",
+      "text": "A seated cycling movement that needs no electricity.",
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Outdoor gym delivery and installation in Ahmednagar",
+    "lead": [
+     "One team handles your order from the drawing to the handover. The ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " on site moves from marking and foundations to assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
+      ]
+     },
+     {
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and go to Ahmednagar by road, about 200 km in a straight line."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can your team visit a site in Ahmednagar before we order?",
+      "a": "Most projects start with photos and measurements sent by phone or email. Ahmednagar is close to our Vasai factory, so speak to our sales team on +91 902 830 2266 about what your site needs."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Ahmednagar?",
+      "a": "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+     },
+     {
+      "q": "How do we keep outdoor gym machines working in dusty conditions?",
+      "a": "Wipe seats and footplates regularly and keep moving joints clean. Report any stiffness to our after-sales team early. Bearings and springs carry a 1-year warranty against manufacturing defects."
+     },
+     {
+      "q": "Is grouting better than self-standing on rocky ground?",
+      "a": "Grouting usually suits hard, uneven ground because each post is set firmly in concrete. Send us photos of the surface and we will recommend the method for each machine."
+     },
+     {
+      "q": "Do you deliver and install outdoor gym equipment in Ahmednagar?",
+      "a": "Yes. We send the order from our Vasai factory by road (about 200 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+     },
+     {
+      "q": "How long will an order for Ahmednagar take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Do the machines need electricity or weights?",
+      "a": "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment near Ahmednagar",
+    "lead": "The same factory supplies open gyms to these places too.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Pune",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pune.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Nashik",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-nashik.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Pimpri Chinchwad",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-pimpri-chinchwad.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Kalyan Dombivli",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-kalyan-dombivli.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Ahmednagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ahmednagar.html"
+     }
+    ]
    }
   }
  ],
@@ -204,15 +510,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Ahmednagar",
+    "Ahmednagar",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-ahmednagar.html"
    ]
   ],
@@ -231,12 +533,40 @@
     "Most projects start with photos and measurements sent by phone or email. Ahmednagar is close to our Vasai factory, so speak to our sales team on +91 902 830 2266 about what your site needs."
    ],
    [
+    "What is the price of outdoor gym equipment in Ahmednagar?",
+    "It depends on the machines you choose, the number of stations, the flooring, transport and installation. Send us the size of your site and who will use it, and we will prepare a quote with a layout drawing."
+   ],
+   [
     "How do we keep outdoor gym machines working in dusty conditions?",
     "Wipe seats and footplates regularly and keep moving joints clean. Report any stiffness to our after-sales team early. Bearings and springs carry a 1-year warranty against manufacturing defects."
    ],
    [
     "Is grouting better than self-standing on rocky ground?",
     "Grouting usually suits hard, uneven ground because each post is set firmly in concrete. Send us photos of the surface and we will recommend the method for each machine."
+   ],
+   [
+    "Do you deliver and install outdoor gym equipment in Ahmednagar?",
+    "Yes. We send the order from our Vasai factory by road (about 200 km in a straight line) and install it with our own team or a regional dealer, following the layout you approve."
+   ],
+   [
+    "How long will an order for Ahmednagar take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for the road journey and installation. The dates for your order come with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Four machines make a useful first set: one for walking, one for legs, one for the upper body and one for the waist or shoulders. You can add more later, because each machine has its own base."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Do the machines need electricity or weights?",
+    "No. They work on the user's own body weight, so there is nothing to plug in and no loose weights to store."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

@@ -56,536 +56,289 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Robo Romp",
+      "href": "/corecraft/robo-romp.html"
+     },
+     {
+      "label": "Robo Kingdom"
+     }
+    ],
     "h1Text": [
      "Robo Kingdom ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Robot Multi Play Station"
       ]
      }
     ],
-    "pText": "ROBMPFS05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Orange & Forest Green",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #e47012 50%,\n                    #264a62 50%\n                  );\n                ",
-       "images": [
-        "/images/Robo-Kingdom-product1-image.jpg",
-        "/images/Robo-Kingdom-product2-image.jpg",
-        "/images/Robo-Kingdom-product3-image.jpg"
-       ],
-       "alts": [
-        "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
-        "Top view of Robo Kingdom robot playground showing linked towers and slides",
-        "Front view of Robo Kingdom robot playground with robot-head towers and slides"
-       ]
-      }
-     ],
-     "name": "Robo Kingdom"
-    },
-    "items": [
+    "introText": "Robo Kingdom is a large robot-themed play station with two robot-head towers and a third tower under a pointed canopy.",
+    "name": "Robo Kingdom",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal\", \"Top view of Robo Kingdom robot playground showing linked towers and slides\", \"Front view of Robo Kingdom robot playground with robot-head towers and slides\"]",
-      "divDataImgs": "[\"/images/Robo-Kingdom-product1-image.jpg\", \"/images/Robo-Kingdom-product2-image.jpg\", \"/images/Robo-Kingdom-product3-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #e47012 50%, #264a62 50% )"
-      },
-      "divText": "",
-      "spanText": "Play Orange & Forest Green"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Play Orange & Forest Green",
+      "swatch": "linear-gradient( to right, #e47012 50%, #264a62 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/robo-romp.html"
-        },
-        "c": [
-         "Robo Romp"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Robo Kingdom"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Robo Kingdom is a large robot-themed play station with two robot-head towers and a third tower under a pointed canopy. Bridges and a net tunnel connect the towers, and tube slides and open slides come down from different levels. Children in the 5 to 12 key user group can climb through the net tunnel, cross between towers and pick a different slide each time. It is finished in Play Orange and Forest Green, which shows as orange with a dark teal in the photos. With its spread of towers, it suits a school ground, a township park or a resort that wants one main play piece. The age group is 5+ and the listed capacity is 15. A 3-year warranty applies to its galvanised pipe, roto-moulded parts, composite laminates and play rope. Ask us for a layout drawing showing the footprint and safe play area on your site."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/robo-romp/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Robo Kingdom playground layout",
-    "imgSrc": "/images/Robo-Kingdom.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "718.82 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "563.88 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Each tower stands on galvanised steel posts, and the robot heads, tube slides and panels are roto-moulded. The net tunnel uses play rope. We install it grouted or self-standing depending on the soil. Slides exit in several directions, so the impact-absorbing surface must reach every landing. Inspect rope, bridge links and slide joints at regular intervals.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/Robo-Kingdom-product1-image.jpg",
+        "alt": "Robo Kingdom large robot-themed playground with tube slides, towers and net tunnel in orange and teal",
+        "zoom": 135.85,
+        "x": 16.86,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/Robo-Kingdom-product2-image.jpg",
+        "alt": "Top view of Robo Kingdom robot playground showing linked towers and slides",
+        "zoom": 144.55,
+        "x": 21.97,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
+        "src": "/images/Robo-Kingdom-product3-image.jpg",
+        "alt": "Front view of Robo Kingdom robot playground with robot-head towers and slides",
+        "zoom": 144.55,
+        "x": 21.97,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "23'7\" x 18'6\""
+      "label": "Recommended age",
+      "value": "5 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "29'7\" x 23'6'"
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "ROBMPFS05"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Robo Kingdom",
+    "leadText": [
+     "It is finished in Play Orange and Forest Green, which shows as orange with a dark teal in the photos. The age group is 5+ and the listed capacity is 15. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/robo-romp.html"
+      },
+      "c": [
+       "Robo Romp robot play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Bridges, tunnel and slides",
+      "pText": "Bridges and a net tunnel connect the towers, and tube slides and open slides come down from different levels."
+     },
+     {
+      "h3Text": "A new route each time",
+      "pText": "Children in the 5 to 12 key user group can climb through the net tunnel, cross between towers and pick a different slide each time."
+     },
+     {
+      "h3Text": "Where it suits",
+      "pText": "With its spread of towers, it suits a school ground, a township park or a resort that wants one main play piece."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "Confirmed with your layout drawing"
+     },
+     {
+      "label": "Safe play area",
+      "value": "Confirmed with your layout drawing"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Play Orange & Forest Green"
+     },
+     {
+      "label": "Product code",
+      "value": "ROBMPFS05"
+     },
+     {
+      "label": "Range",
+      "value": "Robo Romp"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Robo-Kingdom.jpg",
+     "imgAlt": "Top-view line drawing of Robo Kingdom playground layout"
+    },
+    "careText": "Each tower stands on galvanised steel posts, and the robot heads, tube slides and panels are roto-moulded. The net tunnel uses play rope. We install it grouted or self-standing depending on the soil. Slides exit in several directions, so the impact-absorbing surface must reach every landing. Inspect rope, bridge links and slide joints at regular intervals.",
+    "warrantyText": "A 3-year warranty applies to its galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/robo-romp.html"
+      },
+      "c": [
+       "Robo Romp"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Solo Fight-5",
+      "text": "Solo Fight-5 is a single robot-themed tower with two tube slides and a climbing wall, made for sites with limited room.",
+      "imgSrc": "/images/Solo-Fight-5-product-catalogue.jpg",
+      "imgAlt": "Solo Fight 5 robot-themed tower with two tube slides and climbing wall",
+      "href": "/corecraft/robo-romp/solo-fight-5.html"
+     },
+     {
+      "name": "Solo Fight 7",
+      "text": "Solo Fight 7 is a robot-themed tower with a ladder up one side and two spiral tube slides winding down from the deck.",
+      "imgSrc": "/images/Solo-Fight-7-product-catalogue.jpg",
+      "imgAlt": "Solo Fight 7 robot-themed tower with two spiral tube slides and ladder",
+      "href": "/corecraft/robo-romp/solo-fight-7.html"
+     },
+     {
+      "name": "Triple Threat",
+      "text": "Triple Threat puts climbing, sliding, swinging and hopping into one robot-themed play station.",
+      "imgSrc": "/images/Triple-Threat-product-catalogue.jpg",
+      "imgAlt": "Triple Threat robot-themed playground in orange and grey with slides, bridge and swing set",
+      "href": "/corecraft/robo-romp/triple-threat.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Robo Kingdom",
+    "leadText": [
+     "Give children more to do around Robo Kingdom with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/robo-romp/robo-kingdom.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Robo Kingdom",
+    "sku": "ROBMPFS05",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -608,7 +361,7 @@
     "https://funplaysystems.com/corecraft/robo-romp.html"
    ],
    [
-    "Robo Kingdom Robot Multi Play Station",
+    "Robo Kingdom",
     "https://funplaysystems.com/corecraft/robo-romp/robo-kingdom.html"
    ]
   ],
@@ -641,22 +394,13 @@
      "15"
     ],
     [
-     "Safe play area",
-     "29'7\" x 23'6'"
-    ],
-    [
-     "Length",
-     "718.82 cm"
-    ],
-    [
-     "Width",
-     "563.88 cm"
-    ],
-    [
      "Colour options",
      "Play Orange & Forest Green"
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

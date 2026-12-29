@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/wall-play.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Interactive Wall Play Panels | FunPlay Originals",
   "description": "Wall Play panels by FunPlay Originals: peg boards, figure climbers and play houses for small spaces and pre-schools.",
@@ -26,97 +26,185 @@
  },
  "sections": [
   {
-   "component": "WallPlayInteractivePanels",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Wall Play Interactive Panels",
-    "h2Text": "Wall Play"
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "items": [
+    "crumbs": [
      {
-      "imgAlt": "Udanchu dragonfly play tower with yellow slide",
-      "imgSrc": "/images/udanchu-product-catalogue.jpg",
-      "aHref": "/funplay-originals/wall-play/udanchu.html",
-      "aText": " View Product ",
-      "spanText": "Udanchu",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "13.8M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #fce300 50%, #fce300 50% )"
-      }
+      "label": "Home",
+      "href": "/"
      },
      {
-      "imgAlt": "Ghar Ghar purple play house with yellow slide and tunnel",
-      "imgSrc": "/images/ghar-ghar-product-catalogue.jpg",
-      "aHref": "/funplay-originals/wall-play/ghar-ghar.html",
-      "aText": " View Product ",
-      "spanText": "Ghar Ghar",
-      "spanText2": "5+ YEARS",
-      "spanText3": [
-       "19.1M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #e49624 50%, #e49624 50% )"
-      }
+      "label": "Products",
+      "href": "/Products.html"
      },
      {
-      "imgAlt": "Dahi Handi stacked figure climber in multi-colour",
-      "imgSrc": "/images/Dahi-Handi-product-catalogue.jpg",
-      "aHref": "/funplay-originals/wall-play/dahi-handi.html",
-      "aText": " View Product ",
-      "spanText": "Dahi Handi",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "0.26M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #e0ca24 0% 20%, #c31826 20% 40%, #526683 40% 60%, #142c37 60% 80%, #84adaf 80% 100% )"
-      }
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Wall Play"
      }
     ],
-    "aText": " View Product ",
-    "spanText": "Geoboard",
-    "spanText2": "5+ YEARS",
-    "spanText3": [
-     "2.6M",
+    "h1Text": [
+     "Wall Play ",
      {
-      "tag": "sup",
+      "tag": "span",
       "c": [
-       "2"
+       "Interactive Panels"
       ]
      }
     ],
-    "spanText4": "21 USERS",
-    "items2": [
-     {},
-     {}
+    "introText": "Play for sites that are short of space: a peg board, a figure climber, a play house built partly into a wall, and a giant fly with net wings.",
+    "models": [
+     "/funplay-originals/wall-play/dahi-handi.html",
+     "/funplay-originals/wall-play/geoboard.html",
+     "/funplay-originals/wall-play/ghar-ghar.html",
+     "/funplay-originals/wall-play/udanchu.html"
+    ],
+    "countText": "4 panels and wall pieces",
+    "photo": {
+     "src": "/images/udanchu-product-image1.jpg",
+     "alt": "Udanchu insect-themed play tower with yellow slide and net wings",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 49.25,
+     "bg": "rgb(255 255 255)",
+     "caption": "Udanchu",
+     "href": "/funplay-originals/wall-play/udanchu.html"
+    }
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "All 4 panels and wall pieces",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Dahi Handi is a figure climber modelled on the human pyramid formed during Janmashtami.",
+        "imgSrc": "/images/Dahi-Handi-product-catalogue.jpg",
+        "imgAlt": "Dahi Handi stacked figure climber in multi-colour",
+        "href": "/funplay-originals/wall-play/dahi-handi.html"
+       },
+       {
+        "text": "Geo Board is a long play panel in Sand Beige set with pegs, where children stretch string between the pegs to make shapes.",
+        "imgSrc": "/images/Geoboard-1.jpg",
+        "imgAlt": "Geo Board brown peg-board play panel with string for shape drawing",
+        "href": "/funplay-originals/wall-play/geoboard.html"
+       },
+       {
+        "text": "Ghar Ghar is a play house built partly into a wall, a twist on the tree house for sites that are short of space.",
+        "imgSrc": "/images/ghar-ghar-product-catalogue.jpg",
+        "imgAlt": "Ghar Ghar purple play house with yellow slide and tunnel",
+        "href": "/funplay-originals/wall-play/ghar-ghar.html"
+       },
+       {
+        "text": "Udanchu is a giant fly scaled up for children to climb, with net wings on either side of a Play Yellow body and a yellow slide.",
+        "imgSrc": "/images/udanchu-product-catalogue.jpg",
+        "imgAlt": "Udanchu dragonfly play tower with yellow slide",
+        "href": "/funplay-originals/wall-play/udanchu.html"
+       }
+      ]
+     }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/funplay-originals/wall-play/dahi-handi.html"
+     },
+     {
+      "href": "/funplay-originals/wall-play/geoboard.html"
+     },
+     {
+      "href": "/funplay-originals/wall-play/ghar-ghar.html"
+     },
+     {
+      "href": "/funplay-originals/wall-play/udanchu.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Conceptual",
+      "text": "One-of-a-kind concepts for landmark projects.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "h3Text": "Nature Sparsh",
+      "text": "Barrel, arch and card-house play stations.",
+      "imgSrc": "/images/aviral-product-catalogue.jpg",
+      "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "h3Text": "Kagzi",
+      "text": "Paper boat, plane, bird and frog as play structures.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals/kagzi.html"
+     },
+     {
+      "h3Text": "Khel Khud",
+      "text": "Story-led towers, climbers and a new kind of see saw.",
+      "imgSrc": "/images/candilicious-play-product-catalogue.jpg",
+      "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+      "href": "/funplay-originals/khel-khud.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/wall-play.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Wall Play equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -158,5 +246,10 @@
     "https://funplaysystems.com/funplay-originals/wall-play/udanchu.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

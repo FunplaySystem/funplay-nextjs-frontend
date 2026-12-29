@@ -1,7 +1,14 @@
 [
- { "id": "ananya-kulkarni", "name": "Ananya Kulkarni", "role": "Playground planning team", "bio": "Writes about planning play areas for schools, housing societies and public parks." },
- { "id": "rohan-mehta", "name": "Rohan Mehta", "role": "Product design team", "bio": "Writes about playground design, materials and how our equipment is made." },
- { "id": "priya-nair", "name": "Priya Nair", "role": "Projects and installation team", "bio": "Writes about installation, safety checks and looking after playgrounds once they are open." },
- { "id": "karan-desai", "name": "Karan Desai", "role": "Outdoor fitness team", "bio": "Writes about outdoor gyms for parks, societies and campuses." },
- { "id": "meera-iyer", "name": "Meera Iyer", "role": "Play and learning team", "bio": "Writes about play, child development and outdoor learning." }
+ {
+  "id": "suraj-shetty",
+  "name": "Suraj Shetty",
+  "role": "Director",
+  "bio": "Suraj Shetty is the founder of FunPlay Systems and a gold medalist in engineering. In 2002 he designed his own moulding machine after work, and grew a team of 3 people into a playground maker with a 45,000 sq ft factory in Vasai, near Mumbai.",
+  "photo": "/images/suraj-shetty.jpg",
+  "url": "/about-us.html",
+  "links": {
+   "linkedin": "https://www.linkedin.com/in/suraj-shetty-58b2261aa/",
+   "instagram": "https://www.instagram.com/shetty_suraj69/"
+  }
+ }
 ]

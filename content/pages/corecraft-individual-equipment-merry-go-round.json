@@ -1,7 +1,7 @@
 {
  "path": "/corecraft/individual-equipment/merry-go-round.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Merry-Go-Rounds for Playgrounds | FunPlay Systems",
   "description": "Playground merry-go-rounds by FunPlay: animal, horse, four-seater, standing and roto models for parks and schools. Made in India.",
@@ -26,226 +26,251 @@
  },
  "sections": [
   {
-   "component": "PlaygroundMerryGoRounds",
+   "component": "RangeHero",
    "props": {
-    "pText": [
+    "crumbs": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "opacity-10"
-      },
-      "c": [
-       "Classic carousel"
-      ]
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Individual Equipment",
+      "href": "/corecraft/individual-equipment.html"
+     },
+     {
+      "label": "Merry-Go-Rounds"
      }
     ],
-    "h1Text": "Playground Merry-Go-Rounds"
+    "h1Text": "Playground Merry-Go-Rounds",
+    "introText": "Round platforms with animal seats, bucket seats or standing rails, and small spinners for one child. The four-seater models suit a shared play area, and a single spinner fits a small corner.",
+    "models": [
+     "/corecraft/individual-equipment/merry-go-round/animal-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/cage-spinner.html",
+     "/corecraft/individual-equipment/merry-go-round/flower-spinner.html",
+     "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/horse-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html",
+     "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+    ],
+    "countText": "11 merry-go-rounds and spinners",
+    "photo": {
+     "src": "/images/Roto-Platform-MGR-Product-Image.jpg",
+     "alt": "Roto Platform MGR green rotating platform merry-go-round with yellow hand rails",
+     "ratio": 1.289,
+     "zoom": 196.25,
+     "x": 49.35,
+     "bg": "rgb(255 255 255)",
+     "caption": "Roto Platform Merry-Go-Round",
+     "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 11 merry-go-rounds and spinners",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
-        "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Roto Platform MGR",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "10 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #62a292 50%, #ebdc4d 50% )"
-        }
-       },
-       {
-        "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
-        "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html",
-        "aText": " View Product ",
-        "spanText": "Roto Wheel Go Round",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #424f7b 0% 33.33%, #db1b44 33.33% 66.66%, #c2e7ef 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
-        "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Roto Seating MGR",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "3 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #1f3463 0% 33.33%, #ead16d 33.33% 66.66%, #c2e7ef 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Four-seater merry-go-round with red and yellow seats",
-        "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html",
-        "aText": " View Product ",
-        "spanText": "4 Seater MGR",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "Diameter 6'5\""
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d3da12 0% 33.33%, #d11337 33.33% 66.66%, #93bbbb 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
-        "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Laminate Standing MGR",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "1.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #f0eb2d 50%, #22386a 50% )"
-        }
-       },
-       {
-        "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
-        "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Jumbo 4 Seater MGR",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "Diameter 6'8\""
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #c31c13 0% 25%, #35594f 25% 50%, #ca9120 50% 75%, #1e3360 75% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Horse merry-go-round with colourful horse seats",
-        "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Horse MGR",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "Diameter 4'"
-        ],
-        "spanText4": "3 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #ce2d25 0% 33.33%, #1d2a4a 33.33% 66.66%, #3f796b 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+        "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
         "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Animal MGR",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "Diameter 6'2\""
-        ],
-        "spanText4": "4 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #c31c13 0% 25%, #35594f 25% 50%, #ca9120 50% 75%, #1e3360 75% 100% )"
-        }
+        "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+        "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
        },
        {
-        "imgAlt": "Bucket spinner seat in light blue on a red post",
+        "text": "The Bucket Spinner is a single light blue bucket seat mounted on a red tilted post.",
         "imgSrc": "/images/bucket-spinner-product-catalogue.jpg",
-        "aHref": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html",
-        "aText": " View Product ",
-        "spanText": "Bucket Spinner",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "NA"
-        ],
-        "spanText4": "1 USERS",
-        "divStyle": {
-         "backgroundColor": "#5497b1"
-        }
+        "imgAlt": "Bucket spinner seat in light blue on a red post",
+        "href": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
+       },
+       {
+        "text": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around.",
+        "imgSrc": "/images/cage-spinner-product-catalogue.jpg",
+        "imgAlt": "Cage spinner with orange seat inside a steel basket",
+        "href": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
+       },
+       {
+        "text": "Shaped like a flower and finished in Royal Turquoise, the Flower Spinner is a single-seat spinner for children in the 3 to 6 years Key User Group.",
+        "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
+        "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
+        "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
+       },
+       {
+        "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+        "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+        "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+        "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+       },
+       {
+        "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+        "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+        "imgAlt": "Horse merry-go-round with colourful horse seats",
+        "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+       },
+       {
+        "text": "Elephant-shaped seats give the Jumbo Four Seater Merry-Go-Round its name.",
+        "imgSrc": "/images/jumbo-four-seater-mgr-product-catalogue.jpg",
+        "imgAlt": "Jumbo four-seater merry-go-round with elephant-shaped seats",
+        "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+       },
+       {
+        "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+        "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+        "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+        "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+       },
+       {
+        "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+        "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+        "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+        "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+       },
+       {
+        "text": "On the Roto Seating Merry-Go-Round, children sit on a yellow moulded seat under a steel canopy frame while the unit turns.",
+        "imgSrc": "/images/roto-seating-mgr-product-catalogue.jpg",
+        "imgAlt": "Roto seating merry-go-round with yellow seat and canopy frame",
+        "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+       },
+       {
+        "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+        "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+        "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+        "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
        }
       ]
-     }
-    ],
-    "items2": [
-     {
-      "imgAlt": "Cage spinner with orange seat inside a steel basket",
-      "imgSrc": "/images/cage-spinner-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html",
-      "aText": " View Product ",
-      "spanText": "Cage Spinner",
-      "spanText2": "3+ YEARS",
-      "spanText3": "NA",
-      "spanText4": "1 USERS",
-      "divStyle": {
-       "backgroundColor": "#506077"
-      }
-     },
-     {
-      "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
-      "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html",
-      "aText": " View Product ",
-      "spanText": "Flower Spinner",
-      "spanText2": "3+ YEARS",
-      "spanText3": "Diameter 6'2\"",
-      "spanText4": "1 USERS",
-      "divStyle": {
-       "backgroundColor": "#2d5366"
-      }
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/jumbo-four-seater-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-seating-mgr.html"
+     },
+     {
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "A layout for your site",
+      "pText": "Send us your site size and we will show you where each piece can go."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More individual equipment",
+    "items": [
+     {
+      "h3Text": "See Saws",
+      "text": "Two-seat, four-seat, horse and standing models.",
+      "imgSrc": "/images/dx-multi-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe multi see saw with four blue seats",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "h3Text": "3 ft Slides",
+      "text": "Low slides for toddlers and pre-schools.",
+      "imgSrc": "/images/double-wave-slide-product-catalogue.jpg",
+      "imgAlt": "Red double wave slide with wide steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+     },
+     {
+      "h3Text": "5 ft Slides",
+      "text": "Open, spiral and tunnel slides for ages 3 to 8.",
+      "imgSrc": "/images/Spiral-Slide-product-catalogue.jpg",
+      "imgAlt": "Red spiral slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-5foot-height.html"
+     },
+     {
+      "h3Text": "7 ft Slides",
+      "text": "Tall open and tunnel slides for ages 5 to 12.",
+      "imgSrc": "/images/Spiral-Tunnel-Slide-product-catalogue.jpg",
+      "imgAlt": "Red and yellow spiral tunnel slide on a steel tower with ladder",
+      "href": "/corecraft/individual-equipment/slide-7foot-height.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a merry-go-round",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -319,5 +344,10 @@
     "https://funplaysystems.com/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

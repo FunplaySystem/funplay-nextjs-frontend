@@ -52,290 +52,254 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Monkey Climber"
-    ],
-    "pText": "FPCL08",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Yellow & New Black",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #000000 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/MONKEY-CLIMBER-Product-Image.jpg"
-       ],
-       "alts": [
-        "Monkey Climber monkey bar climber with yellow rungs and two side ladders"
-       ]
-      }
-     ],
-     "name": "Monkey Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Monkey Climber monkey bar climber with yellow rungs and two side ladders\"]",
-      "divDataImgs": "[\"/images/MONKEY-CLIMBER-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #000000 50%, #fce300 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Monkey Climber"
+     }
+    ],
+    "h1Text": "Monkey Climber",
+    "introText": "Monkey bars are a familiar sight on school grounds, and the Monkey Climber is our straight version.",
+    "name": "Monkey Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Play Yellow & New Black",
+      "swatch": "linear-gradient( to right, #000000 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/MONKEY-CLIMBER-Product-Image.jpg",
+        "alt": "Monkey Climber monkey bar climber with yellow rungs and two side ladders",
+        "zoom": 196.25,
+        "x": 48.43,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "8'3\" x 16'6\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL08"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Monkey Climber",
+    "leadText": [
+     "Colours are Play Yellow and New Black. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Play Yellow & New Black"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Yellow rungs",
+      "pText": "Yellow rungs run in a level line between two side ladders, set on a black frame."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Arm strength and grip",
+      "pText": "A child reaches up, grips a rung and moves across one bar at a time, building arm strength and grip with practice."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Monkey Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Monkey bars are a familiar sight on school grounds, and the Monkey Climber is our straight version. Yellow rungs run in a level line between two side ladders, set on a black frame. A child reaches up, grips a rung and moves across one bar at a time, building arm strength and grip with practice. Children tend to queue at one ladder and climb off at the other, so play flows in one direction and the line moves quickly. The footprint is 3'3\" x 11'6\" and the safe play area is 8'3\" x 16'6\". Colours are Play Yellow and New Black. Our 3-year warranty covers the galvanised pipe frame for manufacturing defects. Tell us how much open ground you have and we will check the fit."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "We fabricate the Monkey Climber from galvanised pipe at our Vasai factory and finish it in New Black with Play Yellow rungs. It can be grouted into the ground or installed self-standing. Children let go from height at both ends, so keep a soft surface under the full length of the bars and tighten any loose rung fittings during maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Play in one direction",
+      "pText": "Children tend to queue at one ladder and climb off at the other, so play flows in one direction and the line moves quickly."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Monkey Climber",
+    "area": [
+     11.5,
+     3.25
+    ],
+    "safe": [
+     16.5,
+     8.25
+    ],
+    "areaLabel": "3'3\" x 11'6\"",
+    "safeLabel": "8'3\" x 16'6\"",
+    "leadText": "The footprint is 3'3\" x 11'6\" and the safe play area is 8'3\" x 16'6\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3'3\" x 11'6\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "8'3\" x 16'6\""
+      "label": "Product area",
+      "value": "3'3\" x 11'6\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "8'3\" x 16'6\""
+     },
+     {
+      "label": "Colour",
+      "value": "Play Yellow & New Black"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL08"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "We fabricate the Monkey Climber from galvanised pipe at our Vasai factory and finish it in New Black with Play Yellow rungs. It can be grouted into the ground or installed self-standing. Children let go from height at both ends, so keep a soft surface under the full length of the bars and tighten any loose rung fittings during maintenance.",
+    "warrantyText": "Our 3-year warranty covers the galvanised pipe frame for manufacturing defects."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Mushroom Climber",
+      "text": "The Mushroom Climber is an arched overhead ladder in Play Red and Play Yellow, with a small bird figure as a decorative touch.",
+      "imgSrc": "/images/mushroom-climber-product-catalogue.jpg",
+      "imgAlt": "Mushroom Climber arched overhead ladder in red and yellow",
+      "href": "/corecraft/individual-equipment/climber/mushroom-climber.html"
+     },
+     {
+      "name": "Net Rock Climber",
+      "text": "Two ways up, one compact frame. The Net Rock Climber is an A-frame with a green rock wall on one face and a rope net on the other.",
+      "imgSrc": "/images/net-rock-climber-product-catalogue.jpg",
+      "imgAlt": "Net Rock Climber A-frame with green climbing wall and rope net",
+      "href": "/corecraft/individual-equipment/climber/net-rock-climber.html"
+     },
+     {
+      "name": "Orbit Climber",
+      "text": "Shaped like a dome and strung like a spider web, the Orbit Climber gives a group of children a rope frame they can climb from any side.",
+      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+      "href": "/corecraft/individual-equipment/climber/orbit-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Monkey Climber",
+    "leadText": [
+     "Give children more to do around the Monkey Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/monkey-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Monkey Climber",
+    "sku": "FPCL08",
+    "leadText": "Tell us how much open ground you have and we will check the fit."
    }
   }
  ],
@@ -390,5 +354,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

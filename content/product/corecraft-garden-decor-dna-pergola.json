@@ -46,7 +46,7 @@
    "Home",
    "Products",
    "CoreCraft",
-   "Fun Fitness Equipment",
+   "Garden Decor",
    "DNA Pergola"
   ],
   "line": "corecraft",
@@ -56,123 +56,241 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "DNA Pergola"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Garden Decor",
+      "href": "/corecraft/garden-decor.html"
+     },
+     {
+      "label": "DNA Pergola"
+     }
     ],
-    "pText": "FPGD003",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #d2b48c 50%,\n                    #d2b48c 50%\n                  );\n                ",
-       "images": [
-        "/images/dna-pergola-1-product-image.jpg",
-        "/images/dna-pergola-2-product-image.jpg",
-        "/images/dna-pergola-3-product-image.jpg"
-       ],
-       "alts": [
-        "DNA Pergola wavy wooden garden walkway pergola with dark steel frame",
-        "Front view of DNA Pergola wooden pergola walkway with curved roof",
-        "Long side view of DNA Pergola wooden pergola with wave-shaped roof"
-       ]
-      }
-     ],
-     "name": "DNA Pergola"
-    },
-    "items": [
+    "h1Text": "DNA Pergola",
+    "introText": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure.",
+    "name": "DNA Pergola",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"DNA Pergola wavy wooden garden walkway pergola with dark steel frame\", \"Front view of DNA Pergola wooden pergola walkway with curved roof\", \"Long side view of DNA Pergola wooden pergola with wave-shaped roof\"]",
-      "divDataImgs": "[\"/images/dna-pergola-1-product-image.jpg\", \"/images/dna-pergola-2-product-image.jpg\", \"/images/dna-pergola-3-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )"
+      "name": "Sand Beige",
+      "swatch": "linear-gradient( to right, #d2b48c 50%, #d2b48c 50% )",
+      "views": [
+       {
+        "src": "/images/dna-pergola-1-product-image.jpg",
+        "alt": "DNA Pergola wavy wooden garden walkway pergola with dark steel frame",
+        "zoom": 144.55,
+        "x": 18.74,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/dna-pergola-2-product-image.jpg",
+        "alt": "Front view of DNA Pergola wooden pergola walkway with curved roof",
+        "zoom": 144.55,
+        "x": 24.84,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/dna-pergola-3-product-image.jpg",
+        "alt": "Long side view of DNA Pergola wooden pergola with wave-shaped roof",
+        "zoom": 117.22,
+        "x": 8.12,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPGD003"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "About the DNA Pergola",
+    "leadText": [
+     "The DNA Pergola belongs to our ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "CoreCraft garden decor range"
+      ]
+     },
+     ", and Sand Beige is the listed colour."
+    ],
+    "items": [
+     {
+      "h3Text": "Posts and wave roof",
+      "pText": "Wooden posts stand in two rows, and dark steel beams rise and fall in a wave above them, carrying wooden cross-slats that throw striped shade on the path below."
+     },
+     {
+      "h3Text": "Along a walkway",
+      "pText": "It can run along a walkway, link a gate to a clubhouse or cover the route from a parking area to a play zone."
+     },
+     {
+      "h3Text": "For entrance gardens",
+      "pText": "For builders finishing an entrance garden, it gives the approach a clear shape."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FPGD003"
+     },
+     {
+      "label": "Range",
+      "value": "Garden Decor"
+     }
+    ],
+    "careText": "The posts carry the whole roof, so each one is grouted into a footing or bolted to a firm slab, depending on the ground we find. Climbing plants can be trained up the posts, but keep them trimmed off the slats so rainwater drains. Check the beam joints and slat screws every year, and recoat exposed wood when the finish dulls.",
+    "warrantyText": "Design customisation is available on request, so share your path measurements and we will send a layout drawing and a quote with warranty terms."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/garden-decor.html"
+      },
+      "c": [
+       "garden decor"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Eco Bench",
+      "text": "Eco Bench is our plainest park bench and a sensible choice when you need many seats along a long walkway.",
+      "imgSrc": "/images/eco-bench-product-catalogue.jpg",
+      "imgAlt": "Eco Bench wooden-slat park bench with black steel legs",
+      "href": "/corecraft/garden-decor/eco-bench.html"
+     },
+     {
+      "name": "Grin Barrel Bin",
+      "text": "Litter is the first complaint in any busy park, and a bin that is easy to spot is more likely to be used.",
+      "imgSrc": "/images/grinbarrel-bin-product-catalogue.jpg",
+      "imgAlt": "Grin Barrel barrel-shaped wooden outdoor dustbin on a yellow stand",
+      "href": "/corecraft/garden-decor/grin-barrel-bin.html"
+     },
+     {
+      "name": "Luxury Swing",
+      "text": "The Luxury Swing is the simpler of our two canopy swings.",
+      "imgSrc": "/images/luxury-swing-product-catalogue.jpg",
+      "imgAlt": "Luxury Swing garden swing bench with red canopy",
+      "href": "/corecraft/garden-decor/luxury-swing.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the DNA Pergola",
+    "leadText": [
+     "Set it beside ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/fun-fitness-equipment.html"
+      },
+      "c": [
+       "outdoor gym equipment"
+      ]
+     },
+     " or ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Parallel Bar Double",
+      "text": "The Parallel Bar Double is an Ocean Grey post with two sets of angled bars, one on each side, so two people can use it at once.",
+      "imgSrc": "/images/Parallel-Bar-Double-product-image.jpg",
+      "imgAlt": "Parallel Bar Double",
+      "href": "/corecraft/fun-fitness-equipment/parallel-bar-double.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Tai Chi",
+      "text": "The Tai Chi is our single-user spinner, with two orange hand wheels set on a frame at chest height.",
+      "imgSrc": "/images/Tai-chi-product-catalogue.jpg",
+      "imgAlt": "Tai chi spinner outdoor gym station with two orange hand wheels",
+      "href": "/corecraft/fun-fitness-equipment/tai-chi.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/fun-fitness-equipment.html"
-        },
-        "c": [
-         "Fun Fitness Equipment"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "DNA Pergola"
-      ]
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Named after the twisting curve along its roof, the DNA Pergola is a walk-through garden structure. Wooden posts stand in two rows, and dark steel beams rise and fall in a wave above them, carrying wooden cross-slats that throw striped shade on the path below. It can run along a walkway, link a gate to a clubhouse or cover the route from a parking area to a play zone. For builders finishing an entrance garden, it gives the approach a clear shape. The DNA Pergola belongs to our CoreCraft garden decor range, and Sand Beige is the listed colour. Design customisation is available on request, so share your path measurements and we will send a layout drawing and a quote with warranty terms."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The posts carry the whole roof, so each one is grouted into a footing or bolted to a firm slab, depending on the ground we find. Climbing plants can be trained up the posts, but keep them trimmed off the slats so rainwater drains. Check the beam joints and slat screws every year, and recoat exposed wood when the finish dulls."
-     }
-    ]
+    "path": "/corecraft/garden-decor/dna-pergola.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "DNA Pergola",
+    "sku": "FPGD003",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -191,8 +309,8 @@
     "https://funplaysystems.com/corecraft.html"
    ],
    [
-    "Fun Fitness Equipment",
-    "https://funplaysystems.com/corecraft/fun-fitness-equipment.html"
+    "Garden Decor",
+    "https://funplaysystems.com/corecraft/garden-decor.html"
    ],
    [
     "DNA Pergola",
@@ -221,5 +339,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

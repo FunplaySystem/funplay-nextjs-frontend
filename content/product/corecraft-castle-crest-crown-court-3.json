@@ -54,534 +54,303 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Castle Crest",
+      "href": "/corecraft/castle-crest.html"
+     },
+     {
+      "label": "Crown Court 3"
+     }
+    ],
     "h1Text": [
      "Crown Court 3 ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Castle Multi Play Station"
       ]
      }
     ],
-    "pText": "CASMPFS01",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Knight Blue & Baby Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #24333c 50%,\n                    #4b879a 50%\n                  );\n                ",
-       "images": [
-        "/images/Crown-Court3-product-image.jpg",
-        "/images/Crown-Court3-2product-image.jpg"
-       ],
-       "alts": [
-        "Crown Court 3 castle-themed multi play station in knight blue with spire canopy and straight slide",
-        "Top view of Crown Court 3 playground showing octagonal platform and slide layout"
-       ]
-      }
-     ],
-     "name": "Crown Court 3"
-    },
-    "items": [
+    "introText": "Crown Court 3 is the smallest piece in our Castle Crest series, a single castle tower in Knight Blue and Baby Blue with a pointed spire canopy and one straight slide.",
+    "name": "Crown Court 3",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Crown Court 3 castle-themed multi play station in knight blue with spire canopy and straight slide\", \"Top view of Crown Court 3 playground showing octagonal platform and slide layout\"]",
-      "divDataImgs": "[\"/images/Crown-Court3-product-image.jpg\", \"/images/Crown-Court3-2product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #24333c 50%, #4b879a 50% )"
-      },
-      "divText": "",
-      "spanText": "Knight Blue & Baby Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Knight Blue & Baby Blue",
+      "swatch": "linear-gradient( to right, #24333c 50%, #4b879a 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/castle-crest.html"
-        },
-        "c": [
-         "Castle Crest"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Crown Court 3"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Crown Court 3 is the smallest piece in our Castle Crest series, a single castle tower in Knight Blue and Baby Blue with a pointed spire canopy and one straight slide. Seen from above, the play deck is octagonal, so children can step onto it from more than one side. It suits children aged 3 to 9, and play centres on climbing up and sliding down. The listing gives a capacity of 15 children and a product area of 9'2\" x 12'5\". With a safe play area of 15'2\" x 18'5\", it fits easily into a society garden or a nursery corner. Crown Court 3 carries a 3-year warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope. Share your site photos and we will place it on a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/castle-crest/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-9 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Crown Court 3 ft height play station",
-    "imgSrc": "/images/Crown-Court-3ft-ht.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "378.46 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "279.4 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "The tower frame is galvanised pipe, and the canopy, slide and panels are roto-moulded, so nothing on the outside depends on paint to stop rust. We install it self-standing or grouted, depending on your ground. Keep the 15'2\" x 18'5\" safe zone clear, give extra room at the slide exit, and check the canopy fixings during routine maintenance.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/Crown-Court3-product-image.jpg",
+        "alt": "Crown Court 3 castle-themed multi play station in knight blue with spire canopy and straight slide",
+        "zoom": 196.25,
+        "x": 50.48,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 9 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
+        "src": "/images/Crown-Court3-2product-image.jpg",
+        "alt": "Top view of Crown Court 3 playground showing octagonal platform and slide layout",
+        "zoom": 196.25,
+        "x": 46.59,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "9'2\" x 12'5\""
+      "label": "Recommended age",
+      "value": "3 to 9 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15'2\" x 18'5\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "15'2\" x 18'5\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "CASMPFS01"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Crown Court 3",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/castle-crest.html"
+      },
+      "c": [
+       "Castle Crest castle play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Octagonal deck",
+      "pText": "Seen from above, the play deck is octagonal, so children can step onto it from more than one side."
+     },
+     {
+      "h3Text": "Climb up, slide down",
+      "pText": "It suits children aged 3 to 9, and play centres on climbing up and sliding down."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Crown Court 3",
+    "area": [
+     12.4167,
+     9.1667
+    ],
+    "safe": [
+     18.4167,
+     15.1667
+    ],
+    "areaLabel": "9'2\" x 12'5\"",
+    "safeLabel": "15'2\" x 18'5\"",
+    "leadText": "The listing gives a capacity of 15 children and a product area of 9'2\" x 12'5\". With a safe play area of 15'2\" x 18'5\", it fits easily into a society garden or a nursery corner. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 9 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "9'2\" x 12'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "15'2\" x 18'5\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "279.4 x 378.46 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Knight Blue & Baby Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "CASMPFS01"
+     },
+     {
+      "label": "Range",
+      "value": "Castle Crest"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Crown-Court-3ft-ht.jpg",
+     "imgAlt": "Top-view line drawing of Crown Court 3 ft height play station"
+    },
+    "careText": "The tower frame is galvanised pipe, and the canopy, slide and panels are roto-moulded, so nothing on the outside depends on paint to stop rust. We install it self-standing or grouted, depending on your ground. Keep the 15'2\" x 18'5\" safe zone clear, give extra room at the slide exit, and check the canopy fixings during routine maintenance.",
+    "warrantyText": "Crown Court 3 carries a 3-year warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/castle-crest.html"
+      },
+      "c": [
+       "Castle Crest"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Crown Court 7",
+      "text": "Crown Court 7 takes the castle theme up a level for older children.",
+      "imgSrc": "/images/Crown-Court-7-product-catalogue.jpg",
+      "imgAlt": "Crown Court 7 castle play station with spiral slide, swing and climbing wall",
+      "href": "/corecraft/castle-crest/crown-court-7.html"
+     },
+     {
+      "name": "Fortress Fun",
+      "text": "Fortress Fun is a twin-tower castle with a tube slide and a climbing wall.",
+      "imgSrc": "/images/fortress-fun-product-catalogue.jpg",
+      "imgAlt": "Fortress Fun castle playground with tube slide, twin towers and climbing wall",
+      "href": "/corecraft/castle-crest/fortress-fun.html"
+     },
+     {
+      "name": "Noble Nook",
+      "text": "Noble Nook is a long castle layout with two towers joined by a rope bridge and a set of swings, so children cross from one turret to the other before sliding down.",
+      "imgSrc": "/images/NobleNook-product-catalogue.jpg",
+      "imgAlt": "Noble Nook castle playground with twin towers, net bridge and swings",
+      "href": "/corecraft/castle-crest/noble-nook.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Crown Court 3",
+    "leadText": [
+     "Give children more to do around Crown Court 3 with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Curve Post Swing",
+      "text": "The Curve Post Swing is a two-seat swing set with curved teal posts and bright yellow seats, made for children aged 6 to 12.",
+      "imgSrc": "/images/curve-post-swing-product-catalogue.jpg",
+      "imgAlt": "Curve post two-seat swing in teal with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/castle-crest/crown-court-3.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Crown Court 3",
+    "sku": "CASMPFS01",
+    "leadText": "Share your site photos and we will place it on a layout drawing."
    }
   }
  ],
@@ -604,7 +373,7 @@
     "https://funplaysystems.com/corecraft/castle-crest.html"
    ],
    [
-    "Crown Court 3 Castle Multi Play Station",
+    "Crown Court 3",
     "https://funplaysystems.com/corecraft/castle-crest/crown-court-3.html"
    ]
   ],
@@ -653,5 +422,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Spring Rider",
-   "Bike Rider"
+   "Bike Spring Rider"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/spring-rider.html",
@@ -52,119 +52,219 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Bike Spring Rider"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Spring Rider",
+      "href": "/corecraft/individual-equipment/spring-rider.html"
+     },
+     {
+      "label": "Bike Spring Rider"
+     }
     ],
-    "pText": "FPSR08",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red",
-       "swatch": "background-color: #c52b24",
-       "images": [
-        "/images/Spring-Riders-5.jpg"
-       ],
-       "alts": [
-        "Bike Rider red bike-shaped spring rider for kids"
-       ]
-      }
-     ],
-     "name": "Bike Spring Rider"
-    },
-    "items": [
+    "h1Text": "Bike Spring Rider",
+    "introText": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+    "name": "Bike Spring Rider",
+    "ratio": 1.289,
+    "colours": [
      {
-      "divDataAlts": "[\"Bike Rider red bike-shaped spring rider for kids\"]",
-      "divDataImgs": "[\"/images/Spring-Riders-5.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#c52b24"
+      "name": "Play Red",
+      "swatch": "#c52b24",
+      "views": [
+       {
+        "src": "/images/Spring-Riders-5.jpg",
+        "alt": "Bike Rider red bike-shaped spring rider for kids",
+        "zoom": 196.25,
+        "x": 47.72,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FPSR08"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Bike Spring Rider",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
       },
-      "divText": "",
-      "spanText": "Play Red"
+      "c": [
+       ""
+      ]
+     }
+    ],
+    "items": [
+     {
+      "h3Text": "Grip and rock",
+      "pText": "A child climbs on, grips the handlebars and rocks it as if riding."
+     },
+     {
+      "h3Text": "Pretend riding",
+      "pText": "Children who are too young for a real cycle love the pretend ride, and it gives them practice in balance and holding on."
+     },
+     {
+      "h3Text": "Themes",
+      "pText": "The Play Red colour stands out in a toddler corner and pairs well with a road or traffic theme."
+     },
+     {
+      "h3Text": "Needs little ground",
+      "pText": "It needs very little ground, so a play school or society garden can fit it alongside other riders."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Play Red"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSR08"
+     },
+     {
+      "label": "Range",
+      "value": "Spring Rider"
+     }
+    ],
+    "careText": "The bike body is roto-moulded and fixed to a steel spring. We set it up self-standing or grouted. Use an impact-absorbing surface under the rider, keep space around it for its rocking movement, and check the handlebars, spring and base bolts during routine maintenance.",
+    "warrantyText": "Our 3-year warranty covers its roto-moulded body, and the spring carries 1 year."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider.html"
+      },
+      "c": [
+       "our spring riders"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     },
+     {
+      "name": "Dumbo Spring Rider",
+      "text": "The Dumbo Spring Rider is one of our character spring riders, finished in Green.",
+      "imgSrc": "/images/Image-coming-soon.jpg",
+      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
+      "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Bike Spring Rider",
+    "leadText": [
+     "Give children more to do around the Bike Spring Rider with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Mother Child Swing",
+      "text": "The Mother Child Swing lets a parent and a toddler swing together.",
+      "imgSrc": "/images/mother-child-swing-product-catalogue.jpg",
+      "imgAlt": "Mother and child swing with yellow parent-child seat",
+      "href": "/corecraft/individual-equipment/swing/mother-child-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Animal Merry-Go-Round",
+      "text": "Four colourful bird seats sit around the Animal Merry-Go-Round, so each child gets a character to ride.",
+      "imgSrc": "/images/animal-mgr-product-catalogue.jpg",
+      "imgAlt": "Animal merry-go-round with colourful bird-shaped seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/animal-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/spring-rider.html"
-        },
-        "c": [
-         "Spring Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Bike Rider"
-      ]
+      "name": "Shrimp Slide",
+      "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+      "imgAlt": "Red shrimp slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring. A child climbs on, grips the handlebars and rocks it as if riding. Children who are too young for a real cycle love the pretend ride, and it gives them practice in balance and holding on. The Play Red colour stands out in a toddler corner and pairs well with a road or traffic theme. It needs very little ground, so a play school or society garden can fit it alongside other riders. Our 3-year warranty covers its roto-moulded body, and the spring carries 1 year. Ask us for a quote on a set of riders."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "The bike body is roto-moulded and fixed to a steel spring. We set it up self-standing or grouted. Use an impact-absorbing surface under the rider, keep space around it for its rocking movement, and check the handlebars, spring and base bolts during routine maintenance."
-     }
-    ]
+    "path": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Bike Spring Rider",
+    "sku": "FPSR08",
+    "leadText": "Ask us for a quote on a set of riders."
    }
   }
  ],
@@ -211,5 +311,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

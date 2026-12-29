@@ -52,290 +52,239 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Cage Spinner"
-    ],
-    "pText": "FPSP02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Lavender",
-       "swatch": "background-color: #506077",
-       "images": [
-        "/images/CAGE-SPINNER-Product-Image.jpg"
-       ],
-       "alts": [
-        "Cage Spinner cage spinner with orange seat inside a lavender steel basket"
-       ]
-      }
-     ],
-     "name": "Cage Spinner"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Cage Spinner cage spinner with orange seat inside a lavender steel basket\"]",
-      "divDataImgs": "[\"/images/CAGE-SPINNER-Product-Image.jpg\"]",
-      "divStyle": {
-       "backgroundColor": "#506077"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Merry Go Round",
+      "href": "/corecraft/individual-equipment/merry-go-round.html"
+     },
+     {
+      "label": "Cage Spinner"
+     }
+    ],
+    "h1Text": "Cage Spinner",
+    "introText": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around.",
+    "name": "Cage Spinner",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Lavender",
+      "swatch": "#506077",
+      "views": [
+       {
+        "src": "/images/CAGE-SPINNER-Product-Image.jpg",
+        "alt": "Cage Spinner cage spinner with orange seat inside a lavender steel basket",
+        "zoom": 196.25,
+        "x": 47.2,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "1"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSP02"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Cage Spinner",
+    "leadText": [
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
       },
-      "divText": "",
-      "spanText": "Lavender"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
+      "c": [
+       ""
       ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/merry-go-round.html"
-        },
-        "c": [
-         "Merry Go Round"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Cage Spinner"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around. The basket wraps around the seat, so the child can hold on from any side while turning. It is meant for the 3 to 6 years Key User Group and seats one child. Spinning helps young children develop balance and a sense of their body in motion, and many enjoy pushing themselves round. Its small size means it can sit near a toddler swing or spring rider in a compact play area. Galvanised pipe on this spinner is covered for 3 years and bearings for 1 year against manufacturing defects. Send us a photo of your play corner and we will suggest a spot for it."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications5",
-   "props": {
-    "pText": "The basket and post are galvanised steel finished in Lavender, and the seat is roto-moulded. We install it self-standing or grouted into the ground. Because a spinning child leans outward, keep other equipment well away from the basket, and inspect the bearing and basket welds during regular maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 to 6 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "1"
      }
     ],
-    "items2": [
+    "items": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
+      "h3Text": "A basket to hold",
+      "pText": "The basket wraps around the seat, so the child can hold on from any side while turning."
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
+      "h3Text": "For ages 3 to 6",
+      "pText": "It is meant for the 3 to 6 years Key User Group and seats one child."
+     },
+     {
+      "h3Text": "Balance and body sense",
+      "pText": "Spinning helps young children develop balance and a sense of their body in motion, and many enjoy pushing themselves round."
+     },
+     {
+      "h3Text": "Fits small areas",
+      "pText": "Its small size means it can sit near a toddler swing or spring rider in a compact play area."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "1 child"
+     },
+     {
+      "label": "Colour",
+      "value": "Lavender"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSP02"
+     },
+     {
+      "label": "Range",
+      "value": "Merry Go Round"
+     }
+    ],
+    "careText": "The basket and post are galvanised steel finished in Lavender, and the seat is roto-moulded. We install it self-standing or grouted into the ground. Because a spinning child leans outward, keep other equipment well away from the basket, and inspect the bearing and basket welds during regular maintenance.",
+    "warrantyText": "Galvanised pipe on this spinner is covered for 3 years and bearings for 1 year against manufacturing defects."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/merry-go-round.html"
+      },
+      "c": [
+       "our merry-go-rounds"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Flower Spinner",
+      "text": "Shaped like a flower and finished in Royal Turquoise, the Flower Spinner is a single-seat spinner for children in the 3 to 6 years Key User Group.",
+      "imgSrc": "/images/flower-spinner-product-catalogue.jpg",
+      "imgAlt": "Flower Spinner single-seat spinner in royal turquoise",
+      "href": "/corecraft/individual-equipment/merry-go-round/flower-spinner.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Cage Spinner",
+    "leadText": [
+     "Give children more to do around the Cage Spinner with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     },
+     {
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+     },
+     {
+      "name": "Straight Open Slide",
+      "text": "The 3 ft Straight Open Slide is the simplest slide in our range: a straight red and yellow chute with a steel ladder at the back and an open top.",
+      "imgSrc": "/images/Slides-1-3foot.jpg",
+      "imgAlt": "Straight Open Slide red and yellow straight open slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Cage Spinner",
+    "sku": "FPSP02",
+    "leadText": "Send us a photo of your play corner and we will suggest a spot for it."
    }
   }
  ],
@@ -390,5 +339,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

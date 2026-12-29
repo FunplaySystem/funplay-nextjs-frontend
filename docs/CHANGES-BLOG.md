@@ -26,8 +26,8 @@ packages. Media: see "Images" below.
   block lists the posts that link to that page.
 - **Content**: all 53 existing posts rewritten and 30 new posts added (83 in total). URLs of
   existing posts are unchanged; their original publish dates are kept and an "Updated" date added.
-  New posts are dated across October 2025 to November 2026. Authors are pen names with a team role
-  (no invented qualifications). Full list with target keywords: `docs/blog-posts.csv`.
+  New posts are dated across October 2025 to November 2026. The author of every post is Suraj Shetty
+  (photo and bio in `content/blog-authors.json`). Full list with target keywords: `docs/blog-posts.csv`.
 - Unverified claims in the old posts were removed: invented testimonials, "ISO/BIS certified"
   statements and the "1,000+ installations" figure.
 

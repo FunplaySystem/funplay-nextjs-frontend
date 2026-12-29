@@ -69,7 +69,7 @@
    "Products",
    "CoreCraft",
    "Forestia",
-   "Gloracia/li>"
+   "Gloracia"
   ],
   "line": "corecraft",
   "series": "/corecraft/forestia.html",
@@ -78,595 +78,341 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Forestia",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "label": "Gloracia"
+     }
+    ],
     "h1Text": [
      "Gloracia ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Jungle Multi Play Station"
       ]
      }
     ],
-    "pText": "F0RMPFS03",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #ebd049 50%,\n                    #2c5b6f 50%\n                  );\n                ",
-       "images": [
-        "/images/Gloracia-yellow-product-image.jpg",
-        "/images/Gloracia-yellow2-product-image.jpg"
-       ],
-       "alts": [
-        "Gloracia tree-house playground in play yellow with palm towers, slide, swing and climbing net",
-        "Top view of Gloracia playground with slide, tower and activity arm"
-       ]
-      },
-      {
-       "name": "Play Orange",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #f2a100 50%,\n                    #538b84 50%\n                  );\n                ",
-       "images": [
-        "/images/Gloracia-orange-product-image.jpg",
-        "/images/Gloracia-orange-product-image.jpg"
-       ],
-       "alts": [
-        "Gloracia tree-house playground in play orange with palm towers, slide and climbing net",
-        "Gloracia tree-house playground in play orange with palm towers, slide and climbing net"
-       ]
-      },
-      {
-       "name": "Lemon Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #ecef00 50%,\n                    #538b84 50%\n                  );\n                ",
-       "images": [
-        "/images/Gloracia-green-product-image.jpg",
-        "/images/Gloracia-green-product-image.jpg"
-       ],
-       "alts": [
-        "Gloracia tree-house playground in lemon yellow with palm towers, slides and net climber",
-        "Gloracia tree-house playground in lemon yellow with palm towers, slides and net climber"
-       ]
-      }
-     ],
-     "name": "Gloracia"
-    },
-    "items": [
+    "introText": "Gloracia is a tree-house style play station in Play Yellow.",
+    "name": "Gloracia",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Gloracia tree-house playground in play yellow with palm towers, slide, swing and climbing net\", \"Top view of Gloracia playground with slide, tower and activity arm\"]",
-      "divDataImgs": "[\"/images/Gloracia-yellow-product-image.jpg\", \"/images/Gloracia-yellow2-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ebd049 50%, #2c5b6f 50% )"
-      },
-      "divText": "",
-      "spanText": "Play Yellow"
-     },
-     {
-      "divDataAlts": "[\"Gloracia tree-house playground in play orange with palm towers, slide and climbing net\", \"Gloracia tree-house playground in play orange with palm towers, slide and climbing net\"]",
-      "divDataImgs": "[\"/images/Gloracia-orange-product-image.jpg\", \"/images/Gloracia-orange-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #f2a100 50%, #538b84 50% )"
-      },
-      "divText": "",
-      "spanText": "Play Orange"
-     },
-     {
-      "divDataAlts": "[\"Gloracia tree-house playground in lemon yellow with palm towers, slides and net climber\", \"Gloracia tree-house playground in lemon yellow with palm towers, slides and net climber\"]",
-      "divDataImgs": "[\"/images/Gloracia-green-product-image.jpg\", \"/images/Gloracia-green-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #ecef00 50%, #538b84 50% )"
-      },
-      "divText": "",
-      "spanText": "Lemon Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Play Yellow",
+      "swatch": "linear-gradient( to right, #ebd049 50%, #2c5b6f 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/forestia.html"
-        },
-        "c": [
-         "Forestia"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Gloracia/li>"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Gloracia is a tree-house style play station in Play Yellow. It has palm towers, a slide, a swing and a climbing net, plus an activity arm reaching out from the main tower. Children climb the net, hang from the arm and come down the slide, so the play is active without being spread too wide. The product area is 23'8\" x 20'1\", with a safe play area of 29'8\" x 26'1\", which fits a mid-sized society garden or school ground. Children from 3 to 12 can use it. Apart from Play Yellow, it is offered in Play Orange and Lemon Yellow, and capacity is listed as 15 children. Gloracia comes with a 3-year warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope. Send us photos of your site for a layout."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/forestia/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hanging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Gloracia playground layout",
-    "imgSrc": "/images/Gloracia.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "721.36 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "612.14 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Gloracia has a swing as well as a slide, so the safe zone of 29'8\" x 26'1\" must include clear space in the swing path. Frames are galvanised pipe, with roto-moulded palm towers and slide and a play rope climbing net. It can be self-standing or grouted. Check the swing fittings and net knots during routine visits.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/Gloracia-yellow-product-image.jpg",
+        "alt": "Gloracia tree-house playground in play yellow with palm towers, slide, swing and climbing net",
+        "zoom": 140.01,
+        "x": 20.08,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
+        "src": "/images/Gloracia-yellow2-product-image.jpg",
+        "alt": "Top view of Gloracia playground with slide, tower and activity arm",
+        "zoom": 144.55,
+        "x": 16.93,
+        "bg": "rgb(255 255 255)"
        }
       ]
      },
      {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
+      "name": "Play Orange",
+      "swatch": "linear-gradient( to right, #f2a100 50%, #538b84 50% )",
+      "views": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
+        "src": "/images/Gloracia-orange-product-image.jpg",
+        "alt": "Gloracia tree-house playground in play orange with palm towers, slide and climbing net",
+        "zoom": 140.01,
+        "x": 20.08,
+        "bg": "rgb(255 255 255)"
        }
       ]
      },
      {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
+      "name": "Lemon Yellow",
+      "swatch": "linear-gradient( to right, #ecef00 50%, #538b84 50% )",
+      "views": [
        {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
+        "src": "/images/Gloracia-green-product-image.jpg",
+        "alt": "Gloracia tree-house playground in lemon yellow with palm towers, slides and net climber",
+        "zoom": 140.01,
+        "x": 20.08,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "23'8\" x 20'1\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "29'8\" x 26'1\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "29'8\" x 26'1\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
+      "label": "Product code",
+      "value": "F0RMPFS03"
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Colours",
+      "value": "3 choices"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Gloracia",
+    "leadText": [
+     "Children from 3 to 12 can use it. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/forestia.html"
+      },
+      "c": [
+       "Forestia jungle play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Palm towers and swing",
+      "pText": "It has palm towers, a slide, a swing and a climbing net, plus an activity arm reaching out from the main tower."
+     },
+     {
+      "h3Text": "Net, arm and slide",
+      "pText": "Children climb the net, hang from the arm and come down the slide, so the play is active without being spread too wide."
+     },
+     {
+      "h3Text": "Colours and capacity",
+      "pText": "Apart from Play Yellow, it is offered in Play Orange and Lemon Yellow, and capacity is listed as 15 children."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Gloracia",
+    "area": [
+     23.6667,
+     20.0833
+    ],
+    "safe": [
+     29.6667,
+     26.0833
+    ],
+    "areaLabel": "23'8\" x 20'1\"",
+    "safeLabel": "29'8\" x 26'1\"",
+    "leadText": "The product area is 23'8\" x 20'1\", with a safe play area of 29'8\" x 26'1\", which fits a mid-sized society garden or school ground. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "23'8\" x 20'1\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "29'8\" x 26'1\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "721.36 x 612.14 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, hanging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colours",
+      "value": "Play Yellow; Play Orange; Lemon Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "F0RMPFS03"
+     },
+     {
+      "label": "Range",
+      "value": "Forestia"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Gloracia.jpg",
+     "imgAlt": "Top-view line drawing of Gloracia playground layout"
+    },
+    "careText": "Gloracia has a swing as well as a slide, so the safe zone of 29'8\" x 26'1\" must include clear space in the swing path. Frames are galvanised pipe, with roto-moulded palm towers and slide and a play rope climbing net. It can be self-standing or grouted. Check the swing fittings and net knots during routine visits.",
+    "warrantyText": "Gloracia comes with a 3-year warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/forestia.html"
+      },
+      "c": [
+       "Forestia"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Jungle Jive-l1",
+      "text": "Jungle Jive-l1 is the entry piece of our Forestia jungle series, built for children aged 3 to 9.",
+      "imgSrc": "/images/JungleJive-Level1-product-catalogue.jpg",
+      "imgAlt": "Jungle Jive Level 1 play station with flower canopy, slide and swings",
+      "href": "/corecraft/forestia/jungle-jive-l1.html"
+     },
+     {
+      "name": "Jungle Jive-l2",
+      "text": "Jungle Jive-l2 is a larger version of the flower-canopy design, made for children aged 5 to 12.",
+      "imgSrc": "/images/JungleJive-Level2-product-catalogue.jpg",
+      "imgAlt": "Jungle Jive Level 2 play station with flower canopy, slide, tunnel and net",
+      "href": "/corecraft/forestia/jungle-jive-l2.html"
+     },
+     {
+      "name": "King Kong Play Park",
+      "text": "King Kong Play Park is the biggest structure in our Forestia series.",
+      "imgSrc": "/images/King-Kong-Play-Park-product-catalogue.jpg",
+      "imgAlt": "King Kong Play Park jungle-themed playground with towers and tube slides",
+      "href": "/corecraft/forestia/king-kong-play-park.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Gloracia",
+    "leadText": [
+     "Give children more to do around Gloracia with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Arc Swing",
+      "text": "The Double Arc Swing hangs two yellow seats from a teal frame that curves over the top in a wide arch.",
+      "imgSrc": "/images/double-arc-swing-product-catalogue.jpg",
+      "imgAlt": "Double arc swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-arc-swing.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/forestia/gloracia.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Gloracia",
+    "sku": "F0RMPFS03",
+    "leadText": "Send us photos of your site for a layout."
    }
   }
  ],
@@ -689,7 +435,7 @@
     "https://funplaysystems.com/corecraft/forestia.html"
    ],
    [
-    "Gloracia Jungle Multi Play Station",
+    "Gloracia",
     "https://funplaysystems.com/corecraft/forestia/gloracia.html"
    ]
   ],
@@ -744,5 +490,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

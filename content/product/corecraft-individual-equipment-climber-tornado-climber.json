@@ -52,290 +52,250 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Tornado Climber"
-    ],
-    "pText": "FPCL21",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Horizon Teal",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #134d5b 50%,\n                    #99bebf 50%\n                  );\n                ",
-       "images": [
-        "/images/tornado-twist-climber-product-image.jpg"
-       ],
-       "alts": [
-        "Tornado Climber long rope net climbing course with tunnels, waves and a slide"
-       ]
-      }
-     ],
-     "name": "Tornado Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Tornado Climber long rope net climbing course with tunnels, waves and a slide\"]",
-      "divDataImgs": "[\"/images/tornado-twist-climber-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #134d5b 50%, #99bebf 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Tornado Climber"
+     }
+    ],
+    "h1Text": "Tornado Climber",
+    "introText": "The Tornado Climber is a long rope net course that children work through from start to finish.",
+    "name": "Tornado Climber",
+    "ratio": 1.56,
+    "colours": [
+     {
+      "name": "Horizon Teal",
+      "swatch": "linear-gradient( to right, #134d5b 50%, #99bebf 50% )",
+      "views": [
+       {
+        "src": "/images/tornado-twist-climber-product-image.jpg",
+        "alt": "Tornado Climber long rope net climbing course with tunnels, waves and a slide",
+        "zoom": 162.11,
+        "x": 30.72,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "59' x 23'10\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL21"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Tornado Climber",
+    "leadText": [
+     "The frame is Horizon Teal with dark netting. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Horizon Teal"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Climb, crawl and slide",
+      "pText": "The net rises in waves, passes through tunnels and ends with a slide, so one run mixes climbing, crawling and sliding."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Tornado Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The Tornado Climber is a long rope net course that children work through from start to finish. The net rises in waves, passes through tunnels and ends with a slide, so one run mixes climbing, crawling and sliding. It is a large piece, with a footprint of 54' x 18'10\" and a safe play area of 59' x 23'10\". That length suits a park edge, a resort lawn or a school ground where children can move in a line instead of crowding one spot. The frame is Horizon Teal with dark netting. Our 3-year warranty applies to the galvanised pipe frame, play rope and moulded parts. Send us your site measurements and we will show how the course runs across your ground."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The course is built on galvanised pipe posts carrying play rope nets, with a slide at the exit. Installation is self-standing or grouted depending on the ground. With a course this long, mark the 59' x 23'10\" safe play area before planning paths and benches, and inspect every net section and post fixing during routine maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "Where it suits",
+      "pText": "That length suits a park edge, a resort lawn or a school ground where children can move in a line instead of crowding one spot."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Tornado Climber",
+    "area": [
+     54.0,
+     18.8333
+    ],
+    "safe": [
+     59.0,
+     23.8333
+    ],
+    "areaLabel": "54' x 18'10\"",
+    "safeLabel": "59' x 23'10\"",
+    "leadText": "It is a large piece, with a footprint of 54' x 18'10\" and a safe play area of 59' x 23'10\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "54' x 18'10\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "59' x 23'10\""
+      "label": "Product area",
+      "value": "54' x 18'10\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "59' x 23'10\""
+     },
+     {
+      "label": "Colour",
+      "value": "Horizon Teal"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL21"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The course is built on galvanised pipe posts carrying play rope nets, with a slide at the exit. Installation is self-standing or grouted depending on the ground. With a course this long, mark the 59' x 23'10\" safe play area before planning paths and benches, and inspect every net section and post fixing during routine maintenance.",
+    "warrantyText": "Our 3-year warranty applies to the galvanised pipe frame, play rope and moulded parts."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Trampoline",
+      "text": "Our Trampoline is a round bouncing mat set flush into the ground, with a wide dark teal surround.",
+      "imgSrc": "/images/trampoline-product-catalogue.jpg",
+      "imgAlt": "In-ground round trampoline",
+      "href": "/corecraft/individual-equipment/climber/trampoline.html"
+     },
+     {
+      "name": "Wall Rock Climber",
+      "text": "The Wall Rock Climber is a green freestanding climbing wall dotted with multi-colour holds.",
+      "imgSrc": "/images/wall-rock-climber-product-catalogue.jpg",
+      "imgAlt": "Wall Rock Climber green climbing wall with multi-colour holds",
+      "href": "/corecraft/individual-equipment/climber/wall-rock-climber.html"
+     },
+     {
+      "name": "Wheel Thrill Climber",
+      "text": "Hanging rings, a rope net and a set of spinning wheels all share one A-frame on the Wheel Thrill Climber.",
+      "imgSrc": "/images/wheel-thril-climber-product-catalogue.jpg",
+      "imgAlt": "Wheel Thrill Climber A-frame with rope net, rings and spinning wheels",
+      "href": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Tornado Climber",
+    "leadText": [
+     "Give children more to do around the Tornado Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Roto Wheel Go Round",
+      "text": "The Roto Wheel Go Round puts an orange steering wheel at the centre of a small merry-go-round, with pink and blue seats around it.",
+      "imgSrc": "/images/Roto-Wheel-Go-Round-product-catalogue.jpg",
+      "imgAlt": "Roto Wheel Go Round merry-go-round with pink and blue seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-wheel-go-round.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Alligator Spring Rider",
+      "text": "Children sit on the back of a long Knight Blue alligator on this spring rider and rock it on its spring.",
+      "imgSrc": "/images/aligator-sr-product-catalogue.jpg",
+      "imgAlt": "Blue alligator-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/alligator-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/tornado-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Tornado Climber",
+    "sku": "FPCL21",
+    "leadText": "Send us your site measurements and we will show how the course runs across your ground."
    }
   }
  ],
@@ -390,5 +350,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

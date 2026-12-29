@@ -1,17 +1,20 @@
 {
  "path": "/projects/swr-railways.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "SWR Railways, Bengaluru: Playground Project | FunPlay",
   "description": "See the playground FunPlay Systems installed for South Western Railway in Bengaluru: safe, inclusive outdoor play equipment for a railway site.",
   "canonical": "https://funplaysystems.com/projects/swr-railways.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/swr-railways-bangalore/3.jpeg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": "/images/Ulta-Ghar-product-catalogue.jpg",
@@ -22,163 +25,166 @@
  },
  "sections": [
   {
-   "component": "SwrRailways",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "SWR Railways",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "BENGALURU"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "Safe, inclusive play equipment for a South Western Railway site in Bengaluru."
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "SWR Railways"
+     }
+    ],
+    "h1Text": "SWR Railways",
+    "introText": "Safe, inclusive play equipment for a South Western Railway site in Bengaluru. A castle play station, an upside-down house and a rope dome climber share the ground with spring riders.",
+    "photo": {
+     "src": "/images/projects/swr-railways-bangalore/3.jpeg",
+     "alt": "Play station with tube slide and dome climber at the SWR Railways project, Bengaluru"
+    },
+    "facts": [
+     {
+      "label": "Place",
+      "value": "Bengaluru, Karnataka"
+     },
+     {
+      "label": "Type of site",
+      "value": "Railway site"
+     },
+     {
+      "label": "Products installed",
+      "value": "6"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of SWR Railways",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "swr-railways",
+    "photos": [
+     {
+      "src": "/images/projects/swr-railways-bangalore/1.jpeg",
+      "alt": "Blue castle play station at the SWR Railways site, Bengaluru"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Upside-down house with a green tube slide at the SWR Railways site"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/feature-image.jpg",
+      "alt": "South Western Railway building with gardens"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeModels",
    "props": {
-    "pText": "Products Installed",
+    "h2Text": "Products installed here",
+    "leadText": [
+     "Open a product for its size, colours and full specifications. The site also has a ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+      },
+      "c": [
+       "Dumbo Spring Rider"
+      ]
+     },
+     "."
+    ],
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "The Bucket Spinner is a single light blue bucket seat mounted on a red tilted post.",
+        "imgSrc": "/images/bucket-spinner-product-catalogue.jpg",
+        "imgAlt": "Bucket spinner seat in light blue on a red post",
+        "href": "/corecraft/individual-equipment/merry-go-round/bucket-spinner-mgr.html"
+       },
+       {
+        "text": "Ulta Ghar is an upside-down house for children aged 3 to 8, built around a drop climber that surprises children the first time they find it.",
+        "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
+        "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
+        "href": "/funplay-originals/nature-sparsh/ulta-ghar.html"
+       },
+       {
+        "text": "Fortress Fun is a twin-tower castle with a tube slide and a climbing wall.",
+        "imgSrc": "/images/fortress-fun-product-catalogue.jpg",
+        "imgAlt": "Fortress Fun castle playground with tube slide, twin towers and climbing wall",
+        "href": "/corecraft/castle-crest/fortress-fun.html"
+       },
+       {
+        "text": "Shaped like a dome and strung like a spider web, the Orbit Climber gives a group of children a rope frame they can climb from any side.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
+        "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
+        "href": "/corecraft/individual-equipment/climber/orbit-climber.html"
+       },
+       {
+        "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+        "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+        "imgAlt": "Green dinosaur-shaped spring rider",
+        "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+       }
+      ]
+     }
+    ],
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
     "items": [
      {
-      "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
-      "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
-      "aHref": "/funplay-originals/nature-sparsh/ulta-ghar.html",
-      "aText": " View Product ",
-      "spanText": "Ulta Ghar",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "38.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient(to right, #1f584c 50%, #67472e 50%)"
-        }
-       }
-      ]
+      "h3Text": "Dindigul Resorts",
+      "text": "Dindigul, Tamil Nadu. An outdoor play area that keeps young guests busy while families relax.",
+      "imgSrc": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "imgAlt": "Play station with red and blue slides at a resort in Dindigul, Tamil Nadu",
+      "href": "/projects/dindigul-resorts-tamil-nadu.html"
      },
      {
-      "imgAlt": "Fortress Fun castle playground with tube slide, twin towers and climbing wall",
-      "imgSrc": "/images/fortress-fun-product-catalogue.jpg",
-      "aHref": "/corecraft/castle-crest/fortress-fun.html",
-      "aText": " View Product ",
-      "spanText": "Fortress Fun",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "59.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #bb0e0e 50%, #79c4d9 50% )"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #212c55 50%, #7bc4d9 50% )",
-         "marginLeft": "-10px"
-        }
-       },
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #c98c0f 50%, #3a6e69 50% )",
-         "marginLeft": "-10px"
-        }
-       }
-      ]
+      "h3Text": "St. Andrews High School",
+      "text": "Telangana. A school playground built for learning, climbing and active breaks.",
+      "imgSrc": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "imgAlt": "Children on a wooden play tower at St. Andrews High School, Telangana",
+      "href": "/projects/st-andrews-school.html"
      },
      {
-      "imgAlt": "Orbit Climber dome-shaped spider web rope climber",
-      "imgSrc": "/images/orbit-climber-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/climber/orbit-climber.html",
-      "aText": " View Product ",
-      "spanText": "Orbit Climber",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "9.9M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "21 USERS",
-      "items": [
-       {
-        "divStyle": {
-         "background": "linear-gradient( to right, #adbcbb 50%, #adbcbb 50% )"
-        }
-       }
-      ]
+      "h3Text": "Turquoise Grandeure",
+      "text": "Gujarat. An outdoor play and leisure space that brings families together.",
+      "imgSrc": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "imgAlt": "Play station with palm-tree posts between buildings at Turquoise Grandeure, Gujarat",
+      "href": "/projects/turquoise-grandeure.html"
      }
-    ],
-    "items2": [
-     {
-      "imgAlt": "\"Image coming soon\" graphic, replace with a real product photo",
-      "imgSrc": "/images/Image-coming-soon.jpg",
-      "aHref": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Dumbo Rider"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Green dinosaur-shaped spring rider",
-      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
-      "aHref": "/corecraft/individual-equipment/spring-rider/dino-rider.html",
-      "aText": " View Product ",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "d-inline-block text-dark-gray fs-19 fw-600"
-        },
-        "c": [
-         "Dino Rider"
-        ]
-       }
-      ]
-     }
-    ],
-    "aText": " View Product ",
-    "spanText": "Bucket Spinner",
-    "spanText2": "3+ YEARS",
-    "spanText3": "NA",
-    "spanText4": "1 USERS"
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/swr-railways.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at SWR Railways",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -202,5 +208,6 @@
    "name": "SWR Railways",
    "location": "BENGALURU"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

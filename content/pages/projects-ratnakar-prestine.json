@@ -1,7 +1,7 @@
 {
  "path": "/projects/ratnakar-prestine.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Ratnakar Prestine, Gujarat: Playground Project | FunPlay",
   "description": "See the premium outdoor play area FunPlay Systems installed at Ratnakar Prestine in Gujarat. Project photos of playground equipment for a residential site.",
@@ -10,7 +10,7 @@
   "og": {
    "og:type": "website",
    "og:url": "https://funplaysystems.com/projects/ratnakar-prestine.html",
-   "og:image": "https://funplaysystems.com/images/GROOVY-Img.jpg",
+   "og:image": "https://funplaysystems.com/images/projects/ratnakar-prestine-gujrat/1.jpg",
    "og:site_name": "FunPlay Systems",
    "og:locale": "en_IN"
   },
@@ -19,7 +19,8 @@
   }
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "h1": "Ratnakar Prestine",
  "data": {
@@ -31,77 +32,133 @@
  },
  "sections": [
   {
-   "component": "RatnakarPrestine",
+   "component": "ProjectHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Projects",
+      "href": "/Projects.html"
+     },
+     {
+      "label": "Ratnakar Prestine"
+     }
+    ],
     "h1Text": "Ratnakar Prestine",
-    "items": [
+    "introText": "A premium outdoor play area that suits the style of the Ratnakar Prestine residences in Gujarat. The equipment follows a narrow garden strip between the buildings.",
+    "photo": {
+     "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+     "alt": "Play tower with a blue slide in the garden strip at Ratnakar Prestine"
+    },
+    "facts": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "GUJARAT"
+      "label": "Place",
+      "value": "Gujarat"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "A premium outdoor play area that suits the style of the Ratnakar Prestine residences in Gujarat."
+      "label": "Type of site",
+      "value": "Housing"
+     },
+     {
+      "label": "Products installed",
+      "value": "Groovy, Crestro"
      }
     ]
    }
   },
   {
-   "component": "Section5",
+   "component": "ProjectPhotos",
    "props": {
-    "pText": "School Playground Setup"
+    "h2Text": "Photos of Ratnakar Prestine",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "ratnakar-prestine",
+    "photos": [
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/feature-image.jpg",
+      "alt": "Play equipment between the towers of Ratnakar Prestine, Gujarat"
+     },
+     {
+      "src": "/images/projects/ratnakar-prestine-gujrat/3.jpg",
+      "alt": "Ratnakar Prestine play area seen from above"
+     }
+    ]
    }
   },
   {
-   "component": "Section6",
+   "component": "RangeModels",
    "props": {
-    "pText": "Products Installed",
+    "h2Text": "Products installed here",
+    "leadText": "Open a product for its size, colours and full specifications.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Groovy is a cone-shaped net climber in Cherry Red that turns on a round base.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/GROOVY-Img.jpg",
+        "imgAlt": "Groovy rotating tepee net climber in red on a black round base",
+        "href": "/nexlev-series/pinnacle/groovy.html"
+       },
+       {
+        "text": "Crestro is a four-seat see saw in Lemon Green, with two parallel beams on one shared pivot.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/CRESTRO-Img.jpg",
+        "imgAlt": "Crestro four-seat see saw in lemon green",
+        "href": "/nexlev-series/pinnacle/crestro.html"
+       }
+      ]
+     }
+    ],
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
     "items": [
      {
-      "imgAlt": "Groovy rotating tepee net climber in red on a black round base",
-      "imgSrc": "/images/GROOVY-Img.jpg",
-      "aHref": "/nexlev-series/pinnacle/groovy.html",
-      "aText": " View Product ",
-      "spanText": "Groovy",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "2.4M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "8 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #1b1c1e 0% 33.33%, #3d110e 33.33% 66.66%, #fe3322 66.66% 100% )"
-      }
+      "h3Text": "Raymond",
+      "text": "Thane, Maharashtra. Planned with the project team from the site plan stage.",
+      "imgSrc": "/images/projects/raymond-thane/1.webp",
+      "imgAlt": "Rope climbers and slides beside the towers of the Raymond project, Thane",
+      "href": "/projects/raymond-thane.html"
      },
      {
-      "imgAlt": "Crestro four-seat see saw in lemon green",
-      "imgSrc": "/images/CRESTRO-Img.jpg",
-      "aHref": "/nexlev-series/pinnacle/crestro.html",
-      "aText": " View Product ",
-      "spanText": "Crestro",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "2.6M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "04 USERS",
-      "divStyle": {
-       "background": "linear-gradient( to right, #a1e230 50%, #151412 50% )"
-      }
+      "h3Text": "Royal Mangalam",
+      "text": "Mumbai, Maharashtra. Play, fitness and leisure side by side in a shared space.",
+      "imgSrc": "/images/projects/royal-mangalam-mumbai/2.jpg",
+      "imgAlt": "Indoor climbing cube with yellow bars at Royal Mangalam, Mumbai",
+      "href": "/projects/royal-mangalam.html"
+     },
+     {
+      "h3Text": "St. Andrews High School",
+      "text": "Telangana. A school playground built for learning, climbing and active breaks.",
+      "imgSrc": "/images/projects/st-andrews-school-telengana/7.jpg",
+      "imgAlt": "Children on a wooden play tower at St. Andrews High School, Telangana",
+      "href": "/projects/st-andrews-school.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/ratnakar-prestine.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Ratnakar Prestine",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -112,6 +169,10 @@
     "https://funplaysystems.com/"
    ],
    [
+    "Projects",
+    "https://funplaysystems.com/Projects.html"
+   ],
+   [
     "Ratnakar Prestine",
     "https://funplaysystems.com/projects/ratnakar-prestine.html"
    ]
@@ -120,5 +181,6 @@
    "name": "Ratnakar Prestine",
    "location": "GUJARAT"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

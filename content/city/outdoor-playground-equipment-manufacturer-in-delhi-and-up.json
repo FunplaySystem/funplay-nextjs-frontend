@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment in Delhi & Uttar Pradesh | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Delhi & Uttar Pradesh. Made in our Vasai factory. Get a free quote.",
@@ -22,721 +22,586 @@
  "styles": [
   "3fc2e7dd56"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Delhi & Uttar Pradesh",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Delhi & Uttar Pradesh"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Delhi & Uttar Pradesh",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Delhi & Uttar Pradesh by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Delhi & Uttar Pradesh"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Delhi & Uttar Pradesh"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Delhi and Uttar Pradesh see some of the widest swings in weather anywhere in India, from scorching May afternoons to foggy January mornings. FunPlay Systems designs and manufactures outdoor playground equipment for housing societies, schools, parks, institutions and townships across this region. Everything is made at our factory in Vasai East, Maharashtra, and sent north by road for installation by our team or a dealer in the north. The same warranty applies here as anywhere else in India."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/4.webp",
+      "alt": "FunPlay multi play station with red and blue slides at a resort in Tamil Nadu"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Buyers here vary a great deal. High-rise societies in Noida, Greater Noida and Ghaziabad want compact play areas for podiums and central lawns. Schools in Delhi, Lucknow, Kanpur and Agra want equipment that takes a full school day of use, while development authorities and municipal bodies need park equipment that can handle evening crowds. We plan each one from your site size, the age group and photos, and send a layout drawing with the safe play area marked."
+      "src": "/images/projects/st-andrews-school-telengana/2.jpg",
+      "alt": "Wooden play tower, tyre beam and rope pyramid by FunPlay at St. Andrews High School, Telangana"
      },
      {
-      "pText": "Discover top playground equipment manufacturers in Delhi, specializing in high-quality play solutions for parks and recreational areas. Here you can get details about our offerings."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+      "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Heat, dust and winter fog",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Summer in the plains brings very hot afternoons and dusty winds, so place slides and decks where buildings or trees shade them after midday. Lighter shades from our 15+ roto-moulded colours stay cooler than dark ones. Dust settles quickly in the dry months, and a wash before the evening rush keeps the equipment clean."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Winter brings the opposite problem. Dense fog leaves decks and steps damp for much of the morning, and the ground stays cold and wet. Rubber flooring on a well-drained base helps through both seasons and through the monsoon from late June to September. Galvanised steel and roto-moulded plastic do not rust, which matters when equipment stays wet for weeks."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "From NCR towers to towns across Uttar Pradesh",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Societies in the National Capital Region often build play areas on a podium above the parking, where we use a self-standing installation that leaves the waterproofing untouched. See our pages for ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-noida.html"
-           },
-           "c": [
-            "Noida"
-           ]
-          },
-          " and ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
-           },
-           "c": [
-            "Ghaziabad"
-           ]
-          },
-          ". In Lucknow, Kanpur, Varanasi and smaller district towns, more sites are open ground, so grouting the posts is usually the better choice."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Large public parks and school grounds benefit from structures that many children can share, such as our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands.html"
-           },
-           "c": [
-            "Play Lands multi play stations"
-           ]
-          },
-          ". Smaller colony parks can start with individual pieces and add more later. For the state capital, our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
-           },
-           "c": [
-            "Lucknow page"
-           ]
-          },
-          " has more detail."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Delhi & Uttar Pradesh",
+    "paragraphs": [
+     "Delhi and Uttar Pradesh see some of the widest swings in weather anywhere in India, from scorching May afternoons to foggy January mornings. FunPlay Systems designs and manufactures outdoor playground equipment for housing societies, schools, parks, institutions and townships across this region. Everything is made at our factory in Vasai East, Maharashtra, and sent north by road for installation by our team or a dealer in the north. The same warranty applies here as anywhere else in India.",
+     "Buyers here vary a great deal. High-rise societies in Noida, Greater Noida and Ghaziabad want compact play areas for podiums and central lawns. Schools in Delhi, Lucknow, Kanpur and Agra want equipment that takes a full school day of use, while development authorities and municipal bodies need park equipment that can handle evening crowds. We plan each one from your site size, the age group and photos, and send a layout drawing with the safe play area marked.",
+     "Discover top playground equipment manufacturers in Delhi, specializing in high-quality play solutions for parks and recreational areas. Here you can get details about our offerings."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Delhi & Uttar Pradesh",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you supply playground equipment in Delhi and across Uttar Pradesh?",
-       "a": "Yes. We manufacture at our Vasai factory and send equipment by road to Delhi, the NCR and towns across Uttar Pradesh. Installation is done by our own team or a dealer in the north."
-      },
-      {
-       "q": "Can play equipment go on a society podium in Noida or Ghaziabad?",
-       "a": "Yes. We install it self-standing, so the slab does not need deep drilling. Share the slab details and photos early so your structural consultant can confirm the load before we finalise the layout."
-      },
-      {
-       "q": "How do we keep a playground usable through a north Indian summer?",
-       "a": "Shade is the main step. Place slides and decks where buildings or trees cover them in the afternoon, choose lighter colours and add a gazebo or pergola from our garden decor range for waiting parents."
-      },
-      {
-       "q": "Can you plan equipment for a large public park?",
-       "a": "Yes. Share the park plan, the areas set aside for play and the age groups expected. We suggest equipment, mark the safe play areas on a layout drawing and quote for manufacture, dispatch and installation."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+     "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
     }
    }
   },
   {
-   "component": "CityCitiesWeSupplyIn",
+   "component": "CityTopics",
    "props": {
-    "spanText": "Delhi & Uttar Pradesh",
-    "h2Text": "Cities we supply in Delhi & Uttar Pradesh",
+    "topics": [
+     {
+      "title": "Heat, dust and winter fog",
+      "paragraphs": [
+       "Summer in the plains brings very hot afternoons and dusty winds, so place slides and decks where buildings or trees shade them after midday. Lighter shades from our 15+ roto-moulded colours stay cooler than dark ones. Dust settles quickly in the dry months, and a wash before the evening rush keeps the equipment clean.",
+       "Winter brings the opposite problem. Dense fog leaves decks and steps damp for much of the morning, and the ground stays cold and wet. Rubber flooring on a well-drained base helps through both seasons and through the monsoon from late June to September. Galvanised steel and roto-moulded plastic do not rust, which matters when equipment stays wet for weeks."
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+       "alt": "FunPlay play area on coloured rubber flooring at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "From NCR towers to towns across Uttar Pradesh",
+      "paragraphs": [
+       [
+        "Societies in the National Capital Region often build play areas on a podium above the parking, where we use a self-standing installation that leaves the waterproofing untouched. See our pages for ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-noida.html"
+         },
+         "c": [
+          "Noida"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
+         },
+         "c": [
+          "Ghaziabad"
+         ]
+        },
+        ". In Lucknow, Kanpur, Varanasi and smaller district towns, more sites are open ground, so grouting the posts is usually the better choice."
+       ],
+       [
+        "Large public parks and school grounds benefit from structures that many children can share, such as our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "Play Lands multi play stations"
+         ]
+        },
+        ". Smaller colony parks can start with individual pieces and add more later. For the state capital, our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
+         },
+         "c": [
+          "Lucknow page"
+         ]
+        },
+        " has more detail."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/dighe-garden-thane/5.jpg",
+       "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
+      }
+     },
+     {
+      "title": "Outdoor play equipment we supply in Delhi & Uttar Pradesh",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       "For a site in Delhi & Uttar Pradesh, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them."
+      ],
+      "photo": {
+       "src": "/images/projects/ratnakar-prestine-gujrat/1.jpg",
+       "alt": "FunPlay play structure beside a lawn at Ratnakar Prestine, Gujarat"
+      }
+     },
+     {
+      "title": "Playgrounds for schools and play schools in Delhi & Uttar Pradesh",
+      "paragraphs": [
+       [
+        "A school ground is used by many children at once, in short breaks. Equipment with several ways up and down keeps the queue moving. For play schools and nursery classes, choose low pieces such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/slide-3foot-height.html"
+         },
+         "c": [
+          "3 ft slides"
+         ]
+        },
+        ", spring riders and toddler swings. Primary classes can use taller slides, rope climbers and monkey bars."
+       ],
+       [
+        "We make the steel frames and the roto-moulded parts ourselves, so colours can be matched to your school building. Look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/st-andrews-school.html"
+         },
+         "c": [
+          "St. Andrews High School project"
+         ]
+        },
+        " for a finished courtyard, and at our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/school.html"
+         },
+         "c": [
+          "school playground equipment"
+         ]
+        },
+        " for ideas for Delhi & Uttar Pradesh."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Delhi & Uttar Pradesh",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai and goes to sites in Delhi & Uttar Pradesh by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you supply playground equipment in Delhi and across Uttar Pradesh?",
+      "a": "Yes. We manufacture at our Vasai factory and send equipment by road to Delhi, the NCR and towns across Uttar Pradesh. Installation is done by our own team or a dealer in the north."
+     },
+     {
+      "q": "Can play equipment go on a society podium in Noida or Ghaziabad?",
+      "a": "Yes. We install it self-standing, so the slab does not need deep drilling. Share the slab details and photos early so your structural consultant can confirm the load before we finalise the layout."
+     },
+     {
+      "q": "How do we keep a playground usable through a north Indian summer?",
+      "a": "Shade is the main step. Place slides and decks where buildings or trees cover them in the afternoon, choose lighter colours and add a gazebo or pergola from our garden decor range for waiting parents."
+     },
+     {
+      "q": "Can you plan equipment for a large public park?",
+      "a": "Yes. Share the park plan, the areas set aside for play and the age groups expected. We suggest equipment, mark the safe play areas on a layout drawing and quote for manufacture, dispatch and installation."
+     },
+     {
+      "q": "What is the price of playground equipment in Delhi & Uttar Pradesh?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bhalswa-jahangir-pur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Bhalswa Jahangir Pur"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Delhi & Uttar Pradesh?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Delhi & Uttar Pradesh, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Delhi & Uttar Pradesh take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-karawal-nagar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Karawal Nagar"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kirari-suleman-nagar.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kirari Suleman Nagar"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-nangloi-jat.html"
-        },
-        "c": [
-         "Playground equipment in Nangloi Jat"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-sultan-pur-majra.html"
-        },
-        "c": [
-         "Playground equipment in Sultan Pur Majra"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
-        },
-        "c": [
-         "Playground equipment in Agra"
-        ]
-       }
-      ]
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Cities we supply in Delhi & Uttar Pradesh",
+    "lead": "Open the page for your city to see local details.",
+    "links": [
+     {
+      "label": "Playground equipment in Bhalswa Jahangir Pur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bhalswa-jahangir-pur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-aligarh.html"
-        },
-        "c": [
-         "Playground equipment in Aligarh"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Karawal Nagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-karawal-nagar.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-allahabad.html"
-        },
-        "c": [
-         "Playground equipment in Allahabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kirari Suleman Nagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kirari-suleman-nagar.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-amroha.html"
-        },
-        "c": [
-         "Playground equipment in Amroha"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Nangloi Jat",
+      "href": "/outdoor-playground-equipment-manufacturer-in-nangloi-jat.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bahraich.html"
-        },
-        "c": [
-         "Playground equipment in Bahraich"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Sultan Pur Majra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sultan-pur-majra.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bareilly.html"
-        },
-        "c": [
-         "Playground equipment in Bareilly"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Agra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-agra.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bulandshahr.html"
-        },
-        "c": [
-         "Playground equipment in Bulandshahr"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Aligarh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-aligarh.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-etawah.html"
-        },
-        "c": [
-         "Playground equipment in Etawah"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Allahabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-allahabad.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-farrukhabad.html"
-        },
-        "c": [
-         "Playground equipment in Farrukhabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Bareilly",
+      "href": "/outdoor-playground-equipment-manufacturer-in-bareilly.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
-        },
-        "c": [
-         "Playground equipment in Fatehpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Fatehpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-firozabad.html"
-        },
-        "c": [
-         "Playground equipment in Firozabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-ghaziabad.html"
-        },
-        "c": [
-         "Playground equipment in Ghaziabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Gorakhpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-gorakhpur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-gorakhpur.html"
-        },
-        "c": [
-         "Playground equipment in Gorakhpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Hapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-hapur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-hapur.html"
-        },
-        "c": [
-         "Playground equipment in Hapur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Jaunpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-jaunpur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jaunpur.html"
-        },
-        "c": [
-         "Playground equipment in Jaunpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kanpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kanpur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-jhansi.html"
-        },
-        "c": [
-         "Playground equipment in Jhansi"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Khora, Ghaziabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kanpur.html"
-        },
-        "c": [
-         "Playground equipment in Kanpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Loni",
+      "href": "/outdoor-playground-equipment-manufacturer-in-loni.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-khora-ghaziabad.html"
-        },
-        "c": [
-         "Playground equipment in Khora, Ghaziabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Lucknow",
+      "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-loni.html"
-        },
-        "c": [
-         "Playground equipment in Loni"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mathura",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mathura.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-lucknow.html"
-        },
-        "c": [
-         "Playground equipment in Lucknow"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mau",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mau.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mathura.html"
-        },
-        "c": [
-         "Playground equipment in Mathura"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Meerut",
+      "href": "/outdoor-playground-equipment-manufacturer-in-meerut.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mau.html"
-        },
-        "c": [
-         "Playground equipment in Mau"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Mirzapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-mirzapur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-meerut.html"
-        },
-        "c": [
-         "Playground equipment in Meerut"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Moradabad",
+      "href": "/outdoor-playground-equipment-manufacturer-in-moradabad.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-mirzapur.html"
-        },
-        "c": [
-         "Playground equipment in Mirzapur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Muzaffarnagar",
+      "href": "/outdoor-playground-equipment-manufacturer-in-muzaffarnagar.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-moradabad.html"
-        },
-        "c": [
-         "Playground equipment in Moradabad"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Noida",
+      "href": "/outdoor-playground-equipment-manufacturer-in-noida.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-muzaffarnagar.html"
-        },
-        "c": [
-         "Playground equipment in Muzaffarnagar"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Orai",
+      "href": "/outdoor-playground-equipment-manufacturer-in-orai.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-noida.html"
-        },
-        "c": [
-         "Playground equipment in Noida"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Raebareli",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-orai.html"
-        },
-        "c": [
-         "Playground equipment in Orai"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Rampur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-rampur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
-        },
-        "c": [
-         "Playground equipment in Raebareli"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Sambhal",
+      "href": "/outdoor-playground-equipment-manufacturer-in-sambhal.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-rampur.html"
-        },
-        "c": [
-         "Playground equipment in Rampur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Shahjahanpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-shahjahanpur.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-saharanpur.html"
-        },
-        "c": [
-         "Playground equipment in Saharanpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Unnao",
+      "href": "/outdoor-playground-equipment-manufacturer-in-unnao.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-sambhal.html"
-        },
-        "c": [
-         "Playground equipment in Sambhal"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-shahjahanpur.html"
-        },
-        "c": [
-         "Playground equipment in Shahjahanpur"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-unnao.html"
-        },
-        "c": [
-         "Playground equipment in Unnao"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
-        },
-        "c": [
-         "Playground equipment in Varanasi"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Varanasi",
+      "href": "/outdoor-playground-equipment-manufacturer-in-varanasi.html"
      }
     ]
    }
@@ -749,11 +614,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Delhi & Uttar Pradesh",
+    "Delhi & Uttar Pradesh",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
    ]
   ],
@@ -781,6 +646,42 @@
    [
     "Can you plan equipment for a large public park?",
     "Yes. Share the park plan, the areas set aside for play and the age groups expected. We suggest equipment, mark the safe play areas on a layout drawing and quote for manufacture, dispatch and installation."
+   ],
+   [
+    "What is the price of playground equipment in Delhi & Uttar Pradesh?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Delhi & Uttar Pradesh?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Delhi & Uttar Pradesh, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Delhi & Uttar Pradesh take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

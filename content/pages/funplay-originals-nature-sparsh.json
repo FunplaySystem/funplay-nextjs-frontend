@@ -1,7 +1,7 @@
 {
  "path": "/funplay-originals/nature-sparsh.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Nature Play Stations | Nature Sparsh | FunPlay",
   "description": "Nature Sparsh play stations by FunPlay Originals: natural-look towers, slides and nets for schools and townships.",
@@ -26,218 +26,235 @@
  },
  "sections": [
   {
-   "component": "NatureSparshNatureInspiredPlay",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "Nature Sparsh Nature-Inspired Play Stations",
-    "h2Text": "Nature Sparsh"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "FunPlay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Nature Sparsh"
+     }
+    ],
+    "h1Text": [
+     "Nature Sparsh ",
+     {
+      "tag": "span",
+      "c": [
+       "Nature-Inspired Play Stations"
+      ]
+     }
+    ],
+    "introText": "Wooden arches, barrels, card houses and an upside-down house. Our design team shaped these play stations around natural looks and simple forms that children already know.",
+    "models": [
+     "/funplay-originals/nature-sparsh/archies.html",
+     "/funplay-originals/nature-sparsh/aviral.html",
+     "/funplay-originals/nature-sparsh/barrel-barrel.html",
+     "/funplay-originals/nature-sparsh/card-cook.html",
+     "/funplay-originals/nature-sparsh/card-pyramid.html",
+     "/funplay-originals/nature-sparsh/fun.html",
+     "/funplay-originals/nature-sparsh/inframe.html",
+     "/funplay-originals/nature-sparsh/phula.html",
+     "/funplay-originals/nature-sparsh/ulta-ghar.html"
+    ],
+    "countText": "9 play stations",
+    "photo": {
+     "src": "/images/Aviral-1.jpg",
+     "alt": "Aviral banana yellow multi play station with tube slide and overhead net bridge",
+     "ratio": 1.75,
+     "zoom": 111.09,
+     "x": 5.49,
+     "bg": "rgb(255 245 218)",
+     "caption": "Aviral",
+     "href": "/funplay-originals/nature-sparsh/aviral.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
-    "items": [
+    "h2Text": "All 9 play stations",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
      {
       "items": [
        {
-        "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
-        "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
-        "aHref": "/funplay-originals/nature-sparsh/ulta-ghar.html",
-        "aText": " View Product ",
-        "spanText": "Ulta Ghar",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "38.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #1f584c 50%, #67472e 50% )"
-        }
-       },
-       {
-        "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
-        "imgSrc": "/images/aviral-product-catalogue.jpg",
-        "aHref": "/funplay-originals/nature-sparsh/aviral.html",
-        "aText": " View Product ",
-        "spanText": "Aviral",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "55.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #dab025 50%, #080808 50% )"
-        }
-       },
-       {
-        "imgAlt": "Phula wooden-look play station with spiral slide and stepping arch climber",
-        "imgSrc": "/images/Phula-product-catalogue.webp",
-        "aHref": "/funplay-originals/nature-sparsh/phula.html",
-        "aText": " View Product ",
-        "spanText": "Phula",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "52.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #cb8936 0% 33.33%, #ddc7ab 33.33% 66.66%, #2d1900 66.66% 100% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Archies wooden arch tower with yellow tube slide and blue slide on grass",
+        "text": "Archies is a compact wooden arch tower from our Nature Sparsh collection, made for two kinds of play at once.",
         "imgSrc": "/images/archies-product-catalogue.webp",
-        "aHref": "/funplay-originals/nature-sparsh/archies.html",
-        "aText": " View Product ",
-        "spanText": "Archies",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "17.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d8d239 0% 33.33%, #7aadc7 33.33% 66.66%, #543408 66.66% 100% )"
-        }
+        "imgAlt": "Archies wooden arch tower with yellow tube slide and blue slide on grass",
+        "href": "/funplay-originals/nature-sparsh/archies.html"
        },
        {
-        "imgAlt": "Barrel Barrel wooden play tower with blue wavy slide on grass",
+        "text": "Aviral is a multi play station in Banana Yellow with a minimal, open design.",
+        "imgSrc": "/images/aviral-product-catalogue.jpg",
+        "imgAlt": "Aviral banana yellow multi play station with tube slide and net bridge",
+        "href": "/funplay-originals/nature-sparsh/aviral.html"
+       },
+       {
+        "text": "Barrel Barrel is a play tower in the shape of a wooden barrel, with a Baby Blue wavy slide and a cage on top.",
         "imgSrc": "/images/barrel-barrel-product-catalogue.jpg",
-        "aHref": "/funplay-originals/nature-sparsh/barrel-barrel.html",
-        "aText": " View Product ",
-        "spanText": "Barrel Barrel",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "6.8M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #000000 0% 33.33%, #7aadc7 33.33% 66.66%, #6b410d 66.66% 100% )"
-        }
+        "imgAlt": "Barrel Barrel wooden play tower with blue wavy slide on grass",
+        "href": "/funplay-originals/nature-sparsh/barrel-barrel.html"
        },
        {
-        "imgAlt": "Card Pyramid triangular play tower in yellow and red",
-        "imgSrc": "/images/card-pyramid-product-catalogue.webp",
-        "aHref": "/funplay-originals/nature-sparsh/card-pyramid.html",
-        "aText": " View Product ",
-        "spanText": "Card Pyramid",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "4.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #ecd217 50%, #ce0c40 50% )"
-        }
-       }
-      ]
-     },
-     {
-      "items": [
-       {
-        "imgAlt": "Card Cook play station with red slide and net climber",
+        "text": "Card Cook is a card-themed play station in Sea Green and blue, built from folded panels with cut-outs.",
         "imgSrc": "/images/card-crook-product-catalogue.jpg",
-        "aHref": "/funplay-originals/nature-sparsh/card-cook.html",
-        "aText": " View Product ",
-        "spanText": "Card Cook",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "14.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #97d534 0% 33.33%, #1f79ad 33.33% 66.66%, #df346b 66.66% 100% )"
-        }
+        "imgAlt": "Card Cook play station with red slide and net climber",
+        "href": "/funplay-originals/nature-sparsh/card-cook.html"
        },
        {
-        "imgAlt": "Fun wooden play frame with red slide, monkey bars and climbers",
+        "text": "Card Pyramid builds a house of playing cards at child scale.",
+        "imgSrc": "/images/card-pyramid-product-catalogue.webp",
+        "imgAlt": "Card Pyramid triangular play tower in yellow and red",
+        "href": "/funplay-originals/nature-sparsh/card-pyramid.html"
+       },
+       {
+        "text": "Fun is a Nature Sparsh play frame built on wooden posts, with a red slide, monkey bars, overhead rings and coloured climbers.",
         "imgSrc": "/images/fun-thumb.jpg",
-        "aHref": "/funplay-originals/nature-sparsh/fun.html",
-        "aText": " View Product ",
-        "spanText": "Fun",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "20.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #f5ba00 0% 33.33%, #8bcd1e 33.33% 66.66%, #e11211 66.66% 100% )"
-        }
+        "imgAlt": "Fun wooden play frame with red slide, monkey bars and climbers",
+        "href": "/funplay-originals/nature-sparsh/fun.html"
        },
        {
-        "imgAlt": "Inframe tilted cube-frame play structure with lemon yellow tube slide",
+        "text": "Inframe is a tilted cube frame that invites children to picture themselves inside a picture frame and then find a way out.",
         "imgSrc": "/images/Inframe-product-catalogue.webp",
-        "aHref": "/funplay-originals/nature-sparsh/inframe.html",
-        "aText": " View Product ",
-        "spanText": "Inframe",
-        "spanText2": "5+ YEARS",
-        "spanText3": [
-         "22.3M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "21 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #c8d500 0% 33.33%, #142048 33.33% 66.66%, #c09b6d 66.66% 100% )"
-        }
+        "imgAlt": "Inframe tilted cube-frame play structure with lemon yellow tube slide",
+        "href": "/funplay-originals/nature-sparsh/inframe.html"
+       },
+       {
+        "text": "Phula is a long play station that children travel along from one end to the other.",
+        "imgSrc": "/images/Phula-product-catalogue.webp",
+        "imgAlt": "Phula wooden-look play station with spiral slide and stepping arch climber",
+        "href": "/funplay-originals/nature-sparsh/phula.html"
+       },
+       {
+        "text": "Ulta Ghar is an upside-down house for children aged 3 to 8, built around a drop climber that surprises children the first time they find it.",
+        "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
+        "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
+        "href": "/funplay-originals/nature-sparsh/ulta-ghar.html"
        }
       ]
      }
     ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/funplay-originals/nature-sparsh/archies.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/aviral.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/barrel-barrel.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/card-cook.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/card-pyramid.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/fun.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/inframe.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/phula.html"
+     },
+     {
+      "href": "/funplay-originals/nature-sparsh/ulta-ghar.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
+    "items": [
+     {
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
+     },
+     {
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
+     },
+     {
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from FunPlay Originals",
+    "items": [
+     {
+      "h3Text": "Kagzi",
+      "text": "Paper boat, plane, bird and frog as play structures.",
+      "imgSrc": "/images/Paper-Plane-product-catalogue.jpg",
+      "imgAlt": "Paper Plane play tower with yellow slides and paper-plane wings",
+      "href": "/funplay-originals/kagzi.html"
+     },
+     {
+      "h3Text": "Khel Khud",
+      "text": "Story-led towers, climbers and a new kind of see saw.",
+      "imgSrc": "/images/candilicious-play-product-catalogue.jpg",
+      "imgAlt": "Candilicious Play station with yellow panels and red tube slide",
+      "href": "/funplay-originals/khel-khud.html"
+     },
+     {
+      "h3Text": "Organic Play",
+      "text": "Snail, parrot, hen and leaf shapes to climb and slide.",
+      "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+      "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "h3Text": "Timeless Play",
+      "text": "Kite, chausar, puzzle and fugadi at playground size.",
+      "imgSrc": "/images/Chausar-product-catalogue.jpg",
+      "imgAlt": "Chausar board-game-inspired play structure with slides and climbers",
+      "href": "/funplay-originals/timeless-play.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/funplay-originals/nature-sparsh.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Nature Sparsh equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -299,5 +316,10 @@
     "https://funplaysystems.com/funplay-originals/nature-sparsh/ulta-ghar.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

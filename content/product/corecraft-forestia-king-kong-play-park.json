@@ -49,7 +49,7 @@
    "Products",
    "CoreCraft",
    "Forestia",
-   "King Kong Play Park/li>"
+   "King Kong Play Park"
   ],
   "line": "corecraft",
   "series": "/corecraft/forestia.html",
@@ -58,595 +58,333 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Forestia",
+      "href": "/corecraft/forestia.html"
+     },
+     {
+      "label": "King Kong Play Park"
+     }
+    ],
     "h1Text": [
      "King Kong Play Park ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Jungle Multi Play Station"
       ]
      }
     ],
-    "pText": "F0RMPFS05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Forest Green & Sand Beige",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #417c72 50%,\n                    #bfae93 50%\n                  );\n                ",
-       "images": [
-        "/images/King-Kong-Play-Park-1-product-image.jpg",
-        "/images/King-Kong-Play-Park-2-product-image.jpg",
-        "/images/King-Kong-Play-Park-3-product-image.jpg",
-        "/images/King-Kong-Play-Park-4-product-image.jpg"
-       ],
-       "alts": [
-        "King Kong Play Park large jungle-themed playground in forest green with towers, tube slides and bridges",
-        "Top view of King Kong Play Park showing central tower with radiating slides and bridges",
-        "King Kong Play Park jungle playground with central tower, climbing walls, nets and tube slides",
-        "Aerial view of King Kong Play Park jungle-themed play park on a circular safety surface"
-       ]
-      }
-     ],
-     "name": "King Kong Play Park"
-    },
-    "items": [
+    "introText": "King Kong Play Park is the biggest structure in our Forestia series.",
+    "name": "King Kong Play Park",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"King Kong Play Park large jungle-themed playground in forest green with towers, tube slides and bridges\", \"Top view of King Kong Play Park showing central tower with radiating slides and bridges\", \"King Kong Play Park jungle playground with central tower, climbing walls, nets and tube slides\", \"Aerial view of King Kong Play Park jungle-themed play park on a circular safety surface\"]",
-      "divDataImgs": "[\"/images/King-Kong-Play-Park-1-product-image.jpg\", \"/images/King-Kong-Play-Park-2-product-image.jpg\", \"/images/King-Kong-Play-Park-3-product-image.jpg\", \"/images/King-Kong-Play-Park-4-product-image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #417c72 50%, #bfae93 50% )"
-      },
-      "divText": "",
-      "spanText": "Forest Green & Sand Beige"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Forest Green & Sand Beige",
+      "swatch": "linear-gradient( to right, #417c72 50%, #bfae93 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/forestia.html"
-        },
-        "c": [
-         "Forestia"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "King Kong Play Park/li>"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "King Kong Play Park is the biggest structure in our Forestia series. A central tower in Forest Green and Sand Beige carries tube slides and bridges outward in several directions, with climbing walls and nets around it. The aerial view shows it on a circular safety surface, which is how we suggest laying it out. Children aged 3 to 12 can climb, slide, balance, hop and crawl across it, so a whole class or a crowd at a park can use it together. The product area is 50'1\" x 42'5\" and the safe play area is 56'1\" x 48'5\". Capacity is listed as 15 children. King Kong Play Park has a 3-year warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope. Talk to us about it for a municipal park, resort or large township."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/forestia/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Balancing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hopping"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Crawling"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of King Kong Play Park layout",
-    "imgSrc": "/images/King-Kong-Play-Park.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1526.54 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1292.86 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "A play park of this size is grouted on a prepared base, with the safe zone of 56'1\" x 48'5\" covered in rubber flooring. It uses galvanised pipe, roto-moulded tube slides, composite laminate walls and play rope nets. Plan maintenance access around the edge and check bridges, nets and slide joints on a set schedule.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/King-Kong-Play-Park-1-product-image.jpg",
+        "alt": "King Kong Play Park large jungle-themed playground in forest green with towers, tube slides and bridges",
+        "zoom": 102.04,
+        "x": 1.02,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/King-Kong-Play-Park-2-product-image.jpg",
+        "alt": "Top view of King Kong Play Park showing central tower with radiating slides and bridges",
+        "zoom": 144.55,
+        "x": 19.19,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
+        "src": "/images/King-Kong-Play-Park-3-product-image.jpg",
+        "alt": "King Kong Play Park jungle playground with central tower, climbing walls, nets and tube slides",
+        "zoom": 144.55,
+        "x": 23.4,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Balancing",
-      "imgSrc": "/images/Balancing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Balancing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hopping",
-      "imgSrc": "/images/hoping.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hopping"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Crawling",
-      "imgSrc": "/images/crawling.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Crawling"
-        ]
+        "src": "/images/King-Kong-Play-Park-4-product-image.jpg",
+        "alt": "Aerial view of King Kong Play Park jungle-themed play park on a circular safety surface",
+        "zoom": 144.55,
+        "x": 22.8,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "50'1\" x 42'5\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "56'1\" x 48'5\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "56'1\" x 48'5\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "F0RMPFS05"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on King Kong Play Park",
+    "leadText": [
+     "Capacity is listed as 15 children. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/forestia.html"
+      },
+      "c": [
+       "Forestia jungle play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Central tower",
+      "pText": "A central tower in Forest Green and Sand Beige carries tube slides and bridges outward in several directions, with climbing walls and nets around it."
+     },
+     {
+      "h3Text": "Circular layout",
+      "pText": "The aerial view shows it on a circular safety surface, which is how we suggest laying it out."
+     },
+     {
+      "h3Text": "Room for a crowd",
+      "pText": "Children aged 3 to 12 can climb, slide, balance, hop and crawl across it, so a whole class or a crowd at a park can use it together."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Balancing",
+      "icon": "/images/Balancing.svg"
+     },
+     {
+      "text": "Hopping",
+      "icon": "/images/hoping.svg"
+     },
+     {
+      "text": "Crawling",
+      "icon": "/images/crawling.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "King Kong Play Park",
+    "area": [
+     50.0833,
+     42.4167
+    ],
+    "safe": [
+     56.0833,
+     48.4167
+    ],
+    "areaLabel": "50'1\" x 42'5\"",
+    "safeLabel": "56'1\" x 48'5\"",
+    "leadText": "The product area is 50'1\" x 42'5\" and the safe play area is 56'1\" x 48'5\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "50'1\" x 42'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "56'1\" x 48'5\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1526.54 x 1292.86 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, balancing, hopping, crawling"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Forest Green & Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "F0RMPFS05"
+     },
+     {
+      "label": "Range",
+      "value": "Forestia"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/King-Kong-Play-Park.jpg",
+     "imgAlt": "Top-view line drawing of King Kong Play Park layout"
+    },
+    "careText": "A play park of this size is grouted on a prepared base, with the safe zone of 56'1\" x 48'5\" covered in rubber flooring. It uses galvanised pipe, roto-moulded tube slides, composite laminate walls and play rope nets. Plan maintenance access around the edge and check bridges, nets and slide joints on a set schedule.",
+    "warrantyText": "King Kong Play Park has a 3-year warranty on galvanised pipes, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/forestia.html"
+      },
+      "c": [
+       "Forestia"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Blossam Brook",
+      "text": "Blossam Brook brings the outdoors into the play structure.",
+      "imgSrc": "/images/BlossomBrook-product-catalogue.jpg",
+      "imgAlt": "Blossom Brook nature-themed multi play station with palm trees and slides",
+      "href": "/corecraft/forestia/blossam-brook.html"
+     },
+     {
+      "name": "Gloracia",
+      "text": "Gloracia is a tree-house style play station in Play Yellow.",
+      "imgSrc": "/images/Gloracia-product-catalogue.jpg",
+      "imgAlt": "Gloracia tree-house playground with palm towers, slides and climbing net",
+      "href": "/corecraft/forestia/gloracia.html"
+     },
+     {
+      "name": "Jungle Jive-l1",
+      "text": "Jungle Jive-l1 is the entry piece of our Forestia jungle series, built for children aged 3 to 9.",
+      "imgSrc": "/images/JungleJive-Level1-product-catalogue.jpg",
+      "imgAlt": "Jungle Jive Level 1 play station with flower canopy, slide and swings",
+      "href": "/corecraft/forestia/jungle-jive-l1.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with King Kong Play Park",
+    "leadText": [
+     "Give children more to do around King Kong Play Park with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/forestia/king-kong-play-park.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "King Kong Play Park",
+    "sku": "F0RMPFS05",
+    "leadText": "Talk to us about it for a municipal park, resort or large township."
    }
   }
  ],
@@ -669,7 +407,7 @@
     "https://funplaysystems.com/corecraft/forestia.html"
    ],
    [
-    "King Kong Play Park Jungle Multi Play Station",
+    "King Kong Play Park",
     "https://funplaysystems.com/corecraft/forestia/king-kong-play-park.html"
    ]
   ],
@@ -720,5 +458,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

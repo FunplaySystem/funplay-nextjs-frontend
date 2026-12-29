@@ -56,574 +56,322 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Play Lands",
+      "href": "/corecraft/play-lands.html"
+     },
+     {
+      "label": "Azure Space"
+     }
+    ],
     "h1Text": [
      "Azure Space ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Multi Play Station"
       ]
      }
     ],
-    "pText": "PLAMPFS07",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sky Blue & Knight Blue",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #66b0cf 50%,\n                    #202f5b 50%\n                  );\n                ",
-       "images": [
-        "/images/azure-scape-blue-3.jpg",
-        "/images/azure-scape-blue-2.jpg",
-        "/images/azure-scape-blue-1.jpg"
-       ],
-       "alts": [
-        "Azure Space space-themed multi play station in sky blue and knight blue with slides and towers",
-        "Top view of Azure Space playground showing towers, tube slide and connecting bridge",
-        "Aerial view of Azure Space space-themed playground on a blue safety surface"
-       ]
-      }
-     ],
-     "name": "Azure Space"
-    },
-    "items": [
+    "introText": "Azure Space is a space-themed multi play station from our CoreCraft Play Lands range, finished in Sky Blue and Knight Blue.",
+    "name": "Azure Space",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Azure Space space-themed multi play station in sky blue and knight blue with slides and towers\", \"Top view of Azure Space playground showing towers, tube slide and connecting bridge\", \"Aerial view of Azure Space space-themed playground on a blue safety surface\"]",
-      "divDataImgs": "[\"/images/azure-scape-blue-3.jpg\", \"/images/azure-scape-blue-2.jpg\", \"/images/azure-scape-blue-1.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #66b0cf 50%, #202f5b 50% )"
-      },
-      "divText": "",
-      "spanText": "Sky Blue & Knight Blue"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
+      "name": "Sky Blue & Knight Blue",
+      "swatch": "linear-gradient( to right, #66b0cf 50%, #202f5b 50% )",
+      "views": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/play-lands.html"
-        },
-        "c": [
-         "Play Lands"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Azure Space"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Azure Space is a space-themed multi play station from our CoreCraft Play Lands range, finished in Sky Blue and Knight Blue. Several towers are linked by a bridge, and a tube slide brings children down from the upper deck. Children climb up, cross over, hang from the bars and swing, and the listed capacity is 15 at a time. The age group starts at 3 years and key users are 3 to 12, so one structure covers both the younger and older children of a housing society. The product area is 33'11\" x 28'8\" and the safe play area is 39'11\" x 34'8\". Azure Space is covered by our 3-year warranty on galvanised pipe, roto-moulded parts, composite laminates and play rope. Send us your site plan and we will check whether it fits."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection2",
-   "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/corecraft/play-lands/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-12 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Activities"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Sliding"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Climbing"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hanging"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Swinging"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDiagram",
-   "props": {
-    "imgAlt": "Top-view line drawing of Azure Scape multi play station layout",
-    "imgSrc": "/images/Azure-Scape.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1033.78 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "873.76 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications3",
-   "props": {
-    "pText": "Posts and frames are galvanised pipe, and the slides and panels are roto-moulded, so neither rusts in the monsoon. We install it self-standing or by grouting, depending on your ground. Lay rubber flooring or another impact-absorbing surface over the full 39'11\" x 34'8\" safe play area. Check bridge fixings, swing hardware and rope parts at regular intervals.",
-    "sectionStyle": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
+        "src": "/images/azure-scape-blue-3.jpg",
+        "alt": "Azure Space space-themed multi play station in sky blue and knight blue with slides and towers",
+        "zoom": 128.59,
+        "x": 14.23,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
+        "src": "/images/azure-scape-blue-2.jpg",
+        "alt": "Top view of Azure Space playground showing towers, tube slide and connecting bridge",
+        "zoom": 144.55,
+        "x": 21.52,
+        "bg": "rgb(255 255 255)"
        },
        {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Hanging",
-      "imgSrc": "/images/Hanging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hanging"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Swinging",
-      "imgSrc": "/images/Swinging.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Swinging"
-        ]
+        "src": "/images/azure-scape-blue-1.jpg",
+        "alt": "Aerial view of Azure Space space-themed playground on a blue safety surface",
+        "zoom": 144.55,
+        "x": 22.43,
+        "bg": "rgb(255 255 255)"
        }
       ]
      }
     ],
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items3": [
+    "facts": [
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "33'11\" x 28'8\""
+      "label": "Recommended age",
+      "value": "3 to 12 years"
      },
      {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "39'11\" x 34'8\""
-     }
-    ],
-    "divStyle2": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
+      "label": "Children at a time",
+      "value": "15"
      },
      {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
+      "label": "Safe play area",
+      "value": "39'11\" x 34'8\""
      },
      {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
+      "label": "Product code",
+      "value": "PLAMPFS07"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on Azure Space",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands multi play stations"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Towers, bridge and tube slide",
+      "pText": "Several towers are linked by a bridge, and a tube slide brings children down from the upper deck."
+     },
+     {
+      "h3Text": "Climb, cross and swing",
+      "pText": "Children climb up, cross over, hang from the bars and swing, and the listed capacity is 15 at a time."
+     },
+     {
+      "h3Text": "Younger and older together",
+      "pText": "The age group starts at 3 years and key users are 3 to 12, so one structure covers both the younger and older children of a housing society."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
+     },
+     {
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
+     },
+     {
+      "text": "Hanging",
+      "icon": "/images/Hanging.svg"
+     },
+     {
+      "text": "Swinging",
+      "icon": "/images/Swinging.svg"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Azure Space",
+    "area": [
+     33.9167,
+     28.6667
+    ],
+    "safe": [
+     39.9167,
+     34.6667
+    ],
+    "areaLabel": "33'11\" x 28'8\"",
+    "safeLabel": "39'11\" x 34'8\"",
+    "leadText": "The product area is 33'11\" x 28'8\" and the safe play area is 39'11\" x 34'8\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "33'11\" x 28'8\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "39'11\" x 34'8\""
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "1033.78 x 873.76 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, hanging, swinging"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Sky Blue & Knight Blue"
+     },
+     {
+      "label": "Product code",
+      "value": "PLAMPFS07"
+     },
+     {
+      "label": "Range",
+      "value": "Play Lands"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Azure-Scape.jpg",
+     "imgAlt": "Top-view line drawing of Azure Scape multi play station layout"
+    },
+    "careText": "Posts and frames are galvanised pipe, and the slides and panels are roto-moulded, so neither rusts in the monsoon. We install it self-standing or by grouting, depending on your ground. Lay rubber flooring or another impact-absorbing surface over the full 39'11\" x 34'8\" safe play area. Check bridge fixings, swing hardware and rope parts at regular intervals.",
+    "warrantyText": "Azure Space is covered by our 3-year warranty on galvanised pipe, roto-moulded parts, composite laminates and play rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/play-lands.html"
+      },
+      "c": [
+       "Play Lands"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Coral Cascade",
+      "text": "Coral Cascade is built around a central tower, with climbing arms reaching out on each side.",
+      "imgSrc": "/images/Coral-Cascade-product-catalogue.jpg",
+      "imgAlt": "Coral Cascade multi play station in play orange with slides and climbing nets",
+      "href": "/corecraft/play-lands/coral-cascade.html"
+     },
+     {
+      "name": "Fun Field",
+      "text": "Fun Field is the second largest structure in our Play Lands range, with a product area of 44'10\" x 42'9\".",
+      "imgSrc": "/images/Fun-Field-product-catalogue.jpg",
+      "imgAlt": "Fun Field large jungle-themed multi play station with towers and slides",
+      "href": "/corecraft/play-lands/fun-field.html"
+     },
+     {
+      "name": "Giants Galore",
+      "text": "Giants Galore is the largest unit in Play Lands, covering 54'5\" x 47'1\" before the safe zone is added.",
+      "imgSrc": "/images/Giant-Galore-product-catalogue.jpg",
+      "imgAlt": "Giants Galore red and blue mega playground with towers and tube slides",
+      "href": "/corecraft/play-lands/giants-galore.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Azure Space",
+    "leadText": [
+     "Give children more to do around Azure Space with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "In-Curve Post Swing",
+      "text": "The In-Curve Post Swing has teal posts that bend inward at the top to hold two yellow seats.",
+      "imgSrc": "/images/crest-swing-product-catalogue.jpg",
+      "imgAlt": "Two-seat swing with curved teal posts and bird figure on the beam",
+      "href": "/corecraft/individual-equipment/swing/in-curve-post-swing.html"
+     },
+     {
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "Aeroplane Spring Rider",
+      "text": "The Aeroplane Spring Rider is a Forest Green aeroplane that rocks and bounces on a heavy spring.",
+      "imgSrc": "/images/airplane-sr-product-catalogue.jpg",
+      "imgAlt": "Green aeroplane-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/aeroplane-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/play-lands/azure-space.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Azure Space",
+    "sku": "PLAMPFS07",
+    "leadText": "Send us your site plan and we will check whether it fits."
    }
   }
  ],
@@ -646,7 +394,7 @@
     "https://funplaysystems.com/corecraft/play-lands.html"
    ],
    [
-    "Azure Space Multi Play Station",
+    "Azure Space",
     "https://funplaysystems.com/corecraft/play-lands/azure-space.html"
    ]
   ],
@@ -696,5 +444,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

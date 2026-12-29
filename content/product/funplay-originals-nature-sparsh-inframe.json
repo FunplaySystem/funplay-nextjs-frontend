@@ -52,598 +52,296 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Nature Sparsh",
+      "href": "/funplay-originals/nature-sparsh.html"
+     },
+     {
+      "label": "Inframe"
+     }
+    ],
     "h1Text": [
      "Inframe ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Nature Play Station"
       ]
      }
     ],
-    "pText": "FONS09",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Lemon Yellow",
-       "swatch": "\n                  background: conic-gradient(\n                    #c8d500 0% 33.33%,\n                    #142048 33.33% 66.66%,\n                    #c09b6d 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Inframe.jpg"
-       ],
-       "alts": [
-        "Inframe tilted cube-frame play structure in lemon yellow and navy with tube slide and nets"
-       ]
-      }
-     ],
-     "name": "Inframe"
-    },
-    "items": [
+    "introText": "Inframe is a tilted cube frame that invites children to picture themselves inside a picture frame and then find a way out.",
+    "name": "Inframe",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Inframe tilted cube-frame play structure in lemon yellow and navy with tube slide and nets\"]",
-      "divDataImgs": "[\"/images/Inframe.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #c8d500 0% 33.33%, #142048 33.33% 66.66%, #c09b6d 66.66% 100% )"
-      },
-      "divText": "",
-      "spanText": "Lemon Yellow"
+      "name": "Lemon Yellow",
+      "swatch": "conic-gradient( #c8d500 0% 33.33%, #142048 33.33% 66.66%, #c09b6d 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Inframe.jpg",
+        "alt": "Inframe tilted cube-frame play structure in lemon yellow and navy with tube slide and nets",
+        "zoom": 129.5,
+        "x": 14.75,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "21'9\" x 19'3\""
+     },
+     {
+      "label": "Product code",
+      "value": "FONS09"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Inframe",
+    "leadText": [
+     "See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh play stations"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Slide, nets and geoboard",
+      "pText": "The structure is Lemon Yellow with navy, and it carries a tube slide, rope nets, a spiral climber and a geoboard where children can make shapes."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "The mix of climbing, sliding and shape-making builds hand-eye coordination, arm strength, imagination and thinking skills."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/nature-sparsh.html"
-        },
-        "c": [
-         "Nature Sparsh"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Inframe"
-      ]
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductSpace",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "name": "Inframe",
+    "area": [
+     16.25,
+     14.75
+    ],
+    "safe": [
+     21.75,
+     19.25
+    ],
+    "areaLabel": "16'3\" x 14'9\"",
+    "safeLabel": "21'9\" x 19'3\"",
+    "leadText": "It suits ages 5 to 12, takes up to 15 children, and needs a safe play area of 21'9\" x 19'3\" for a product area of 16'3\" x 14'9\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "16'3\" x 14'9\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "21'9\" x 19'3\""
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imagination, hand-eye coordination, cognitive ability, arm strength"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Lemon Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FONS09"
+     },
+     {
+      "label": "Range",
+      "value": "Nature Sparsh"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Inframe-top.jpg",
+     "imgAlt": "Top-view line drawing of Inframe play structure with slide"
+    },
+    "careText": "The tilted cube is galvanised pipe with roto-moulded and composite parts and play rope nets. It is installed self-standing or grouted. Because the frame leans, check the safe zone on the low side carefully on our layout drawing. Inspect the geoboard ropes and the slide joints during regular maintenance.",
+    "warrantyText": "As part of our Nature Sparsh range it carries a 3-year warranty on its main materials.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/nature-sparsh.html"
+      },
+      "c": [
+       "Nature Sparsh"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Inframe is a tilted cube frame that invites children to picture themselves inside a picture frame and then find a way out. The structure is Lemon Yellow with navy, and it carries a tube slide, rope nets, a spiral climber and a geoboard where children can make shapes. It suits ages 5 to 12, takes up to 15 children, and needs a safe play area of 21'9\" x 19'3\" for a product area of 16'3\" x 14'9\". The mix of climbing, sliding and shape-making builds hand-eye coordination, arm strength, imagination and thinking skills. As part of our Nature Sparsh range it carries a 3-year warranty on its main materials. Write to sales@funplaysystems.com with your site details."
+      "name": "Phula",
+      "text": "Phula is a long play station that children travel along from one end to the other.",
+      "imgSrc": "/images/Phula-product-catalogue.webp",
+      "imgAlt": "Phula wooden-look play station with spiral slide and stepping arch climber",
+      "href": "/funplay-originals/nature-sparsh/phula.html"
+     },
+     {
+      "name": "Ulta Ghar",
+      "text": "Ulta Ghar is an upside-down house for children aged 3 to 8, built around a drop climber that surprises children the first time they find it.",
+      "imgSrc": "/images/Ulta-Ghar-product-catalogue.jpg",
+      "imgAlt": "Ulta Ghar upside-down house play structure with green tube slide",
+      "href": "/funplay-originals/nature-sparsh/ulta-ghar.html"
+     },
+     {
+      "name": "Archies",
+      "text": "Archies is a compact wooden arch tower from our Nature Sparsh collection, made for two kinds of play at once.",
+      "imgSrc": "/images/archies-product-catalogue.webp",
+      "imgAlt": "Archies wooden arch tower with yellow tube slide and blue slide on grass",
+      "href": "/funplay-originals/nature-sparsh/archies.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/nature-sparsh/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Inframe",
+    "leadText": [
+     "Give children more to do around Inframe with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Imagination"
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Hand-eye Coordination"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Cognitive Ability"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Arm Strength"
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Inframe play structure with slide",
-    "imgSrc": "/images/Inframe-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "1740 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "824 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "800 cm"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/nature-sparsh/inframe.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "The tilted cube is galvanised pipe with roto-moulded and composite parts and play rope nets. It is installed self-standing or grouted. Because the frame leans, check the safe zone on the low side carefully on our layout drawing. Inspect the geoboard ropes and the slide joints during regular maintenance.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imagination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Hand-eye Coordination"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Cognitive Ability"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Arm Strength"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "16'3\" x 14'9\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "21'9\" x 19'3\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Inframe",
+    "sku": "FONS09",
+    "leadText": "Write to sales@funplaysystems.com with your site details."
    }
   }
  ],
@@ -666,7 +364,7 @@
     "https://funplaysystems.com/funplay-originals/nature-sparsh.html"
    ],
    [
-    "Inframe Nature Play Station",
+    "Inframe",
     "https://funplaysystems.com/funplay-originals/nature-sparsh/inframe.html"
    ]
   ],
@@ -701,18 +399,6 @@
      "21'9\" x 19'3\""
     ],
     [
-     "Length",
-     "1740 cm"
-    ],
-    [
-     "Width",
-     "824 cm"
-    ],
-    [
-     "Height",
-     "800 cm"
-    ],
-    [
      "Activities",
      "Climbing Sliding"
     ],
@@ -722,5 +408,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

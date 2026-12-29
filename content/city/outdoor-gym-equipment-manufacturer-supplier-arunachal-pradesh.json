@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-gym-equipment-manufacturer-supplier-arunachal-pradesh.html",
  "type": "city-gym",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Outdoor Gym Equipment in Arunachal Pradesh | FunPlay",
   "description": "FunPlay Systems supplies outdoor gym and open-air fitness equipment to schools, societies and parks in Arunachal Pradesh. Made in our Vasai factory. Get a.",
@@ -19,8 +19,8 @@
    "twitter:card": "summary_large_image"
   }
  },
- "styles": [
-  "20b1669e7a"
+ "css": [
+  "/css/city-landing.css"
  ],
  "h1": "Outdoor Gym Equipment Manufacturer & Supplier in Arunachal Pradesh",
  "data": {
@@ -28,168 +28,442 @@
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/outdoor-gym-equipment-manufacturers-in-city.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Gym Equipment",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Arunachal Pradesh"
+     }
+    ],
+    "title": "Outdoor Gym Equipment Manufacturer & Supplier in Arunachal Pradesh",
+    "tagline": "Fun Fitness Range",
+    "points": [
+     "Walkers, presses, twisters and multi gyms from our own factory",
+     "For schools and departments in Arunachal Pradesh",
+     "Delivered from Vasai by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/7.jpg",
+     "alt": "FunPlay outdoor gym equipment installed at Dighe Garden, Thane"
     },
-    "pText": "Wellness Zone"
+    "formTitle": "Plan Your Outdoor Gym in Arunachal Pradesh",
+    "source": "outdoor-gym-equipment-arunachal-pradesh"
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentManufacturer",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityMachines",
    "props": {
-    "h1Text": [
-     "Outdoor Gym Equipment Manufacturer & Supplier in Arunachal Pradesh"
+    "title": "Open gym sets for Arunachal Pradesh",
+    "lead": "Use these as a first list, then add or remove machines to fit your site.",
+    "groups": [
+     {
+      "title": "Small space set",
+      "text": "Single posts and combination machines for a tight plot.",
+      "photo": {
+       "src": "/images/Leg-Lift-Post-product-catalogue.jpg",
+       "alt": "Leg Lift Post outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Leg Lift Post",
+        "href": "/corecraft/fun-fitness-equipment/leg-lift-post.html"
+       },
+       {
+        "label": "Standing Twister Single",
+        "href": "/corecraft/fun-fitness-equipment/standing-twister-single.html"
+       },
+       {
+        "label": "Shoulder Twirl",
+        "href": "/corecraft/fun-fitness-equipment/shoulder-twirl.html"
+       },
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Cum Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-cum-pendulum.html"
+       }
+      ]
+     },
+     {
+      "title": "School set",
+      "text": "Simple strength stations for older students, with a teacher nearby.",
+      "photo": {
+       "src": "/images/parallel-bar-product-catalogue.jpg",
+       "alt": "Parallel Bar outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Pull Up Station",
+        "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+       },
+       {
+        "label": "Parallel Bar",
+        "href": "/corecraft/fun-fitness-equipment/parallel-bar.html"
+       },
+       {
+        "label": "Step Trainer",
+        "href": "/corecraft/fun-fitness-equipment/step-trainer.html"
+       },
+       {
+        "label": "Leg Press",
+        "href": "/corecraft/fun-fitness-equipment/leg-press.html"
+       },
+       {
+        "label": "ABB Trainer",
+        "href": "/corecraft/fun-fitness-equipment/abb-trainer.html"
+       }
+      ]
+     },
+     {
+      "title": "Walking track set",
+      "text": "Stations to space along a path, a few steps apart.",
+      "photo": {
+       "src": "/images/leg-press-double-product-catalogue.jpg",
+       "alt": "Leg Press Double outdoor gym machine by FunPlay Systems"
+      },
+      "links": [
+       {
+        "label": "Fun Walker Single",
+        "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+       },
+       {
+        "label": "Leg Press Double",
+        "href": "/corecraft/fun-fitness-equipment/leg-press-double.html"
+       },
+       {
+        "label": "Twister Three Way",
+        "href": "/corecraft/fun-fitness-equipment/twister-three-way.html"
+       },
+       {
+        "label": "Pendulum",
+        "href": "/corecraft/fun-fitness-equipment/pendulum.html"
+       },
+       {
+        "label": "Tai Chi Double",
+        "href": "/corecraft/fun-fitness-equipment/tai-chi-double.html"
+       }
+      ]
+     }
     ]
    }
   },
   {
-   "component": "CitySection2",
-   "props": {}
-  },
-  {
-   "component": "CityDiv",
+   "component": "CityIntro",
    "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Outdoor gym equipment supplier in Arunachal Pradesh",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "FunPlay Systems supplies outdoor gym equipment across Arunachal Pradesh, from Itanagar and Naharlagun in the foothills to district towns higher in the hills. Our Fun Fitness machines are made at our factory in Vasai, near Mumbai, and reach the state by road through Assam. Our installation team or a dealer in the region then fixes each station on your site, grouted or self-standing depending on the ground. Pasighat and the other towns of the river valleys have more flat land, which allows a longer row of stations."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Typical buyers here are government departments, schools, colleges and town planning bodies that want a free place for people to exercise in the open. In a hill town the hardest part is usually finding level ground. Send us photos and rough measurements of the plot, even if it is only a narrow strip beside a road. We will suggest machines that fit and mark the clear space each one needs."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Planning an open gym for hills and long monsoons",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Arunachal Pradesh has long, heavy monsoons, and the foothill towns stay humid for much of the year. Higher places such as Tawang and Bomdila turn cold in winter and can see snow. Our frames are galvanised pipe, which resists rust in wet weather, and they carry a 3-year warranty. Bearings and springs carry 1 year, so plan a quick check of the moving parts after every monsoon."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "On a sloping site, cut a level terrace for each station rather than one large platform, and add a drain on the uphill side. Compact machines such as the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
-           },
-           "c": [
-            "Fun Walker Single"
-           ]
-          },
-          " and the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
-           },
-           "c": [
-            "Seating Twister Single"
-           ]
-          },
-          " suit small terraces. For a children's area on the same site, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
-           },
-           "c": [
-            "playground equipment in Arunachal Pradesh"
-           ]
-          },
-          "."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Outdoor gym equipment supplier in Arunachal Pradesh",
+    "paragraphs": [
+     "FunPlay Systems supplies outdoor gym equipment across Arunachal Pradesh, from Itanagar and Naharlagun in the foothills to district towns higher in the hills. Our Fun Fitness machines are made at our factory in Vasai, near Mumbai, and reach the state by road through Assam. Our installation team or a dealer in the region then fixes each station on your site, grouted or self-standing depending on the ground. Pasighat and the other towns of the river valleys have more flat land, which allows a longer row of stations.",
+     "Typical buyers here are government departments, schools, colleges and town planning bodies that want a free place for people to exercise in the open. In a hill town the hardest part is usually finding level ground. Send us photos and rough measurements of the plot, even if it is only a narrow strip beside a road. We will suggest machines that fit and mark the clear space each one needs."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Arunachal Pradesh",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Playground equipment in Arunachal Pradesh",
-       "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Can you deliver outdoor gym equipment to towns in Arunachal Pradesh?",
-       "a": "Yes. We dispatch from our Vasai factory by road and install through our own team or a dealer in the region. Tell us the town and how the site is reached, because some hill roads limit the size of truck that can get through."
-      },
-      {
-       "q": "Which outdoor gym machines need the least space?",
-       "a": "Single stations such as the Fun Walker Single, Leg Lift Post and Standing Twister Single take the least room. Share the plot size and we will show the clear area around each one on a layout drawing."
-      },
-      {
-       "q": "Does an open air gym need power or a trainer?",
-       "a": "Neither. Every machine works on the user's own body weight, so there is nothing to plug in or set up before use. A short sign at the entrance explaining each station helps first-time users get started."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/6-station-multi-gym-product-catalogue.jpg",
+     "alt": "6 Station Multi Gym outdoor gym frame by FunPlay Systems"
     }
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityTopics",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "Explore More Categories?",
-    "pText": "Discover a variety of other products tailored to your needs."
+    "topics": [
+     {
+      "title": "Planning an open gym for hills and long monsoons",
+      "paragraphs": [
+       "Arunachal Pradesh has long, heavy monsoons, and the foothill towns stay humid for much of the year. Higher places such as Tawang and Bomdila turn cold in winter and can see snow. Our frames are galvanised pipe, which resists rust in wet weather, and they carry a 3-year warranty. Bearings and springs carry 1 year, so plan a quick check of the moving parts after every monsoon.",
+       [
+        "On a sloping site, cut a level terrace for each station rather than one large platform, and add a drain on the uphill side. Compact machines such as the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/fun-walker-single.html"
+         },
+         "c": [
+          "Fun Walker Single"
+         ]
+        },
+        " and the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/seating-twister-single.html"
+         },
+         "c": [
+          "Seating Twister Single"
+         ]
+        },
+        " suit small terraces. For a children's area on the same site, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+         },
+         "c": [
+          "playground equipment in Arunachal Pradesh"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/Fun-Walker-Single-product-catalogue.jpg",
+       "alt": "Fun Walker Single outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Outdoor fitness equipment for schools and colleges in the hills",
+      "paragraphs": [
+       [
+        "School grounds in hill towns are small and busy. Fix strength stations along one edge, away from the drop, and keep the middle free for games. The ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/fun-fitness-equipment/pull-up-station.html"
+         },
+         "c": [
+          "Pull Up Station"
+         ]
+        },
+        " needs height more than floor area, and several students can take turns on it during a sports period."
+       ]
+      ],
+      "photo": {
+       "src": "/images/pull-up-station-product-catalogue.jpg",
+       "alt": "Pull Up Station outdoor gym machine by FunPlay Systems"
+      }
+     },
+     {
+      "title": "Preparing the site before the truck arrives",
+      "paragraphs": [
+       "Finish the levelled pads, drains and any retaining edge before dispatch, because waiting on site is costly in the hills. We mark every post position on the layout drawing for your contractor. Tell us the widest truck that can reach the town, and whether the last stretch needs a smaller vehicle."
+      ],
+      "photo": {
+       "src": "/images/Leg-Press-Cum-fun-Walker-Cum-Seating-Twister-product-catalogue.jpg",
+       "alt": "Leg Press Cum Fun Walker Cum Seating Twister outdoor gym machine by FunPlay Systems"
+      }
+     }
+    ]
    }
   },
   {
-   "component": "CityOurNetwork",
+   "component": "CityRelatedProducts",
    "props": {
-    "pText": "Andhra Pradesh | Arunachal Pradesh | Chhattisgarh | Himachal Pradesh | Jharkhand | Karnataka | Madhya Pradesh | Maharashtra | Meghalaya | Mizoram | Nagaland Rajasthan | Tamil Nadu | Telangana | Uttar Pradesh | Uttarakhand | West Bengal | Assam | Bihar | Haryana | Kerala | Manipur | Odisha | Punjab | Sikkim | Tripura | Goa Mumbai | Delhi | Bangalore | Hyderabad | Ahmedabad | Chennai | Kolkata | Gurgaon | Pune | Jaipur | Lucknow | Kanpur | Nagpur | Indore | Thane | Bhopal | Gujarat Visakhapatnam | Pimpri-Chinchwad | Patna | Vadodara | Ghaziabad | Ludhiana | Nashik | Ranchi | Faridabad | Meerut | Rajkot | Kalyan-Dombivli | Vasai-Virar | Kota Varanasi | Srinagar | Aurangabad | Dhanbad | Amritsar | Navi Mumbai | Allahabad | Howrah | Gwalior | Jabalpur | Coimbatore | Vijayawada | Jodhpur | Madurai | Mau Raipur | Chandigarh | Guwahati | Solapur | Hubli–Dharwad | Mysore | Tiruchirappalli | Bareilly | Aligarh | Tiruppur | Gurgaon | Moradabad | Jalandhar | Gaya | Kollam Bhubaneswar | Salem | Warangal | Mira-Bhayandar | Jalgaon | Guntur | Bhiwandi | Saharanpur | Gorakhpur | Bikaner | Amravati | Noida | Jamshedpur | Bhilai | Kochi Cuttack | Firozabad | Nellore | Bhavnagar | Dehradun | Durgapur | Asansol | Rourkela | Nanded | Kolhapur | Ajmer | Akola | Gulbarga | Jamnagar | Ujjain | Loni | Siliguri Jhansi | Ulhasnagar | Jammu | Sangli-Miraj & Kupwad | Mangalore | Erode | Belgaum | Ambattur | Tirunelveli | Malegaon | Thiruvananthapuram | Udaipur | Kakinada Davanagere | Kozhikode | Maheshtala | Rajpur Sonarpur | Rajahmundry | Bokaro | South Dumdum | Bellary | Patiala | Gopalpur | Agartala | Bhagalpur | Muzaffarnagar Bhatpara | Panihati | Latur | Dhule | Tirupati | Rohtak | Sagar | Korba | Bhilwara | Berhampur | Muzaffarpur | Ahmednagar | Mathura | Avadi | Kadapa | Alwar | Thrissur Kamarhati | Sambalpur | Bilaspur | Shahjahanpur | Satara | Bijapur | Kurnool | Rampur | Shimoga | Chandrapur | Junagadh | Alwar | Bardhaman | Kulti | Jalna | Barasat Nizamabad | Nizamabad | Parbhani | Tumkur | Khammam | Ozhukarai | Bihar Sharif | Panipat | Darbhanga | Bally | Aizawl | Dewas | Ichalkaranji | Karnal | Eluru | Durg Kirari Suleman Nagar | Purnia | Satna | Sonipat | Farrukhabad | Imphal | Ratlam | Hapur | Arrah | Anantapur | Karimnagar | Etawah | Ambarnath | Sikar | Rewa | Silchar North Dumdum | Bharatpur | Begusarai | New Delhi | Gandhidham | Baranagar | Tiruvottiyur | Pondicherry | Thoothukudi | Mirzapur | Raichur | Pali | Katni | Haridwar Ramagundam | Vijayanagaram | Tenali | Nagercoil | Sri Ganganagar | Karawal Nagar | Mango | Thanjavur | Bulandshahr | Uluberia | Sambhal | Singrauli | Nadiad | Bidar Secunderabad | Naihati | Yamunanagar | Bidhannagar | Pallavaram | Munger | Panchkula | Burhanpur | Raurkela Industrial Township | Kharagpur | Dindigul | Malda Gandhinagar | Hospet | Nangloi Jat | Ongole | Deoghar | Chapra | Haldia | Khandwa | Nandyal | Morena | Amroha | Anand | Bhind | Bhalswa Jahangir Pur |Morbi | Guna Madhyamgram | Bhiwani | Berhampore | Ambala | Fatehpur | Raebareli | Khora, Ghaziabad | Chittoor | Bhusawal | Orai | Bahraich | Phusro | Vellore | Mehsana | Sirsa Raiganj | Danapur | Serampore | Sultan Pur Majra | Jaunpur | Panvel | Shivpuri | Surendranagar Dudhrej | Unnao | Chinsurah | Alappuzha | Kottayam | Machilipatnam Shimla | Adoni | Udupi | Katihar | Proddatur | Mahbubnagar | Saharsa | Dibrugarh | Jorhat | Hazaribagh | Hindupur | Nagaon | Sasaram |Hajipur | Giridih | Dehri | Hosur Bhimavaram | Kumbakonam | Bongaigaon | Madanapalle | Siwan | Bettiah | Ramgarh | Tinsukia | Guntakal | Srikakulam | Motihari | Dharmavaram | Tadepalligudem Gudivada | Phagwara | Narasaraopet | Suryapet | Miryalaguda | Tadipatri | Karaikudi | Kishanganj | Jamalpur | Kohima | Ballia | Amaravat | Dispur | Shillong | Kavali Tezpur | Jehanabad | Aurangabad | Gangtok | Panaji | Bengaluru | Itanagar | Agra",
-    "h4Text": "For Dealership Outside Arunachal Pradesh Contact Immediately"
+    "noun": "Outdoor Gym Equipment",
+    "cards": [
+     {
+      "title": "Fun Cycle",
+      "text": "A seated cycling movement that needs no electricity.",
+      "photo": {
+       "src": "/images/Fun-Cycle-product-catalogue.jpg",
+       "alt": "Fun Cycle outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-cycle.html"
+     },
+     {
+      "title": "8 Station Multi Gym",
+      "text": "Eight exercise stations on one structure for large parks and campuses.",
+      "photo": {
+       "src": "/images/8-station-multi-gym-product-catalogue.jpg",
+       "alt": "8 Station Multi Gym outdoor gym frame by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/8-station-multi-gym.html"
+     },
+     {
+      "title": "Fun Walker Double",
+      "text": "An air walker for two people, with a low-impact walking movement.",
+      "photo": {
+       "src": "/images/Fun-Walker-Double-product-catalogue.jpg",
+       "alt": "Fun Walker Double outdoor gym machine by FunPlay Systems"
+      },
+      "href": "/corecraft/fun-fitness-equipment/fun-walker-double.html"
+     }
+    ]
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers2",
+   "component": "CitySteps",
    "props": {
-    "spanText": "Arunachal Pradesh",
-    "h2Text": "Outdoor gym equipment suppliers near Arunachal Pradesh"
+    "title": "Outdoor gym delivery and installation in Arunachal Pradesh",
+    "lead": [
+     "You deal with the manufacturer at every step. The ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/blog/playground-equipment-installation-process.html"
+      },
+      "c": [
+       "installation process"
+      ]
+     },
+     " covers marking, foundations, assembly and a final safety check."
+    ],
+    "lists": [
+     {
+      "title": "What to send for a quote",
+      "items": [
+       "Length and width of the area",
+       "Photos of the ground from two or three sides",
+       "Who will use the gym, and how many at a time",
+       "Type of surface: soil, concrete or paving",
+       "Machines you already have in mind"
+      ]
+     },
+     {
+      "title": "What to keep ready on site",
+      "items": [
+       "Level ground, clear of stones and debris",
+       "Drainage, so rainwater does not collect",
+       "Access for the delivery vehicle",
+       "Water and power for the installation team",
+       "One contact person during installation"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the size, a few photos and who will use the gym by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every machine and the space around it marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The machines are packed at the factory in Vasai and sent to your site in Arunachal Pradesh by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs them and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
+    "items": [
+     {
+      "q": "Can you deliver outdoor gym equipment to towns in Arunachal Pradesh?",
+      "a": "Yes. We dispatch from our Vasai factory by road and install through our own team or a dealer in the region. Tell us the town and how the site is reached, because some hill roads limit the size of truck that can get through."
+     },
+     {
+      "q": "What is the price of outdoor gym equipment in Arunachal Pradesh?",
+      "a": "There is no single price, because each site needs a different set. The machines, the base, transport to Arunachal Pradesh and installation all count. Share your site size and photos for a quote with a layout drawing."
+     },
+     {
+      "q": "Which outdoor gym machines need the least space?",
+      "a": "Single stations such as the Fun Walker Single, Leg Lift Post and Standing Twister Single take the least room. Share the plot size and we will show the clear area around each one on a layout drawing."
+     },
+     {
+      "q": "Does an open air gym need power or a trainer?",
+      "a": "Neither. Every machine works on the user's own body weight, so there is nothing to plug in or set up before use. A short sign at the entrance explaining each station helps first-time users get started."
+     },
+     {
+      "q": "How long will an order for Arunachal Pradesh take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How many machines does an open gym need?",
+      "a": "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+     },
+     {
+      "q": "Which machines suit senior citizens?",
+      "a": [
+       {
+        "tag": "p",
+        "c": [
+         "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/outdoor-gym-equipment-for-senior-citizens.html"
+          },
+          "c": [
+           "outdoor gym equipment for senior citizens"
+          ]
+         },
+         " explains how each one is used."
+        ]
+       }
+      ]
+     },
+     {
+      "q": "Which flooring is best for an open gym?",
+      "a": "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+     },
+     {
+      "q": "Can children use outdoor gym equipment?",
+      "a": "The machines are made for adults and older teenagers. Younger children need play equipment made for their age, in a separate area. Put a sign with the minimum age beside the machines."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
+     }
+    ],
+    "heading": "Frequently asked questions",
+    "id": "faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Outdoor gym equipment in and around Arunachal Pradesh",
+    "lead": "We make and send open gyms to these places as well.",
+    "links": [
+     {
+      "label": "Outdoor gym equipment in Assam",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-assam.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Shillong",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-shillong.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Agartala",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-agartala.html"
+     },
+     {
+      "label": "Outdoor gym equipment across India",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-india.html"
+     },
+     {
+      "label": "Playground equipment in Arunachal Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-arunachal-pradesh.html"
+     }
+    ]
    }
   }
  ],
@@ -200,15 +474,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
-   ],
-   [
-    "India",
+    "Outdoor Gym Equipment",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-india.html"
    ],
    [
-    "Outdoor Gym Equipment Manufacturer & Supplier in Arunachal Pradesh",
+    "Arunachal Pradesh",
     "https://funplaysystems.com/outdoor-gym-equipment-manufacturer-supplier-arunachal-pradesh.html"
    ]
   ],
@@ -226,12 +496,40 @@
     "Yes. We dispatch from our Vasai factory by road and install through our own team or a dealer in the region. Tell us the town and how the site is reached, because some hill roads limit the size of truck that can get through."
    ],
    [
+    "What is the price of outdoor gym equipment in Arunachal Pradesh?",
+    "There is no single price, because each site needs a different set. The machines, the base, transport to Arunachal Pradesh and installation all count. Share your site size and photos for a quote with a layout drawing."
+   ],
+   [
     "Which outdoor gym machines need the least space?",
     "Single stations such as the Fun Walker Single, Leg Lift Post and Standing Twister Single take the least room. Share the plot size and we will show the clear area around each one on a layout drawing."
    ],
    [
     "Does an open air gym need power or a trainer?",
     "Neither. Every machine works on the user's own body weight, so there is nothing to plug in or set up before use. A short sign at the entrance explaining each station helps first-time users get started."
+   ],
+   [
+    "How long will an order for Arunachal Pradesh take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How many machines does an open gym need?",
+    "Six to eight stations suit most parks and societies, with a mix of cardio, strength and mobility. A small site can start with four, or with a multi gym that groups several exercises on one frame."
+   ],
+   [
+    "Which machines suit senior citizens?",
+    "Low-impact machines are the best start: the air walker, seated twister and tai chi wheels. Our article on outdoor gym equipment for senior citizens explains how each one is used."
+   ],
+   [
+    "Which flooring is best for an open gym?",
+    "Rubber flooring gives a comfortable, non-slip base and is the better choice under pull-up bars and monkey bars. Level concrete or paving can work under other machines. We can include rubber flooring in the same quote."
+   ],
+   [
+    "Can children use outdoor gym equipment?",
+    "The machines are made for adults and older teenagers. Younger children need play equipment made for their age, in a separate area. Put a sign with the minimum age beside the machines."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Ask us to show GST and transport as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

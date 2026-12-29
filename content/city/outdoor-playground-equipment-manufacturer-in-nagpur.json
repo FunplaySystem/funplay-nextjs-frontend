@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-nagpur.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Nagpur | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Nagpur. Made in our Vasai factory. Get a free quote.",
@@ -23,359 +23,465 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Nagpur",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection3",
+   "component": "CityHeroForm",
+   "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Nagpur"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Nagpur",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Nagpur by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+     "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
+    },
+    "formTitle": "Plan Your Playground in Nagpur"
+   }
+  },
+  {
+   "component": "CityStats",
    "props": {}
   },
   {
-   "component": "CityDownSection",
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Nagpur"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Nagpur summers are among the hottest in India, and anyone planning a playground here should start with the sun. FunPlay Systems supplies outdoor playground equipment to Nagpur's schools, housing societies and public gardens from our factory in Vasai, about 670 km away on the other side of Maharashtra."
+      "src": "/images/g13.jpg",
+      "alt": "Child climbing a rope net on a FunPlay geometric climber"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We have been making play equipment since 2002 and have more than 15,000 installations across India. For Nagpur and the wider Vidarbha region, we send the equipment by road and install it with our own team or a local dealer. Before we manufacture anything, you see a layout drawing with the safe play area marked for every piece, so the committee can approve the plan knowing how much space it needs."
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+      "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/g20.webp",
+      "alt": "FunPlay play station with orange slides and a swing set installed in a park"
+     },
+     {
+      "src": "/images/g1.jpg",
+      "alt": "FunPlay tree-house play structure with umbrella canopies and swing on artificial grass"
+     },
+     {
+      "src": "/images/g17.webp",
+      "alt": "Wooden tree house play structure with blue slide in a wooded park"
+     },
+     {
+      "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
+     },
+     {
+      "src": "/images/g11.jpg",
+      "alt": "Two children on black nest swings at a residential playground"
+     },
+     {
+      "src": "/images/g12.jpg",
+      "alt": "Child stepping across FunPlay balance pods on a rubber surface"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Designing for the Vidarbha summer",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "From April to early June, afternoon temperatures in Nagpur make bare metal and dark plastic uncomfortable to touch. Choose lighter colours for slides and decks, and place them facing north or east. A shade structure over the main play station lets children use it in the evening without waiting for the surface to cool."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Rubber flooring stays softer and cooler than concrete or hard, dry earth. Water the surrounding lawn in the evening, not the equipment, so moving parts do not stay wet."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Schools and societies in Nagpur",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Nagpur's schools often have large grounds, so they can place separate zones for nursery and primary children. Housing societies in the newer areas around the city usually want a compact play station near the clubhouse."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/corecraft/play-lands.html"
-           },
-           "c": [
-            "Play Lands"
-           ]
-          },
-          " multi play stations combine slides, climbers and decks in one unit. Schools that want something different can look at the ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/funplay-originals/timeless-play.html"
-           },
-           "c": [
-            "Timeless Play"
-           ]
-          },
-          " structures from our Funplay Originals range."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Clubhouse play areas work best when parents can sit nearby in the shade, so plan benches into the layout from the start."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Parks and public gardens",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Gardens maintained by the Nagpur Municipal Corporation see heavy evening use once the heat drops. Simple, sturdy pieces such as swings, see-saws and merry-go-rounds suit them, grouted into concrete so they stay firm. Galvanised steel and roto-moulded plastic come through the July to September monsoon without rusting."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "For adults and walkers in the same garden, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-nagpur.html"
-           },
-           "c": [
-            "outdoor gym equipment in Nagpur"
-           ]
-          },
-          ". In Maharashtra we have also completed a project for Raymond in Thane."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "From layout to installation",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Most Nagpur projects start with a few site photos sent on email or phone. We reply with suggested equipment and a layout drawing. Once the layout and quote are approved, our factory makes the equipment and dispatches it by road across Maharashtra."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Our team or a local dealer installs it with the method that suits your ground. Hard, dry soil is common in the region, and grouting into a concrete base keeps the posts firm through the year."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment manufacturer and supplier for Nagpur",
+    "paragraphs": [
+     "Nagpur summers are among the hottest in India, and anyone planning a playground here should start with the sun. FunPlay Systems supplies outdoor playground equipment to Nagpur's schools, housing societies and public gardens from our factory in Vasai, about 670 km away on the other side of Maharashtra.",
+     "We have been making play equipment since 2002 and have more than 15,000 installations across India. For Nagpur and the wider Vidarbha region, we send the equipment by road and install it with our own team or a local dealer. Before we manufacture anything, you see a layout drawing with the safe play area marked for every piece, so the committee can approve the plan knowing how much space it needs."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Nagpur",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 670 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Reference project in Maharashtra",
-       "value": "Raymond, Thane",
-       "href": "/projects/raymond-thane.html"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Nagpur",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-nagpur.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you deliver playground equipment to Nagpur?",
-       "a": "Yes. We manufacture at our factory in Vasai, send the equipment to Nagpur by road and install it with our own installation team or a local dealer. Vidarbha sites are reached by road from Vasai across the state."
-      },
-      {
-       "q": "Will the equipment get too hot in Nagpur's summer?",
-       "a": "Any surface in direct sun gets hot. Choose lighter colours, place slides away from the afternoon sun and add shade over the main structure. Children can then use it comfortably in the evening."
-      },
-      {
-       "q": "Which equipment suits a large school ground?",
-       "a": "A multi play station for younger children, and swings, climbers and see-saws for older pupils, spread across separate zones. Share the ground size and we will propose a layout."
-      },
-      {
-       "q": "What warranty do you give?",
-       "a": "The frame and plastic parts are covered for three years, including galvanised pipes, composite laminates and play rope. Springs and bearings are covered for one year. The cover is for manufacturing defects on equipment installed and maintained our way."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html",
-    "aText": "Maharashtra",
-    "spanText": "Nagpur",
-    "h2Text": "Playground equipment suppliers near Nagpur",
+    "topics": [
+     {
+      "title": "Designing for the Vidarbha summer",
+      "paragraphs": [
+       "From April to early June, afternoon temperatures in Nagpur make bare metal and dark plastic uncomfortable to touch. Choose lighter colours for slides and decks, and place them facing north or east. A shade structure over the main play station lets children use it in the evening without waiting for the surface to cool.",
+       "Rubber flooring stays softer and cooler than concrete or hard, dry earth. Water the surrounding lawn in the evening, not the equipment, so moving parts do not stay wet."
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     },
+     {
+      "title": "Schools and societies in Nagpur",
+      "paragraphs": [
+       "Nagpur's schools often have large grounds, so they can place separate zones for nursery and primary children. Housing societies in the newer areas around the city usually want a compact play station near the clubhouse.",
+       [
+        "Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "Play Lands"
+         ]
+        },
+        " multi play stations combine slides, climbers and decks in one unit. Schools that want something different can look at the ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals/timeless-play.html"
+         },
+         "c": [
+          "Timeless Play"
+         ]
+        },
+        " structures from our Funplay Originals range."
+       ],
+       "Clubhouse play areas work best when parents can sit nearby in the shade, so plan benches into the layout from the start."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Parks and public gardens",
+      "paragraphs": [
+       "Gardens maintained by the Nagpur Municipal Corporation see heavy evening use once the heat drops. Simple, sturdy pieces such as swings, see-saws and merry-go-rounds suit them, grouted into concrete so they stay firm. Galvanised steel and roto-moulded plastic come through the July to September monsoon without rusting.",
+       [
+        "For adults and walkers in the same garden, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-nagpur.html"
+         },
+         "c": [
+          "outdoor gym equipment in Nagpur"
+         ]
+        },
+        ". In Maharashtra we have also completed a project for Raymond in Thane."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+       "alt": "FunPlay play towers with striped tube slide at Praharsh Highland, Gujarat"
+      }
+     },
+     {
+      "title": "From layout to installation",
+      "paragraphs": [
+       "Most Nagpur projects start with a few site photos sent on email or phone. We reply with suggested equipment and a layout drawing. Once the layout and quote are approved, our factory makes the equipment and dispatches it by road across Maharashtra.",
+       "Our team or a local dealer installs it with the method that suits your ground. Hard, dry soil is common in the region, and grouting into a concrete base keeps the posts firm through the year."
+      ],
+      "photo": {
+       "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+       "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+      }
+     },
+     {
+      "title": "Kids play equipment for Nagpur playgrounds",
+      "paragraphs": [
+       [
+        "Children use a playground in different ways: some climb, some swing and some want to spin. That is why we make ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/climber.html"
+         },
+         "c": [
+          "climbers"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/merry-go-round.html"
+         },
+         "c": [
+          "merry-go-rounds"
+         ]
+        },
+        ", slides and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        ", along with larger ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "play stations"
+         ]
+        },
+        " that combine several activities."
+       ],
+       [
+        "For a site in Nagpur, tell us how many children will use the area at the busiest time. A station lets several of them play together, and moving pieces such as swings need more clear ground around them. For finished work in Maharashtra, see ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/projects/raymond-thane.html"
+         },
+         "c": [
+          "Raymond, Thane"
+         ]
+        },
+        "."
+       ]
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+       "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Nagpur",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 670 km away in a straight line, and goes to Nagpur by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you deliver playground equipment to Nagpur?",
+      "a": "Yes. We manufacture at our factory in Vasai, send the equipment to Nagpur by road and install it with our own installation team or a local dealer. Vidarbha sites are reached by road from Vasai across the state."
+     },
+     {
+      "q": "Will the equipment get too hot in Nagpur's summer?",
+      "a": "Any surface in direct sun gets hot. Choose lighter colours, place slides away from the afternoon sun and add shade over the main structure. Children can then use it comfortably in the evening."
+     },
+     {
+      "q": "Which equipment suits a large school ground?",
+      "a": "A multi play station for younger children, and swings, climbers and see-saws for older pupils, spread across separate zones. Share the ground size and we will propose a layout."
+     },
+     {
+      "q": "What warranty do you give?",
+      "a": "The frame and plastic parts are covered for three years, including galvanised pipes, composite laminates and play rope. Springs and bearings are covered for one year. The cover is for manufacturing defects on equipment installed and maintained our way."
+     },
+     {
+      "q": "What is the price of playground equipment in Nagpur?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-chandrapur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Chandrapur"
+         "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "Playground equipment cost in India"
+          ]
+         },
+         " also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Nagpur?",
+      "a": "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Nagpur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+     },
+     {
+      "q": "How long will an order for Nagpur take?",
+      "a": "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-amaravati.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Amaravati"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Which flooring is best under playground equipment?",
+      "a": "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+     },
+     {
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-amravati.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Amravati"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-akola.html"
-        },
-        "c": [
-         "Playground equipment in Akola"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-durg.html"
-        },
-        "c": [
-         "Playground equipment in Durg"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Nagpur",
+    "lead": "Looking for another location? These pages cover the places around Nagpur.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Nagpur? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-nagpur.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Nagpur"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Chandrapur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-chandrapur.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-        },
-        "c": [
-         "See all cities we serve in Maharashtra"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Amaravati",
+      "href": "/outdoor-playground-equipment-manufacturer-in-amaravati.html"
+     },
+     {
+      "label": "Playground equipment in Amravati",
+      "href": "/outdoor-playground-equipment-manufacturer-in-amravati.html"
+     },
+     {
+      "label": "Playground equipment in Akola",
+      "href": "/outdoor-playground-equipment-manufacturer-in-akola.html"
+     },
+     {
+      "label": "Playground equipment in Durg",
+      "href": "/outdoor-playground-equipment-manufacturer-in-durg.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Nagpur",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-nagpur.html"
+     },
+     {
+      "label": "All cities in Maharashtra",
+      "href": "/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
      }
     ]
    }
@@ -388,15 +494,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Maharashtra",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-maharashtra.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Nagpur",
+    "Nagpur",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-nagpur.html"
    ]
   ],
@@ -425,6 +527,42 @@
    [
     "What warranty do you give?",
     "The frame and plastic parts are covered for three years, including galvanised pipes, composite laminates and play rope. Springs and bearings are covered for one year. The cover is for manufacturing defects on equipment installed and maintained our way."
+   ],
+   [
+    "What is the price of playground equipment in Nagpur?",
+    "It depends on the size of the structure, the number of pieces, the flooring, transport and installation. Playground equipment cost in India also changes with the materials and the amount of customisation. Send us your plot size and age group and we will prepare a quote for your site."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Nagpur?",
+    "Yes. We manufacture the equipment ourselves in Vasai and sell directly to buyers in Nagpur, including schools, builders, housing societies and public bodies. Call, email or use the form on this page."
+   ],
+   [
+    "How long will an order for Nagpur take?",
+    "Allow at least 3 to 4 weeks for production once the layout and quote are approved, then time for transport and installation. The quote will carry the dates for your order."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Which flooring is best under playground equipment?",
+    "Rubber flooring is a good choice, because it cushions falls. It should cover the full safe play area of each piece, not only the ground under it. Avoid bare concrete or paving under swings, slides and climbers. We supply rubber flooring for play areas and can include it in the same quote."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

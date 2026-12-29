@@ -1,4 +1,18 @@
 {
+ "/images/playgyaan-the-journey-of-play.jpg": {
+  "w": 1280,
+  "h": 720,
+  "variants": [
+   [
+    480,
+    "/_img/480/playgyaan-the-journey-of-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/playgyaan-the-journey-of-play.jpg.webp"
+   ]
+  ]
+ },
  "/images/1-Seating-Cum-2-Standing-Twister-product-image.jpg": {
   "w": 1920,
   "h": 759,
@@ -16604,6 +16618,442 @@
    [
     960,
     "/_img/960/projects/turquoise-grandeure-gujrat/2.jpg.webp"
+   ]
+  ]
+ },
+ "/images/team-expo-cube.jpg": {
+  "w": 1080,
+  "h": 1350,
+  "variants": [
+   [
+    480,
+    "/_img/480/team-expo-cube.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/team-expo-cube.jpg.webp"
+   ]
+  ]
+ },
+ "/images/team-expo-slide.jpg": {
+  "w": 1280,
+  "h": 853,
+  "variants": [
+   [
+    480,
+    "/_img/480/team-expo-slide.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/team-expo-slide.jpg.webp"
+   ]
+  ]
+ },
+ "/images/children-dolphin-rider-society.jpg": {
+  "w": 589,
+  "h": 785,
+  "variants": []
+ },
+ "/images/girl-climbing-spinner-discs.jpg": {
+  "w": 589,
+  "h": 785,
+  "variants": []
+ },
+ "/images/jungle-play-tower-ahmedabad.webp": {
+  "w": 1200,
+  "h": 1190,
+  "variants": [
+   [
+    480,
+    "/_img/480/jungle-play-tower-ahmedabad.webp.webp"
+   ],
+   [
+    960,
+    "/_img/960/jungle-play-tower-ahmedabad.webp.webp"
+   ]
+  ]
+ },
+ "/images/play-area-jogeshwari-mumbai.webp": {
+  "w": 1600,
+  "h": 765,
+  "variants": [
+   [
+    480,
+    "/_img/480/play-area-jogeshwari-mumbai.webp.webp"
+   ],
+   [
+    960,
+    "/_img/960/play-area-jogeshwari-mumbai.webp.webp"
+   ]
+  ]
+ },
+ "/images/castle-play-station-navalur.webp": {
+  "w": 1600,
+  "h": 815,
+  "variants": [
+   [
+    480,
+    "/_img/480/castle-play-station-navalur.webp.webp"
+   ],
+   [
+    960,
+    "/_img/960/castle-play-station-navalur.webp.webp"
+   ]
+  ]
+ },
+ "/images/nicon-vista-play-station-video.jpg": {
+  "w": 1280,
+  "h": 720,
+  "variants": [
+   [
+    480,
+    "/_img/480/nicon-vista-play-station-video.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/nicon-vista-play-station-video.jpg.webp"
+   ]
+  ]
+ },
+ "/images/raymond-thane-play-area.webp": {
+  "w": 1600,
+  "h": 1032,
+  "variants": [
+   [
+    480,
+    "/_img/480/raymond-thane-play-area.webp.webp"
+   ],
+   [
+    960,
+    "/_img/960/raymond-thane-play-area.webp.webp"
+   ]
+  ]
+ },
+ "/images/tactica-sensory-play.jpg": {
+  "w": 998,
+  "h": 1000,
+  "variants": [
+   [
+    480,
+    "/_img/480/tactica-sensory-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/tactica-sensory-play.jpg.webp"
+   ]
+  ]
+ },
+ "/images/texture-zoo-sensory-play.jpg": {
+  "w": 998,
+  "h": 1000,
+  "variants": [
+   [
+    480,
+    "/_img/480/texture-zoo-sensory-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/texture-zoo-sensory-play.jpg.webp"
+   ]
+  ]
+ },
+ "/images/melora-sensory-play.jpg": {
+  "w": 994,
+  "h": 1000,
+  "variants": [
+   [
+    480,
+    "/_img/480/melora-sensory-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/melora-sensory-play.jpg.webp"
+   ]
+  ]
+ },
+ "/images/drizzle-disc-sensory-play.jpg": {
+  "w": 998,
+  "h": 1000,
+  "variants": [
+   [
+    480,
+    "/_img/480/drizzle-disc-sensory-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/drizzle-disc-sensory-play.jpg.webp"
+   ]
+  ]
+ },
+ "/images/flonote-sensory-play.jpg": {
+  "w": 998,
+  "h": 1000,
+  "variants": [
+   [
+    480,
+    "/_img/480/flonote-sensory-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/flonote-sensory-play.jpg.webp"
+   ]
+  ]
+ },
+ "/images/moire-play-sensory-play.jpg": {
+  "w": 998,
+  "h": 1000,
+  "variants": [
+   [
+    480,
+    "/_img/480/moire-play-sensory-play.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/moire-play-sensory-play.jpg.webp"
+   ]
+  ]
+ },
+ "/images/suraj-shetty.jpg": {
+  "w": 400,
+  "h": 400,
+  "variants": [
+   [
+    160,
+    "/_img/160/suraj-shetty.jpg.webp"
+   ],
+   [
+    400,
+    "/_img/400/suraj-shetty.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/dindigul-resorts-tamil-nadu/2.webp": {
+  "w": 1204,
+  "h": 1600,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/dindigul-resorts-tamil-nadu/2.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/dindigul-resorts-tamil-nadu/2.webp"
+   ]
+  ]
+ },
+ "/images/projects/dindigul-resorts-tamil-nadu/3.webp": {
+  "w": 1600,
+  "h": 1204,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/dindigul-resorts-tamil-nadu/3.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/dindigul-resorts-tamil-nadu/3.webp"
+   ]
+  ]
+ },
+ "/images/projects/gami-ved-nerul/play-station-merry-go-round.jpg": {
+  "w": 1254,
+  "h": 1254,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/gami-ved-nerul/play-station-merry-go-round.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/gami-ved-nerul/play-station-merry-go-round.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/gami-ved-nerul/play-station-climbing-wall.jpg": {
+  "w": 1254,
+  "h": 1254,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/gami-ved-nerul/play-station-climbing-wall.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/gami-ved-nerul/play-station-climbing-wall.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/gami-ved-nerul/merry-go-round.jpg": {
+  "w": 1536,
+  "h": 1536,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/gami-ved-nerul/merry-go-round.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/gami-ved-nerul/merry-go-round.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/gami-ved-nerul/see-saw.jpg": {
+  "w": 1254,
+  "h": 1254,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/gami-ved-nerul/see-saw.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/gami-ved-nerul/see-saw.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg": {
+  "w": 963,
+  "h": 1280,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/rustomjee-bella/climbing-wall-spiral-slide.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/rustomjee-bella/green-slide.jpg": {
+  "w": 963,
+  "h": 1280,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/rustomjee-bella/green-slide.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/rustomjee-bella/green-slide.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/rustomjee-bella/hopscotch-floor.jpg": {
+  "w": 800,
+  "h": 601,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/rustomjee-bella/hopscotch-floor.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg": {
+  "w": 800,
+  "h": 600,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/innovation-garden-bengaluru/witchs-enchantment-tree.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/innovation-garden-bengaluru/rock-climbing-wall.jpg": {
+  "w": 1086,
+  "h": 1448,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/innovation-garden-bengaluru/rock-climbing-wall.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/innovation-garden-bengaluru/rock-climbing-wall.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/innovation-garden-bengaluru/see-saw.jpg": {
+  "w": 800,
+  "h": 600,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/innovation-garden-bengaluru/see-saw.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/keya-the-lake-terraces/tree-house-slide.jpg": {
+  "w": 899,
+  "h": 1599,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/keya-the-lake-terraces/tree-house-slide.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/keya-the-lake-terraces/playground-overview.jpg": {
+  "w": 800,
+  "h": 449,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/keya-the-lake-terraces/playground-overview.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/keya-the-lake-terraces/blue-spiral-slide.jpg": {
+  "w": 899,
+  "h": 1599,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/keya-the-lake-terraces/blue-spiral-slide.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/nakshatra-van-thane/star-trail.jpg": {
+  "w": 800,
+  "h": 533,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/nakshatra-van-thane/star-trail.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/nakshatra-van-thane/hanging-steps.jpg": {
+  "w": 1024,
+  "h": 1536,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/nakshatra-van-thane/hanging-steps.jpg.webp"
+   ],
+   [
+    960,
+    "/_img/960/projects/nakshatra-van-thane/hanging-steps.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/nakshatra-van-thane/net-climber.jpg": {
+  "w": 584,
+  "h": 990,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/nakshatra-van-thane/net-climber.jpg.webp"
+   ]
+  ]
+ },
+ "/images/projects/nakshatra-van-thane/spiral-post-climber.jpg": {
+  "w": 575,
+  "h": 990,
+  "variants": [
+   [
+    480,
+    "/_img/480/projects/nakshatra-van-thane/spiral-post-climber.jpg.webp"
    ]
   ]
  }

@@ -54,525 +54,283 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Kukura"
-    ],
-    "pText": "FOO08",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multi Color",
-       "swatch": "\n                  background: conic-gradient(\n                    #181717 0% 25%,\n                    #3e9c00 25% 50%,\n                    #d4d200 50% 75%,\n                    #ca7600 75% 100%\n                  );\n                ",
-       "images": [
-        "/images/Kukura-1.jpg",
-        "/images/Kukura-2.jpg"
-       ],
-       "alts": [
-        "Kukura rooster-shaped spring rider in black, yellow and green",
-        "Side view of Kukura colourful rooster spring rider"
-       ]
-      }
-     ],
-     "name": "Kukura"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Kukura rooster-shaped spring rider in black, yellow and green\", \"Side view of Kukura colourful rooster spring rider\"]",
-      "divDataImgs": "[\"/images/Kukura-1.jpg\", \"/images/Kukura-2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #181717 0% 25%, #3e9c00 25% 50%, #d4d200 50% 75%, #ca7600 75% 100% )"
-      },
-      "divText": "",
-      "spanText": "Multi Color"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "label": "Kukura"
+     }
+    ],
+    "h1Text": "Kukura",
+    "introText": "Kukura is a rooster-shaped spring rider from our Organic Play collection, painted in black, yellow and green.",
+    "name": "Kukura",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Multi Color",
+      "swatch": "conic-gradient( #181717 0% 25%, #3e9c00 25% 50%, #d4d200 50% 75%, #ca7600 75% 100% )",
+      "views": [
+       {
+        "src": "/images/Kukura-1.jpg",
+        "alt": "Kukura rooster-shaped spring rider in black, yellow and green",
+        "zoom": 196.25,
+        "x": 47.82,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Kukura-2.jpg",
+        "alt": "Side view of Kukura colourful rooster spring rider",
+        "zoom": 196.25,
+        "x": 48.33,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 8 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Product area",
+      "value": "4'3\" x 11'"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO08"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Kukura",
+    "leadText": [
+     "It is meant for ages 3 to 8. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "A bird with character",
+      "pText": "It takes the plain spring rider and gives it a bird with character, which young children respond to straight away."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Sit and rock",
+      "pText": "A child sits on the rooster, holds on and rocks it back and forth, which is all the imagination play a three-year-old needs."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Fills a gap",
+      "pText": "Spring riders take very little ground, so Kukura can fill a gap beside a bench or near a toddler slide."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Riding",
+      "icon": "/images/riding.svg"
+     }
+    ],
+    "skillsText": "Skills it builds: imagination."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 8 years"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/organic-play.html"
-        },
-        "c": [
-         "Organic Play"
-        ]
-       }
-      ]
+      "label": "Minimum age",
+      "value": "3 years"
      },
      {
-      "liText": [
-       "Kukura"
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "4'3\" x 11'"
+     },
+     {
+      "label": "Safe play area",
+      "value": "Confirmed with your layout drawing"
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "129.54 x 335.28 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Riding"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Imagination"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multi Color"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO08"
+     },
+     {
+      "label": "Range",
+      "value": "Organic Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Kukura-top.jpg",
+     "imgAlt": "Top-view line drawing of Kukura spring rider"
+    },
+    "careText": "Kukura mounts on a steel spring that is fixed self-standing or grouted, depending on the ground. Give it space on all sides, because a spring rider tilts in every direction. Check the spring, handles and footrests at each service, and replace the spring under its 1-year cover if it shows a defect.",
+    "warrantyText": "The roto-moulded body has a 3-year warranty and the spring a 1-year warranty.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play"
       ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Monstera",
+      "text": "Monstera is a twin-tower play station whose frames copy the curved, split leaves of the monstera plant.",
+      "imgSrc": "/images/Monstera-product-catalogue.jpg",
+      "imgAlt": "Monstera leaf-themed twin-tower play station with yellow slides",
+      "href": "/funplay-originals/organic-play/monstera.html"
+     },
+     {
+      "name": "Pachkili",
+      "text": "Pachkili is a parrot-faced play tower in yellow and green that works as a small circuit.",
+      "imgSrc": "/images/Pachakili-product-catalogue.jpg",
+      "imgAlt": "Pachkili parrot-faced play tower with crawl tunnel and net climber",
+      "href": "/funplay-originals/organic-play/pachkili.html"
+     },
+     {
+      "name": "Shinga",
+      "text": "Shinga is a pair of spiral climbers shaped like a bull's horns, facing each other across a wavy balance path that forms the head.",
+      "imgSrc": "/images/Shinga-product-catalogue.jpg",
+      "imgAlt": "Shinga bull-horn spiral climbers in cherry red on a grass base",
+      "href": "/funplay-originals/organic-play/shinga.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductCards",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "id": "cross",
+    "h2Text": "Goes well with Kukura",
+    "leadText": [
+     "Give children more to do around Kukura with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Kukura is a rooster-shaped spring rider from our Organic Play collection, painted in black, yellow and green. It takes the plain spring rider and gives it a bird with character, which young children respond to straight away. A child sits on the rooster, holds on and rocks it back and forth, which is all the imagination play a three-year-old needs. It is meant for ages 3 to 8. Spring riders take very little ground, so Kukura can fill a gap beside a bench or near a toddler slide. The roto-moulded body has a 3-year warranty and the spring a 1-year warranty. Tell us how many riders you need and we will place them on your drawing."
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     },
+     {
+      "name": "Horse Merry-Go-Round",
+      "text": "Three colourful horse seats stand on the round platform of the Horse Merry-Go-Round.",
+      "imgSrc": "/images/horse-mgr-product-catalogue.jpg",
+      "imgAlt": "Horse merry-go-round with colourful horse seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/horse-mgr.html"
+     },
+     {
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "name": "Shrimp Slide",
+      "text": "The Shrimp Slide is a low red slide shaped like a curled shrimp, reached by a short steel ladder.",
+      "imgSrc": "/images/shrimp-slide-product-catalogue.jpg",
+      "imgAlt": "Red shrimp slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/shrimp-slide.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductGuides",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/organic-play/images/vertical-line-bg-medium-gray.svg')"
-    },
-    "items": [
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 3-8 years"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
-     },
-     {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Imagination"
-     }
-    ]
+    "path": "/funplay-originals/organic-play/kukura.html"
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductQuote",
    "props": {
-    "imgAlt": "Top-view line drawing of Kukura spring rider",
-    "imgSrc": "/images/Kukura-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "129.54 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "335.28 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications",
-   "props": {
-    "pText": "Kukura mounts on a steel spring that is fixed self-standing or grouted, depending on the ground. Give it space on all sides, because a spring rider tilts in every direction. Check the spring, handles and footrests at each service, and replace the spring under its 1-year cover if it shows a defect.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 8 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Riding",
-      "imgSrc": "/images/riding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Riding"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#e6f5fc",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Imagination"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "4'3\" x 11'"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "8'3\" x 4'11\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#e6f5fc"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Kukura",
+    "sku": "FOO08",
+    "leadText": "Tell us how many riders you need and we will place them on your drawing."
    }
   }
  ],
@@ -627,10 +385,6 @@
      "15"
     ],
     [
-     "Safe play area",
-     "8'3\" x 4'11\""
-    ],
-    [
      "Length",
      "129.54 cm"
     ],
@@ -652,5 +406,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

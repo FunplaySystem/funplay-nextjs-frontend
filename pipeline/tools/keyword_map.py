@@ -89,7 +89,7 @@ def main():
     for row in list(wb["Pages"].iter_rows(values_only=True))[1:]:
         if not row[0]:
             continue
-        u = row[0].replace("https://www.funplaysystems.com", HOST).replace(HOST, "") or "/"
+        u = row[0].replace("https://funplaysystems.com", HOST).replace(HOST, "") or "/"
         a = gp[u]
         a[2] = (a[2] * a[1] + float(row[4] or 0) * float(row[2] or 0)) / max(1, a[1] + float(row[2] or 0))
         a[0] += int(row[1] or 0); a[1] += int(row[2] or 0)

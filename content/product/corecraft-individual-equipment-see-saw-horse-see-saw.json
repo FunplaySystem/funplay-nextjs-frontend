@@ -52,290 +52,270 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "Horse See Saw"
-    ],
-    "pText": "FPSS05",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Knight Blue & Play Orange",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #253661 50%,\n                    #cf571b 50%\n                  );\n                ",
-       "images": [
-        "/images/HORSE-SEE-SAW-Product-Image.jpg"
-       ],
-       "alts": [
-        "Horse See Saw see saw with two blue horse-shaped seats"
-       ]
-      }
-     ],
-     "name": "Horse See Saw"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"Horse See Saw see saw with two blue horse-shaped seats\"]",
-      "divDataImgs": "[\"/images/HORSE-SEE-SAW-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #253661 50%, #cf571b 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "See Saw",
+      "href": "/corecraft/individual-equipment/see-saw.html"
+     },
+     {
+      "label": "Horse See Saw"
+     }
+    ],
+    "h1Text": "Horse See Saw",
+    "introText": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children.",
+    "name": "Horse See Saw",
+    "ratio": 1.75,
+    "colours": [
+     {
+      "name": "Knight Blue & Play Orange",
+      "swatch": "linear-gradient( to right, #253661 50%, #cf571b 50% )",
+      "views": [
+       {
+        "src": "/images/HORSE-SEE-SAW-Product-Image.jpg",
+        "alt": "Horse See Saw see saw with two blue horse-shaped seats",
+        "zoom": 136.87,
+        "x": 18.29,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "3 to 6 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "2"
+     },
+     {
+      "label": "Safe play area",
+      "value": "11' x 6'3\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS05"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Horse See Saw",
+    "leadText": [
+     "Colours are Knight Blue and Play Orange. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
       },
-      "divText": "",
-      "spanText": "Knight Blue & Play Orange"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground see saws"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Sit astride and rock",
+      "pText": "Each child sits astride a horse and holds on as they rock up and down."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "For ages 3 to 6",
+      "pText": "It is sized for the 3 to 6 years Key User Group and seats two."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
+      "h3Text": "Easy to grip",
+      "pText": "The horse shape gives younger children a seat they can grip with their knees, which helps them feel steady."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/see-saw.html"
-        },
-        "c": [
-         "See Saw"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Horse See Saw"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Two blue horse-shaped seats turn the Horse See Saw into a pretend ride for small children. Each child sits astride a horse and holds on as they rock up and down. It is sized for the 3 to 6 years Key User Group and seats two. The horse shape gives younger children a seat they can grip with their knees, which helps them feel steady. Allow 7' x 2'3\" for the see saw itself and 11' x 6'3\" for its safe play area. Colours are Knight Blue and Play Orange. It suits a play school, nursery or society toddler area. Galvanised pipe and roto-moulded horses are covered for 3 years against manufacturing defects. Ask us for a quote and layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The horses are roto-moulded plastic on a galvanised steel beam, so the see saw will not rust in humid weather. It can stand on its own base or be grouted into the ground. Place rubber flooring under both horses and check the pivot bearing, which carries a 1-year warranty, during maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3+ Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "3 - 6 Years"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "2"
+      "h3Text": "Where it suits",
+      "pText": "It suits a play school, nursery or society toddler area."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Horse See Saw",
+    "area": [
+     7.0,
+     2.25
+    ],
+    "safe": [
+     11.0,
+     6.25
+    ],
+    "areaLabel": "7' x 2'3\"",
+    "safeLabel": "11' x 6'3\"",
+    "leadText": "Allow 7' x 2'3\" for the see saw itself and 11' x 6'3\" for its safe play area. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "7' x 2'3\""
+      "label": "Recommended age",
+      "value": "3 to 6 years"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "11' x 6'3\""
+      "label": "Minimum age",
+      "value": "3 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "2 children"
+     },
+     {
+      "label": "Product area",
+      "value": "7' x 2'3\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "11' x 6'3\""
+     },
+     {
+      "label": "Colour",
+      "value": "Knight Blue & Play Orange"
+     },
+     {
+      "label": "Product code",
+      "value": "FPSS05"
+     },
+     {
+      "label": "Range",
+      "value": "See Saw"
+     }
+    ],
+    "careText": "The horses are roto-moulded plastic on a galvanised steel beam, so the see saw will not rust in humid weather. It can stand on its own base or be grouted into the ground. Place rubber flooring under both horses and check the pivot bearing, which carries a 1-year warranty, during maintenance.",
+    "warrantyText": "Galvanised pipe and roto-moulded horses are covered for 3 years against manufacturing defects."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/see-saw.html"
+      },
+      "c": [
+       "our see saws"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Rainbow See Saw",
+      "text": "The Rainbow See Saw sets two blue seats on an arched beam shaped like a rainbow.",
+      "imgSrc": "/images/rainbow-see-saw-product-catalogue.jpg",
+      "imgAlt": "Rainbow see saw with two blue seats on an arched frame",
+      "href": "/corecraft/individual-equipment/see-saw/rainbow-see-saw.html"
+     },
+     {
+      "name": "Standing See Saw",
+      "text": "On the Standing See Saw, children ride on their feet.",
+      "imgSrc": "/images/standing-see-saw-product-catalogue.jpg",
+      "imgAlt": "Standing see saw with steel hoops and blue footrests",
+      "href": "/corecraft/individual-equipment/see-saw/standing-see-saw.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Horse See Saw",
+    "leadText": [
+     "Give children more to do around the Horse See Saw with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Toddler Swing",
+      "text": "Two toddler bucket swings hang from a teal palm-tree post on the Toddler Swing.",
+      "imgSrc": "/images/toddler-swing-product-catalogue.jpg",
+      "imgAlt": "Toddler swing with twin yellow bucket seats on a palm-tree post",
+      "href": "/corecraft/individual-equipment/swing/toddler-swing.html"
+     },
+     {
+      "name": "Cage Spinner",
+      "text": "On the Cage Spinner, a child sits on an orange seat inside a Lavender steel basket and spins around.",
+      "imgSrc": "/images/cage-spinner-product-catalogue.jpg",
+      "imgAlt": "Cage spinner with orange seat inside a steel basket",
+      "href": "/corecraft/individual-equipment/merry-go-round/cage-spinner.html"
+     },
+     {
+      "name": "Dino Spring Rider",
+      "text": "A Forest Green dinosaur sits on a spring in the Dino Spring Rider.",
+      "imgSrc": "/images/dinosaur-sr-product-catalogue.jpg",
+      "imgAlt": "Green dinosaur-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/dino-rider.html"
+     },
+     {
+      "name": "Straight Open Slide",
+      "text": "The 3 ft Straight Open Slide is the simplest slide in our range: a straight red and yellow chute with a steel ladder at the back and an open top.",
+      "imgSrc": "/images/Slides-1-3foot.jpg",
+      "imgAlt": "Straight Open Slide red and yellow straight open slide with steel ladder",
+      "href": "/corecraft/individual-equipment/slide-3foot-height/straight-open-slide.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/see-saw/horse-see-saw.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Horse See Saw",
+    "sku": "FPSS05",
+    "leadText": "Ask us for a quote and layout drawing."
    }
   }
  ],
@@ -398,5 +378,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

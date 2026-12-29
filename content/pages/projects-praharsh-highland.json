@@ -1,17 +1,20 @@
 {
  "path": "/projects/praharsh-highland.html",
  "type": "project",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Praharsh Highland, Gujarat: Playground Project | FunPlay",
   "description": "See the outdoor play area FunPlay Systems built for Praharsh Highland, a residential project in Gujarat. Photos of the installed playground equipment.",
   "canonical": "https://funplaysystems.com/projects/praharsh-highland.html",
   "robots": null,
-  "og": {},
+  "og": {
+   "og:image": "https://funplaysystems.com/images/projects/praharsh-highland-gujrat/2.jpg"
+  },
   "twitter": {}
  },
  "css": [
-  "/css/projects.css"
+  "/css/product.css",
+  "/css/range.css"
  ],
  "data": {
   "cardImage": "/images/GLORY-Img.jpg",
@@ -22,89 +25,145 @@
  },
  "sections": [
   {
-   "component": "PraharshHighland",
+   "component": "ProjectHero",
    "props": {
-    "h1Text": "Praharsh Highland",
-    "items": [
+    "crumbs": [
      {
-      "divClass": "hero-subtitle alt-font text-white fw-400 fs-20 lh-1",
-      "divId": "hero-subtitle",
-      "divText": "GUJARAT"
+      "label": "Home",
+      "href": "/"
      },
      {
-      "divClass": "hero-description mb-0 text-white alt-font lh-22 text-shadow-double-large fw-500 fs-16",
-      "divId": "hero-description",
-      "divText": "An outdoor play area for Praharsh Highland in Gujarat that residents can use every day."
-     }
-    ]
-   }
-  },
-  {
-   "component": "Section5",
-   "props": {
-    "pText": "School Playground Setup"
-   }
-  },
-  {
-   "component": "Section6",
-   "props": {
-    "pText": "Products Installed",
-    "items": [
-     {
-      "imgAlt": "Glory twin tepee towers with net bridge, striped tube slide and red slides",
-      "imgSrc": "/images/GLORY-Img.jpg",
-      "aHref": "/nexlev-series/pinnacle/glory.html",
-      "aText": " View Product ",
-      "spanText": "Glory",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "108.5M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "45 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #d84032 0% 33.33%, #e9d7af 33.33% 66.66%, #3e110c 66.66% 100% )"
-      }
+      "label": "Projects",
+      "href": "/Projects.html"
      },
      {
-      "imgAlt": "Groovy rotating tepee net climber in red on a black round base",
-      "imgSrc": "/images/GROOVY-Img.jpg",
-      "aHref": "/nexlev-series/pinnacle/groovy.html",
-      "aText": " View Product ",
-      "spanText": "Groovy",
-      "spanText2": "3+ YEARS",
-      "spanText3": [
-       "2.4M",
-       {
-        "tag": "sup",
-        "c": [
-         "2"
-        ]
-       }
-      ],
-      "spanText4": "8 USERS",
-      "divStyle": {
-       "background": "conic-gradient( #1b1c1e 0% 33.33%, #3d110e 33.33% 66.66%, #fe3322 66.66% 100% )"
-      }
+      "label": "Praharsh Highland"
      }
     ],
-    "aText": " View Product ",
-    "divText": [
+    "h1Text": "Praharsh Highland",
+    "introText": "An outdoor play area for Praharsh Highland in Gujarat that residents can use every day. Two tepee towers are joined by a net bridge, with rides for smaller children around them.",
+    "photo": {
+     "src": "/images/projects/praharsh-highland-gujrat/2.jpg",
+     "alt": "Play towers with a striped tube slide at Praharsh Highland, Gujarat"
+    },
+    "facts": [
      {
-      "tag": "span",
-      "attrs": {
-       "className": "d-inline-block text-dark-gray fs-19 fw-600"
-      },
-      "c": [
-       "Dumbo Rider"
-      ]
+      "label": "Place",
+      "value": "Gujarat"
+     },
+     {
+      "label": "Type of site",
+      "value": "Housing"
+     },
+     {
+      "label": "Products installed",
+      "value": "3"
      }
     ]
+   }
+  },
+  {
+   "component": "ProjectPhotos",
+   "props": {
+    "h2Text": "Photos of Praharsh Highland",
+    "leadText": "Tap a photo to see it larger.",
+    "name": "praharsh-highland",
+    "photos": [
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/1.jpg",
+      "alt": "Tepee play towers joined by a net bridge at Praharsh Highland"
+     },
+     {
+      "src": "/images/projects/praharsh-highland-gujrat/feature-image.jpeg",
+      "alt": "Praharsh Highland residential tower, Gujarat"
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeModels",
+   "props": {
+    "h2Text": "Products installed here",
+    "leadText": [
+     "Open a product for its size, colours and full specifications. The site also has a ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/spring-rider/dumbo-rider.html"
+      },
+      "c": [
+       "Dumbo Spring Rider"
+      ]
+     },
+     "."
+    ],
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Glory sets two tepee towers apart and joins them with a rope net bridge.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/GLORY-Img.jpg",
+        "imgAlt": "Glory twin tepee towers with net bridge, striped tube slide and red slides",
+        "href": "/nexlev-series/pinnacle/glory.html"
+       },
+       {
+        "text": "Groovy is a cone-shaped net climber in Cherry Red that turns on a round base.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/GROOVY-Img.jpg",
+        "imgAlt": "Groovy rotating tepee net climber in red on a black round base",
+        "href": "/nexlev-series/pinnacle/groovy.html"
+       }
+      ]
+     }
+    ],
+    "sky": true
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "projects",
+    "h2Text": "More projects",
+    "items": [
+     {
+      "h3Text": "Ratnakar Aravali",
+      "text": "Gujarat. A family play space for a residential project.",
+      "imgSrc": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+      "imgAlt": "Tepee play towers and a blue slide at Ratnakar Aravali, Gujarat",
+      "href": "/projects/ratnakar-aravali.html"
+     },
+     {
+      "h3Text": "Ratnakar Prestine",
+      "text": "Gujarat. A play area that suits the style of the residences.",
+      "imgSrc": "/images/projects/ratnakar-prestine-gujrat/feature-image.jpg",
+      "imgAlt": "Play equipment between the towers of Ratnakar Prestine, Gujarat",
+      "href": "/projects/ratnakar-prestine.html"
+     },
+     {
+      "h3Text": "Raymond",
+      "text": "Thane, Maharashtra. Planned with the project team from the site plan stage.",
+      "imgSrc": "/images/projects/raymond-thane/1.webp",
+      "imgAlt": "Rope climbers and slides beside the towers of the Raymond project, Thane",
+      "href": "/projects/raymond-thane.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/projects/praharsh-highland.html",
+    "h2Text": "Guides related to this project"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "a playground like the one at Praharsh Highland",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true,
+    "source": "project-page"
    }
   }
  ],
@@ -128,5 +187,6 @@
    "name": "Praharsh Highland",
    "location": "GUJARAT"
   }
- }
+ },
+ "popupTitle": "Request Your Custom Quote Today!"
 }

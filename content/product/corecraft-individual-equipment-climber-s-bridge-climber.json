@@ -43,7 +43,7 @@
    "Products",
    "CoreCraft",
    "Climber",
-   "S Bridge Ladder"
+   "S Bridge Climber"
   ],
   "line": "corecraft",
   "series": "/corecraft/individual-equipment/climber.html",
@@ -52,290 +52,254 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
-    "h1Text": [
-     "S Bridge Climber"
-    ],
-    "pText": "FPCL10",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Play Red & Play Yellow",
-       "swatch": "\n                  background: linear-gradient(\n                    to right,\n                    #bb1e10 50%,\n                    #fce300 50%\n                  );\n                ",
-       "images": [
-        "/images/S-BRIDGE-LADDER-Product-Image.jpg"
-       ],
-       "alts": [
-        "S Bridge Climber S-shaped red overhead ladder on yellow poles with side ladders"
-       ]
-      }
-     ],
-     "name": "S Bridge Climber"
-    },
-    "items": [
+    "crumbs": [
      {
-      "divDataAlts": "[\"S Bridge Climber S-shaped red overhead ladder on yellow poles with side ladders\"]",
-      "divDataImgs": "[\"/images/S-BRIDGE-LADDER-Product-Image.jpg\"]",
-      "divStyle": {
-       "background": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )"
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "S Bridge Climber"
+     }
+    ],
+    "h1Text": "S Bridge Climber",
+    "introText": "The S Bridge Climber bends its overhead ladder into an S curve, so children must change direction halfway across.",
+    "name": "S Bridge Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "Play Red & Play Yellow",
+      "swatch": "linear-gradient( to right, #bb1e10 50%, #fce300 50% )",
+      "views": [
+       {
+        "src": "/images/S-BRIDGE-LADDER-Product-Image.jpg",
+        "alt": "S Bridge Climber S-shaped red overhead ladder on yellow poles with side ladders",
+        "zoom": 196.25,
+        "x": 46.9,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "18' x 12'5\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL10"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the S Bridge Climber",
+    "leadText": [
+     "Colours are Play Red and Play Yellow. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
       },
-      "divText": "",
-      "spanText": "Play Red & Play Yellow"
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
+      "c": [
+       "playground climbers"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Red ladder, yellow poles",
+      "pText": "The ladder is red and sits on yellow poles, with a side ladder at each end for getting up and down."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Turning mid-crossing",
+      "pText": "Turning mid-crossing asks children to plan each reach and shift their body weight, which is harder than a straight run of bars."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "S Bridge Ladder"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "The S Bridge Climber bends its overhead ladder into an S curve, so children must change direction halfway across. The ladder is red and sits on yellow poles, with a side ladder at each end for getting up and down. Turning mid-crossing asks children to plan each reach and shift their body weight, which is harder than a straight run of bars. It covers 13' x 7'5\", with a safe play area of 18' x 12'5\". This climber gives older children a fresh challenge in a school ground or park where a plain monkey bar is already in place. Colours are Play Red and Play Yellow. Galvanised pipe on this frame carries a 3-year warranty. Send us your site plan and we will mark the safe play area for you."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The S-shaped ladder and its supporting poles are galvanised steel, which resists rust in wet weather. It can be installed self-standing or grouted. Children can drop from points across the width of the curve. Cover the full 18' x 12'5\" area with an impact-absorbing surface and check the joints at each bend during maintenance.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
+      "h3Text": "For older children",
+      "pText": "This climber gives older children a fresh challenge in a school ground or park where a plain monkey bar is already in place."
      }
     ],
-    "items2": [
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "S Bridge Climber",
+    "area": [
+     13.0,
+     7.4167
+    ],
+    "safe": [
+     18.0,
+     12.4167
+    ],
+    "areaLabel": "13' x 7'5\"",
+    "safeLabel": "18' x 12'5\"",
+    "leadText": "It covers 13' x 7'5\", with a safe play area of 18' x 12'5\". Send us your site plan and we will mark the safe play area for you. The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "13' x 7'5\""
+      "label": "Capacity",
+      "value": "15 children"
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "18' x 12'5\""
+      "label": "Product area",
+      "value": "13' x 7'5\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "18' x 12'5\""
+     },
+     {
+      "label": "Colour",
+      "value": "Play Red & Play Yellow"
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL10"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The S-shaped ladder and its supporting poles are galvanised steel, which resists rust in wet weather. It can be installed self-standing or grouted. Children can drop from points across the width of the curve. Cover the full 18' x 12'5\" area with an impact-absorbing surface and check the joints at each bend during maintenance.",
+    "warrantyText": "Galvanised pipe on this frame carries a 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Straight Net",
+      "text": "The Straight Net is a vertical rope net held in an upright frame, finished in New Black and Horizon Teal.",
+      "imgSrc": "/images/st-net-product-catalogue.jpg",
+      "imgAlt": "Straight Net vertical rope net climbing frame",
+      "href": "/corecraft/individual-equipment/climber/straight-net.html"
+     },
+     {
+      "name": "Tornado Climber",
+      "text": "The Tornado Climber is a long rope net course that children work through from start to finish.",
+      "imgSrc": "/images/tornado-twist-product-catalogue.jpg",
+      "imgAlt": "Tornado Twist long rope net climbing course with slide",
+      "href": "/corecraft/individual-equipment/climber/tornado-climber.html"
+     },
+     {
+      "name": "Trampoline",
+      "text": "Our Trampoline is a round bouncing mat set flush into the ground, with a wide dark teal surround.",
+      "imgSrc": "/images/trampoline-product-catalogue.jpg",
+      "imgAlt": "In-ground round trampoline",
+      "href": "/corecraft/individual-equipment/climber/trampoline.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the S Bridge Climber",
+    "leadText": [
+     "Give children more to do around the S Bridge Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Roto Platform Merry-Go-Round",
+      "text": "The Roto Platform Merry-Go-Round is a green rotating platform ringed with yellow hand rails.",
+      "imgSrc": "/images/roto-platform-mgr-product-catalogue.jpg",
+      "imgAlt": "Roto platform merry-go-round in green with yellow hand rails",
+      "href": "/corecraft/individual-equipment/merry-go-round/roto-platform-mgr.html"
+     },
+     {
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
+     },
+     {
+      "name": "See Horse Spring Rider",
+      "text": "Shaped like a seahorse and finished in Lemon Yellow, this spring rider brings a sea theme to a toddler play area.",
+      "imgSrc": "/images/see-hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Yellow seahorse spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/see-horse-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/s-bridge-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "S Bridge Climber",
+    "sku": "FPCL10",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -390,5 +354,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

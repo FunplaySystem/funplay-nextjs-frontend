@@ -1,7 +1,7 @@
 {
  "path": "/nexlev-series/pinnacle.html",
  "type": "series",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Tepee Play Towers | NexLev Pinnacle | FunPlay",
   "description": "NexLev Pinnacle tepee play towers with slides, climbing walls and nets for schools, parks and resorts. Get a quote.",
@@ -26,235 +26,265 @@
  },
  "sections": [
   {
-   "component": "NexlevPinnacleTepeePlay",
+   "component": "RangeHero",
    "props": {
-    "h1Text": "NexLev Pinnacle Tepee Play Towers",
-    "h2Text": "Pinnacle"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "NexLev Series",
+      "href": "/nexlev-series.html"
+     },
+     {
+      "label": "Pinnacle"
+     }
+    ],
+    "h1Text": [
+     "NexLev Pinnacle ",
+     {
+      "tag": "span",
+      "c": [
+       "Tepee Play Towers"
+      ]
+     }
+    ],
+    "introText": "Tepee-shaped towers with slides, nets and bridges, single or in pairs. The series also has a turning net climber, a four-seat see saw and a swing in the same style.",
+    "models": [
+     "/nexlev-series/pinnacle/apex.html",
+     "/nexlev-series/pinnacle/bouldering.html",
+     "/nexlev-series/pinnacle/capstone.html",
+     "/nexlev-series/pinnacle/crestro.html",
+     "/nexlev-series/pinnacle/glory.html",
+     "/nexlev-series/pinnacle/groovy.html",
+     "/nexlev-series/pinnacle/peak.html",
+     "/nexlev-series/pinnacle/prime.html",
+     "/nexlev-series/pinnacle/sway.html",
+     "/nexlev-series/pinnacle/vertex.html"
+    ],
+    "countText": "10 towers, climbers and rides",
+    "photo": {
+     "src": "/images/PRIME-A.jpg",
+     "alt": "Prime twin tepee towers in sea green with net bridge and green slides",
+     "ratio": 1.746,
+     "zoom": 144.88,
+     "x": 28.55,
+     "bg": "rgb(252 252 252)",
+     "caption": "Prime",
+     "href": "/nexlev-series/pinnacle/prime.html"
+    }
    }
   },
   {
-   "component": "Section5",
+   "component": "RangeModels",
    "props": {
+    "h2Text": "All 10 towers, climbers and rides",
+    "leadText": "Open a product for photos, colours and full specifications, or ask for a quote straight away.",
+    "groups": [
+     {
+      "items": [
+       {
+        "text": "Apex is a tepee-shaped play tower in Baby Blue from the Pinnacle series of our NexLev range.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/APEX-Img.jpg",
+        "imgAlt": "Apex wooden tepee play tower with striped tube slide and net climber",
+        "href": "/nexlev-series/pinnacle/apex.html"
+       },
+       {
+        "text": "Bouldering joins a climbing frame and a swing set in one structure.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/BOULDERING-Img.jpg",
+        "imgAlt": "Bouldering swing and climbing frame with net deck, ladder and hanging seats",
+        "href": "/nexlev-series/pinnacle/bouldering.html"
+       },
+       {
+        "text": "Seen from above, Capstone spreads out like a star, with slides and nets running in several directions from its central tepee tower.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/CAPSTONE-Img.jpg",
+        "imgAlt": "Capstone wooden tepee play tower with striped tube slide and net tunnel",
+        "href": "/nexlev-series/pinnacle/capstone.html"
+       },
+       {
+        "text": "Crestro is a four-seat see saw in Lemon Green, with two parallel beams on one shared pivot.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/CRESTRO-Img.jpg",
+        "imgAlt": "Crestro four-seat see saw in lemon green",
+        "href": "/nexlev-series/pinnacle/crestro.html"
+       },
+       {
+        "text": "Glory sets two tepee towers apart and joins them with a rope net bridge.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/GLORY-Img.jpg",
+        "imgAlt": "Glory twin tepee towers with net bridge, striped tube slide and red slides",
+        "href": "/nexlev-series/pinnacle/glory.html"
+       },
+       {
+        "text": "Groovy is a cone-shaped net climber in Cherry Red that turns on a round base.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/GROOVY-Img.jpg",
+        "imgAlt": "Groovy rotating tepee net climber in red on a black round base",
+        "href": "/nexlev-series/pinnacle/groovy.html"
+       },
+       {
+        "text": "Peak is a single tepee tower with a beam on each side.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/PEAK-Img.jpg",
+        "imgAlt": "Peak tepee play tower with purple slide, net ladder and swings",
+        "href": "/nexlev-series/pinnacle/peak.html"
+       },
+       {
+        "text": "Prime is the Sea Green twin-tower piece in our Pinnacle series.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/PRIME-Img.jpg",
+        "imgAlt": "Prime twin tepee towers with net bridge and green slides",
+        "href": "/nexlev-series/pinnacle/prime.html"
+       },
+       {
+        "text": "Sway is a two-seat swing on an A-frame, with Knight Blue legs and a Cherry Red top beam.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/PINNACLE-SWAY-Img.jpg",
+        "imgAlt": "Sway A-frame swing in knight blue with red beam, Pinnacle series",
+        "href": "/nexlev-series/pinnacle/sway.html"
+       },
+       {
+        "text": "Vertex is a tepee-shaped net climber without a slide, built purely for climbing.",
+        "ageText": "3+ years",
+        "imgSrc": "/images/VERETX-A.jpg",
+        "imgAlt": "Vertex tepee net climber with spiral ring climber and web net base",
+        "href": "/nexlev-series/pinnacle/vertex.html"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "component": "RangeSpace",
+   "props": {
+    "h2Text": "Which one fits your space?",
+    "leadText": "The safe play area is the clear ground a product needs, including the space around it. Enter your site size to see what fits.",
+    "models": [
+     {
+      "href": "/nexlev-series/pinnacle/apex.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/bouldering.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/capstone.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/crestro.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/glory.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/groovy.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/peak.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/prime.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/sway.html",
+      "ageText": "3+ years"
+     },
+     {
+      "href": "/nexlev-series/pinnacle/vertex.html",
+      "ageText": "3+ years"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "What you get with every model",
+    "leadText": "Care and warranty details for each product are on its own page.",
     "items": [
      {
-      "items": [
-       {
-        "imgAlt": "Apex wooden tepee play tower with striped tube slide and net climber",
-        "imgSrc": "/images/APEX-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/apex.html",
-        "aText": " View Product ",
-        "spanText": "Apex",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "52.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "35 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #632319 0% 33.33%, #3891f7 33.33% 66.66%, #eff4d4 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Bouldering swing and climbing frame with net deck, ladder and hanging seats",
-        "imgSrc": "/images/BOULDERING-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/bouldering.html",
-        "aText": " View Product ",
-        "spanText": "Bouldering",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "71.0M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "55 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #a76cac 50%, #5aedfd 50% )"
-        }
-       },
-       {
-        "imgAlt": "Capstone wooden tepee play tower with striped tube slide and net tunnel",
-        "imgSrc": "/images/CAPSTONE-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/capstone.html",
-        "aText": " View Product ",
-        "spanText": "Capstone",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "92.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "45 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #f7867e 50%, #4b2115 50% )"
-        }
-       }
-      ]
+      "h3Text": "Made at our own factory",
+      "pText": "We design, mould and fabricate at our factory in Vasai, Maharashtra."
      },
      {
-      "items": [
-       {
-        "imgAlt": "Crestro four-seat see saw in lemon green",
-        "imgSrc": "/images/CRESTRO-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/crestro.html",
-        "aText": " View Product ",
-        "spanText": "Crestro",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "2.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "04 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #a1e230 50%, #151412 50% )"
-        }
-       },
-       {
-        "imgAlt": "Glory twin tepee towers with net bridge, striped tube slide and red slides",
-        "imgSrc": "/images/GLORY-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/glory.html",
-        "aText": " View Product ",
-        "spanText": "Glory",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "108.5M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "45 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #d84032 0% 33.33%, #e9d7af 33.33% 66.66%, #3e110c 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Groovy rotating tepee net climber in red on a black round base",
-        "imgSrc": "/images/GROOVY-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/groovy.html",
-        "aText": " View Product ",
-        "spanText": "Groovy",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "2.4M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "8 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #1b1c1e 0% 33.33%, #3d110e 33.33% 66.66%, #fe3322 66.66% 100% )"
-        }
-       }
-      ]
+      "h3Text": "3-year warranty",
+      "pText": "It covers galvanised pipe, roto-moulded parts, composite laminates and play rope. Springs, bearings and spare parts have 1 year."
      },
      {
-      "items": [
-       {
-        "imgAlt": "Peak tepee play tower with purple slide, net ladder and swings",
-        "imgSrc": "/images/PEAK-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/peak.html",
-        "aText": " View Product ",
-        "spanText": "Peak",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "57.1M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "30 USERS",
-        "divStyle": {
-         "background": "conic-gradient( #773769 0% 33.33%, #2f6d56 33.33% 66.66%, #1359af 66.66% 100% )"
-        }
-       },
-       {
-        "imgAlt": "Prime twin tepee towers with net bridge and green slides",
-        "imgSrc": "/images/PRIME-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/prime.html",
-        "aText": " View Product ",
-        "spanText": "Prime",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "89.7M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "55 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #509544 50%, #40150f 50% )"
-        }
-       },
-       {
-        "imgAlt": "Sway A-frame swing in knight blue with red beam, Pinnacle series",
-        "imgSrc": "/images/PINNACLE-SWAY-Img.jpg",
-        "aHref": "/nexlev-series/pinnacle/sway.html",
-        "aText": " View Product ",
-        "spanText": "Sway",
-        "spanText2": "3+ YEARS",
-        "spanText3": [
-         "5.6M",
-         {
-          "tag": "sup",
-          "c": [
-           "2"
-          ]
-         }
-        ],
-        "spanText4": "02 USERS",
-        "divStyle": {
-         "background": "linear-gradient( to right, #2d579f 50%, #e11313 50% )"
-        }
-       }
-      ]
+      "h3Text": "Two ways to install",
+      "pText": "Bolted to concrete on a podium or terrace, or grouted into the ground at ground level."
      }
     ],
-    "aText": " View Product ",
-    "spanText": "Vertex",
-    "spanText2": "3+ YEARS",
-    "spanText3": [
-     "17.2M",
+    "activities": []
+   }
+  },
+  {
+   "component": "RangeCollections",
+   "props": {
+    "id": "ranges",
+    "sky": true,
+    "h2Text": "More from NexLev Series",
+    "items": [
      {
-      "tag": "sup",
-      "c": [
-       "2"
-      ]
+      "h3Text": "Solitaire",
+      "text": "A box tower and a pair of barrel towers.",
+      "imgSrc": "/images/JAGER-Img.jpg",
+      "imgAlt": "Jager twin barrel towers with net bridge and red tube slides",
+      "href": "/nexlev-series/solitaire.html"
+     },
+     {
+      "h3Text": "Woody",
+      "text": "Wooden-look play houses, towers, swings and a bench.",
+      "imgSrc": "/images/SKUHOOM-Img.jpg",
+      "imgAlt": "Skuhoom wooden play frame with climbing walls, slide, swings and monkey bars",
+      "href": "/nexlev-series/woody.html"
+     },
+     {
+      "h3Text": "Abstract",
+      "text": "Sculptural towers with wavy poles and stacked cubes.",
+      "imgSrc": "/images/EROMOFY-img.jpg",
+      "imgAlt": "Eromofy palm-pole play structure with rope net bridge and green slide",
+      "href": "/nexlev-series/abstract.html"
+     },
+     {
+      "h3Text": "Castle",
+      "text": "Wooden-look forts with towers and tube slides.",
+      "imgSrc": "/images/arthur-product-catalogue.jpg",
+      "imgAlt": "Arthur brown castle playground with turquoise and pink slides",
+      "href": "/nexlev-series/castle.html"
      }
-    ],
-    "spanText4": "45 USERS",
-    "items2": [
-     {},
-     {}
     ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/nexlev-series/pinnacle.html",
+    "h2Text": "Guides for this range"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "NexLev Pinnacle equipment",
+    "leadText": "Tell us about your site and we will reply with a quote.",
+    "range": true
    }
   }
  ],
@@ -320,5 +350,10 @@
     "https://funplaysystems.com/nexlev-series/pinnacle/vertex.html"
    ]
   ]
- }
+ },
+ "css": [
+  "/css/product.css",
+  "/css/range.css"
+ ],
+ "popupTitle": "Request Your Custom Quote Today!"
 }

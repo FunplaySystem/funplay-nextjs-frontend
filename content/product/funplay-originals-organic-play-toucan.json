@@ -58,585 +58,312 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Organic Play",
+      "href": "/funplay-originals/organic-play.html"
+     },
+     {
+      "label": "Toucan"
+     }
+    ],
     "h1Text": [
      "Toucan ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Nature Play Structure"
       ]
      }
     ],
-    "pText": "FOO02",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Multiple Colour",
-       "swatch": "background: conic-gradient(#cdbf00 0% 16.66%, #6eb0cf 16.66% 33.33%, #b21228 33.33% 50%, #79a931 50% 66.66%, #323237 66.66% 83.33%, #7e5f36 83.33% 100%);",
-       "images": [
-        "/images/Toucan-1.jpg",
-        "/images/Toucan-2.jpg",
-        "/images/Toucan-3.jpg",
-        "/images/Toucan-4.jpg"
-       ],
-       "alts": [
-        "Toucan toucan-shaped play structure with arched climbing frame, net and blue slide",
-        "Side view of Toucan with green arch climber, red tail and blue slide",
-        "Top view of Toucan showing climbing net, arch rungs and slide",
-        "Toucan toucan play structure with yellow beak panel and blue slide"
-       ]
-      }
-     ],
-     "name": "Toucan"
-    },
-    "items": [
+    "introText": "Toucan is a bird-shaped play structure built for children who like to climb back up the slide.",
+    "name": "Toucan",
+    "ratio": 1.75,
+    "colours": [
      {
-      "divDataAlts": "[\"Toucan toucan-shaped play structure with arched climbing frame, net and blue slide\", \"Side view of Toucan with green arch climber, red tail and blue slide\", \"Top view of Toucan showing climbing net, arch rungs and slide\", \"Toucan toucan play structure with yellow beak panel and blue slide\"]",
-      "divDataImgs": "[\"/images/Toucan-1.jpg\", \"/images/Toucan-2.jpg\", \"/images/Toucan-3.jpg\", \"/images/Toucan-4.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient(#cdbf00 0% 16.66%, #6eb0cf 16.66% 33.33%, #b21228 33.33% 50%, #79a931 50% 66.66%, #323237 66.66% 83.33%, #7e5f36 83.33% 100%)"
-      },
-      "divText": "",
-      "spanText": "Multiple Colour"
+      "name": "Multiple Colour",
+      "swatch": "conic-gradient(#cdbf00 0% 16.66%, #6eb0cf 16.66% 33.33%, #b21228 33.33% 50%, #79a931 50% 66.66%, #323237 66.66% 83.33%, #7e5f36 83.33% 100%)",
+      "views": [
+       {
+        "src": "/images/Toucan-1.jpg",
+        "alt": "Toucan toucan-shaped play structure with arched climbing frame, net and blue slide",
+        "zoom": 144.55,
+        "x": 22.12,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Toucan-2.jpg",
+        "alt": "Side view of Toucan with green arch climber, red tail and blue slide",
+        "zoom": 144.55,
+        "x": 22.05,
+        "bg": "rgb(255 255 255)"
+       },
+       {
+        "src": "/images/Toucan-3.jpg",
+        "alt": "Top view of Toucan showing climbing net, arch rungs and slide",
+        "zoom": 106.07,
+        "x": 3.03,
+        "bg": "rgb(252 253 255)"
+       },
+       {
+        "src": "/images/Toucan-4.jpg",
+        "alt": "Toucan toucan play structure with yellow beak panel and blue slide",
+        "zoom": 129.69,
+        "x": 13.02,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Product area",
+      "value": "20'9\" x 5'8\""
+     },
+     {
+      "label": "Product code",
+      "value": "FOO02"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductFeatures",
    "props": {
+    "h2Text": "How children play on Toucan",
+    "leadText": [
+     "It is planned for 5 to 12 year olds and a group of up to 15. The product area is 20'9\" x 5'8\", so it fits a narrow strip. Ask us to mark its safe zone on your plan. See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play structures"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "h3Text": "Beak, back and tail",
+      "pText": "Its green arch climber forms the back, a red tail rises at one end, a yellow beak panel marks the head, and a blue slide runs down from the top."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "h3Text": "Quick loops",
+      "pText": "A climbing net and arch rungs lead up, and children jump, slide and climb again in quick loops."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "h3Text": "Skills it builds",
+      "pText": "Play here builds social interaction and observation."
+     }
+    ],
+    "activities": [
+     {
+      "text": "Climbing",
+      "icon": "/images/climbing.svg"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/organic-play.html"
-        },
-        "c": [
-         "Organic Play"
-        ]
-       }
-      ]
+      "text": "Sliding",
+      "icon": "/images/Sliding.svg"
      },
      {
-      "liText": [
-       "Toucan"
-      ]
+      "text": "Jumping",
+      "icon": "/images/Jumping.svg"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductDetails",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
+    "spec": [
+     {
+      "label": "Recommended age",
+      "value": "5 to 12 years"
+     },
+     {
+      "label": "Minimum age",
+      "value": "5 years"
+     },
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "20'9\" x 5'8\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "Confirmed with your layout drawing"
+     },
+     {
+      "label": "Product area in centimetres",
+      "value": "632.46 x 172.72 cm"
+     },
+     {
+      "label": "Activities",
+      "value": "Climbing, sliding, jumping"
+     },
+     {
+      "label": "Skills developed",
+      "value": "Social interaction, observation"
+     },
+     {
+      "label": "Installation",
+      "value": "Self-standing or grouted"
+     },
+     {
+      "label": "Colour",
+      "value": "Multiple Colour"
+     },
+     {
+      "label": "Product code",
+      "value": "FOO02"
+     },
+     {
+      "label": "Range",
+      "value": "Organic Play"
+     }
+    ],
+    "drawing": {
+     "imgSrc": "/images/Toucan-top.jpg",
+     "imgAlt": "Top-view line drawing of Toucan play structure"
+    },
+    "careText": "Toucan is built on a galvanised pipe arch with roto-moulded panels and a play rope net. It is fixed self-standing or grouted. Children jump off it as well as slide, so lay impact flooring along the full length and on both sides. Check the arch rungs and slide exit regularly.",
+    "warrantyText": "The structure comes in multiple colours and has a 3-year warranty on pipe, roto-moulded parts, laminates and rope.",
+    "guide": true
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/organic-play.html"
+      },
+      "c": [
+       "Organic Play"
+      ]
+     },
+     "."
+    ],
     "items": [
      {
-      "pClass": "productdescription",
-      "pText": "Toucan is a bird-shaped play structure built for children who like to climb back up the slide. Its green arch climber forms the back, a red tail rises at one end, a yellow beak panel marks the head, and a blue slide runs down from the top. A climbing net and arch rungs lead up, and children jump, slide and climb again in quick loops. It is planned for 5 to 12 year olds and a group of up to 15. The product area is 20'9\" x 5'8\", so it fits a narrow strip. Play here builds social interaction and observation. The structure comes in multiple colours and has a 3-year warranty on pipe, roto-moulded parts, laminates and rope. Ask us to mark its safe zone on your plan."
+      "name": "Unt Savari",
+      "text": "Unt Savari is a camel spring rider in Mango Yellow that brings a desert ride into the play park.",
+      "imgSrc": "/images/Unt-Savari-product-catalogue.jpg",
+      "imgAlt": "Unt Savari camel-shaped spring rider in mango yellow",
+      "href": "/funplay-originals/organic-play/unt-savari.html"
+     },
+     {
+      "name": "Cipu Sittu",
+      "text": "Cipu Sittu is a merry-go-round with a sea theme.",
+      "imgSrc": "/images/Cippu-Sittu-product-catalogue.jpg",
+      "imgAlt": "Cipu Sittu sky blue shark-fin merry-go-round",
+      "href": "/funplay-originals/organic-play/cipu-sittu.html"
+     },
+     {
+      "name": "Ghogalo",
+      "text": "Ghogalo is a snail with a quirky face and a wooden rolling barrel for a shell.",
+      "imgSrc": "/images/Ghogalo-product-catalogue.jpg",
+      "imgAlt": "Ghogalo snail-shaped barrel roller with rope net climber",
+      "href": "/funplay-originals/organic-play/ghogalo.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection2",
+   "component": "ProductCards",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/funplay-originals/organic-play/images/vertical-line-bg-medium-gray.svg')"
-    },
+    "id": "cross",
+    "h2Text": "Goes well with Toucan",
+    "leadText": [
+     "Give children more to do around Toucan with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Age Group 5-12 years"
+      "name": "Double Swing",
+      "text": "The Double Swing is the classic A-frame swing set, with two yellow belt seats hanging from a Horizon Teal frame.",
+      "imgSrc": "/images/double-swing-product-catalogue.jpg",
+      "imgAlt": "A-frame double swing set with yellow seats",
+      "href": "/corecraft/individual-equipment/swing/double-swing.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray fw-700 alt-font",
-      "divText": "Skills Development"
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Social Interaction"
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "divClass": "fs-90 text-dark-gray opacity-5 fw-700 alt-font",
-      "divText": "Observation"
+      "name": "Horse Spring Rider",
+      "text": "The Horse Spring Rider is a Play Orange horse with a handlebar, set on a spring.",
+      "imgSrc": "/images/hourse-sr-product-catalogue.jpg",
+      "imgAlt": "Orange horse-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/horse-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDiagram",
+   "component": "ProductGuides",
    "props": {
-    "imgAlt": "Top-view line drawing of Toucan play structure",
-    "imgSrc": "/images/Toucan-top.jpg",
-    "items": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "LENGTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "632.46 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "WIDTH"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "172.72 cm"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-label text-base-color"
-        },
-        "c": [
-         "HEIGHT"
-        ]
-       },
-       " ",
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "dimension-value"
-        },
-        "c": [
-         "NA"
-        ]
-       }
-      ]
-     }
-    ]
+    "path": "/funplay-originals/organic-play/toucan.html"
    }
   },
   {
-   "component": "ProductSpecifications",
+   "component": "ProductQuote",
    "props": {
-    "pText": "Toucan is built on a galvanised pipe arch with roto-moulded panels and a play rope net. It is fixed self-standing or grouted. Children jump off it as well as slide, so lay impact flooring along the full length and on both sides. Check the arch rungs and slide exit regularly.",
-    "sectionStyle2": {
-     "padding": "0",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5+ Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "5 - 12 Years"
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
-     }
-    ],
-    "divStyle": {
-     "backgroundColor": "#E6F5FC",
-     "padding": "15px"
-    },
-    "items2": [
-     {
-      "imgAlt": "Climbing",
-      "imgSrc": "/images/climbing.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Climbing"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Sliding",
-      "imgSrc": "/images/Sliding.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Sliding"
-        ]
-       }
-      ]
-     },
-     {
-      "imgAlt": "Jumping",
-      "imgSrc": "/images/Jumping.svg",
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Jumping"
-        ]
-       }
-      ]
-     }
-    ],
-    "divStyle2": {
-     "backgroundColor": "#E6F5FC",
-     "padding": "15px"
-    },
-    "items3": [
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Social Interaction"
-        ]
-       }
-      ]
-     },
-     {
-      "divText": [
-       {
-        "tag": "span",
-        "attrs": {
-         "className": "fw-600 text-dark-gray fs-16"
-        },
-        "c": [
-         "Observation"
-        ]
-       }
-      ]
-     }
-    ],
-    "sectionStyle3": {
-     "padding": "0",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items4": [
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0 , 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "20'9\" x 5'8\""
-     },
-     {
-      "divStyle": {
-       "border": "1px solid rgb(0, 0, 0, 0.1)"
-      },
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "25'9\" x 4'8\""
-     }
-    ],
-    "divStyle3": {
-     "padding": "15px",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items5": [
-     {
-      "pText": "3 years warranty for Galvanized pipe, Roto molded parts, Composite laminates and Play rope."
-     },
-     {
-      "pText": "1 years warranty for Springs, Bearings and Spare parts."
-     }
-    ],
-    "divStyle4": {
-     "padding": "15px",
-     "backgroundColor": "#E6F5FC"
-    },
-    "items6": [
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Site Preparation"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the proposed area is clear of any rocks, debris, or other obstructions."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Check that the site is correctly leveled."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide proper drainage to avoid accumulation of water."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Foundation Markings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Make accurate markings as per the foundation drawings provided."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure the depth of PCC is as per the given standard depth."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Material Handling"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Ensure proper material handling equipment is available on site."
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Provide lifts in case the installation is on terraces or podiums."
-     },
-     {
-      "liAriaCurrent": "true",
-      "liClass": "list-group-item text-white bg-base-color",
-      "liText": "Review Installation Drawings"
-     },
-     {
-      "liClass": "list-group-item text-medium-gray",
-      "liText": "Read the installation drawings provided to familiarize yourself with the installation methods."
-     }
-    ]
+    "name": "Toucan",
+    "sku": "FOO02",
+    "leadText": "Tell us about your site and we will send you a quote."
    }
   }
  ],
@@ -659,7 +386,7 @@
     "https://funplaysystems.com/funplay-originals/organic-play.html"
    ],
    [
-    "Toucan Nature Play Structure",
+    "Toucan",
     "https://funplaysystems.com/funplay-originals/organic-play/toucan.html"
    ]
   ],
@@ -693,10 +420,6 @@
      "15"
     ],
     [
-     "Safe play area",
-     "25'9\" x 4'8\""
-    ],
-    [
      "Length",
      "632.46 cm"
     ],
@@ -718,5 +441,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

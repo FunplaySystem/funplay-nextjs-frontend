@@ -45,7 +45,7 @@
    "Products",
    "Funplay Originals",
    "Conceptual",
-   "Ground hogs"
+   "Ground Hogs"
   ],
   "line": "funplay-originals",
   "series": "/funplay-originals/conceptual.html",
@@ -54,133 +54,232 @@
  },
  "sections": [
   {
-   "component": "ProductCrownCourt3Castle",
+   "component": "ProductHero",
    "props": {
-    "h1Class": "productname text-dark-gray fw-600",
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "Funplay Originals",
+      "href": "/funplay-originals.html"
+     },
+     {
+      "label": "Conceptual",
+      "href": "/funplay-originals/conceptual.html"
+     },
+     {
+      "label": "Ground Hogs"
+     }
+    ],
     "h1Text": [
      "Ground Hogs ",
      {
       "tag": "span",
-      "attrs": {
-       "className": "d-block fs-22 fw-400"
-      },
       "c": [
        "Play Pods"
       ]
      }
     ],
-    "pText": "FOC002",
-    "productGallery": {
-     "colours": [
-      {
-       "name": "Sand Beige",
-       "swatch": "\n                  background: conic-gradient(\n                    #5d361e 0% 33.33%,\n                    #c7bb88 33.33% 66.66%,\n                    #8d976b 66.66% 100%\n                  );\n                ",
-       "images": [
-        "/images/Ground-dog-1.jpg",
-        "/images/Ground-dog-2.jpg"
-       ],
-       "alts": [
-        "Ground Hogs burrow-themed play pods on raised green platforms with ladders",
-        "Top view of Ground Hogs green platforms with dome pods"
-       ]
-      }
-     ],
-     "name": "Ground Hogs"
-    },
-    "items": [
+    "introText": "Ground Hogs is a set of play pods on raised platforms, designed by our team as public seating that children can also play in.",
+    "name": "Ground Hogs",
+    "ratio": 1.555,
+    "colours": [
      {
-      "divDataAlts": "[\"Ground Hogs burrow-themed play pods on raised green platforms with ladders\", \"Top view of Ground Hogs green platforms with dome pods\"]",
-      "divDataImgs": "[\"/images/Ground-dog-1.jpg\", \"/images/Ground-dog-2.jpg\"]",
-      "divStyle": {
-       "background": "conic-gradient( #5d361e 0% 33.33%, #c7bb88 33.33% 66.66%, #8d976b 66.66% 100% )"
+      "name": "Sand Beige",
+      "swatch": "conic-gradient( #5d361e 0% 33.33%, #c7bb88 33.33% 66.66%, #8d976b 66.66% 100% )",
+      "views": [
+       {
+        "src": "/images/Ground-dog-1.jpg",
+        "alt": "Ground Hogs burrow-themed play pods on raised green platforms with ladders",
+        "zoom": 162.68,
+        "x": 31.68,
+        "bg": "rgb(167 157 137)"
+       },
+       {
+        "src": "/images/Ground-dog-2.jpg",
+        "alt": "Top view of Ground Hogs green platforms with dome pods",
+        "zoom": 162.68,
+        "x": 27.61,
+        "bg": "rgb(171 160 138)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Product code",
+      "value": "FOC002"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play at Ground Hogs",
+    "leadText": [
+     "The listed colour is Sand Beige. As a Funplay Originals concept, the size, number of pods and safe area are planned for each site in the layout drawing. Ground hogs not only encourages children to engage with their surroundings but also promotes meaningful interaction with their parents and other adults present. It’s the perfect blend of relaxation and entertainment, creating moments of joy and connection for families to cherish. Join us at Ground Hog Den, where every visit promises delightful discoveries and shared experiences! See all ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
       },
-      "divText": "",
-      "spanText": "Sand Beige"
+      "c": [
+       "Funplay Originals conceptual play areas"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "h3Text": "Platforms and dens",
+      "pText": "Adults sit on the broad platforms while children climb into small dome-shaped dens, peek out through window holes and go down beneath the platform as if into a burrow."
+     },
+     {
+      "h3Text": "Ladders",
+      "pText": "Ladders link the levels."
+     },
+     {
+      "h3Text": "Children in sight",
+      "pText": "Keeping children within sight of the adults minding them makes it a fit for a park seating area, a society garden or a resort lawn."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Colour",
+      "value": "Sand Beige"
+     },
+     {
+      "label": "Product code",
+      "value": "FOC002"
+     },
+     {
+      "label": "Range",
+      "value": "Conceptual"
+     }
+    ],
+    "careText": "Specifications are not yet listed for Ground Hogs, so we define the platform frame, pod material and height with you before manufacture. Installation is self-standing or grouted. Children move under and between the platforms, so keep the ground below soft and well drained. Check ladders, pod edges and platform supports regularly.",
+    "warrantyText": "Our 3-year warranty applies to any galvanised pipe, roto-moulded parts and composite laminates in the final design."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/funplay-originals/conceptual.html"
+      },
+      "c": [
+       "our Conceptual collection"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Junk Park",
+      "text": "Junk Park turns familiar junk food into play pieces, with a message about healthy eating built into the design.",
+      "imgSrc": "/images/Junk-Park-product-catalogue.jpg",
+      "imgAlt": "Junk Park ice-cream-themed play area with cone climber and cup slide",
+      "href": "/funplay-originals/conceptual/junk-park.html"
+     },
+     {
+      "name": "Lady Musance",
+      "text": "Lady Musance takes its name from music and dance.",
+      "imgSrc": "/images/Lady-Musance-product-catalogue.jpg",
+      "imgAlt": "Lady Musance concept illustration of a music-themed play area in a park",
+      "href": "/funplay-originals/conceptual/lady-musance.html"
+     },
+     {
+      "name": "Limlet",
+      "text": "Limlet is a concept play area from our Funplay Originals Conceptual collection, laid out as a cluster of pieces rather than one tower.",
+      "imgSrc": "/images/Limlet-product-catalogue2.jpg",
+      "imgAlt": "Limlet play cluster with arch climber, slide, nest swing and spinner on a purple surface",
+      "href": "/funplay-originals/conceptual/limlet.html"
      }
     ]
    }
   },
   {
-   "component": "ProductSection",
+   "component": "ProductCards",
    "props": {
+    "id": "cross",
+    "h2Text": "Goes well with Ground Hogs",
+    "leadText": [
+     "Give children more to do around Ground Hogs with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
     "items": [
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
+      "name": "Four Seater Merry-Go-Round",
+      "text": "The Four Seater Merry-Go-Round is a classic round platform with red and yellow seats for four children.",
+      "imgSrc": "/images/four-seater-mgr-product-catalogue.jpg",
+      "imgAlt": "Four-seater merry-go-round with red and yellow seats",
+      "href": "/corecraft/individual-equipment/merry-go-round/four-seater-mgr.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals.html"
-        },
-        "c": [
-         "Funplay Originals"
-        ]
-       }
-      ]
+      "name": "Deluxe Junior See Saw",
+      "text": "The Deluxe Junior See Saw is a two-seat see saw with Knight Blue seats, built for one pair of children.",
+      "imgSrc": "/images/dx-jr-see-saw-product-catalogue.jpg",
+      "imgAlt": "Deluxe junior see saw with two blue seats",
+      "href": "/corecraft/individual-equipment/see-saw/deluxe-junior-see-saw.html"
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/funplay-originals/conceptual.html"
-        },
-        "c": [
-         "Conceptual"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Ground hogs"
-      ]
+      "name": "Bike Spring Rider",
+      "text": "The Bike Spring Rider is shaped like a red motorbike, with a seat and handlebars, mounted on a spring.",
+      "imgSrc": "/images/bike-sr-product-catalogue.jpg",
+      "imgAlt": "Red bike-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/bike-rider.html"
      }
     ]
    }
   },
   {
-   "component": "ProductDescription",
+   "component": "ProductGuides",
    "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Ground Hogs is a set of play pods on raised platforms, designed by our team as public seating that children can also play in. Adults sit on the broad platforms while children climb into small dome-shaped dens, peek out through window holes and go down beneath the platform as if into a burrow. Ladders link the levels. Keeping children within sight of the adults minding them makes it a fit for a park seating area, a society garden or a resort lawn. The listed colour is Sand Beige. As a Funplay Originals concept, the size, number of pods and safe area are planned for each site in the layout drawing. Our 3-year warranty applies to any galvanised pipe, roto-moulded parts and composite laminates in the final design. Speak to our sales team about adapting it."
-     },
-     {
-      "pClass": "productdescription mt-15px",
-      "pText": "Specifications are not yet listed for Ground Hogs, so we define the platform frame, pod material and height with you before manufacture. Installation is self-standing or grouted. Children move under and between the platforms, so keep the ground below soft and well drained. Check ladders, pod edges and platform supports regularly."
-     },
-     {
-      "pText": "Ground hogs not only encourages children to engage with their surroundings but also promotes meaningful interaction with their parents and other adults present. It’s the perfect blend of relaxation and entertainment, creating moments of joy and connection for families to cherish. Join us at Ground Hog Den, where every visit promises delightful discoveries and shared experiences!"
-     }
-    ]
+    "path": "/funplay-originals/conceptual/ground-hogs.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Ground Hogs",
+    "sku": "FOC002",
+    "leadText": "Speak to our sales team about adapting it."
    }
   }
  ],
@@ -203,7 +302,7 @@
     "https://funplaysystems.com/funplay-originals/conceptual.html"
    ],
    [
-    "Ground Hogs Play Pods",
+    "Ground Hogs",
     "https://funplaysystems.com/funplay-originals/conceptual/ground-hogs.html"
    ]
   ],
@@ -228,5 +327,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "path": "/outdoor-playground-equipment-manufacturer-in-lucknow.html",
  "type": "city-playground",
- "header": "transparent",
+ "header": "light",
  "seo": {
   "title": "Playground Equipment Manufacturer in Lucknow | FunPlay",
   "description": "FunPlay Systems supplies outdoor playground equipment to schools, societies and parks in Lucknow. Made in our Vasai factory. Get a free quote.",
@@ -23,365 +23,436 @@
  "styles": [
   "20b1669e7a"
  ],
+ "css": [
+  "/css/city-landing.css"
+ ],
  "h1": "Outdoor Playground Equipment Manufacturer & Supplier in Lucknow",
  "data": {
   "cardImage": "/images/CoreCraft-cat1.jpg"
  },
  "sections": [
   {
-   "component": "CitySection",
+   "component": "CityHeroForm",
    "props": {
-    "sectionStyle": {
-     "backgroundImage": "url('/images/product-bg.jpg')"
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Outdoor Playground Equipment",
+      "href": "/outdoor-play-equipment.html"
+     },
+     {
+      "label": "Lucknow"
+     }
+    ],
+    "title": "Outdoor Playground Equipment Manufacturer & Supplier in Lucknow",
+    "points": [
+     "Swings, slides, climbers and multi play stations from our own factory",
+     "Layout drawing with the safe play area marked, sent with your quote",
+     "Delivered to Lucknow by road and installed on site"
+    ],
+    "photo": {
+     "src": "/images/projects/ratnakar-aravali-gujrat/1.jpeg",
+     "alt": "FunPlay swings, slide and see-saw at the Ratnakar Aravali housing project, Gujarat"
     },
-    "pText": "Multi Play Fun System"
+    "formTitle": "Plan Your Playground in Lucknow"
    }
   },
   {
-   "component": "CityDownSection",
+   "component": "CityStats",
+   "props": {}
+  },
+  {
+   "component": "CityClients",
+   "props": {}
+  },
+  {
+   "component": "CityGallery",
    "props": {
-    "h1Text": [
-     "Outdoor Playground Equipment Manufacturer & Supplier in Lucknow"
-    ],
-    "items": [
+    "title": "Our Gallery",
+    "photos": [
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "Lucknow has large, planned colonies such as Gomti Nagar, Aliganj and Indira Nagar, each with neighbourhood parks, and a strong base of private schools. Both need outdoor playground equipment that copes with a scorching summer, a damp monsoon and cold, foggy winters. FunPlay Systems makes that equipment at our factory in Vasai and sends it about 1,170 km by road to Lucknow."
+      "src": "/images/g15.jpg",
+      "alt": "Children playing on a geometric climber with red slide at a housing society"
      },
      {
-      "pClass": "fs-18 lh-30 mt-15px",
-      "pText": "We have been designing and manufacturing play equipment since 2002, with our own design, roto-moulding and fabrication teams. In Lucknow, installation is done by our team or a dealer in north India. We start with your site size, the age group and a few photos, and we reply with a layout and a quote. From there, we manufacture, dispatch and install."
+      "src": "/images/g3.jpg",
+      "alt": "FunPlay play house with yellow and purple slides at a bungalow garden"
+     },
+     {
+      "src": "/images/projects/turquoise-grandeure-gujrat/1.jpg",
+      "alt": "Compact FunPlay play station at the Turquoise Grandeure housing project, Gujarat"
+     },
+     {
+      "src": "/images/projects/st-andrews-school-telengana/1.jpg",
+      "alt": "School courtyard with FunPlay climbers and slides at St. Andrews High School, Telangana"
+     },
+     {
+      "src": "/images/g14.jpg",
+      "alt": "Child riding a yellow FunPlay spring rider"
+     },
+     {
+      "src": "/images/projects/dindigul-resorts-tamil-nadu/5.webp",
+      "alt": "Yellow climbing wall and swings by FunPlay at a resort in Dindigul, Tamil Nadu"
+     },
+     {
+      "src": "/images/projects/swr-railways-bangalore/2.jpeg",
+      "alt": "Green spiral tube slide by FunPlay at the SWR Railways project, Bengaluru"
+     },
+     {
+      "src": "/images/projects/nicon-vista-mumbai/1.jpg",
+      "alt": "FunPlay multi play station with tube slides at the Nicon Vista housing project, Mumbai"
      }
     ]
    }
   },
   {
-   "component": "CityExploreMoreCategories",
+   "component": "CityIntro",
    "props": {
-    "h2Class": "h4 text-white fw-600",
-    "h2Text": "How would you like to start?",
-    "pText": "Turn your playground dreams to reality"
-   }
-  },
-  {
-   "component": "CityWhyChooseUs",
-   "props": {
-    "divText": [
-     {
-      "tag": "span",
-      "attrs": {
-       "className": "fs-24 alt-font text-dark-gray d-block fw-600 ls-minus-1px mb-0"
-      },
-      "c": [
-       "Designer, Manufacturer of Outdoor Play Equipment"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "CityDiv",
-   "props": {
-    "items": [
-     {
-      "richText": {
-       "heading": "Three seasons to plan for",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "From April to June, Lucknow sees intense heat, and plastic and metal in direct sun get hot to the touch. Place slides so they face away from the afternoon sun, or plan shade over the deck. The monsoon brings humid, wet weeks when drainage matters. In December and January, cold mornings and fog keep the equipment damp for hours."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Galvanised steel and roto-moulded plastic handle all three seasons well. Rubber flooring under the equipment is better than packed earth, which turns hard in summer and slippery in the rains."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Equipment for Lucknow schools",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Schools usually need separate zones for nursery and primary children, with low slides, spring riders and a small play station for the youngest, and climbers and swings for older pupils. Our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/funplay-originals/khel-khud.html"
-           },
-           "c": [
-            "Khel Khud"
-           ]
-          },
-          " designs, inspired by Indian games, are popular with schools that want group play."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Tell us how many children use the ground during a break, and we will suggest a layout that spreads them across several pieces."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Schools also ask about cleaning. Plastic parts need only a wash with water, which a school's own staff can manage."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Parks, societies and housing projects",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Parks run by the municipal corporation and by the Lucknow Development Authority see families every evening, so durable, simple pieces work best there. New apartment projects on the city's edges want a compact play station ready before handover."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "We also supply nearby cities such as ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-playground-equipment-manufacturer-in-kanpur.html"
-           },
-           "c": [
-            "Kanpur"
-           ]
-          },
-          ". For adult fitness in the same park, see our ",
-          {
-           "tag": "a",
-           "attrs": {
-            "href": "/outdoor-gym-equipment-manufacturer-supplier-lucknow.html"
-           },
-           "c": [
-            "outdoor gym equipment in Lucknow"
-           ]
-          },
-          "."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Many colonies have a park in every sector, so equipment that is easy to maintain matters to the committee that runs it."
-         ]
-        }
-       ]
-      }
-     },
-     {
-      "richText": {
-       "heading": "Starting a Lucknow project",
-       "className": "pt-0 pb-50px",
-       "content": [
-        {
-         "tag": "p",
-         "c": [
-          "Send us the length and width of your ground, a few photos and the age group of the children. We suggest equipment, mark the safe play area on a layout drawing and share a quote. After approval, we manufacture at Vasai and dispatch by road."
-         ]
-        },
-        {
-         "tag": "p",
-         "c": [
-          "Choose a colour scheme early. We have more than 15 roto-moulded shades, and schools often match the equipment to their uniform or building colours. Design changes can be made on request before manufacture."
-         ]
-        }
-       ]
-      }
-     }
+    "title": "Playground equipment made in our own factory for Lucknow",
+    "paragraphs": [
+     "Lucknow has large, planned colonies such as Gomti Nagar, Aliganj and Indira Nagar, each with neighbourhood parks, and a strong base of private schools. Both need outdoor playground equipment that copes with a scorching summer, a damp monsoon and cold, foggy winters. FunPlay Systems makes that equipment at our factory in Vasai and sends it about 1,170 km by road to Lucknow.",
+     "We have been designing and manufacturing play equipment since 2002, with our own design, roto-moulding and fabrication teams. In Lucknow, installation is done by our team or a dealer in north India. We start with your site size, the age group and a few photos, and we reply with a layout and a quote. From there, we manufacture, dispatch and install."
     ],
-    "cityFacts": {
-     "heading": "FunPlay in Lucknow",
-     "facts": [
-      {
-       "label": "Factory",
-       "value": "Vasai East, Palghar district, Maharashtra"
-      },
-      {
-       "label": "Distance",
-       "value": "About 1,170 km from our Vasai factory (straight line)"
-      },
-      {
-       "label": "Delivery and installation",
-       "value": "By road from Vasai; installed by our team or a local dealer"
-      },
-      {
-       "label": "Also available",
-       "value": "Outdoor gym equipment in Lucknow",
-       "href": "/outdoor-gym-equipment-manufacturer-supplier-lucknow.html"
-      },
-      {
-       "label": "Sales enquiries",
-       "value": "+91 902 830 2266",
-       "href": "tel:+919028302266"
-      },
-      {
-       "label": "Mail your enquiries",
-       "value": "sales@funplaysystems.com",
-       "href": "mailto:sales@funplaysystems.com"
-      }
-     ]
-    },
-    "faq": {
-     "items": [
-      {
-       "q": "Do you install playground equipment in Lucknow?",
-       "a": "Yes. We manufacture at our Vasai factory, send the equipment to Lucknow by road and install it with our own team or a dealer in north India. We plan the installation once the ground is ready and the base has been prepared."
-      },
-      {
-       "q": "Which surface is best under play equipment in Lucknow?",
-       "a": "Rubber flooring on a level, well-drained base. It cushions falls, stays usable in the rains and does not crack like packed earth in the summer heat. We can supply it with the equipment."
-      },
-      {
-       "q": "Can you plan a playground for separate age groups in a school?",
-       "a": "Yes. Share the size of the ground and the age groups, and we will send a layout with separate zones and the safe play area marked for each piece. Younger children then play apart from older pupils during breaks."
-      },
-      {
-       "q": "What does your warranty cover?",
-       "a": "Manufacturing defects for three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and for one year on springs, bearings and spare parts, when installed and maintained as instructed."
-      }
-     ],
-     "id": "city-faq"
+    "photo": {
+     "src": "/images/projects/dighe-garden-thane/5.jpg",
+     "alt": "FunPlay play station among palm trees at Dighe Garden, Thane"
     }
    }
   },
   {
-   "component": "CityOutdoorGymEquipmentSuppliers",
+   "component": "CityTopics",
    "props": {
-    "aHref": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html",
-    "aText": "Delhi & Uttar Pradesh",
-    "spanText": "Lucknow",
-    "h2Text": "Playground equipment suppliers near Lucknow",
+    "topics": [
+     {
+      "title": "Three seasons to plan for",
+      "paragraphs": [
+       "From April to June, Lucknow sees intense heat, and plastic and metal in direct sun get hot to the touch. Place slides so they face away from the afternoon sun, or plan shade over the deck. The monsoon brings humid, wet weeks when drainage matters. In December and January, cold mornings and fog keep the equipment damp for hours.",
+       "Galvanised steel and roto-moulded plastic handle all three seasons well. Rubber flooring under the equipment is better than packed earth, which turns hard in summer and slippery in the rains."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/5.jpg",
+       "alt": "Wide slide and climbing frame by FunPlay at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Equipment for Lucknow schools",
+      "paragraphs": [
+       [
+        "Schools usually need separate zones for nursery and primary children, with low slides, spring riders and a small play station for the youngest, and climbers and swings for older pupils. Our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/funplay-originals/khel-khud.html"
+         },
+         "c": [
+          "Khel Khud"
+         ]
+        },
+        " designs, inspired by Indian games, are popular with schools that want group play."
+       ],
+       "Tell us how many children use the ground during a break, and we will suggest a layout that spreads them across several pieces.",
+       "Schools also ask about cleaning. Plastic parts need only a wash with water, which a school's own staff can manage."
+      ],
+      "photo": {
+       "src": "/images/g17.webp",
+       "alt": "Wooden tree house play structure with blue slide in a wooded park"
+      }
+     },
+     {
+      "title": "Parks, societies and housing projects",
+      "paragraphs": [
+       "Parks run by the municipal corporation and by the Lucknow Development Authority see families every evening, so durable, simple pieces work best there. New apartment projects on the city's edges want a compact play station ready before handover.",
+       [
+        "We also supply nearby cities such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-playground-equipment-manufacturer-in-kanpur.html"
+         },
+         "c": [
+          "Kanpur"
+         ]
+        },
+        ". For adult fitness in the same park, see our ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/outdoor-gym-equipment-manufacturer-supplier-lucknow.html"
+         },
+         "c": [
+          "outdoor gym equipment in Lucknow"
+         ]
+        },
+        "."
+       ],
+       "Many colonies have a park in every sector, so equipment that is easy to maintain matters to the committee that runs it."
+      ],
+      "photo": {
+       "src": "/images/projects/st-andrews-school-telengana/7.jpg",
+       "alt": "Children on a FunPlay wooden play tower at St. Andrews High School, Telangana"
+      }
+     },
+     {
+      "title": "Starting a Lucknow project",
+      "paragraphs": [
+       "Send us the length and width of your ground, a few photos and the age group of the children. We suggest equipment, mark the safe play area on a layout drawing and share a quote. After approval, we manufacture at Vasai and dispatch by road.",
+       "Choose a colour scheme early. We have more than 15 roto-moulded shades, and schools often match the equipment to their uniform or building colours. Design changes can be made on request before manufacture."
+      ],
+      "photo": {
+       "src": "/images/projects/dindigul-resorts-tamil-nadu/1.webp",
+       "alt": "Rope climbing course by FunPlay at a resort in Dindigul, Tamil Nadu"
+      }
+     },
+     {
+      "title": "Play equipment you can order in Lucknow",
+      "paragraphs": [
+       [
+        "You can build a play area in two ways. One is a ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/play-lands.html"
+         },
+         "c": [
+          "multi play station"
+         ]
+        },
+        ", where slides, climbers and platforms share one structure. The other is a set of separate pieces, such as ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/swing.html"
+         },
+         "c": [
+          "swings"
+         ]
+        },
+        ", ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/see-saw.html"
+         },
+         "c": [
+          "see saws"
+         ]
+        },
+        " and ",
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "/corecraft/individual-equipment/spring-rider.html"
+         },
+         "c": [
+          "spring riders"
+         ]
+        },
+        ", placed around the plot."
+       ],
+       "A good mix gives children something to climb, something to slide down and something that moves. If you are starting from an empty plot in Lucknow, one multi play station with a swing set beside it is a simple first step, and more kids play equipment can be added later."
+      ],
+      "photo": {
+       "src": "/images/projects/raymond-thane/1.webp",
+       "alt": "FunPlay rope climbers and slides beside the towers of the Raymond project, Thane"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityRelatedProducts",
+   "props": {}
+  },
+  {
+   "component": "CitySteps",
+   "props": {
+    "title": "Playground equipment delivery and installation in Lucknow",
+    "steps": [
+     {
+      "title": "Share your site",
+      "text": "Send the plot size, the age group and a few photos by phone, email or the form."
+     },
+     {
+      "title": "Layout and quote",
+      "text": "You get a drawing with every piece and its safe play area marked, along with the price."
+     },
+     {
+      "title": "Production",
+      "text": "Work starts once you approve the layout. It takes at least 3 to 4 weeks."
+     },
+     {
+      "title": "Transport",
+      "text": "The equipment is packed at the factory in Vasai, about 1,170 km away in a straight line, and goes to Lucknow by road."
+     },
+     {
+      "title": "Installation and handover",
+      "text": "Our team or a regional dealer installs it and explains the basic care."
+     }
+    ]
+   }
+  },
+  {
+   "component": "CityHighlights",
+   "props": {}
+  },
+  {
+   "component": "CityVideos",
+   "props": {}
+  },
+  {
+   "component": "CityTeam",
+   "props": {}
+  },
+  {
+   "component": "CityFaq",
+   "props": {
     "items": [
      {
-      "liText": [
+      "q": "Do you install playground equipment in Lucknow?",
+      "a": "Yes. We manufacture at our Vasai factory, send the equipment to Lucknow by road and install it with our own team or a dealer in north India. We plan the installation once the ground is ready and the base has been prepared."
+     },
+     {
+      "q": "Which surface is best under play equipment in Lucknow?",
+      "a": "Rubber flooring on a level, well-drained base. It cushions falls, stays usable in the rains and does not crack like packed earth in the summer heat. We can supply it with the equipment."
+     },
+     {
+      "q": "Can you plan a playground for separate age groups in a school?",
+      "a": "Yes. Share the size of the ground and the age groups, and we will send a layout with separate zones and the safe play area marked for each piece. Younger children then play apart from older pupils during breaks."
+     },
+     {
+      "q": "What does your warranty cover?",
+      "a": "Manufacturing defects for three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and for one year on springs, bearings and spare parts, when installed and maintained as instructed."
+     },
+     {
+      "q": "What is the price of playground equipment in Lucknow?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-unnao.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Unnao"
+         "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/blog/playground-equipment-cost-in-india.html"
+          },
+          "c": [
+           "playground equipment cost in India"
+          ]
+         },
+         " explains them. Share your plot size and age group for a quote."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can I buy directly from the manufacturer in Lucknow?",
+      "a": "Yes. Schools, builders, societies and municipal bodies in Lucknow can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+     },
+     {
+      "q": "How long will an order for Lucknow take?",
+      "a": "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+     },
+     {
+      "q": "How much space do I need for a playground?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-kanpur.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Kanpur"
+         "It depends on the pieces you choose, because each one needs clear ground around it. A small ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft/individual-equipment/swing/curve-post-swing.html"
+          },
+          "c": [
+           "curve post swing"
+          ]
+         },
+         " needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
         ]
        }
       ]
      },
      {
-      "liText": [
+      "q": "Can you make a playground in a custom theme?",
+      "a": [
        {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
-        },
+        "tag": "p",
         "c": [
-         "Playground equipment in Raebareli"
+         "Yes. We have ready theme-based designs in our ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/corecraft.html"
+          },
+          "c": [
+           "CoreCraft"
+          ]
+         },
+         " and ",
+         {
+          "tag": "a",
+          "attrs": {
+           "href": "/funplay-originals.html"
+          },
+          "c": [
+           "Funplay Originals"
+          ]
+         },
+         " ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
         ]
        }
       ]
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
-        },
-        "c": [
-         "Playground equipment in Fatehpur"
-        ]
-       }
-      ]
+      "q": "Do you service the equipment after installation?",
+      "a": "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
      },
      {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-bahraich.html"
-        },
-        "c": [
-         "Playground equipment in Bahraich"
-        ]
-       }
-      ]
+      "q": "Which play equipment is suitable for a play school?",
+      "a": "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+     },
+     {
+      "q": "Are GST and transport included in the price?",
+      "a": "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
      }
     ],
-    "items2": [
+    "heading": "Frequently asked questions",
+    "id": "city-faq"
+   }
+  },
+  {
+   "component": "CityNearby",
+   "props": {
+    "title": "Playground equipment near Lucknow",
+    "lead": "The same factory team supplies schools, societies and parks in these places too.",
+    "links": [
      {
-      "pText": [
-       "Looking for outdoor gym equipment in Lucknow? ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-gym-equipment-manufacturer-supplier-lucknow.html"
-        },
-        "c": [
-         "Outdoor gym equipment in Lucknow"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Unnao",
+      "href": "/outdoor-playground-equipment-manufacturer-in-unnao.html"
      },
      {
-      "pText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-        },
-        "c": [
-         "See all cities we serve in Delhi & Uttar Pradesh"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/our-network.html"
-        },
-        "c": [
-         "All states"
-        ]
-       },
-       " · ",
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/contact-us.html"
-        },
-        "c": [
-         "Get a quote"
-        ]
-       }
-      ]
+      "label": "Playground equipment in Kanpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-kanpur.html"
+     },
+     {
+      "label": "Playground equipment in Raebareli",
+      "href": "/outdoor-playground-equipment-manufacturer-in-raebareli.html"
+     },
+     {
+      "label": "Playground equipment in Fatehpur",
+      "href": "/outdoor-playground-equipment-manufacturer-in-fatehpur.html"
+     },
+     {
+      "label": "Outdoor gym equipment in Lucknow",
+      "href": "/outdoor-gym-equipment-manufacturer-supplier-lucknow.html"
+     },
+     {
+      "label": "All cities in Delhi & Uttar Pradesh",
+      "href": "/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
      }
     ]
    }
@@ -394,15 +465,11 @@
     "https://funplaysystems.com/"
    ],
    [
-    "Our Network",
-    "https://funplaysystems.com/our-network.html"
+    "Outdoor Playground Equipment",
+    "https://funplaysystems.com/outdoor-play-equipment.html"
    ],
    [
-    "Delhi & Uttar Pradesh",
-    "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-delhi-and-up.html"
-   ],
-   [
-    "Outdoor Playground Equipment Manufacturer & Supplier in Lucknow",
+    "Lucknow",
     "https://funplaysystems.com/outdoor-playground-equipment-manufacturer-in-lucknow.html"
    ]
   ],
@@ -431,6 +498,38 @@
    [
     "What does your warranty cover?",
     "Manufacturing defects for three years on galvanised pipes, roto-moulded parts, composite laminates and play rope, and for one year on springs, bearings and spare parts, when installed and maintained as instructed."
+   ],
+   [
+    "What is the price of playground equipment in Lucknow?",
+    "There is no single price, because each site needs a different set. The main parts of the cost are the equipment, flooring, transport and installation. Our guide to playground equipment cost in India explains them. Share your plot size and age group for a quote."
+   ],
+   [
+    "Can I buy directly from the manufacturer in Lucknow?",
+    "Yes. Schools, builders, societies and municipal bodies in Lucknow can order from us directly. The equipment is made in our own factory in Vasai, and our sales team handles your enquiry by phone or email."
+   ],
+   [
+    "How long will an order for Lucknow take?",
+    "Production takes at least 3 to 4 weeks after you approve the layout and quote. Transport and installation come after that. We confirm the dates for your order with the quote."
+   ],
+   [
+    "How much space do I need for a playground?",
+    "It depends on the pieces you choose, because each one needs clear ground around it. A small curve post swing needs a safe play area of about 11'1\" x 13'3\", while a multi play station such as Tiny Tot needs about 37'9\" x 30'11\". Send us the length and width of your plot and we will mark what fits on a layout drawing."
+   ],
+   [
+    "Can you make a playground in a custom theme?",
+    "Yes. We have ready theme-based designs in our CoreCraft and Funplay Originals ranges, such as castle, jungle and circus. We also take custom design projects, depending on the scope of the design. Share your idea, colours and plot size with your enquiry."
+   ],
+   [
+    "Do you service the equipment after installation?",
+    "Yes. We provide one year of free after-sales service. After that you can take an annual maintenance contract, which covers servicing of moving parts and inspection."
+   ],
+   [
+    "Which play equipment is suitable for a play school?",
+    "Low and simple pieces work best, such as 3 ft slides, spring riders, toddler swings and small climbers. Keep them in their own area, away from equipment meant for older children."
+   ],
+   [
+    "Are GST and transport included in the price?",
+    "Check this on your quote, as both affect the final cost. GST is charged at the rate that applies on the invoice date. Transport depends on the size of the order and the distance from our factory in Vasai. Ask us to show both as separate lines. Our GST No. is 27AACCF6452A2ZY."
    ]
   ]
  }

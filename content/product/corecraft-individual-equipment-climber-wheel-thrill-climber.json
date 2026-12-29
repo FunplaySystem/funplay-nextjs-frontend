@@ -52,276 +52,248 @@
  },
  "sections": [
   {
-   "component": "ProductWheelThrillClimber",
+   "component": "ProductHero",
    "props": {
+    "crumbs": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "Products",
+      "href": "/Products.html"
+     },
+     {
+      "label": "CoreCraft",
+      "href": "/corecraft.html"
+     },
+     {
+      "label": "Climber",
+      "href": "/corecraft/individual-equipment/climber.html"
+     },
+     {
+      "label": "Wheel Thrill Climber"
+     }
+    ],
     "h1Text": "Wheel Thrill Climber",
-    "pText": "FPCL09",
-    "spanText": "Previous",
-    "spanText2": "Next",
-    "spanText3": "Multi Color",
-    "divText": [
+    "introText": "Hanging rings, a rope net and a set of spinning wheels all share one A-frame on the Wheel Thrill Climber.",
+    "name": "Wheel Thrill Climber",
+    "ratio": 1.289,
+    "colours": [
+     {
+      "name": "",
+      "swatch": "",
+      "views": [
+       {
+        "src": "/images/WHEEL-THRIL-CLIMBER-Product-Image.jpg",
+        "alt": "Wheel Thrill Climber A-frame climber with hanging rings, rope net and spinning wheels",
+        "zoom": 196.25,
+        "x": 49.35,
+        "bg": "rgb(255 255 255)"
+       }
+      ]
+     }
+    ],
+    "facts": [
+     {
+      "label": "Children at a time",
+      "value": "15"
+     },
+     {
+      "label": "Safe play area",
+      "value": "16'1\" x 9'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL09"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductFeatures",
+   "props": {
+    "h2Text": "How children play on the Wheel Thrill Climber",
+    "leadText": [
      {
       "tag": "a",
       "attrs": {
-       "className": "btn btn-base-color fw-600 btn-medium btn-rounded d-table d-lg-inline-block lg-mb-15px md-mx-auto popup-with-form",
-       "href": "#contact-form"
+       "href": "/corecraft/individual-equipment/climber.html"
       },
       "c": [
-       "Get a Quote"
+       ""
       ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSection",
-   "props": {
-    "items": [
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/"
-        },
-        "c": [
-         "Home"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/Products.html"
-        },
-        "c": [
-         "Products"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft.html"
-        },
-        "c": [
-         "CoreCraft"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       {
-        "tag": "a",
-        "attrs": {
-         "href": "/corecraft/individual-equipment/climber.html"
-        },
-        "c": [
-         "Climber"
-        ]
-       }
-      ]
-     },
-     {
-      "liText": [
-       "Wheel Thrill Climber"
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductDescription",
-   "props": {
-    "h2Class": "h4 descriptionheading text-dark-gray alt-font fw-600",
-    "items": [
-     {
-      "pClass": "productdescription",
-      "pText": "Hanging rings, a rope net and a set of spinning wheels all share one A-frame on the Wheel Thrill Climber. Children can climb the net, hang from the rings or turn the wheels, so a small group can play on it at once without waiting for a single route. The spinning wheels add a hands-on element that younger climbers enjoy, while the rings give older children a grip challenge. It takes up 11'1\" x 4'7\" and needs a safe play area of 16'1\" x 9'7\". That makes it a practical choice when a school or park wants several climbing activities on a slim footprint. Galvanised pipe, roto-moulded parts and play rope are covered by our 3-year warranty. Ask us for a quote and a layout drawing."
-     }
-    ]
-   }
-  },
-  {
-   "component": "ProductSpecifications2",
-   "props": {
-    "pText": "The A-frame is galvanised pipe and the net is play rope, both covered for 3 years. Moving parts such as bearings carry a 1-year warranty. Installation is self-standing or grouted. Check that the wheels spin freely, look over the rings and rope at each maintenance visit, and keep the 16'1\" x 9'7\" zone clear.",
-    "items": [
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Age Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Key User Group"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "NA"
-     },
-     {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "03"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Capacity"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "15"
      }
     ],
-    "items2": [
+    "items": [
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "01"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           " Product Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "11'1\" x 4'7\""
+      "h3Text": "No waiting",
+      "pText": "Children can climb the net, hang from the rings or turn the wheels, so a small group can play on it at once without waiting for a single route."
      },
      {
-      "items": [
-       {
-        "divClass": "col-sm-1 text-center xs-mt-20px",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "text-dark-gray fs-16 fw-600"
-          },
-          "c": [
-           "02"
-          ]
-         }
-        ]
-       },
-       {
-        "divClass": "col-sm-3 offset-sm-1",
-        "divText": [
-         {
-          "tag": "span",
-          "attrs": {
-           "className": "fw-600 text-dark-gray fs-16"
-          },
-          "c": [
-           "Safe Play Area"
-          ]
-         }
-        ]
-       }
-      ],
-      "pText": "16'1\" x 9'7\""
+      "h3Text": "Wheels and rings",
+      "pText": "The spinning wheels add a hands-on element that younger climbers enjoy, while the rings give older children a grip challenge."
+     },
+     {
+      "h3Text": "Slim footprint",
+      "pText": "That makes it a practical choice when a school or park wants several climbing activities on a slim footprint."
+     }
+    ],
+    "activities": []
+   }
+  },
+  {
+   "component": "ProductSpace",
+   "props": {
+    "name": "Wheel Thrill Climber",
+    "area": [
+     11.0833,
+     4.5833
+    ],
+    "safe": [
+     16.0833,
+     9.5833
+    ],
+    "areaLabel": "11'1\" x 4'7\"",
+    "safeLabel": "16'1\" x 9'7\"",
+    "leadText": "It takes up 11'1\" x 4'7\" and needs a safe play area of 16'1\" x 9'7\". The plan below is drawn to scale."
+   }
+  },
+  {
+   "component": "ProductDetails",
+   "props": {
+    "spec": [
+     {
+      "label": "Capacity",
+      "value": "15 children"
+     },
+     {
+      "label": "Product area",
+      "value": "11'1\" x 4'7\""
+     },
+     {
+      "label": "Safe play area",
+      "value": "16'1\" x 9'7\""
+     },
+     {
+      "label": "Product code",
+      "value": "FPCL09"
+     },
+     {
+      "label": "Range",
+      "value": "Climber"
+     }
+    ],
+    "careText": "The A-frame is galvanised pipe and the net is play rope, both covered for 3 years. Moving parts such as bearings carry a 1-year warranty. Installation is self-standing or grouted. Check that the wheels spin freely, look over the rings and rope at each maintenance visit, and keep the 16'1\" x 9'7\" zone clear.",
+    "warrantyText": "Galvanised pipe, roto-moulded parts and play rope are covered by our 3-year warranty."
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "related",
+    "sky": true,
+    "h2Text": "Related products",
+    "leadText": [
+     "More from ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment/climber.html"
+      },
+      "c": [
+       "our climbers"
+      ]
+     },
+     "."
+    ],
+    "items": [
+     {
+      "name": "Abstract Climber",
+      "text": "Six moulded panels in orange, green, red, navy, yellow and sky blue make up the Abstract Climber, set in two rows between grey steel posts.",
+      "imgSrc": "/images/abstract-cliimver-product-catalogue.jpg",
+      "imgAlt": "Abstract climber freestanding climbing wall with multi-colour panels",
+      "href": "/corecraft/individual-equipment/climber/abstract-climber.html"
+     },
+     {
+      "name": "Balancing Beam",
+      "text": "Three low beams make up this set, each a rounded rail on short legs, in teal, yellow and red.",
+      "imgSrc": "/images/balancing-beam-product-catalogue.jpg",
+      "imgAlt": "Set of three low balancing beams in teal, yellow and red",
+      "href": "/corecraft/individual-equipment/climber/balancing-beam.html"
+     },
+     {
+      "name": "Balancing Bridge",
+      "text": "Balancing Bridge is a long, low crossing of round stepping pads in blue and orange, hung between steel end frames.",
+      "imgSrc": "/images/balancing-bridge-product-catalogue.jpg",
+      "imgAlt": "Balancing bridge with colourful stepping pads on a steel frame",
+      "href": "/corecraft/individual-equipment/climber/balancing-bridge.html"
      }
     ]
+   }
+  },
+  {
+   "component": "ProductCards",
+   "props": {
+    "id": "cross",
+    "h2Text": "Goes well with the Wheel Thrill Climber",
+    "leadText": [
+     "Give children more to do around the Wheel Thrill Climber with ",
+     {
+      "tag": "a",
+      "attrs": {
+       "href": "/corecraft/individual-equipment.html"
+      },
+      "c": [
+       "individual playground equipment"
+      ]
+     },
+     " from the CoreCraft range."
+    ],
+    "items": [
+     {
+      "name": "Double Post Swing",
+      "text": "Straight teal posts at each end hold the two seats of the Double Post Swing.",
+      "imgSrc": "/images/double-post-swing-product-catalogue.jpg",
+      "imgAlt": "Double post swing with yellow seats and bird figure",
+      "href": "/corecraft/individual-equipment/swing/double-post-swing.html"
+     },
+     {
+      "name": "Laminate Standing Merry-Go-Round",
+      "text": "Children ride the Laminate Standing Merry-Go-Round on their feet.",
+      "imgSrc": "/images/Laminate-mgr-product-catalogue.jpg",
+      "imgAlt": "Laminate standing merry-go-round in yellow with steering wheel",
+      "href": "/corecraft/individual-equipment/merry-go-round/laminate-standing-mgr.html"
+     },
+     {
+      "name": "Double See Saw",
+      "text": "The Double See Saw is cross-shaped, with four Knight Blue seats on two beams that meet at a central pivot.",
+      "imgSrc": "/images/double-see-saw-product-catalogue.jpg",
+      "imgAlt": "Double see saw with four blue seats in a cross layout",
+      "href": "/corecraft/individual-equipment/see-saw/double-see-saw.html"
+     },
+     {
+      "name": "Duck Spring Rider",
+      "text": "The Duck Spring Rider is a bright Play Yellow duck on a steel spring, with handles either side of its head and a footrest below.",
+      "imgSrc": "/images/duck-spring-rider-product-catalogue.jpg",
+      "imgAlt": "Yellow duck-shaped spring rider",
+      "href": "/corecraft/individual-equipment/spring-rider/duck-rider.html"
+     }
+    ]
+   }
+  },
+  {
+   "component": "ProductGuides",
+   "props": {
+    "path": "/corecraft/individual-equipment/climber/wheel-thrill-climber.html"
+   }
+  },
+  {
+   "component": "ProductQuote",
+   "props": {
+    "name": "Wheel Thrill Climber",
+    "sku": "FPCL09",
+    "leadText": "Ask us for a quote and a layout drawing."
    }
   }
  ],
@@ -374,5 +346,8 @@
     ]
    ]
   }
- }
+ },
+ "css": [
+  "/css/product.css"
+ ]
 }

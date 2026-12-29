@@ -2,8 +2,8 @@ import type { NextRequest } from "next/server";
 import { guard, handleError, json, methodNotAllowed } from "@/lib/server/http";
 import { leadEmail, replyTo } from "@/lib/server/leadEmail";
 import { sendLead } from "@/lib/server/mailgun";
-import { clean, email, pageUrl, phone, safeRedirect, text } from "@/lib/server/validate";
-import { insertContactForm } from "@/lib/server/wix";
+import { clean, email, pageUrl, phone, THANK_YOU_PAGE, text } from "@/lib/server/validate";
+import { insertContactForm, wixSafe } from "@/lib/server/wix";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -25,8 +25,8 @@ export async function POST(req: NextRequest) {
     const source = clean(fd.get("source"), 40);
     const url = pageUrl(fd);
 
-    // 1) Save to Wix CMS "ContactFormSubmissions"
-    await insertContactForm({
+    // 1) Save to Wix CMS "ContactFormSubmissions". A Wix problem is logged and never stops the email.
+    const saved = wixSafe("contact insert", () => insertContactForm({
       name,
       email: mail,
       phone: tel,
@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
       source,
       pageUrl: url,
       submittedAt: new Date(),
-    });
+    }));
 
     // 2) Notification email
     const { html, text: plain } = leadEmail(
@@ -58,9 +58,12 @@ export async function POST(req: NextRequest) {
       ],
       url,
     );
-    await sendLead({ subject: `Website enquiry: ${name}${location ? ` (${location})` : ""}`, html, text: plain, replyTo: replyTo(name, mail) });
+    const sent = sendLead({ subject: `Website enquiry: ${name}${location ? ` (${location})` : ""}`, html, text: plain, replyTo: replyTo(name, mail) });
+    // finish both before answering, so a failed email does not cut off the Wix save either
+    await Promise.allSettled([saved, sent]);
+    await sent;
 
-    return json({ ok: true, message: "Thank you. We will get back to you soon.", redirect: safeRedirect(fd) });
+    return json({ ok: true, message: "Thank you. We will get back to you soon.", redirect: THANK_YOU_PAGE });
   } catch (e) {
     return handleError(e, "contact");
   }
